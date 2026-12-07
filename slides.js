@@ -20,6 +20,7 @@ function cardSlides(k) {
     const shown = s.items.slice(0, st.r);
     let body = '';
     if (s.kind === 'q') body = `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${esc(s.items[0]).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
+    else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
     else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
       ${st.r === s.items.length ? `<div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div>` : ''}${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
     else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
@@ -28,6 +29,7 @@ function cardSlides(k) {
     else body = `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
       <h3>関連する知識</h3><div>${[...(k.rel || []), ...(k.pre || [])].map(chipKN).join('') || '<span class="sub">—</span>'}</div>
       ${(k.qs || []).length ? `<h3>この知識を使う過去問</h3><div>${k.qs.filter(q => D.drills.some(d => d.id === q)).slice(0, 8).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}
+      <h3>説明できた？</h3><div class="row" id="rate"><button class="btn" onclick="event.stopPropagation();knRate('${k.id}',true)">◎ 説明できた</button><button class="btn ghost" onclick="event.stopPropagation();knRate('${k.id}',false)">△ あやふや（明日もう一度）</button></div>
       <div class="row" style="margin-top:18px"><button class="btn" onclick="event.stopPropagation();nextCard('${k.id}')">次のカードへ</button><button class="btn ghost" onclick="event.stopPropagation();card.list=true;card('${k.id}');card.list=false">一覧表示</button></div>`;
     return `<div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button>
       <div class="sl-dots">${S.map((_, i) => `<i class="${i === st.i ? 'on' : i < st.i ? 'done' : ''}"></i>`).join('')}</div>
@@ -45,6 +47,17 @@ function cardSlides(k) {
   el.ontouchend = e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) { (dx < 0 ? slNext : slPrev)(); e.preventDefault() } sx = null };
   document.onkeydown = e => { if (!document.contains(el)) return; if (e.key === 'ArrowRight' || e.key === ' ') { slNext(); e.preventDefault() } if (e.key === 'ArrowLeft') slPrev() };
   draw();
+}
+// 比較カード: 「A側」「B側」「共通」に分けて表示（違う系統の要因を混ぜない）
+function cmpBody(s, r, k) {
+  const tag = s.kind === 'causes' ? k.cmp.causes : k.cmp.results;
+  const cls = s.kind === 'causes' ? 'cause' : 'result';
+  const cell = i => i < r ? `<div class="sl-box ${cls}">${esc(s.items[i])}</div>` : '<div class="sl-box ghostbox">？</div>';
+  const idx = side => s.items.map((_, i) => i).filter(i => tag[i] === side);
+  const com = idx('共通');
+  return `${com.length ? `<div class="sl-from">共通</div><div class="sl-causes">${com.map(cell).join('')}</div>` : ''}
+    <div class="sl-cmp">${k.cmp.sides.map(sd => `<div><div class="sl-side">${esc(sd)}</div>${idx(sd).map(cell).join('') || '<div class="sub">—</div>'}</div>`).join('')}</div>
+    ${r === s.items.length && s.kind === 'causes' ? '<div class="sl-hint">左右で何が違うかを比べよう</div>' : ''}`;
 }
 function nextCard(id) {
   const k = D.kn[id]; const same = D.knowledge.filter(x => x.g === k.g && x.pri <= (k.pri || 'C') && x.id !== id);

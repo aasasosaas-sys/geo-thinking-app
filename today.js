@@ -16,6 +16,13 @@ function srsUpdate(id, ok) {
   const s = store.get('srs', {}); const c = s[id] || { box: 0 };
   c.box = ok ? Math.min(c.box + 1, BOX.length - 1) : 0; c.due = addDays(today(), ok ? BOX[c.box] : 1); s[id] = c; store.set('srs', s);
 }
+// 知識カードの自己評価 → 復習日（○×とは別の記録 knsrs）
+function knRate(id, ok) {
+  const s = store.get('knsrs', {}); const c = s[id] || { box: 0 };
+  c.box = ok ? Math.min((s[id] ? c.box + 1 : 1), BOX.length - 1) : 0; c.due = addDays(today(), ok ? BOX[c.box] : 1); s[id] = c; store.set('knsrs', s);
+  const r = document.getElementById('rate'); if (r) r.innerHTML = `<span class="sub">${ok ? '◎' : '△'} 記録しました。次の復習: ${c.due}</span>`;
+}
+const knDue = () => { const s = store.get('knsrs', {}), t = today(); return Object.keys(s).filter(id => s[id].due <= t && D.kn[id]) };
 const _oxAns = oxAns;
 oxAns = function (a) { const it = oxState.list[oxState.i]; const was = oxState.answered; _oxAns(a); if (!was) { srsUpdate(it.id, a === it.answer); if (oxState.i === oxState.list.length - 1) markDone('ox') } };
 const _oxStart = oxStart;
@@ -59,7 +66,8 @@ home = function () {
   const seen = store.get('seen', {});
   const nextCardK = D.knowledge.filter(k => k.pri === 'A' && !seen[k.id]).sort((a, b) => b.freq - a.freq)[0] || D.knowledge[0];
   const tasks = [
-    ['card', '知識カードを読む', `重要度Aの未読 ${D.knowledge.filter(k => k.pri === 'A' && !seen[k.id]).length}枚`, `go('card/${nextCardK.id}')`],
+    knDue().length ? ['card', '知識カードの復習', `あやふや・復習日のカード ${knDue().length}枚`, `go('card/${knDue()[0]}')`]
+      : ['card', '知識カードを読む', `重要度Aの未読 ${D.knowledge.filter(k => k.pri === 'A' && !seen[k.id]).length}枚`, `go('card/${nextCardK.id}')`],
     ['ox', '○× 10問', due ? `復習 ${due}問がたまっています` : '新しい問題から', `go('ox');setTimeout(()=>oxStart('due'),50)`],
     ['drill', '並べ替え 1問', '思考の型を使う順に', `startDrill({mode:'new'})`],
     ['lab', '導出クイズ 1問', '気候・海流・プレート', `go('lab/'+['climate','current','plate'][new Date().getDate()%3])`],
@@ -70,7 +78,8 @@ home = function () {
   <h1>今日の学習</h1>
   <div class="tasks">${tasks.map(([k, n, d, fn], i) => `<div class="task ${log[k] ? 'done' : ''}" onclick="${fn}"><div class="num">${log[k] ? '✓' : i + 1}</div><div><div class="tt">${n}</div><div class="sub">${d}</div></div><div class="go">›</div></div>`).join('')}</div>
   ${weak.length ? `<h2>苦手な思考の型</h2><div>${weak.map(w => chipTP(w[0])).join('')}</div>` : ''}
-  <p class="sub" style="margin-top:24px">知識 ${D.knowledge.length}・思考の型 ${D.patterns.length}・○× ${oxItems().length}問（共通テスト・センター 842問の分析から作成）</p>`;
+  <p class="sub" style="margin-top:24px">知識 ${D.knowledge.length}・思考の型 ${D.patterns.length}・○× ${oxItems().length}問（共通テスト・センター 842問の分析から作成）</p>
+  ${matchMedia('(display-mode: standalone)').matches ? '' : '<p class="sub">📱 iPad/iPhone: Safariの共有ボタン →「ホーム画面に追加」でアプリのように使えます（一度開けばオフラインでも可）。</p>'}`;
 };
 function stats() {
   const seen = store.get('seen', {}), s = store.get('srs', {}), dr = store.get('drill', {}), log = store.get('daylog', {});

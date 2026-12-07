@@ -9,7 +9,7 @@ const store = {
   set: (k, v) => localStorage.setItem('geo:' + k, JSON.stringify(v)),
 };
 const jaName = (() => { let dn; try { dn = new Intl.DisplayNames(['ja'], { type: 'region' }) } catch {} return (num, fallback) => { const a2 = D.iso && D.iso[String(+num)]; try { return (a2 && dn && dn.of(a2)) || fallback } catch { return fallback } } })();
-const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = (e.clientX + 12) + 'px'; tip.style.top = (e.clientY + 12) + 'px' };
+const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX + 12, innerWidth - 200) + 'px'; tip.style.top = (e.clientY + 12) + 'px' };
 const hideTip = () => tip.style.opacity = 0;
 
 async function load() {
@@ -221,9 +221,12 @@ function checkDrill() {
 function map(sel) {
   const items = D.crops.items;
   const it = items.find(i => i.item === sel) || items.find(i => i.item === '小麦') || items[0];
+  const grp = i => i.group || (i.element === '生産量' ? '作物（生産量）' : '家畜（飼養頭数）');
+  const groups = [...new Set(items.map(grp))];
   $v.innerHTML = `<h1>地図で見る統計</h1>
-  <div class="row"><select id="item">${items.map(i => `<option ${i === it ? 'selected' : ''}>${esc(i.item)}</option>`).join('')}</select>
-  <span class="sub">${esc(it.element)}・${it.year}年・単位 ${esc(it.unit)}　出典: ${esc(D.crops.source)}</span></div>
+  <div class="row"><select id="item">${groups.map(g => `<optgroup label="${esc(g)}">${items.filter(i => grp(i) === g).map(i => `<option ${i === it ? 'selected' : ''}>${esc(i.item)}</option>`).join('')}</optgroup>`).join('')}</select>
+  <span class="sub">${esc(it.element)}・${it.year}年・単位 ${esc(it.unit)}　出典: ${esc(it.note || D.crops.source.split('／')[0])}</span></div>
+  <div class="sub" style="margin-top:4px">地図はピンチ／ホイールで拡大、ドラッグで移動。円をタップで数値。</div>
   <div class="two" style="margin-top:10px"><div class="mapwrap"><svg class="map" id="svg" viewBox="0 0 960 500"></svg></div>
   <div class="card"><h3>上位10か国（世界計に占める割合）</h3><table class="top">${it.top.map((t, i) => `<tr><td>${i + 1}</td><td>${esc(jaName(t.id, t.name))}</td><td style="width:40%"><div class="bar" style="width:${Math.max(2, t.share / it.top[0].share * 100)}%"></div></td><td>${t.share ?? ''}%</td></tr>`).join('')}</table>
   <p class="sub">上位3か国で世界の ${Math.round(it.top.slice(0, 3).reduce((s, t) => s + (t.share || 0), 0))}%</p></div></div>
@@ -239,12 +242,25 @@ function map(sel) {
   const r = d3.scaleSqrt().domain([0, max]).range([0, 34]);
   const pts = countries.map(f => ({ id: String(+f.id), name: f.properties.name, v: vals[String(+f.id)], c: path.centroid(f) })).filter(d => d.v > 0 && isFinite(d.c[0])).sort((a, b) => b.v - a.v);
   svg.append('g').selectAll('circle').data(pts).join('circle').attr('class', 'bubble').attr('cx', d => d.c[0]).attr('cy', d => d.c[1]).attr('r', d => r(d.v))
-    .on('mousemove', (e, d) => showTip(e, `<b>${esc(jaName(d.id, d.name))}</b><br>${d3.format(',')(Math.round(d.v))} ${esc(it.unit)}`)).on('mouseleave', hideTip);
-  const word = it.item.replace(/\(.*\)/, '');
+    .on('mousemove click', (e, d) => showTip(e, `<b>${esc(jaName(d.id, d.name))}</b><br>${d3.format(',')(Math.round(d.v))} ${esc(it.unit)}`)).on('mouseleave', hideTip);
+  zoomable(svg);
+  const word = it.item.replace(/[\(（].*[\)）]/, '');
   const rel = D.knowledge.filter(k => (k.name + k.summary).includes(word)).sort((a, b) => b.freq - a.freq).slice(0, 10);
   document.getElementById('rel').innerHTML = rel.length ? `<div class="grid">${rel.map(k => `<div class="card click" onclick="go('card/${k.id}')"><div style="font-weight:600">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div>`).join('')}</div>` : '<p class="sub">該当する知識カードはまだありません。</p>';
 }
 
+// 地図のピンチ／ホイール拡大（円・線は拡大しても太くなりすぎないよう補正）
+function zoomable(svg) {
+  const node = svg.node(); const g = svg.insert('g', ':first-child').attr('class', 'zm');
+  [...node.childNodes].filter(n => n !== g.node()).forEach(n => g.node().appendChild(n));
+  g.selectAll('circle').each(function () { this.dataset.r = this.getAttribute('r') });
+  g.selectAll('path').attr('vector-effect', 'non-scaling-stroke');
+  const vb = node.viewBox.baseVal;
+  svg.call(d3.zoom().scaleExtent([1, 10]).translateExtent([[0, 0], [vb.width, vb.height]]).on('zoom', e => {
+    g.attr('transform', e.transform);
+    g.selectAll('circle').attr('r', function () { return this.dataset.r / Math.sqrt(e.transform.k) });
+  }));
+}
 // ---------- plates ----------
 const PCOL = { '広がる境界': '#d1495b', 'せばまる境界': '#2f5fa7', 'ずれる境界': '#2e9e6a' };
 const PINFO = {
@@ -268,11 +284,11 @@ function plates() {
   const g = svg.append('g');
   const draw = () => {
     g.selectAll('path').data(D.plates.steps.features.filter(f => on.has(f.properties.kind))).join('path').attr('d', path)
-      .attr('fill', 'none').attr('stroke', d => PCOL[d.properties.kind]).attr('stroke-width', 2.2).attr('stroke-linecap', 'round')
-      .on('mousemove', (e, d) => { const [a, b] = (d.properties.pair || '').split(/[-\\/]/); showTip(e, `<b>${d.properties.kind}</b>（${esc(d.properties.sub)}）<br>${esc(names[a] || a || '')} / ${esc(names[b] || b || '')}`) })
+      .attr('fill', 'none').attr('stroke', d => PCOL[d.properties.kind]).attr('stroke-width', 2.2).attr('stroke-linecap', 'round').attr('vector-effect', 'non-scaling-stroke')
+      .on('mousemove click', (e, d) => { const [a, b] = (d.properties.pair || '').split(/[-\\/]/); showTip(e, `<b>${d.properties.kind}</b>（${esc(d.properties.sub)}）<br>${esc(names[a] || a || '')} / ${esc(names[b] || b || '')}`) })
       .on('mouseleave', hideTip);
   };
-  draw();
+  draw(); zoomable(svg);
   document.getElementById('lg').onclick = e => { const s = e.target.closest('span[data-k]'); if (!s) return; const k = s.dataset.k; on.has(k) ? on.delete(k) : on.add(k); s.classList.toggle('off', !on.has(k)); draw() };
   const rel = D.knowledge.filter(k => /プレート|海溝|海嶺|地溝|沈み込み|造山帯|変動帯|ホットスポット/.test(k.name + k.summary)).sort((a, b) => (a.pri || 'C').localeCompare(b.pri || 'C') || b.freq - a.freq).slice(0, 12);
   document.getElementById('rel').innerHTML = rel.map(k => `<div class="card click" onclick="go('card/${k.id}')"><div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">${k.pri}</span></div><div style="font-weight:600">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div>`).join('');

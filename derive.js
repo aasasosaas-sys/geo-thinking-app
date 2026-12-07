@@ -36,7 +36,9 @@ function oxStart() {
 function oxShow() {
   const box = document.getElementById('oxbox'); const s = oxState;
   if (!s.list.length) { box.innerHTML = '<p class="sub">該当する問題がありません。</p>'; return }
-  if (s.i >= s.list.length) { box.innerHTML = `<div class="card"><h3>${s.ok} / ${s.list.length} 正解</h3><button class="btn" onclick="oxStart()">もう一度</button></div>`; return }
+  if (s.i >= s.list.length) { const m = s.miss || []; box.innerHTML = `<div class="card"><h3>${s.ok} / ${s.list.length} 正解</h3>
+    ${m.length ? `<div class="sub">間違えた問題（明日また出ます）</div><ul class="tight">${m.map(x => `<li>${esc(x.statement)} <b>${x.answer ? '○' : '×'}</b></li>`).join('')}</ul>` : '<p>全問正解！</p>'}
+    <div class="row">${m.length ? `<button class="btn" onclick="oxState={list:oxState.miss,i:0,ok:0};oxShow()">間違えた${m.length}問をもう一度</button>` : ''}<button class="btn ghost" onclick="oxStart()">新しく10問</button></div></div>`; return }
   const it = s.list[s.i];
   box.innerHTML = `<div class="card"><div class="sub">${s.i + 1} / ${s.list.length}${it.g && it.g !== '__mc' ? '・' + esc(it.g) : it.mc ? '・思い込みチェック' : ''}</div>
   <div style="font-size:19px;margin:10px 0 14px">${esc(it.statement)}</div>
@@ -45,7 +47,7 @@ function oxShow() {
 }
 function oxAns(a) {
   const s = oxState, it = s.list[s.i]; if (s.answered) return; s.answered = true;
-  const ok = a === it.answer; if (ok) s.ok++;
+  const ok = a === it.answer; if (ok) s.ok++; else (s.miss = s.miss || []).push(it);
   const hist = store.get('ox', {}); hist[it.id] = { last: ok, n: ((hist[it.id] || {}).n || 0) + 1 }; store.set('ox', hist);
   let st = esc(it.statement);
   if (!it.answer && it.wrong_part && it.statement.includes(it.wrong_part)) st = st.replace(esc(it.wrong_part), `<mark style="background:#f3c7b8;color:#000">${esc(it.wrong_part)}</mark>`);

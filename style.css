@@ -112,3 +112,7 @@ body.bottomnav .slide{height:calc(100dvh - 128px - env(safe-area-inset-bottom))}
  .sl-causes{grid-template-columns:1fr;gap:8px}
  .sl-nav .sub{font-size:11px}
 }
+
+.sl-cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.sl-cmp>div{display:flex;flex-direction:column;gap:8px}
+.sl-side{font-weight:700;text-align:center;padding:4px;border-bottom:2px solid var(--acc);color:var(--acc)}
+@media (max-width:600px){.sl-cmp{grid-template-columns:1fr 1fr;gap:8px}.sl-cmp .sl-box{font-size:14px;padding:8px 9px}}
