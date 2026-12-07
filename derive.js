@@ -45,16 +45,77 @@ function oxShow() {
   <div class="row"><button class="btn" style="font-size:22px;min-width:90px" onclick="oxAns(true)">○</button><button class="btn" style="font-size:22px;min-width:90px;background:var(--acc2);border-color:var(--acc2)" onclick="oxAns(false)">×</button></div>
   <div id="oxres"></div></div>`;
 }
+// 文を「タップできるかたまり」に分ける（句読点で切り、長いものは助詞の後ろで切る）
+function oxChunks(text) {
+  const out = [];
+  (text.match(/[^、，。；]+[、，。；]*/g) || [text]).forEach(seg => {
+    if (seg.length <= 13) return out.push(seg);
+    let cur = '';
+    seg.replace(/(には|では|より|ため|ので|から|ほど|ても|は|が|を|で|ず|く|し|り)(?![、，。])/g, '$1|').split('|').forEach(w => {
+      if (cur.length + w.length > 12 && cur.length >= 5) { out.push(cur); cur = w } else cur += w;
+    });
+    if (cur) out.push(cur);
+  });
+  return out.filter(x => x.trim());
+}
 function oxAns(a) {
   const s = oxState, it = s.list[s.i]; if (s.answered) return; s.answered = true;
-  const ok = a === it.answer; if (ok) s.ok++; else (s.miss = s.miss || []).push(it);
+  const ok = a === it.answer;
   const hist = store.get('ox', {}); hist[it.id] = { last: ok, n: ((hist[it.id] || {}).n || 0) + 1 }; store.set('ox', hist);
+  const seg = !it.answer && D.oxseg && D.oxseg[it.id];
+  const locate = seg || (!it.answer && it.wrong_part && it.statement.includes(it.wrong_part));
+  s.cur = { ok, a, seg };
+  if (locate) {
+    // ×の文：まず「どこが違うか」を自分で探す
+    if (seg) s.cur.chunks = seg.s.map((c, i) => ({ c, hit: seg.w.includes(i) }));
+    else {
+      const ch = oxChunks(it.statement); let pos = 0;
+      const ws = it.statement.indexOf(it.wrong_part), we = ws + it.wrong_part.length;
+      s.cur.chunks = ch.map(c => { const st = pos; pos += c.length; return { c, hit: st < we && pos > ws } });
+    }
+    document.getElementById('oxres').innerHTML = `<div style="margin-top:14px"><div class="${ok ? 'ok-t' : 'ng-t'}">${ok ? '正解！ この文は ×' : '不正解　この文は ×'}</div>
+      <p><b>どこが違う？</b> 違うと思う部分をタップ</p>
+      <div class="oxch">${s.cur.chunks.map((x, i) => `<span class="oxc" onclick="oxPick(${i})">${esc(x.c)}</span>`).join('')}</div></div>`;
+    return;
+  }
+  if (ok) s.ok++; else (s.miss = s.miss || []).push(it);
+  oxReveal(it, ok, null);
+}
+function oxPick(i) {
+  const s = oxState, it = s.list[s.i], c = s.cur; if (c.picked != null) return; c.picked = i;
+  const hit = c.chunks[i].hit;
+  document.querySelectorAll('.oxc').forEach((e, j) => { e.classList.add(c.chunks[j].hit ? 'hit' : 'no'); if (j === i) e.classList.add('picked'); e.onclick = null });
+  const full = c.ok && hit;
+  if (full) s.ok++; else (s.miss = s.miss || []).push(it);
+  if (!hit && typeof srsUpdate === 'function') srsUpdate(it.id, false);
+  document.getElementById('oxres').insertAdjacentHTML('beforeend', `<div class="${hit ? 'ok-t' : 'ng-t'}" style="margin-top:8px">${hit ? '◎ 違う部分を見抜けた' : '× 違うのは色のついた部分'}</div>
+    ${c.seg && c.seg.p ? `<div class="sub" style="margin-top:4px">💡 ${esc(c.seg.p)}</div>` : ''}
+    <div id="oxfix" class="card click" style="margin-top:10px" onclick="oxFix()"><b>どう直せば正しい？</b><div class="sub">頭の中で直してから、タップで正解を見る</div></div>`);
+}
+function oxFix() {
+  const s = oxState, it = s.list[s.i], c = s.cur; document.getElementById('oxfix').outerHTML = '';
+  if (c.seg && c.seg.f) {
+    // 違う部分を正しい言葉に置きかえた文
+    const w = [...c.seg.w].sort((a, b) => a - b), parts = c.seg.f.split(/\s*[／\/]\s*/);
+    const each = parts.length === w.length;
+    const lo = w[0], hi = w[w.length - 1];
+    const fixed = c.seg.s.map((t, i) => { const k = w.indexOf(i);
+      if (!each && i >= lo && i <= hi) return `<del>${esc(t)}</del>${i === lo ? `<ins>${esc(c.seg.f)}</ins>` : ''}`;
+      if (k < 0) return esc(t);
+      const rep = parts[k];
+      return `<del>${esc(t)}</del>${rep ? `<ins>${esc(rep)}</ins>` : ''}` }).join('');
+    document.getElementById('oxres').insertAdjacentHTML('beforeend', `<div class="card" style="margin-top:12px"><b>直すと</b><p class="oxfixed">${fixed}</p></div>`);
+  }
+  oxReveal(it, null, true);
+}
+function oxReveal(it, ok, afterLocate) {
   let st = esc(it.statement);
   if (!it.answer && it.wrong_part && it.statement.includes(it.wrong_part)) st = st.replace(esc(it.wrong_part), `<mark style="background:#f3c7b8;color:#000">${esc(it.wrong_part)}</mark>`);
-  document.getElementById('oxres').innerHTML = `<div style="margin-top:14px"><div class="${ok ? 'ok-t' : 'ng-t'}">${ok ? '正解' : '不正解'}　答え: ${it.answer ? '○' : '×'}</div>
-   ${!it.answer ? `<p>${st}</p>${it.wrong_part ? `<p><b>違うところ:</b> ${esc(it.wrong_part)}</p>` : ''}<p><b>正しくは:</b> ${esc(it.correction || '—')}</p>` : ''}
+  const head = afterLocate ? '' : `<div class="${ok ? 'ok-t' : 'ng-t'}">${ok ? '正解' : '不正解'}　答え: ${it.answer ? '○' : '×'}</div>`;
+  document.getElementById('oxres').insertAdjacentHTML('beforeend', `<div style="margin-top:14px">${head}
+   ${!it.answer ? `${afterLocate ? '' : `<p>${st}</p>`}${it.wrong_part && !afterLocate ? `<p><b>違うところ:</b> ${esc(it.wrong_part)}</p>` : ''}<p><b>正しくは:</b> ${esc(it.correction || '—')}</p>` : ''}
    ${it.why ? `<p class="sub"><b>なぜ:</b> ${esc(it.why)}</p>` : ''}${it.trap && !it.answer ? `<span class="tag">ひっかけ: ${esc(it.trap)}</span>` : ''}
-   <div class="row" style="margin-top:10px">${it.kn ? chipKN(it.kn) : ''}${it.mc ? `<span class="chip" onclick="go('types')">思い込み ${esc(it.mc)}</span>` : ''}<button class="btn" onclick="oxNext()">次へ</button></div></div>`;
+   <div class="row" style="margin-top:10px">${it.kn ? chipKN(it.kn) : ''}${it.mc ? `<span class="chip" onclick="go('types')">思い込み ${esc(it.mc)}</span>` : ''}<button class="btn" onclick="oxNext()">次へ</button></div></div>`);
 }
 function oxNext() { oxState.i++; oxState.answered = false; oxShow() }
 

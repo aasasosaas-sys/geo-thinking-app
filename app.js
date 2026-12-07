@@ -13,7 +13,7 @@ const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.
 const hideTip = () => tip.style.opacity = 0;
 
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows'];
+  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg'];
   const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
   names.forEach((n, i) => D[n] = r[i]);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));
