@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>地理 思考の型</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">地理 <b>思考の型</b></div>
+  <nav id="tabs">
+    <button data-v="home">ホーム</button>
+    <button data-v="cards">知識カード</button>
+    <button data-v="types">思考の型</button>
+    <button data-v="drill">並べ替え練習</button>
+    <button data-v="map">地図で見る統計</button>
+    <button data-v="plates">プレート</button>
+  </nav>
+</header>
+<main id="view"></main>
+<div id="tip" class="tip"></div>
+<footer style="max-width:1100px;margin:0 auto;padding:20px 16px 40px;font-size:12px;color:var(--sub);line-height:1.6">
+<b>出典・クレジット</b><br>
+・分析対象: 大学入試センター「大学入学共通テスト」「大学入試センター試験」地理B／地理総合，地理探究（2016〜2026年）、試行調査、サンプル問題。問題文は本アプリ作成者による要約で、原文・図版は掲載していません。<br>
+・知識・思考の型・思い込みのデータ: 上記過去問の分析をもとに作成（AI支援）。誤りを含む可能性があります。<br>
+・作物・家畜統計: FAO. FAOSTAT Crops and livestock products (CC BY 4.0)。<br>
+・プレート境界: Bird, P. (2003) An updated digital model of plate boundaries (PB2002), via github.com/fraxen/tectonicplates (ODC-BY 1.0)。<br>
+・世界地図: Natural Earth（パブリックドメイン）via world-atlas。地図描画: D3.js, topojson-client。
+</footer>
+<script>window.PUBLIC=true</script>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
