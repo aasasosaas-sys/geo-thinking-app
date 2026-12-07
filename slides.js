@@ -19,13 +19,13 @@ function cardSlides(k) {
     const s = S[st.i];
     const shown = s.items.slice(0, st.r);
     let body = '';
-    if (s.kind === 'q') body = `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${esc(s.items[0]).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
+    if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${esc(s.items[0]).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
     else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
     else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
       ${st.r === s.items.length ? `<div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div>` : ''}${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
     else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
     else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
-    else if (s.kind === 'list' || s.kind === 'limits') body = `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
+    else if (s.kind === 'list' || s.kind === 'limits') body = (s.kind === 'list' ? figHTML(k.id, 'side') : '') + `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
     else body = `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
       <h3>関連する知識</h3><div>${[...(k.rel || []), ...(k.pre || [])].map(chipKN).join('') || '<span class="sub">—</span>'}</div>
       ${(k.qs || []).length ? `<h3>この知識を使う過去問</h3><div>${k.qs.filter(q => D.drills.some(d => d.id === q)).slice(0, 8).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}

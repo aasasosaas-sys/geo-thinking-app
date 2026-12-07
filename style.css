@@ -124,3 +124,12 @@ body.bottomnav .slide{height:calc(100dvh - 128px - env(safe-area-inset-bottom))}
 @media (max-width:600px){.oxch{font-size:16px}}
 
 .oxfixed{font-size:17px;line-height:1.7}.oxfixed del{color:#c0504d;text-decoration-thickness:2px}.oxfixed ins{text-decoration:none;background:color-mix(in srgb,var(--acc) 25%,transparent);border-radius:4px;padding:0 3px;font-weight:600}
+
+.fig{margin:0 0 6px;display:flex;flex-direction:column;gap:4px}
+.fig img{width:100%;border-radius:12px;object-fit:cover;background:var(--chip)}
+.fig.hero img{max-height:34vh}.fig.side img{max-height:26vh}
+.fig figcaption{font-size:11px;color:var(--sub);line-height:1.4}.fig figcaption a{color:var(--sub)}
+.withthumb{display:flex;gap:12px;align-items:flex-start}.withthumb>div{flex:1;min-width:0}
+.thumb{width:84px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--chip)}
+.tileimg{width:100%;height:110px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+@media (max-width:600px){.fig.hero img{max-height:26vh}.thumb{width:64px;height:52px}}

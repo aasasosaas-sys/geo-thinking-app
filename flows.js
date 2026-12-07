@@ -96,7 +96,7 @@ function flows(sel) {
   if (!D.flows) { $v.innerHTML = '<h1>モノ・人の流れ</h1><p class="sub">データを準備中です。</p>'; return }
   const st = STORIES.find(s => s.id === sel);
   if (!st) {
-    const g = (t) => STORIES.filter(s => s.type === t || (t === 'trade' && s.type === 'trade')).map(s => `<div class="card click tile" onclick="go('flows/${s.id}')"><div class="tt">${esc(s.title)}</div><div class="sub">${esc(s.q)}</div></div>`).join('');
+    const g = (t) => STORIES.filter(s => s.type === t || (t === 'trade' && s.type === 'trade')).map(s => `<div class="card click tile" onclick="go('flows/${s.id}')">${IMG('FL-' + s.id) ? `<img class="tileimg" src="img/t/FL-${s.id}.jpg" alt="" loading="lazy">` : ''}<div class="tt">${esc(s.title)}</div><div class="sub">${esc(s.q)}</div></div>`).join('');
     $v.innerHTML = `<h1>モノ・人の流れ</h1><p class="sub">テーマを選ぶと、問い → 矢印 → なぜ流れるのか の順にスライドで進みます。</p>
       <h2>人の移動</h2><div class="grid big">${g('mig')}</div><h2>資源・農産物・工業製品</h2><div class="grid big">${g('trade')}</div>`;
     return;
@@ -154,7 +154,7 @@ function flows(sel) {
       if (cur) { gL.append('text').attr('x', A[0] + 6).attr('y', A[1] - 6).attr('font-size', 14).attr('font-weight', 700).attr('fill', 'currentColor').text(nm(a.s)); gL.append('text').attr('x', B[0] + 6).attr('y', B[1] - 6).attr('font-size', 14).attr('font-weight', 700).attr('fill', 'currentColor').text(nm(a.d)) }
     });
     let side = '';
-    if (s.k === 'q') side = `<div class="sl-q" style="font-size:22px;text-align:left">${esc(st.q)}</div><div class="sl-hint" style="text-align:left;margin-top:10px">予想してからタップ → 大きい流れから順に矢印が出ます</div>`;
+    if (s.k === 'q') side = figHTML('FL-' + st.id, 'side') + `<div class="sl-q" style="font-size:22px;text-align:left">${esc(st.q)}</div><div class="sl-hint" style="text-align:left;margin-top:10px">予想してからタップ → 大きい流れから順に矢印が出ます</div>`;
     else if (s.k === 'arrow') side = `<div class="sub">流れ ${s.i + 1} / ${arrows.length}</div><div style="font-size:22px;font-weight:700;margin:6px 0">${esc(nm(arrows[s.i].s))} → ${esc(nm(arrows[s.i].d))}</div><div class="stat">${fmt(arrows[s.i].v)}</div>
       <ol class="tight sub" style="margin-top:10px">${arrows.slice(0, s.i + 1).map(a => `<li>${esc(nm(a.s))} → ${esc(nm(a.d))}　${fmt(a.v)}</li>`).join('')}</ol>`;
     else if (s.k === 'why') side = `<div class="sub">なぜこう流れる？ (${s.i + 1}/${st.why.length})</div><div class="sl-flow" style="margin-top:8px">${st.why.slice(0, s.i + 1).map((w, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box ${i === s.i ? 'cause' : 'step'}">${esc(w)}</div>`).join('')}</div>`;

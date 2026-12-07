@@ -13,7 +13,7 @@ const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.
 const hideTip = () => tip.style.opacity = 0;
 
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg'];
+  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images'];
   const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
   names.forEach((n, i) => D[n] = r[i]);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));
@@ -23,6 +23,17 @@ async function load() {
   D.drillByTp = {}; D.drills.forEach(q => q.steps.forEach(s => s.tp && (D.drillByTp[s.tp] = D.drillByTp[s.tp] || new Set()).add(q.id)));
 }
 
+// ---------- 画像（写真: Wikimedia Commons の自由ライセンス / AI生成イメージ）----------
+const IMG = id => D.images && D.images[id];
+function credit(m) {
+  if (m.kind === 'gen') return 'AI生成イメージ（実写ではありません）';
+  return `写真: ${esc(m.artist || '不明')}／<a href="${esc(m.lic_url || m.page)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(m.license)}</a>／<a href="${esc(m.page)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Wikimedia Commons</a>`;
+}
+function figHTML(id, cls = 'hero') {
+  const m = IMG(id); if (!m) return '';
+  return `<figure class="fig ${cls}"><img src="img/${id}.jpg" alt="${esc(m.cap || '')}" loading="lazy"><figcaption>${m.cap ? esc(m.cap) + '　' : ''}<span class="cr">${credit(m)}</span></figcaption></figure>`;
+}
+const thumbHTML = id => IMG(id) ? `<img class="thumb" src="img/t/${id}.jpg" alt="" loading="lazy">` : '';
 // ---------- router ----------
 function go(hash) { location.hash = hash }
 window.addEventListener('hashchange', route);
@@ -74,9 +85,9 @@ function cards() {
       (!q || (k.name + k.summary + (k.regions || []).join()).includes(q)))
       .sort((a, b) => (a.pri || 'C').localeCompare(b.pri || 'C') || b.freq - a.freq);
     document.getElementById('cnt').textContent = `${items.length}件（重要度・出題数順）`;
-    document.getElementById('list').innerHTML = items.slice(0, 120).map(k => `<div class="card click" onclick="go('card/${k.id}')">
+    document.getElementById('list').innerHTML = items.slice(0, 120).map(k => `<div class="card click withthumb" onclick="go('card/${k.id}')">${thumbHTML(k.id)}<div>
       <div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">${k.pri || ''}</span><span class="tag">${esc(k.g)}</span><span class="sub">出題 ${k.freq}問</span></div>
-      <div style="font-weight:600;margin-top:4px">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div>`).join('') + (items.length > 120 ? `<p class="sub">ほか${items.length - 120}件（絞り込んでください）</p>` : '');
+      <div style="font-weight:600;margin-top:4px">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div></div>`).join('') + (items.length > 120 ? `<p class="sub">ほか${items.length - 120}件（絞り込んでください）</p>` : '');
   };
   ['q', 'g', 'pri'].forEach(id => document.getElementById(id).addEventListener('input', e => { cardFilter[id] = e.target.value; render() }));
   render();
