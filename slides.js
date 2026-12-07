@@ -1,0 +1,54 @@
+// 知識カードのスライド表示：タップ／スワイプ／→キーで1つずつ進む。
+// 原因は「並列の要因が合流する」形で1つずつ出す（原因どうしを矢印でつながない）。過程だけは順序があるので矢印でつなぐ。
+const nonEmpty = x => Array.isArray(x) ? x.filter(s => s && !/^[—-]$/.test(String(s).trim())) : (x && !/^[—-]$/.test(String(x).trim()) ? [x] : []);
+function cardSlides(k) {
+  const causes = nonEmpty(k.causes), results = nonEmpty(k.results), examples = nonEmpty(k.examples);
+  const steps = nonEmpty(k.process).flatMap(p => String(p).split(/\s*(?:→|⇒|ー>|->)\s*/)).filter(Boolean);
+  const exc = [...nonEmpty(k.exceptions), ...nonEmpty(k.counter)], cond = nonEmpty(k.cond);
+  const S = [];
+  S.push({ kind: 'q', title: '説明できる？', items: [k.summary + (k.detail && k.detail !== k.summary ? `\n\n${k.detail}` : '')], q: k.name });
+  if (causes.length) S.push({ kind: 'causes', title: 'なぜ？ ― 要因', note: causes.length > 1 ? '要因は並んで働く（1つだけで決まるわけではない）' : '', items: causes });
+  if (steps.length) S.push({ kind: 'process', title: 'どう進む？ ― 過程', items: steps });
+  if (results.length) S.push({ kind: 'results', title: 'その結果', items: results });
+  if (examples.length) S.push({ kind: 'list', title: '具体例', items: examples });
+  if (cond.length || exc.length) S.push({ kind: 'limits', title: 'いつ成り立つ？ 例外は？', items: [...cond.map(c => '条件: ' + c), ...exc.map(e => '例外: ' + e)] });
+  S.push({ kind: 'links', title: 'つながり', items: [] });
+  const st = { i: 0, r: 0 };
+  const total = s => s.kind === 'links' ? 0 : s.items.length;
+  const html = () => {
+    const s = S[st.i];
+    const shown = s.items.slice(0, st.r);
+    let body = '';
+    if (s.kind === 'q') body = `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${esc(s.items[0]).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
+    else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
+      ${st.r === s.items.length ? `<div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div>` : ''}${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
+    else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
+    else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
+    else if (s.kind === 'list' || s.kind === 'limits') body = `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
+    else body = `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
+      <h3>関連する知識</h3><div>${[...(k.rel || []), ...(k.pre || [])].map(chipKN).join('') || '<span class="sub">—</span>'}</div>
+      ${(k.qs || []).length ? `<h3>この知識を使う過去問</h3><div>${k.qs.filter(q => D.drills.some(d => d.id === q)).slice(0, 8).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}
+      <div class="row" style="margin-top:18px"><button class="btn" onclick="event.stopPropagation();nextCard('${k.id}')">次のカードへ</button><button class="btn ghost" onclick="event.stopPropagation();card.list=true;card('${k.id}');card.list=false">一覧表示</button></div>`;
+    return `<div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button>
+      <div class="sl-dots">${S.map((_, i) => `<i class="${i === st.i ? 'on' : i < st.i ? 'done' : ''}"></i>`).join('')}</div>
+      <span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">${k.pri}</span></div>
+      <div class="sl-title">${esc(s.title)}</div><div class="sl-body">${body}</div>
+      <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();slPrev()">←</button><span class="sub">${st.i + 1} / ${S.length}・タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();slNext()">→</button></div>`;
+  };
+  const el = document.createElement('div'); el.className = 'slide';
+  $v.innerHTML = ''; $v.appendChild(el);
+  const draw = () => { el.innerHTML = html() };
+  window.slNext = () => { const s = S[st.i]; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } draw() };
+  window.slPrev = () => { if (st.r > (S[st.i].kind === 'q' ? 0 : 1)) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
+  el.onclick = e => { if (e.target.closest('.chip,button,a')) return; (e.clientX < window.innerWidth * 0.25 ? slPrev : slNext)() };
+  let sx = null; el.ontouchstart = e => sx = e.touches[0].clientX;
+  el.ontouchend = e => { if (sx == null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) { (dx < 0 ? slNext : slPrev)(); e.preventDefault() } sx = null };
+  document.onkeydown = e => { if (!document.contains(el)) return; if (e.key === 'ArrowRight' || e.key === ' ') { slNext(); e.preventDefault() } if (e.key === 'ArrowLeft') slPrev() };
+  draw();
+}
+function nextCard(id) {
+  const k = D.kn[id]; const same = D.knowledge.filter(x => x.g === k.g && x.pri <= (k.pri || 'C') && x.id !== id);
+  const seen = store.get('seen', {}); const pool = same.filter(x => !seen[x.id]);
+  const n = (pool.length ? pool : same)[Math.floor(Math.random() * (pool.length || same.length))];
+  if (n) go('card/' + n.id);
+}

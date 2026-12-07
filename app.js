@@ -13,8 +13,8 @@ const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.
 const hideTip = () => tip.style.opacity = 0;
 
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso'];
-  const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.json())));
+  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows'];
+  const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
   names.forEach((n, i) => D[n] = r[i]);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));
   D.tp = Object.fromEntries(D.patterns.map(p => [p.id, p]));
@@ -31,7 +31,7 @@ function route() {
   const [v, arg] = (location.hash.slice(1) || 'home').split('/');
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
   hideTip(); window.scrollTo(0, 0);
-  ({ home, cards, card, types, type, drill, map, plates }[v] || home)(arg && decodeURIComponent(arg));
+  ({ home, cards, card, types, type, drill, map, plates, ox, lab }[v] || home)(arg && decodeURIComponent(arg));
 }
 const chipKN = id => D.kn[id] ? `<span class="chip" onclick="go('card/${id}')">${esc(D.kn[id].name)}</span>` : '';
 const chipTP = id => D.tp[id] ? `<span class="chip" style="background:none;border-color:var(--blue);color:var(--blue)" onclick="go('type/${id}')">${esc(D.tp[id].name)}</span>` : '';
@@ -48,6 +48,8 @@ function home() {
     <div class="card click" onclick="go('types')"><h3>思考の型</h3><div class="sub">いつ使うか・手順・典型的な失敗</div></div>
     <div class="card click" onclick="go('drill')"><h3>並べ替え練習</h3><div class="sub">1つの問いで使う思考の型を順番に並べる</div><div style="margin-top:6px">挑戦 <b>${done}</b> 問 / 完答 <b>${ok}</b> 問</div></div>
     <div class="card click" onclick="go('map')"><h3>地図で見る統計</h3><div class="sub">作物・家畜の主産地を円の大きさで</div></div>
+    <div class="card click" onclick="go('ox')"><h3>○×一問一答</h3><div class="sub">×なら「どこが違うか」と正しい内容・理由</div></div>
+    <div class="card click" onclick="go('lab')"><h3>導出ラボ</h3><div class="sub">プレート・海流・気候を仕組みから導く</div></div>
     <div class="card click" onclick="go('plates')"><h3>プレート</h3><div class="sub">広がる・せばまる・ずれる境界を地図で</div></div>
   </div>
   ${weak.length ? `<h2>苦手な思考の型</h2><div class="sub">並べ替え練習で位置を間違えた回数が多い型</div><div>${weak.map(w => chipTP(w[0]) + `<span class="sub">×${w[1]}</span>`).join(' ')}</div>` : ''}
@@ -82,6 +84,7 @@ function cards() {
 function card(id) {
   const k = D.kn[id]; if (!k) return cards();
   const seen = store.get('seen', {}); seen[id] = (seen[id] || 0) + 1; store.set('seen', seen);
+  if (!card.list) return cardSlides(k);
   const chain = [...(k.causes || []).map(c => ['原因', c]), ...(k.process ? [['過程', k.process]] : []), ...(k.results || []).map(r => ['結果', r])];
   $v.innerHTML = `<button class="back" onclick="history.back()">← 戻る</button>
   <div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">重要度 ${k.pri}</span><span class="tag">${esc(k.g)}</span><span class="sub">過去問 ${k.freq}問で使用</span>
@@ -275,4 +278,4 @@ function plates() {
   document.getElementById('rel').innerHTML = rel.map(k => `<div class="card click" onclick="go('card/${k.id}')"><div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">${k.pri}</span></div><div style="font-weight:600">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div>`).join('');
 }
 
-load().then(route).catch(e => { $v.innerHTML = `<p>データの読み込みに失敗しました: ${esc(e)}</p><p class="sub">プロジェクトのフォルダで <code>python -m http.server</code> を起動し、http://localhost:8000/app/ を開いてください。</p>` });
+load().then(() => route()).catch(e => { $v.innerHTML = `<p>データの読み込みに失敗しました: ${esc(e)}</p><p class="sub">プロジェクトのフォルダで <code>python -m http.server</code> を起動し、http://localhost:8000/app/ を開いてください。</p>` });
