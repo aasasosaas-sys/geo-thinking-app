@@ -25,9 +25,13 @@ const ICON = {
   type: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   chev: '<path d="m9 5 7 7-7 7"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.5-4.5"/>',
 };
 const ic = (k, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICON[k] || ''}</svg>`;
-const SECTION_COLOR = { learn: '#2fa37d', practice: '#e8743b', maps: '#3b82d6', stats: '#8b5cf6', home: '#2fa37d' };
+const SECTION_COLOR = { learn: '#2fa37d', practice: '#e8743b', maps: '#3b82d6', stats: '#8b5cf6', home: '#2fa37d', search: '#0ea5a4' };
+// ナビの並び（検索タブを2番目に）
+const NAV_ORDER = ['home', 'search', 'learn', 'practice', 'maps', 'stats'];
+HUBS.search = { name: '検索' }; VIEW_HUB.search = 'search';
 // 模式図をサムネイルにする（img のデータURIにすると SVG 内の id がぶつからない）
 const dgThumb = L => `<img class="dthumb" alt="" loading="lazy" decoding="async" src="data/dg/${L.id}.svg">`;
 const ring = (p, size = 54, col = 'var(--acc)') => { const r = size / 2 - 5, c = 2 * Math.PI * r; return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - Math.min(1, p))}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg>` };
@@ -36,7 +40,7 @@ const ring = (p, size = 54, col = 'var(--acc)') => { const r = size / 2 - 5, c =
 (function setupNav2() {
   const nav = document.getElementById('tabs');
   nav.innerHTML = `<div class="side-brand">${ic('vis')}<span>地理 <b>思考の型</b></span></div>` +
-    Object.entries(HUBS).map(([k, h]) => `<button data-v="${k}" style="--sc:${SECTION_COLOR[k]}">${ic(k)}<span>${h.name}</span></button>`).join('');
+    NAV_ORDER.map(k => [k, HUBS[k]]).map(([k, h]) => `<button data-v="${k}" style="--sc:${SECTION_COLOR[k]}">${ic(k)}<span>${h.name}</span></button>`).join('');
   // スライド（学習中）は画面いっぱい：ナビを隠す
   const mo = new MutationObserver(() => document.body.classList.toggle('focus', !!$v.querySelector('.slide')));
   mo.observe($v, { childList: true, subtree: false });
@@ -109,11 +113,11 @@ hub = function (k) {
 };
 
 // ---- 読み込み中の表示と、重いデータを待つルーター ----
-const LIGHT_VIEWS = new Set(['home', 'types', 'diag', 'cards']);
+const LIGHT_VIEWS = new Set(['home', 'types', 'diag', 'cards', 'search']);
 const _routeUI = route;
 route = function () {
   const v = (location.hash.slice(1) || 'home').split('/')[0];
-  const sv = () => v === 'tps' ? withTab('learn', () => tpSlides(decodeURIComponent(location.hash.split('/')[1] || ''))) : _routeUI();
+  const sv = () => v === 'search' ? withTab('search', () => search(decodeURIComponent(location.hash.split('/').slice(1).join('/')))) : v === 'tps' ? withTab('learn', () => tpSlides(decodeURIComponent(location.hash.split('/')[1] || ''))) : _routeUI();
   if (D._ready || LIGHT_VIEWS.has(v)) return sv();
   $v.innerHTML = '<div class="loading"><div class="spin"></div><div>読み込み中…</div></div>';
   D._rest.then(() => { if ((location.hash.slice(1) || 'home').split('/')[0] === v) sv() });
@@ -136,3 +140,56 @@ function selToTabs(sel) {
   sel.style.display = 'none'; sel.after(bar);
 }
 new MutationObserver(() => $v.querySelectorAll('select:not([data-tabs])').forEach(selToTabs)).observe($v, { childList: true, subtree: true });
+
+// ---- 検索（知識カード・思考の型・模式図・図解・○×・過去問をまとめて探す）----
+const J = x => Array.isArray(x) ? x.join(' ') : String(x || '');
+const normQ = t => String(t || '').toLowerCase().replace(/[\s　]+/g, '').normalize('NFKC');
+const hiQ = (t, ws) => { let h = esc(t); ws.forEach(w => { if (w) h = h.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => `<mark class="em">${m}</mark>`) }); return h };
+const SUGGEST = ['季節風', '扇状地', 'プレート', 'エルニーニョ', '酪農', '首位都市', '人口ピラミッド', 'フェーン', '等高線', 'ASEAN', '石油', 'ヒンドゥー教'];
+function search(q0) {
+  const q = q0 || '';
+  $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.search}">${ic('search')}<h1>検索</h1></div>
+    <div class="sbox">${ic('search')}<input type="search" id="sq" placeholder="知識・思考の型・図・過去問をまとめて検索（例: 季節風）" value="${esc(q)}" autocomplete="off"></div>
+    <div id="sres"></div>`;
+  const inp = document.getElementById('sq'), box = document.getElementById('sres');
+  const run = () => {
+    const raw = inp.value.trim(); history.replaceState(null, '', '#search/' + encodeURIComponent(raw));
+    const ws = raw.split(/[\s　]+/).filter(Boolean), nws = ws.map(normQ);
+    if (!ws.length) {
+      const hist = store.get('shist', []);
+      box.innerHTML = `${hist.length ? `<h3>最近の検索</h3><div>${hist.map(h => `<span class="chip" onclick="sqSet('${esc(h)}')">${esc(h)}</span>`).join('')}</div>` : ''}
+        <h3>たとえば</h3><div>${SUGGEST.map(h => `<span class="chip" onclick="sqSet('${h}')">${h}</span>`).join('')}</div>`; return;
+    }
+    // 全部の語を含むものだけ。タイトルに含まれるものを上に
+    const score = (title, body) => { const T = normQ(title), B = normQ(body); if (!nws.every(w => T.includes(w) || B.includes(w))) return 0; return nws.reduce((s, w) => s + (T.includes(w) ? 10 : 1), 0) };
+    const pick = (arr, f) => arr.map(x => [x, f(x)]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
+    const G = [
+      ['card', '知識カード', pick(D.knowledge, k => score(k.name, [k.summary, k.detail, J(k.regions), J(k.examples), J(k.causes)].join(' '))),
+        k => `<div class="sr" onclick="go('card/${k.id}')">${thumbHTML(k.id)}<div><div class="sr-t">${hiQ(k.name, ws)}</div><div class="sr-s">${hiQ((k.summary || '').slice(0, 90), ws)}</div><div class="sr-m">${esc(k.g)}・重要度${k.pri}</div></div></div>`],
+      ['type', '思考の型', pick(D.patterns, p => score(p.name, [p.def_, p.principle, J(p.triggers), J(p.steps)].join(' '))),
+        p => `<div class="sr" onclick="go('tps/${p.id}')"><div class="sr-ic">${ic('type')}</div><div><div class="sr-t">${hiQ(p.name, ws)}</div><div class="sr-s">${hiQ((p.def_ || '').slice(0, 90), ws)}</div></div></div>`],
+      ['diag', '模式図', pick(D.diagrams || [], L => score(L.title, [L.q, L.sum, L.steps.map(s => s.say).join(' ')].join(' '))),
+        L => `<div class="sr" onclick="go('diag/${L.id}')"><img class="sr-dg" src="data/dg/${L.id}.svg" alt="" loading="lazy"><div><div class="sr-t">${hiQ(L.title, ws)}</div><div class="sr-s">${hiQ(L.q || '', ws)}</div></div></div>`],
+      ['vis', '図解（地図・統計）', pick(D.visual || [], L => score(L.title, [L.q, L.sum, L.steps.map(s => s.say).join(' ')].join(' '))),
+        L => `<div class="sr" onclick="go('vis/${L.id}')"><div class="sr-ic">${ic('vis')}</div><div><div class="sr-t">${hiQ(L.title, ws)}</div><div class="sr-s">${hiQ(L.q || '', ws)}</div></div></div>`],
+      ['ox', '○×問題', D._ready ? pick(oxItems(), o => score('', [o.statement, o.correction].join(' '))) : [],
+        o => `<div class="sr" onclick="${o.kn ? `go('card/${o.kn}')` : `go('ox')`}"><div class="sr-ic">${ic('ox')}</div><div><div class="sr-s" style="color:var(--ink)">${hiQ(o.statement, ws)}</div><div class="sr-m">答え: ${o.answer ? '○' : '×'}${o.kn && D.kn[o.kn] ? '・' + esc(D.kn[o.kn].name) : ''}</div></div></div>`],
+      ['drill', '過去問', D._ready ? pick(D.drills, d => score('', [d.stem, d.field].join(' '))) : [],
+        d => `<div class="sr" onclick="go('drill/${d.id}')"><div class="sr-ic">${ic('order')}</div><div><div class="sr-t">${esc(qLabel(d.id))}<span class="sr-m">　${esc(d.field || '')}</span></div><div class="sr-s">${hiQ(d.stem.slice(0, 110), ws)}</div></div></div>`],
+    ];
+    const tot = G.reduce((s, g) => s + g[2].length, 0);
+    box.innerHTML = `<div class="sub" style="margin:6px 0 4px">${tot}件</div>
+      <div class="segtabs sfil">${['all', ...G.filter(g => g[2].length).map(g => g[0])].map(k => `<button class="${(search.f || 'all') === k ? 'on' : ''}" onclick="search.f='${k}';sqRun()">${k === 'all' ? 'すべて' : G.find(g => g[0] === k)[1]} ${k === 'all' ? '' : G.find(g => g[0] === k)[2].length}</button>`).join('')}</div>
+      ${G.filter(g => g[2].length && (!search.f || search.f === 'all' || search.f === g[0])).map(([k, name, items, row]) => {
+        const lim = search.f === k ? 200 : 6;
+        return `<div class="sgrp"><div class="sec-h"><h2>${name}</h2>${items.length > lim ? `<a class="more" onclick="search.f='${k}';sqRun()">すべて ${items.length}件 ${ic('chev')}</a>` : ''}</div>${items.slice(0, lim).map(row).join('')}</div>`;
+      }).join('') || '<p class="sub">見つかりませんでした。言葉を短くするか、別の言い方で試してください。</p>'}
+      ${!D._ready ? '<p class="sub">○×・過去問はデータを読み込み中です。少し待つと出てきます。</p>' : ''}`;
+  };
+  let tm = null;
+  inp.oninput = () => { search.f = 'all'; clearTimeout(tm); tm = setTimeout(run, 150) };
+  inp.onkeydown = e => { if (e.key === 'Enter') { const v = inp.value.trim(); if (v) { const h = store.get('shist', []).filter(x => x !== v); h.unshift(v); store.set('shist', h.slice(0, 8)) } inp.blur() } };
+  window.sqRun = run; window.sqSet = t => { inp.value = t; search.f = 'all'; run() };
+  run(); if (!q) setTimeout(() => inp.focus(), 50);
+  if (!D._ready) D._rest.then(() => { if (document.contains(inp)) run() });
+}

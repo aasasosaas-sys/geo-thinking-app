@@ -296,3 +296,17 @@ button.btn.big .ico{width:18px;height:18px}
 .segtabs button:hover{color:var(--ink)}
 .segtabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .sl-flow .sl-box:has(.tp-no){display:flex;align-items:flex-start}
+
+/* 検索 */
+.sbox{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:4px 16px;position:sticky;top:8px;z-index:3}
+.sbox:focus-within{border-color:#0ea5a4;box-shadow:0 0 0 4px color-mix(in srgb,#0ea5a4 18%,transparent)}
+.sbox .ico{color:var(--sub)}
+.sbox input{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:18px;padding:12px 0;outline:none;min-width:0}
+.sfil{margin-top:4px}
+.sgrp .sec-h{margin:20px 0 8px}
+.sr{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.sr:hover{border-color:#0ea5a4}
+.sr .thumb{width:64px;height:64px;border-radius:10px;object-fit:cover;flex:none}
+.sr-ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--chip);color:var(--acc);flex:none}
+.sr-dg{width:96px;aspect-ratio:16/9;border-radius:8px;background:#fbfaf6;flex:none;object-fit:contain}
+.sr-t{font-weight:700}.sr-s{color:var(--sub);font-size:14px;line-height:1.55}.sr-m{font-size:12px;color:var(--sub)}
