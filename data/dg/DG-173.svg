@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a6474"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">大洋の環流：風とコリオリの力で回る暖流・寒流</text>
+<!-- NH panel base -->
+<text x="280" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">北太平洋（北半球）</text>
+<rect x="100" y="78" width="360" height="332" fill="#8fc1e3" fill-opacity="0.45"/>
+<rect x="20" y="78" width="80" height="332" fill="#d8c7a3"/>
+<rect x="460" y="78" width="80" height="332" fill="#d8c7a3"/>
+<text x="60" y="250" font-size="18" fill="#1f2328" text-anchor="middle">アジア</text>
+<text x="500" y="250" font-size="18" fill="#1f2328" text-anchor="middle">北米</text>
+<text x="60" y="100" font-size="15" fill="#1f2328" text-anchor="middle">高緯度</text>
+<line x1="20" y1="410" x2="540" y2="410" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="500" y="430" font-size="15" fill="#e0603a" text-anchor="middle">赤道</text>
+<!-- step1 winds -->
+<g data-step="1">
+<line x1="140" y1="122" x2="420" y2="122" stroke="#1f2328" stroke-width="4" marker-end="url(#a)"/>
+<text x="280" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">偏西風（西風）</text>
+<line x1="420" y1="372" x2="140" y2="372" stroke="#1f2328" stroke-width="4" marker-end="url(#a)"/>
+<text x="280" y="400" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">貿易風（東風）</text>
+</g>
+<!-- step2 gyre -->
+<g data-step="2" fill="none" stroke="#5a6474" stroke-width="5">
+<path d="M190,180 A110,90 0 0,1 370,180" marker-end="url(#ag)"/>
+<path d="M386,215 A110,90 0 0,1 386,295" marker-end="url(#ag)"/>
+<path d="M370,330 A110,90 0 0,1 190,330" marker-end="url(#ag)"/>
+<path d="M174,295 A110,90 0 0,1 174,215" marker-end="url(#ag)"/>
+</g>
+<g data-step="2">
+<text x="280" y="236" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">時計回り</text>
+<text x="280" y="262" font-size="15" fill="#1f2328" text-anchor="middle">コリオリの力で</text>
+<text x="280" y="282" font-size="15" fill="#1f2328" text-anchor="middle">右へそれる</text>
+</g>
+<!-- step3 warm/cold -->
+<g data-step="3">
+<path d="M174,300 A110,90 0 0,1 174,210" fill="none" stroke="#e0603a" stroke-width="8" marker-end="url(#ao)"/>
+<path d="M386,210 A110,90 0 0,1 386,300" fill="none" stroke="#2f6fd0" stroke-width="8" marker-end="url(#ab)"/>
+<text x="130" y="250" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">暖流</text>
+<text x="130" y="272" font-size="15" fill="#e0603a" text-anchor="middle">黒潮</text>
+<text x="430" y="250" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">寒流</text>
+</g>
+<!-- step4 SH -->
+<g data-step="4">
+<text x="670" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">南半球</text>
+<rect x="600" y="78" width="140" height="332" fill="#8fc1e3" fill-opacity="0.45"/>
+<rect x="560" y="78" width="40" height="332" fill="#d8c7a3"/>
+<rect x="740" y="78" width="40" height="332" fill="#d8c7a3"/>
+<line x1="560" y1="82" x2="780" y2="82" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="670" y="102" font-size="15" fill="#e0603a" text-anchor="middle">赤道</text>
+<line x1="720" y1="126" x2="620" y2="126" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="670" y="148" font-size="15" fill="#1f2328" text-anchor="middle">貿易風</text>
+<line x1="620" y1="372" x2="720" y2="372" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="670" y="396" font-size="15" fill="#1f2328" text-anchor="middle">偏西風</text>
+<g fill="none" stroke-width="5">
+<path d="M661.3,166.4 A50,90 0 0,0 661.3,343.6" stroke="#e0603a" marker-end="url(#ao)"/>
+<path d="M678.7,343.6 A50,90 0 0,0 678.7,166.4" stroke="#2f6fd0" marker-end="url(#ab)"/>
+</g>
+<text x="670" y="230" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">反時計</text>
+<text x="670" y="248" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">回り</text>
+<text x="646" y="290" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">暖流</text>
+<text x="694" y="290" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">寒流</text>
+<text x="660" y="430" font-size="15" fill="#1f2328" text-anchor="middle">東岸沖は暖流</text>
+</g>
+<!-- step5 Kuroshio -->
+<g data-step="5">
+<g fill="#86b46f" stroke="#4c8a3a"><ellipse cx="196" cy="226" rx="7" ry="4" transform="rotate(-50 196 226)"/><ellipse cx="200" cy="256" rx="7" ry="4" transform="rotate(-50 200 256)"/><ellipse cx="196" cy="286" rx="7" ry="4" transform="rotate(-50 196 286)"/></g>
+<text x="24" y="440" font-size="15" fill="#1f2328">黒潮は暖かい水や植物の種子を北へ運ぶ → 亜熱帯の植物が北上</text>
+</g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

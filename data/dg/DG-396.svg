@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">体制転換後のロシア経済の波</text>
+<line x1="70" y1="380" x2="780" y2="380" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="380" x2="70" y2="60" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="80" y="66" font-size="15" fill="#1f2328">経済の規模（模式）</text>
+<line x1="127" y1="380" x2="127" y2="386" stroke="#1f2328"/><text x="127" y="404" font-size="15" fill="#1f2328" text-anchor="middle">1990年</text>
+<line x1="313" y1="380" x2="313" y2="386" stroke="#1f2328"/><text x="313" y="404" font-size="15" fill="#1f2328" text-anchor="middle">2000年</text>
+<line x1="499" y1="380" x2="499" y2="386" stroke="#1f2328"/><text x="499" y="404" font-size="15" fill="#1f2328" text-anchor="middle">2010年</text>
+<line x1="685" y1="380" x2="685" y2="386" stroke="#1f2328"/><text x="685" y="404" font-size="15" fill="#1f2328" text-anchor="middle">2020年</text>
+<g data-step="1">
+<line x1="145.8" y1="92" x2="145.8" y2="380" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="147.8" y="112" font-size="18" font-weight="bold" fill="#1f2328">ソ連解体</text>
+<path d="M90.0,168.5 C96.2,167.9 117.9,163.7 127.2,164.6 C136.5,165.6 139.6,168.5 145.8,174.3 C152.0,180.2 155.1,190.2 164.4,199.6 C173.7,208.9 189.2,223.5 201.6,230.6 C214.0,237.7 226.4,239.0 238.8,242.2 C251.2,245.5 266.7,249.7 276.0,250.0 C285.3,250.3 288.4,247.1 294.6,244.2 C300.8,241.3 310.1,234.5 313.2,232.5" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linecap="round"/>
+<text x="192" y="200" font-size="18" font-weight="bold" fill="#2f6fd0">移行期の不況</text>
+</g>
+<g data-step="2"><path d="M313.2,232.5 C319.4,230.0 338.0,223.2 350.4,217.0 C362.8,210.9 375.2,203.1 387.6,195.7 C400.0,188.2 412.4,179.5 424.8,172.4 C437.2,165.3 455.8,156.2 462.0,153.0" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linecap="round"/><text x="302" y="150" font-size="18" font-weight="bold" fill="#2f6fd0">資源輸出で成長</text><text x="345" y="264" font-size="15" fill="#1f2328">農業も大規模企業化し穀物輸出国に</text></g>
+<g data-step="3"><path d="M127.2,346.8 C139.6,348.9 176.8,356.4 201.6,359.6 C226.4,362.8 257.4,367.1 276.0,366.0 C294.6,364.9 297.7,356.4 313.2,353.2 C328.7,350.0 353.5,350.4 369.0,346.8 C384.5,343.2 390.7,339.3 406.2,331.9 C421.7,324.4 449.6,302.2 462.0,302.0 C474.4,301.8 471.3,329.9 480.6,330.6 C489.9,331.3 505.4,310.3 517.8,306.3 C530.2,302.2 545.7,305.2 555.0,306.3 C564.3,307.3 567.4,306.3 573.6,312.7 C579.8,319.1 586.0,338.1 592.2,344.7 C598.4,351.2 601.5,353.6 610.8,351.9 C620.1,350.3 635.6,334.9 648.0,334.9 C660.4,334.9 672.8,354.3 685.2,351.9 C697.6,349.5 710.0,323.9 722.4,320.3 C734.8,316.8 753.4,328.9 759.6,330.6" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="8 5"/><path d="M462.0,153.0 C465.1,155.9 474.4,168.8 480.6,170.5 C486.8,172.1 489.9,166.9 499.2,162.7 C508.5,158.5 527.1,148.8 536.4,145.2 C545.7,141.7 551.9,142.0 555.0,141.4" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linecap="round"/><line x1="70" y1="282" x2="770" y2="282" stroke="#8a96a8" stroke-width="1"/><text x="158" y="308" font-size="18" fill="#e0603a" font-weight="bold">原油などの価格</text><text x="462" y="204" font-size="15" fill="#1f2328">価格が下がると</text><text x="462" y="223" font-size="15" fill="#1f2328">落ち込む</text></g>
+<g data-step="4"><path d="M555.0,141.4 C558.1,141.0 567.4,138.8 573.6,139.4 C579.8,140.1 586.0,144.3 592.2,145.2 C598.4,146.2 601.5,146.5 610.8,145.2 C620.1,143.9 638.7,139.4 648.0,137.5 C657.3,135.5 660.4,133.3 666.6,133.6 C672.8,133.9 679.0,140.4 685.2,139.4 C691.4,138.5 697.6,129.1 703.8,127.8 C710.0,126.5 713.1,133.0 722.4,131.7 C731.7,130.4 753.4,122.0 759.6,120.0" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linecap="round"/>
+<line x1="573.6" y1="112" x2="573.6" y2="380" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="573.6" y="84" font-size="15" fill="#1f2328" text-anchor="middle">2014年</text><text x="573.6" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ウクライナ危機</text>
+<line x1="722.4" y1="112" x2="722.4" y2="380" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="722.4" y="84" font-size="15" fill="#1f2328" text-anchor="middle">2022年</text><text x="722.4" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">侵攻・制裁</text>
+<text x="622" y="178" font-size="18" font-weight="bold" fill="#2f6fd0">停滞</text></g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

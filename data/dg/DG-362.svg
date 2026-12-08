@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">調べたいことに合う資料の選び方</text>
+
+<rect x="20" y="130" width="120" height="76" rx="8" fill="#1f2328"/>
+<text x="80" y="164" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">課題・目的</text>
+<text x="80" y="188" font-size="15" fill="#fbfaf6" text-anchor="middle">何を調べる？</text>
+
+<!-- step1: what info -->
+<g data-step="1">
+<g stroke="#1f2328" stroke-width="1.8" fill="none">
+<path d="M140,160 C160,130 160,80 180,76" marker-end="url(#ak)"/>
+<path d="M140,166 C160,160 165,136 180,136" marker-end="url(#ak)"/>
+<path d="M140,176 C160,182 165,196 180,196" marker-end="url(#ak)"/>
+<path d="M140,190 C160,220 160,256 180,256" marker-end="url(#ak)"/>
+</g>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="184" y="50" width="200" height="52" rx="6"/><rect x="184" y="110" width="200" height="52" rx="6"/>
+<rect x="184" y="170" width="200" height="52" rx="6"/><rect x="184" y="230" width="200" height="52" rx="6"/>
+</g>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="284" y="82">分布・土地の変化</text>
+<text x="284" y="142">数量とその推移</text>
+<text x="284" y="202">人の行動・意識</text>
+<text x="284" y="262">過去の災害</text>
+</g>
+</g>
+
+<g fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5">
+<rect data-step="2" x="424" y="50" width="352" height="52" rx="6"/>
+<rect data-step="2" x="424" y="110" width="352" height="52" rx="6"/>
+<rect data-step="3" x="424" y="170" width="352" height="52" rx="6"/>
+<rect data-step="4" x="424" y="230" width="352" height="52" rx="6"/>
+</g>
+<g data-step="2">
+<line x1="386" y1="76" x2="420" y2="76" stroke="#1f2328" stroke-width="1.8" marker-end="url(#ak)"/>
+<line x1="386" y1="136" x2="420" y2="136" stroke="#1f2328" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="436" y="72" font-size="18" font-weight="bold" fill="#2f6fd0">地図・空中写真・地理情報システム</text>
+<text x="436" y="94" font-size="15" fill="#1f2328">土地利用・施設の変化は新旧の地形図を比べる</text>
+<text x="436" y="132" font-size="18" font-weight="bold" fill="#2f6fd0">統計資料</text>
+<text x="436" y="154" font-size="15" fill="#1f2328">人口・世帯・年齢などは国勢調査</text>
+</g>
+<g data-step="3">
+<line x1="386" y1="196" x2="420" y2="196" stroke="#1f2328" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="436" y="192" font-size="18" font-weight="bold" fill="#2f6fd0">聞き取り・アンケート</text>
+<text x="436" y="214" font-size="15" fill="#1f2328">統計や地図に表れない理由・考えをたずねる</text>
+</g>
+<g data-step="4">
+<line x1="386" y1="256" x2="420" y2="256" stroke="#1f2328" stroke-width="1.8" marker-end="url(#ak)"/>
+<text x="436" y="252" font-size="18" font-weight="bold" fill="#2f6fd0">気象庁の記録・郷土史</text>
+<text x="436" y="274" font-size="15" fill="#1f2328">ハザードマップ・地形観察・行政の被害統計</text>
+</g>
+
+<!-- step5: cross-check + caution -->
+<g data-step="5">
+<line x1="600" y1="284" x2="600" y2="306" stroke="#1f2328" stroke-width="1.8" marker-end="url(#ak)"/>
+<rect x="424" y="310" width="352" height="60" rx="8" fill="#86b46f"/>
+<text x="600" y="336" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">複数の資料で照合する</text>
+<text x="600" y="358" font-size="15" fill="#1f2328" text-anchor="middle">1つの資料だけで結論を出さない</text>
+<rect x="20" y="310" width="364" height="116" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="34" y="336" font-size="18" font-weight="bold" fill="#e0603a">注意</text>
+<text x="34" y="362" font-size="15" fill="#1f2328">雨量など気象の観測値（気象庁）と、被害の</text>
+<text x="34" y="384" font-size="15" fill="#1f2328">数（行政の統計）は別系統の資料。並べただけ</text>
+<text x="34" y="406" font-size="15" fill="#1f2328">では因果関係を示したことにならない。</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

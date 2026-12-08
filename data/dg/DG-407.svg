@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">産業の価値を見直して地域を再生する</text>
+<g font-size="18" font-weight="bold" fill="#8a96a8" text-anchor="middle">
+<text x="128" y="72">もとの姿</text><text x="347" y="72">見直す価値</text><text x="547" y="72">活用のしかた</text><text x="719" y="72">効果</text>
+</g>
+<g data-step="1">
+<rect x="24" y="86" width="208" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="262" y="86" width="170" height="88" rx="8" fill="#fbe3da" stroke="#e0603a" stroke-width="1.5"/>
+<rect x="462" y="86" width="170" height="88" rx="8" fill="#dbe7f8" stroke="#2f6fd0" stroke-width="1.5"/>
+<rect x="662" y="86" width="114" height="88" rx="8" fill="#e5f0de" stroke="#5f8a4c" stroke-width="1.5"/>
+<rect x="30" y="102" width="56" height="56" rx="6" fill="#1f2328"/><path d="M36,154 L36,132 L48,122 L48,132 L60,122 L60,132 L80,132 L80,154 Z" fill="#8a96a8"/><rect x="66" y="110" width="6" height="22" fill="#8a96a8"/><g fill="#fbfaf6"><circle cx="44" cy="144" r="2"/><circle cx="56" cy="144" r="2"/><circle cx="70" cy="144" r="2"/></g><g fill="#e0603a"><circle cx="69" cy="108" r="2.5"/><circle cx="40" cy="112" r="1.5"/><circle cx="78" cy="118" r="1.5"/></g>
+<text x="94" y="124" font-size="18" fill="#1f2328" text-anchor="start">稼働中の</text>
+<text x="94" y="146" font-size="18" fill="#1f2328" text-anchor="start">工場群</text>
+<text x="347" y="124" font-size="18" fill="#1f2328" text-anchor="middle">工場夜景</text>
+<text x="347" y="146" font-size="18" fill="#1f2328" text-anchor="middle">巨大な設備の迫力</text>
+<text x="547" y="113" font-size="18" fill="#1f2328" text-anchor="middle">夜景クルーズ</text>
+<text x="547" y="135" font-size="18" fill="#1f2328" text-anchor="middle">工場見学</text>
+<text x="547" y="157" font-size="15" fill="#1f2328" text-anchor="middle">（産業観光）</text>
+<text x="719" y="124" font-size="18" fill="#1f2328" text-anchor="middle">交流人口</text>
+<text x="719" y="146" font-size="18" fill="#1f2328" text-anchor="middle">が増える</text>
+<line x1="234" y1="130" x2="260" y2="130" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="434" y1="130" x2="460" y2="130" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="634" y1="130" x2="660" y2="130" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+</g>
+<g data-step="2">
+<rect x="24" y="186" width="208" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="262" y="186" width="170" height="88" rx="8" fill="#fbe3da" stroke="#e0603a" stroke-width="1.5"/>
+<rect x="462" y="186" width="170" height="88" rx="8" fill="#dbe7f8" stroke="#2f6fd0" stroke-width="1.5"/>
+<rect x="662" y="186" width="114" height="88" rx="8" fill="#e5f0de" stroke="#5f8a4c" stroke-width="1.5"/>
+<g stroke="#8b7048" stroke-width="3" fill="none"><line x1="40" y1="254" x2="56" y2="208"/><line x1="72" y1="254" x2="56" y2="208"/><line x1="46" y1="232" x2="66" y2="232"/><circle cx="56" cy="212" r="8"/></g><rect x="30" y="254" width="56" height="4" fill="#b89a6a"/>
+<text x="94" y="224" font-size="18" fill="#1f2328" text-anchor="start">閉山した炭鉱</text>
+<text x="94" y="246" font-size="18" fill="#1f2328" text-anchor="start">製鉄所の跡</text>
+<text x="347" y="224" font-size="18" fill="#1f2328" text-anchor="middle">近代化を支えた</text>
+<text x="347" y="246" font-size="18" fill="#1f2328" text-anchor="middle">産業の歴史</text>
+<text x="547" y="224" font-size="18" fill="#1f2328" text-anchor="middle">保存して観光・</text>
+<text x="547" y="246" font-size="18" fill="#1f2328" text-anchor="middle">文化施設に転用</text>
+<text x="719" y="224" font-size="18" fill="#1f2328" text-anchor="middle">新たな</text>
+<text x="719" y="246" font-size="18" fill="#1f2328" text-anchor="middle">雇用・収入</text>
+<line x1="234" y1="230" x2="260" y2="230" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="434" y1="230" x2="460" y2="230" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="634" y1="230" x2="660" y2="230" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+</g>
+<g data-step="3">
+<rect x="24" y="286" width="208" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="262" y="286" width="170" height="88" rx="8" fill="#fbe3da" stroke="#e0603a" stroke-width="1.5"/>
+<rect x="462" y="286" width="170" height="88" rx="8" fill="#dbe7f8" stroke="#2f6fd0" stroke-width="1.5"/>
+<rect x="662" y="286" width="114" height="88" rx="8" fill="#e5f0de" stroke="#5f8a4c" stroke-width="1.5"/>
+<g fill="#86b46f" stroke="#5f8a4c" stroke-width="1"><rect x="30" y="346" width="56" height="10"/><rect x="40" y="334" width="46" height="10"/><rect x="52" y="322" width="34" height="10"/><rect x="64" y="310" width="22" height="10"/></g>
+<text x="94" y="313" font-size="18" fill="#1f2328" text-anchor="start">条件不利地域</text>
+<text x="94" y="335" font-size="18" fill="#1f2328" text-anchor="start">の農業</text>
+<text x="94" y="357" font-size="15" fill="#1f2328" text-anchor="start">（山間地など）</text>
+<text x="347" y="313" font-size="18" fill="#1f2328" text-anchor="middle">景観・環境・</text>
+<text x="347" y="335" font-size="18" fill="#1f2328" text-anchor="middle">観光・文化</text>
+<text x="347" y="357" font-size="15" fill="#1f2328" text-anchor="middle">（多面的機能）</text>
+<text x="547" y="324" font-size="18" fill="#1f2328" text-anchor="middle">価値を評価して</text>
+<text x="547" y="346" font-size="18" fill="#1f2328" text-anchor="middle">支援する</text>
+<text x="719" y="324" font-size="18" fill="#1f2328" text-anchor="middle">農地と景観</text>
+<text x="719" y="346" font-size="18" fill="#1f2328" text-anchor="middle">が保たれる</text>
+<line x1="234" y1="330" x2="260" y2="330" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="434" y1="330" x2="460" y2="330" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="634" y1="330" x2="660" y2="330" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+</g>
+<g data-step="4">
+<rect x="255" y="79" width="184" height="302" rx="10" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="8 5"/>
+<rect x="24" y="394" width="690" height="38" rx="8" fill="#2f6fd0" fill-opacity="0.12" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="369" y="419" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">見過ごされていた価値を再評価し、活用して地域を保つ・再生する</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

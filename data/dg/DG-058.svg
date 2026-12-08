@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6472"/></marker>
+</defs>
+<!-- step1: pipeline -->
+<g data-step="1">
+<text x="30" y="56" font-size="20" font-weight="bold" fill="#1f2328">パイプライン</text>
+<path d="M48,165 L60,110 L72,165 M51,150 L69,150 M55,132 L65,132" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="60" y="190" font-size="18" fill="#1f2328" text-anchor="middle">ガス田</text>
+<line x1="78" y1="145" x2="300" y2="145" stroke="#8a96a8" stroke-width="12"/>
+<line x1="90" y1="145" x2="286" y2="145" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<rect x="300" y="118" width="80" height="54" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="340" y="152" font-size="18" fill="#1f2328" text-anchor="middle">A国</text>
+<text x="190" y="128" font-size="15" fill="#5b6472" text-anchor="middle">陸上・海底に管を敷く</text>
+</g>
+<!-- step2: fixed partner -->
+<g data-step="2">
+<rect x="300" y="186" width="80" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="340" y="215" font-size="18" fill="#8a96a8" text-anchor="middle">B国</text>
+<text x="110" y="222" font-size="18" font-weight="bold" fill="#e0603a">相手国が固定される</text>
+<text x="30" y="246" font-size="15" fill="#5b6472">例：ロシア→トルコ（黒海横断）、米国→メキシコ</text>
+</g>
+<line x1="400" y1="40" x2="400" y2="232" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<!-- step3: tanker -->
+<g data-step="3">
+<text x="420" y="56" font-size="20" font-weight="bold" fill="#1f2328">タンカー（船）</text>
+<path d="M418,165 L430,110 L442,165 M421,150 L439,150 M425,132 L435,132" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="430" y="190" font-size="18" fill="#1f2328" text-anchor="middle">ガス田</text>
+<line x1="448" y1="145" x2="492" y2="145" stroke="#8a96a8" stroke-width="6"/>
+<rect x="494" y="122" width="44" height="46" fill="#d8c7a3" stroke="#8a96a8"/>
+<text x="516" y="190" font-size="15" fill="#1f2328" text-anchor="middle">液化・港</text>
+<path d="M552,140 L612,140 L602,158 L560,158 Z" fill="#2f6fd0"/>
+<rect x="570" y="128" width="22" height="12" fill="#2f6fd0"/>
+<g fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="6 4">
+<path d="M616,140 Q660,95 690,88" marker-end="url(#ab)"/>
+<path d="M616,146 L688,146" marker-end="url(#ab)"/>
+<path d="M616,152 Q660,200 690,204" marker-end="url(#ab)"/>
+</g>
+<rect x="694" y="68" width="76" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="732" y="94" font-size="18" fill="#1f2328" text-anchor="middle">A国</text>
+<rect x="694" y="126" width="76" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="732" y="152" font-size="18" fill="#1f2328" text-anchor="middle">B国</text>
+<rect x="694" y="184" width="76" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="732" y="210" font-size="18" fill="#1f2328" text-anchor="middle">C国</text>
+<text x="420" y="236" font-size="18" font-weight="bold" fill="#2f6fd0">輸出先を変えられる</text>
+</g>
+<!-- step4: thinning -->
+<g data-step="4">
+<line x1="20" y1="262" x2="780" y2="262" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="292" font-size="20" font-weight="bold" fill="#1f2328">パイプラインの流れが細くなる</text>
+<path d="M70,326 L640,344 L640,348 L70,366 Z" fill="#2f6fd0"/>
+<line x1="642" y1="346" x2="700" y2="346" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="70" y="392" font-size="18" fill="#1f2328">以前</text>
+<text x="640" y="392" font-size="18" fill="#1f2328" text-anchor="end">近年</text>
+<text x="430" y="302" font-size="18" fill="#e0603a" text-anchor="middle">ガス田の生産が減る</text>
+<text x="636" y="302" font-size="18" fill="#e0603a" text-anchor="middle">輸入国が自給化</text>
+<line x1="430" y1="308" x2="430" y2="332" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="620" y1="308" x2="620" y2="337" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="30" y="420" font-size="15" fill="#5b6472">例：ボリビア→ブラジル・アルゼンチン（域内への輸出が中心だったが近年縮小）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

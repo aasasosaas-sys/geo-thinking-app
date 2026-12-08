@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<g id="fac"><path d="M-10,6 V-4 L-4,-8 V-4 L2,-8 V-4 L8,-8 V-12 H11 V6 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.2"/></g>
+<pattern id="warm" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#b9d6ea"/><line x1="0" y1="0" x2="0" y2="14" stroke="#f3bd9c" stroke-width="3.5"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">カツオ・マグロの漁場とツナ缶工場</text>
+
+<!-- ocean -->
+<rect x="20" y="52" width="552" height="372" fill="#8fc1e3"/>
+
+<!-- step1: warm sea band (drawn under land) -->
+<g data-step="1">
+<rect x="20" y="178" width="552" height="132" fill="url(#warm)"/>
+<g stroke="#e0603a" stroke-width="1.5" stroke-dasharray="8 5"><line x1="20" y1="178" x2="572" y2="178"/><line x1="20" y1="310" x2="572" y2="310"/></g>
+</g>
+
+<!-- land -->
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1">
+<path d="M20,52 L322,52 L318,88 L305,120 L280,133 L277,174 L263,187 L245,170 L249,196 L259,223 L245,201 L238,156 L225,138 L211,129 L197,138 L179,165 L166,192 L152,147 L149,129 L131,115 L96,111 L103,129 L79,152 L55,170 L75,178 L44,228 L34,255 L20,318 Z"/>
+<ellipse cx="62" cy="312" rx="9" ry="28" transform="rotate(15 62 312)"/>
+<ellipse cx="248" cy="228" rx="36" ry="8" transform="rotate(52 248 228)"/>
+<ellipse cx="283" cy="261" rx="17" ry="5"/>
+<ellipse cx="294" cy="220" rx="16" ry="23"/>
+<ellipse cx="316" cy="232" rx="5" ry="12"/>
+<ellipse cx="323" cy="178" rx="8" ry="27"/>
+<path d="M352,242 C370,236 392,246 410,256 L420,268 C400,270 380,262 366,264 Z"/>
+<path d="M292,320 L330,292 L355,282 L380,292 L392,278 L410,318 L430,345 L420,382 L392,398 L350,386 L320,392 L296,372 Z"/>
+</g>
+<line x1="20" y1="228" x2="572" y2="228" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="166" y="222" font-size="15" fill="#4a5566">赤道</text>
+<text x="120" y="388" font-size="20" font-weight="bold" fill="#4f8fc9">インド洋</text>
+<text x="440" y="84" font-size="20" font-weight="bold" fill="#4f8fc9" text-anchor="middle">太平洋</text>
+
+<!-- step1: migration -->
+<g data-step="1">
+<g fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)">
+<path d="M120,296 C140,326 210,326 230,298"/>
+<path d="M228,282 C210,262 150,262 125,282"/>
+<path d="M450,250 C455,205 520,190 550,215"/>
+<path d="M552,240 C548,280 490,290 458,272"/>
+</g>
+<text x="446" y="124" font-size="18" font-weight="bold" fill="#e0603a">暖かい海を</text>
+<text x="446" y="146" font-size="18" font-weight="bold" fill="#e0603a">回遊する</text>
+<text x="446" y="168" font-size="18" font-weight="bold" fill="#e0603a">カツオ・マグロ</text>
+</g>
+
+<!-- step2: canneries near fishing grounds -->
+<g data-step="2">
+<use href="#fac" x="89" y="250"/>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="108" y="258" font-size="18" fill="#1f2328">セーシェル</text>
+<use href="#fac" x="334" y="204"/>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="352" y="214" font-size="18" fill="#1f2328">フィリピン</text>
+<use href="#fac" x="406" y="258"/>
+<line x1="414" y1="266" x2="440" y2="300" stroke="#1f2328" stroke-width="1.2"/>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="436" y="320" font-size="18" fill="#1f2328">パプア</text>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="436" y="341" font-size="18" fill="#1f2328">ニューギニア</text>
+</g>
+
+<!-- step3: flow panel -->
+<g data-step="3">
+<rect x="584" y="52" width="200" height="250" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="684" y="80" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">漁場の近くで加工</text>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<rect x="624" y="94" width="120" height="32" rx="6" fill="#8fc1e3"/><text x="684" y="116">漁獲</text>
+<rect x="624" y="146" width="120" height="32" rx="6" fill="#d8c7a3"/><text x="684" y="168">水揚げ</text>
+<rect x="624" y="198" width="120" height="32" rx="6" fill="#e0603a" opacity="0.85"/><text x="684" y="220" fill="#ffffff" font-weight="bold">缶詰に加工</text>
+<rect x="624" y="250" width="120" height="32" rx="6" fill="#e3e7ee"/><text x="684" y="272">輸出</text>
+</g>
+<g stroke="#1f2328" stroke-width="2" marker-end="url(#ad)"><line x1="684" y1="127" x2="684" y2="143"/><line x1="684" y1="179" x2="684" y2="195"/><line x1="684" y1="231" x2="684" y2="247"/></g>
+<text x="684" y="322" font-size="15" fill="#1f2328" text-anchor="middle">運ぶ距離が短い</text>
+<text x="684" y="341" font-size="15" fill="#1f2328" text-anchor="middle">→ 鮮度・輸送費で有利</text>
+</g>
+
+<!-- step4: exception Thailand -->
+<g data-step="4">
+<use href="#fac" x="236" y="160"/>
+<g fill="none" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ag)">
+<path d="M425,200 C380,140 300,128 256,156"/>
+</g>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="190" y="182" font-size="18" fill="#1f2328">タイ</text>
+<rect x="584" y="358" width="200" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="596" y="384" font-size="18" font-weight="bold" fill="#1f2328">タイ（例外）</text>
+<text x="596" y="408" font-size="15" fill="#1f2328">遠くの漁場から原料を輸入</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

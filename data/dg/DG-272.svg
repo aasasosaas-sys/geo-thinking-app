@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker></defs>
+<g data-step="2">
+<rect x="10" y="130" width="780" height="290" fill="#8fc1e3"/>
+</g>
+<g data-step="1">
+<path d="M476,214 L790,214 L790,420 L790,400 L710,395 L650,270 Z" fill="#8fc1e3" stroke="none" stroke-width="1.5"/>
+<path d="M10,40 L110,112 Q190,185 280,192 L476,214 L650,270 L710,395 L790,400 L790,420 L10,420 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<line x1="280" y1="214" x2="790" y2="214" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="785" y="240" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#2f6fd0" font-weight="bold">氷期の海面（約120m低い）</text>
+<path d="M115,110 Q180,170 280,184 L440,201" fill="none" stroke="#4f8fc9" stroke-width="4" marker-end="url(#aw)"/>
+<path d="M330,84 L330,186" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="250" y="56" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">川が低い海面に向けて</text>
+<text x="250" y="78" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">谷を深く掘り下げる</text>
+<text x="390" y="245" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">陸になっていた大陸棚</text>
+</g>
+<g data-step="2">
+<line x1="150" y1="130" x2="790" y2="130" stroke="#4f8fc9" stroke-width="2"/>
+<text x="785" y="122" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#4f8fc9" font-weight="bold">現在の海面</text>
+<line x1="735" y1="206" x2="735" y2="142" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="722" y="182" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#2f6fd0" font-weight="bold">海面上昇</text>
+<text x="540" y="168" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328">谷に海が入る</text>
+</g>
+<g data-step="3">
+<path d="M100,104 L280,129 L450,196 L492,219 L476,214 L280,192 Q190,185 110,112 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M110,112 Q190,185 280,192 L476,214" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="215" y="162" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">土砂</text>
+<path d="M235,234 L225,190" fill="none" stroke="#e0603a" stroke-width="1.5"/>
+<text x="150" y="254" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold">土砂が谷を埋めた</text>
+<text x="150" y="276" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#e0603a">（下に埋没谷が残る）</text>
+<path d="M190,104 L190,120" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="190" y="100" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">沖積平野</text>
+</g>
+<g data-step="4">
+<path d="M280,302 L280,314 L650,314 L650,302" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="465" y="342" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">大陸棚：水深約200mまでの浅い海底</text>
+<text x="692" y="320" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">大陸斜面</text>
+</g>
+<g data-step="5">
+<rect x="470" y="16" width="315" height="82" rx="8" fill="#fbfaf6" stroke="#86b46f" stroke-width="2"/>
+<text x="482" y="40" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">例：スンダ大陸棚</text>
+<text x="482" y="64" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">マレー半島・スマトラ・ボルネオの間</text>
+<text x="482" y="86" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">氷期は陸続き → 今は浅い海</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

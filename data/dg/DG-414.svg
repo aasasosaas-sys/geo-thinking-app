@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">計画的につくられた都市</text>
+
+<!-- step1: Tsukuba -->
+<g data-step="1">
+<rect x="20" y="50" width="244" height="252" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="32" y="76" font-size="18" font-weight="bold" fill="#1f2328">筑波研究学園都市</text>
+<text x="32" y="98" font-size="15" fill="#1f2328">東京の過密対策・1960〜80年代</text>
+<rect x="28" y="108" width="228" height="186" rx="4" fill="#8fc1e3"/>
+<path d="M28,108 H256 V294 H176 Q160,262 132,248 Q108,256 104,294 H28 Z" fill="#d8c7a3"/>
+<circle cx="128" cy="240" r="6" fill="#1f2328"/>
+<text x="58" y="236" font-size="18" fill="#1f2328">東京</text>
+<text x="120" y="286" font-size="15" fill="#1f2328">東京湾</text>
+<path d="M136,232 L198,156" fill="none" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<circle cx="208" cy="146" r="9" fill="#e0603a"/>
+<text x="206" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">筑波</text>
+<text x="36" y="140" font-size="15" fill="#1f2328">国の研究機関</text>
+<text x="36" y="160" font-size="15" fill="#1f2328">・大学を移転</text>
+</g>
+
+<!-- step2: Canberra -->
+<g data-step="2">
+<rect x="276" y="50" width="244" height="252" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="288" y="76" font-size="18" font-weight="bold" fill="#1f2328">キャンベラ（豪）</text>
+<text x="288" y="98" font-size="15" fill="#1f2328">シドニー：流刑植民地（1788）</text>
+<text x="288" y="118" font-size="15" fill="#1f2328">メルボルン：ゴールドラッシュ</text>
+<rect x="284" y="128" width="228" height="166" rx="4" fill="#8fc1e3"/>
+<path d="M284,128 H504 L494,180 L480,226 L462,264 L440,276 L400,270 L360,262 L330,272 L304,266 L284,270 Z" fill="#d8c7a3"/>
+<circle cx="488" cy="184" r="6" fill="#1f2328"/>
+<text x="478" y="198" font-size="15" fill="#1f2328" text-anchor="end">シドニー</text>
+<circle cx="330" cy="262" r="6" fill="#1f2328"/>
+<text x="292" y="248" font-size="15" fill="#1f2328">メルボルン</text>
+<path d="M336,252 Q400,130 480,178" fill="none" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<text x="396" y="160" font-size="15" fill="#8a96a8" text-anchor="middle">首都を争う</text>
+<path d="M450,204 l4.5,9 l10,1.5 l-7.2,7 l1.7,10 l-9,-4.7 l-9,4.7 l1.7,-10 l-7.2,-7 l10,-1.5 z" fill="#e0603a"/>
+<text x="430" y="254" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">キャンベラ</text>
+</g>
+
+<!-- step3: Pudong -->
+<g data-step="3">
+<rect x="532" y="50" width="244" height="252" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="544" y="76" font-size="18" font-weight="bold" fill="#1f2328">上海・浦東新区</text>
+<text x="544" y="98" font-size="15" fill="#1f2328">1990年から開発・対外開放</text>
+<rect x="540" y="108" width="228" height="186" fill="#d8c7a3"/>
+<path d="M630,294 C626,250 648,226 640,196 C632,166 660,150 700,150 C730,150 740,130 744,108" fill="none" stroke="#4f8fc9" stroke-width="12"/>
+<text x="548" y="244" font-size="18" fill="#1f2328">浦西</text>
+<text x="548" y="266" font-size="15" fill="#1f2328">旧市街</text>
+<text x="604" y="128" font-size="15" fill="#2f6fd0">黄浦江</text>
+<g fill="#8a96a8"><rect x="668" y="188" width="10" height="36"/><rect x="682" y="172" width="12" height="52"/><rect x="698" y="182" width="10" height="42"/><rect x="712" y="194" width="9" height="30"/></g>
+<text x="694" y="246" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">陸家嘴</text>
+<text x="694" y="266" font-size="15" fill="#1f2328" text-anchor="middle">超高層ビル</text>
+<text x="694" y="286" font-size="15" fill="#1f2328" text-anchor="middle">（金融・貿易）</text>
+<path d="M764,200 L730,204" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="752" y="186" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">外資</text>
+</g>
+
+<!-- step4: capital types -->
+<g data-step="4">
+<text x="24" y="358" font-size="18" font-weight="bold" fill="#1f2328">首都の</text>
+<text x="24" y="382" font-size="18" font-weight="bold" fill="#1f2328">機能の型</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="124" y="316" width="158" height="104" rx="8"/><rect x="288" y="316" width="158" height="104" rx="8"/><rect x="452" y="316" width="158" height="104" rx="8"/><rect x="616" y="316" width="160" height="104" rx="8"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="203" y="346">キャンベラ</text><text x="367" y="346">ソウル</text><text x="531" y="346">ペキン</text><text x="696" y="346">クアラルンプール</text>
+</g>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="203" y="374">行政に特化</text><text x="203" y="396">（経済の中心は別）</text>
+<text x="367" y="374">人口・経済・行政が</text><text x="367" y="396">一極集中</text>
+<text x="531" y="374">国有企業の本社</text><text x="531" y="396">が集まる</text>
+<text x="696" y="374">経済・国際会議の</text><text x="696" y="396">中堅拠点</text>
+</g>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

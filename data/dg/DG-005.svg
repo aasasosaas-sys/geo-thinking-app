@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f8f49"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" font-weight="bold">出生率低下から高齢化までの時間差と移民国</text>
+<text x="30" y="358" font-size="15" fill="#8a96a8">0歳</text>
+<text x="30" y="152" font-size="15" fill="#8a96a8">80歳〜</text>
+<g data-step="1"><rect x="90" y="336.5" width="70" height="23" fill="#e0603a"/><rect x="160" y="336.5" width="70" height="23" fill="#e0603a"/>
+<rect x="110" y="312.5" width="50" height="23" fill="#d8c7a3"/><rect x="160" y="312.5" width="50" height="23" fill="#d8c7a3"/>
+<rect x="112" y="288.5" width="48" height="23" fill="#d8c7a3"/><rect x="160" y="288.5" width="48" height="23" fill="#d8c7a3"/>
+<rect x="116" y="264.5" width="44" height="23" fill="#d8c7a3"/><rect x="160" y="264.5" width="44" height="23" fill="#d8c7a3"/>
+<rect x="120" y="240.5" width="40" height="23" fill="#d8c7a3"/><rect x="160" y="240.5" width="40" height="23" fill="#d8c7a3"/>
+<rect x="126" y="216.5" width="34" height="23" fill="#d8c7a3"/><rect x="160" y="216.5" width="34" height="23" fill="#d8c7a3"/>
+<rect x="134" y="192.5" width="26" height="23" fill="#d8c7a3"/><rect x="160" y="192.5" width="26" height="23" fill="#d8c7a3"/>
+<rect x="144" y="168.5" width="16" height="23" fill="#d8c7a3"/><rect x="160" y="168.5" width="16" height="23" fill="#d8c7a3"/>
+<rect x="154" y="144.5" width="6" height="23" fill="#d8c7a3"/><rect x="160" y="144.5" width="6" height="23" fill="#d8c7a3"/>
+<line x1="160" y1="144" x2="160" y2="360" stroke="#fbfaf6" stroke-width="2"/>
+<text x="160" y="386" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ブーム直後</text>
+<rect x="157" y="337" width="6" height="22" fill="#e0603a"/><text x="160" y="353" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" stroke="#e0603a" stroke-width="5" paint-order="stroke">ベビーブーム世代</text>
+</g>
+<g data-step="2"><rect x="360" y="336.5" width="40" height="23" fill="#d8c7a3"/><rect x="400" y="336.5" width="40" height="23" fill="#d8c7a3"/>
+<rect x="358" y="312.5" width="42" height="23" fill="#d8c7a3"/><rect x="400" y="312.5" width="42" height="23" fill="#d8c7a3"/>
+<rect x="354" y="288.5" width="46" height="23" fill="#d8c7a3"/><rect x="400" y="288.5" width="46" height="23" fill="#d8c7a3"/>
+<rect x="336" y="264.5" width="64" height="23" fill="#e0603a"/><rect x="400" y="264.5" width="64" height="23" fill="#e0603a"/>
+<rect x="354" y="240.5" width="46" height="23" fill="#d8c7a3"/><rect x="400" y="240.5" width="46" height="23" fill="#d8c7a3"/>
+<rect x="358" y="216.5" width="42" height="23" fill="#d8c7a3"/><rect x="400" y="216.5" width="42" height="23" fill="#d8c7a3"/>
+<rect x="366" y="192.5" width="34" height="23" fill="#d8c7a3"/><rect x="400" y="192.5" width="34" height="23" fill="#d8c7a3"/>
+<rect x="376" y="168.5" width="24" height="23" fill="#d8c7a3"/><rect x="400" y="168.5" width="24" height="23" fill="#d8c7a3"/>
+<rect x="390" y="144.5" width="10" height="23" fill="#d8c7a3"/><rect x="400" y="144.5" width="10" height="23" fill="#d8c7a3"/>
+<line x1="400" y1="144" x2="400" y2="360" stroke="#fbfaf6" stroke-width="2"/>
+<text x="400" y="386" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">約30年後</text>
+<rect x="608" y="336.5" width="32" height="23" fill="#d8c7a3"/><rect x="640" y="336.5" width="32" height="23" fill="#d8c7a3"/>
+<rect x="606" y="312.5" width="34" height="23" fill="#d8c7a3"/><rect x="640" y="312.5" width="34" height="23" fill="#d8c7a3"/>
+<rect x="602" y="288.5" width="38" height="23" fill="#d8c7a3"/><rect x="640" y="288.5" width="38" height="23" fill="#d8c7a3"/>
+<rect x="598" y="264.5" width="42" height="23" fill="#d8c7a3"/><rect x="640" y="264.5" width="42" height="23" fill="#d8c7a3"/>
+<rect x="594" y="240.5" width="46" height="23" fill="#d8c7a3"/><rect x="640" y="240.5" width="46" height="23" fill="#d8c7a3"/>
+<rect x="596" y="216.5" width="44" height="23" fill="#d8c7a3"/><rect x="640" y="216.5" width="44" height="23" fill="#d8c7a3"/>
+<rect x="580" y="192.5" width="60" height="23" fill="#e0603a"/><rect x="640" y="192.5" width="60" height="23" fill="#e0603a"/>
+<rect x="600" y="168.5" width="40" height="23" fill="#d8c7a3"/><rect x="640" y="168.5" width="40" height="23" fill="#d8c7a3"/>
+<rect x="620" y="144.5" width="20" height="23" fill="#d8c7a3"/><rect x="640" y="144.5" width="20" height="23" fill="#d8c7a3"/>
+<line x1="640" y1="144" x2="640" y2="360" stroke="#fbfaf6" stroke-width="2"/>
+<text x="640" y="386" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">約65年後</text>
+<path d="M232,342.0 C300,328.0 320,276.0 332,276.0" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ao)"/><path d="M468,276.0 C540,276.0 560,204.0 576,204.0" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ao)"/><text x="40" y="82" font-size="17" fill="#1f2328" font-weight="bold">出生率が低下</text>
+<text x="225" y="82" font-size="17" fill="#1f2328" font-weight="bold">年少人口が減る</text>
+<text x="455" y="82" font-size="17" fill="#8a96a8">（数十年）</text>
+<text x="590" y="82" font-size="17" fill="#1f2328" font-weight="bold">老年人口率が上昇</text>
+<line x1="158" y1="76" x2="218" y2="76" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/><line x1="358" y1="76" x2="448" y2="76" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/><line x1="540" y1="76" x2="582" y2="76" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/></g>
+<g data-step="3"><rect x="340" y="288.5" width="14" height="23" fill="#86b46f"/><rect x="446" y="288.5" width="14" height="23" fill="#86b46f"/><rect x="322" y="264.5" width="14" height="23" fill="#86b46f"/><rect x="464" y="264.5" width="14" height="23" fill="#86b46f"/><rect x="588" y="288.5" width="14" height="23" fill="#86b46f"/><rect x="678" y="288.5" width="14" height="23" fill="#86b46f"/><rect x="584" y="264.5" width="14" height="23" fill="#86b46f"/><rect x="682" y="264.5" width="14" height="23" fill="#86b46f"/><rect x="580" y="240.5" width="14" height="23" fill="#86b46f"/><rect x="686" y="240.5" width="14" height="23" fill="#86b46f"/><text x="400" y="128" font-size="16" fill="#5f8f49" text-anchor="middle" font-weight="bold">移民国：若い移民が加わる</text>
+<text x="400" y="410" font-size="16" fill="#5f8f49" text-anchor="middle">米・加・豪は若い移民で老年人口率の上昇がゆるやか</text>
+</g>
+<g data-step="4"><line x1="560" y1="204.0" x2="730" y2="204.0" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="5 4"/><text x="734" y="209.0" font-size="15" fill="#2f6fd0">65歳</text>
+<text x="400" y="434" font-size="16" fill="#2f6fd0" text-anchor="middle" font-weight="bold">2010年代、ブーム世代が65歳に達し高齢化が加速</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6472"/></marker>
+</defs>
+<!-- country -->
+<rect x="270" y="80" width="260" height="218" rx="18" fill="#efe5cf" stroke="#b89a6a" stroke-width="2"/>
+<text x="400" y="114" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="middle">新興国</text>
+<!-- legend -->
+<g>
+<line x1="560" y1="362" x2="610" y2="362" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="620" y="368" font-size="18" fill="#1f2328">外貨が入る</text>
+<line x1="560" y1="396" x2="610" y2="396" stroke="#5b6472" stroke-width="3" marker-end="url(#ag)"/>
+<text x="620" y="402" font-size="18" fill="#1f2328">出ていくもの</text>
+</g>
+<!-- 1 investment -->
+<g data-step="1">
+<text x="20" y="128" font-size="20" font-weight="bold" fill="#1f2328">① 投資型</text>
+<rect x="20" y="150" width="170" height="80" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="105" y="197" font-size="18" fill="#1f2328" text-anchor="middle">米国の企業・市場</text>
+<text x="20" y="262" font-size="15" fill="#5b6472">例：メキシコの組立輸出</text>
+<path d="M290,194 L290,168 L302,160 L302,168 L314,160 L314,168 L326,160 L326,150 L334,150 L334,194 Z" fill="#b89a6a"/>
+<text x="312" y="218" font-size="18" fill="#1f2328" text-anchor="middle">外資の工場</text>
+<line x1="268" y1="166" x2="196" y2="166" stroke="#5b6472" stroke-width="3" marker-end="url(#ag)"/>
+<text x="232" y="157" font-size="18" fill="#1f2328" text-anchor="middle">製品</text>
+<line x1="196" y1="240" x2="266" y2="240" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="232" y="224" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">外貨</text>
+</g>
+<!-- 2 remittance -->
+<g data-step="2">
+<text x="610" y="128" font-size="20" font-weight="bold" fill="#1f2328">② 送金型</text>
+<rect x="610" y="150" width="170" height="80" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="695" y="185" font-size="18" fill="#1f2328" text-anchor="middle">湾岸産油国</text>
+<text x="695" y="210" font-size="18" fill="#1f2328" text-anchor="middle">（UAEなど）</text>
+<text x="610" y="262" font-size="15" fill="#5b6472">例：南アジア→湾岸</text>
+<circle cx="488" cy="152" r="9" fill="#5b6472"/>
+<path d="M476,194 L476,170 Q488,160 500,170 L500,194 Z" fill="#5b6472"/>
+<text x="488" y="218" font-size="18" fill="#1f2328" text-anchor="middle">労働者</text>
+<line x1="532" y1="166" x2="604" y2="166" stroke="#5b6472" stroke-width="3" marker-end="url(#ag)"/>
+<text x="568" y="157" font-size="18" fill="#1f2328" text-anchor="middle">出稼ぎ</text>
+<line x1="604" y1="240" x2="534" y2="240" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="568" y="230" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">送金</text>
+</g>
+<!-- 3 resources -->
+<g data-step="3">
+<path d="M390,288 L400,242 L410,288 M393,274 L407,274 M396,258 L404,258" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="420" y="284" font-size="18" fill="#1f2328">資源（油田）</text>
+<rect x="310" y="350" width="180" height="56" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="400" y="385" font-size="18" fill="#1f2328" text-anchor="middle">輸入国</text>
+<line x1="370" y1="302" x2="370" y2="344" stroke="#5b6472" stroke-width="3" marker-end="url(#ag)"/>
+<text x="360" y="330" font-size="15" fill="#1f2328" text-anchor="end">原油・ガス</text>
+<line x1="430" y1="344" x2="430" y2="304" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="440" y="330" font-size="18" font-weight="bold" fill="#e0603a">外貨</text>
+<text x="20" y="360" font-size="20" font-weight="bold" fill="#1f2328">③ 資源輸出型</text>
+<text x="20" y="388" font-size="15" fill="#5b6472">輸出額は国際価格で</text>
+<text x="20" y="408" font-size="15" fill="#5b6472">大きく増減する</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

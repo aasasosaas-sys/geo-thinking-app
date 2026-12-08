@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="32" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">気候因子を順に足し合わせる</text>
+<line x1="60" y1="370" x2="60" y2="62" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="60" y1="370" x2="775" y2="370" stroke="#1f2328" stroke-width="2"/>
+<text x="70" y="64" font-size="15" fill="#1f2328">気温 高</text>
+<!-- step1 latitude base -->
+<g data-step="1">
+  <rect x="85" y="130" width="90" height="240" fill="#e0603a" opacity="0.85"/>
+  <text x="130" y="398" font-size="18" fill="#1f2328" text-anchor="middle">①緯度</text>
+  <text x="130" y="96" font-size="15" fill="#1f2328" text-anchor="middle">日射量で</text>
+  <text x="130" y="118" font-size="15" fill="#1f2328" text-anchor="middle">基準が決まる</text>
+</g>
+<!-- step2 elevation -->
+<g data-step="2">
+  <line x1="175" y1="130" x2="235" y2="130" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="235" y="200" width="90" height="170" fill="#e0603a" opacity="0.55"/>
+  <rect x="235" y="130" width="90" height="70" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="6 4"/>
+  <line x1="350" y1="134" x2="350" y2="196" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+  <text x="280" y="398" font-size="18" fill="#1f2328" text-anchor="middle">②標高</text>
+  <text x="280" y="96" font-size="18" fill="#2f6fd0" text-anchor="middle">高いほど低温</text>
+  <text x="280" y="118" font-size="15" fill="#1f2328" text-anchor="middle">100mで約0.6℃</text>
+  <line x1="325" y1="200" x2="770" y2="200" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4"/>
+</g>
+<!-- step3 continentality -->
+<g data-step="3">
+  <g stroke="#1f2328" stroke-width="4">
+    <line x1="405" y1="180" x2="405" y2="220"/><line x1="393" y1="180" x2="417" y2="180"/><line x1="393" y1="220" x2="417" y2="220"/>
+    <line x1="465" y1="135" x2="465" y2="265"/><line x1="453" y1="135" x2="477" y2="135"/><line x1="453" y1="265" x2="477" y2="265"/>
+  </g>
+  <text x="405" y="250" font-size="15" fill="#1f2328" text-anchor="middle">海沿い</text>
+  <text x="465" y="290" font-size="15" fill="#1f2328" text-anchor="middle">内陸</text>
+  <text x="482" y="140" font-size="15" fill="#e0603a">夏</text>
+  <text x="482" y="270" font-size="15" fill="#2f6fd0">冬</text>
+  <text x="435" y="398" font-size="18" fill="#1f2328" text-anchor="middle">③隔海度</text>
+  <text x="435" y="96" font-size="18" fill="#1f2328" text-anchor="middle">年較差を変える</text>
+  <text x="435" y="118" font-size="15" fill="#1f2328" text-anchor="middle">内陸ほど大きい</text>
+</g>
+<!-- step4 currents, winds, terrain -->
+<g data-step="4">
+  <rect x="552" y="160" width="40" height="40" fill="#e0603a" opacity="0.85"/>
+  <rect x="602" y="200" width="40" height="40" fill="#2f6fd0" opacity="0.85"/>
+  <text x="572" y="150" font-size="15" fill="#e0603a" text-anchor="middle">暖流 ＋</text>
+  <text x="622" y="262" font-size="15" fill="#2f6fd0" text-anchor="middle">寒流 －</text>
+  <text x="597" y="398" font-size="18" fill="#1f2328" text-anchor="middle">④海流・風系・地形</text>
+  <text x="597" y="96" font-size="18" fill="#1f2328" text-anchor="middle">加減する</text>
+  <text x="597" y="118" font-size="15" fill="#1f2328" text-anchor="middle">降水も変わる</text>
+  <text x="597" y="310" font-size="15" fill="#1f2328" text-anchor="middle">風上側：降水多い</text>
+  <text x="597" y="334" font-size="15" fill="#1f2328" text-anchor="middle">風下側：降水少ない</text>
+</g>
+<!-- step5 result -->
+<g data-step="5">
+  <rect x="700" y="200" width="60" height="170" fill="#8a96a8" opacity="0.5"/>
+  <rect x="696" y="196" width="68" height="8" fill="#1f2328"/>
+  <text x="730" y="398" font-size="18" fill="#1f2328" text-anchor="middle">⑤地点</text>
+  <text x="730" y="152" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">その地点</text>
+  <text x="730" y="176" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">の気候</text>
+  <text x="60" y="434" font-size="15" fill="#1f2328">逆に読む：資料の気候が「緯度の基準」からどうずれているかを、因子ごとに説明する</text>
+</g>
+<text x="780" y="434" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

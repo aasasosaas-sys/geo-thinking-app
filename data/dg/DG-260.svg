@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">災害リスク＝ハザード × 曝露 × 脆弱性</text>
+
+<!-- step1: three circles -->
+<g data-step="1">
+<circle cx="180" cy="160" r="82" fill="#e0603a" fill-opacity="0.22" stroke="#e0603a" stroke-width="2"/>
+<circle cx="132" cy="248" r="82" fill="#2f6fd0" fill-opacity="0.18" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="228" cy="248" r="82" fill="#8a96a8" fill-opacity="0.25" stroke="#8a96a8" stroke-width="2"/>
+<text x="180" y="222" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">リスク</text>
+<text x="180" y="66" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">ハザード（地震・豪雨など）</text>
+<text x="80" y="354" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">曝露</text>
+<text x="80" y="376" font-size="15" fill="#1f2328" text-anchor="middle">いる人・資産</text>
+<text x="280" y="354" font-size="18" font-weight="bold" fill="#5b6575" text-anchor="middle">脆弱性</text>
+<text x="280" y="376" font-size="15" fill="#1f2328" text-anchor="middle">建物・備えの弱さ</text>
+</g>
+
+<!-- step2: exposure grows -->
+<g data-step="2">
+<circle cx="152" cy="232" r="116" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="97" y1="278" x2="54" y2="300" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="24" y="412" font-size="18" font-weight="bold" fill="#2f6fd0">居住拡大・都市化で曝露が増える</text>
+</g>
+
+<line x1="420" y1="60" x2="420" y2="420" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+<!-- step3: comparison frame + developed -->
+<g data-step="3">
+<text x="440" y="78" font-size="18" font-weight="bold" fill="#1f2328">同じハザードでも被害の出方が違う</text>
+<rect x="450" y="100" width="16" height="16" fill="#e0603a"/>
+<text x="472" y="114" font-size="15" fill="#1f2328">人的被害（死者など）</text>
+<rect x="630" y="100" width="16" height="16" fill="#2f6fd0"/>
+<text x="652" y="114" font-size="15" fill="#1f2328">被害額</text>
+<line x1="450" y1="330" x2="770" y2="330" stroke="#1f2328" stroke-width="2"/>
+<rect x="495" y="290" width="40" height="40" fill="#e0603a"/>
+<rect x="545" y="150" width="40" height="180" fill="#2f6fd0"/>
+<text x="540" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">先進国</text>
+<text x="540" y="380" font-size="15" fill="#1f2328" text-anchor="middle">備えが強い</text>
+<text x="540" y="400" font-size="15" fill="#1f2328" text-anchor="middle">資産が多い</text>
+</g>
+
+<!-- step4: developing -->
+<g data-step="4">
+<rect x="655" y="150" width="40" height="180" fill="#e0603a"/>
+<rect x="705" y="285" width="40" height="45" fill="#2f6fd0"/>
+<text x="700" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">途上国</text>
+<text x="700" y="380" font-size="15" fill="#1f2328" text-anchor="middle">備えが弱い</text>
+<text x="700" y="400" font-size="15" fill="#1f2328" text-anchor="middle">資産が少ない</text>
+<text x="610" y="428" font-size="15" fill="#8a96a8" text-anchor="middle">棒の高さは大小のイメージ（傾向）</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

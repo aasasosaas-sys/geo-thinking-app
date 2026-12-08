@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">日本の土壌：地形と「何からできたか（母材）」で決まる</text>
+<!-- ground -->
+<path d="M30,365 L30,250 L80,172 L140,135 L200,170 L260,210 L290,225 L470,225 L500,300 L770,300 L770,365 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<!-- region names -->
+<text x="145" y="392" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">山地・丘陵</text>
+<text x="380" y="392" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">台地</text>
+<text x="635" y="392" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">低地（平野）</text>
+
+<!-- step1: volcanic ash on plateau -->
+<g data-step="1">
+<text x="250" y="80" font-size="18" font-weight="bold" fill="#1f2328">火山灰が降り積もる</text>
+<line x1="300" y1="92" x2="320" y2="185" stroke="#8a96a8" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<line x1="360" y1="92" x2="380" y2="185" stroke="#8a96a8" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<line x1="420" y1="92" x2="440" y2="185" stroke="#8a96a8" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<rect x="290" y="225" width="181" height="16" fill="#3b3530"/>
+<g fill="#86b46f">
+<ellipse cx="305" cy="219" rx="8" ry="6"/><ellipse cx="330" cy="219" rx="8" ry="6"/><ellipse cx="355" cy="219" rx="8" ry="6"/>
+<ellipse cx="405" cy="219" rx="8" ry="6"/><ellipse cx="430" cy="219" rx="8" ry="6"/><ellipse cx="455" cy="219" rx="8" ry="6"/>
+</g>
+<text x="380" y="210" font-size="15" fill="#1f2328" text-anchor="middle">畑</text>
+<line x1="380" y1="375" x2="380" y2="244" stroke="#1f2328" stroke-width="1.5"/>
+<text x="380" y="420" font-size="18" font-weight="bold" fill="#3b3530" text-anchor="middle">黒ボク土</text>
+</g>
+
+<!-- step2: alluvium in lowland -->
+<g data-step="2">
+<rect x="501" y="300" width="268" height="22" fill="#9c9480"/>
+<path d="M600,300 Q625,330 650,300 Z" fill="#4f8fc9"/>
+<text x="625" y="290" font-size="15" fill="#1f2328" text-anchor="middle">川</text>
+<path d="M600,292 Q585,250 545,250" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M650,292 Q665,250 705,250" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)"/>
+<text x="625" y="230" font-size="15" fill="#1f2328" text-anchor="middle">洪水で土砂が堆積</text>
+<g fill="#8fc1e3" stroke="#86b46f" stroke-width="2">
+<rect x="512" y="292" width="34" height="8"/><rect x="552" y="292" width="34" height="8"/>
+<rect x="664" y="292" width="34" height="8"/><rect x="704" y="292" width="34" height="8"/>
+</g>
+<text x="529" y="284" font-size="15" fill="#1f2328" text-anchor="middle">水田</text>
+<text x="721" y="284" font-size="15" fill="#1f2328" text-anchor="middle">水田</text>
+<line x1="590" y1="375" x2="590" y2="324" stroke="#1f2328" stroke-width="1.5"/>
+<text x="635" y="420" font-size="18" font-weight="bold" fill="#5e584a" text-anchor="middle">沖積土</text>
+</g>
+
+<!-- step3: brown forest soil in mountains -->
+<g data-step="3">
+<path d="M30,250 L80,172 L140,135 L200,170 L260,210 L290,225" fill="none" stroke="#8b5a2b" stroke-width="12" stroke-linejoin="round"/>
+<g fill="#86b46f">
+<path d="M62,190 L72,170 L82,190 Z"/><path d="M100,165 L110,145 L120,165 Z"/><path d="M158,152 L168,132 L178,152 Z"/><path d="M200,178 L210,158 L220,178 Z"/><path d="M238,202 L248,182 L258,202 Z"/>
+</g>
+<text x="150" y="118" font-size="15" fill="#1f2328" text-anchor="middle">森林</text>
+<line x1="145" y1="375" x2="145" y2="150" stroke="#1f2328" stroke-width="1.5"/>
+<text x="145" y="420" font-size="18" font-weight="bold" fill="#8b5a2b" text-anchor="middle">褐色森林土</text>
+</g>
+
+<!-- step4: summary box -->
+<g data-step="4">
+<rect x="520" y="56" width="256" height="112" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="536" y="84" font-size="18" font-weight="bold" fill="#1f2328">見分けの手がかり</text>
+<text x="536" y="110" font-size="15" fill="#1f2328">火山灰の台地 → 黒ボク土・畑</text>
+<text x="536" y="133" font-size="15" fill="#1f2328">川沿いの低地 → 沖積土・水田</text>
+<text x="536" y="156" font-size="15" fill="#1f2328">山地・丘陵 → 褐色森林土・森林</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

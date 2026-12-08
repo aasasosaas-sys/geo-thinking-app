@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="400" y="28" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">河川の月別流量（模式ハイドログラフ）</text>
+<g data-step="1">
+<line x1="50" y1="205" x2="370" y2="205" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="50" y1="205" x2="50" y2="102" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="38" y="130" font-size="15" fill="#8a96a8" text-anchor="end" writing-mode="tb">流量</text>
+<text x="63" y="223" font-size="15" fill="#1f2328" text-anchor="middle">1月</text>
+<text x="143" y="223" font-size="15" fill="#1f2328" text-anchor="middle">4月</text>
+<text x="223" y="223" font-size="15" fill="#1f2328" text-anchor="middle">7月</text>
+<text x="303" y="223" font-size="15" fill="#1f2328" text-anchor="middle">10月</text>
+<text x="30" y="62" font-size="18" font-weight="bold" fill="#1f2328">融雪型：春に最大</text>
+<text x="30" y="86" font-size="15" fill="#1f2328">冬は雪で貯留→4〜5月に融雪</text>
+<path d="M63.3,193.6 L90.0,195.5 L116.7,187.9 L143.3,143.2 L170.0,114.8 L196.7,138.5 L223.3,162.2 L250.0,171.8 L276.7,176.5 L303.3,181.2 L330.0,187.9 L356.7,192.7" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linejoin="round"/>
+
+</g>
+<g data-step="2">
+<line x1="440" y1="205" x2="760" y2="205" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="440" y1="205" x2="440" y2="102" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="428" y="130" font-size="15" fill="#8a96a8" text-anchor="end" writing-mode="tb">流量</text>
+<text x="453" y="223" font-size="15" fill="#1f2328" text-anchor="middle">1月</text>
+<text x="533" y="223" font-size="15" fill="#1f2328" text-anchor="middle">4月</text>
+<text x="613" y="223" font-size="15" fill="#1f2328" text-anchor="middle">7月</text>
+<text x="693" y="223" font-size="15" fill="#1f2328" text-anchor="middle">10月</text>
+<text x="420" y="62" font-size="18" font-weight="bold" fill="#1f2328">赤道多雨型：通年多い</text>
+<text x="420" y="86" font-size="15" fill="#1f2328">一年中雨が多く、二つの山</text>
+<path d="M453.3,138.5 L480.0,146.1 L506.7,138.5 L533.3,127.1 L560.0,124.2 L586.7,138.5 L613.3,148.0 L640.0,144.2 L666.7,132.8 L693.3,119.5 L720.0,114.8 L746.7,125.2" fill="none" stroke="#86b46f" stroke-width="4" stroke-linejoin="round"/>
+
+</g>
+<g data-step="3">
+<line x1="50" y1="400" x2="370" y2="400" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="50" y1="400" x2="50" y2="297" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="38" y="325" font-size="15" fill="#8a96a8" text-anchor="end" writing-mode="tb">流量</text>
+<text x="63" y="418" font-size="15" fill="#1f2328" text-anchor="middle">1月</text>
+<text x="143" y="418" font-size="15" fill="#1f2328" text-anchor="middle">4月</text>
+<text x="223" y="418" font-size="15" fill="#1f2328" text-anchor="middle">7月</text>
+<text x="303" y="418" font-size="15" fill="#1f2328" text-anchor="middle">10月</text>
+<text x="30" y="257" font-size="18" font-weight="bold" fill="#1f2328">夏雨型：雨季に最大</text>
+<text x="30" y="281" font-size="15" fill="#1f2328">夏の雨季（南北半球で逆）</text>
+<path d="M63.3,390.5 L90.0,392.4 L116.7,392.4 L143.3,390.5 L170.0,381.0 L196.7,357.2 L223.3,324.0 L250.0,309.8 L276.7,324.0 L303.3,362.0 L330.0,381.0 L356.7,388.6" fill="none" stroke="#e0603a" stroke-width="4" stroke-linejoin="round"/>
+<line x1="250" y1="257" x2="276" y2="257" stroke="#e0603a" stroke-width="4"/>
+<text x="282" y="262" font-size="15" fill="#e0603a" font-weight="bold">北半球（6〜9月）</text>
+<path d="M63.3,316.4 L90.0,309.8 L116.7,324.0 L143.3,357.2 L170.0,381.0 L196.7,390.5 L223.3,392.4 L250.0,392.4 L276.7,390.5 L303.3,381.0 L330.0,357.2 L356.7,328.8" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linejoin="round"/>
+<line x1="250" y1="279" x2="276" y2="279" stroke="#2f6fd0" stroke-width="4"/>
+<text x="282" y="284" font-size="15" fill="#2f6fd0" font-weight="bold">南半球（12〜3月）</text>
+
+</g>
+<g data-step="4">
+<line x1="440" y1="400" x2="760" y2="400" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="440" y1="400" x2="440" y2="297" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="428" y="325" font-size="15" fill="#8a96a8" text-anchor="end" writing-mode="tb">流量</text>
+<text x="453" y="418" font-size="15" fill="#1f2328" text-anchor="middle">1月</text>
+<text x="533" y="418" font-size="15" fill="#1f2328" text-anchor="middle">4月</text>
+<text x="613" y="418" font-size="15" fill="#1f2328" text-anchor="middle">7月</text>
+<text x="693" y="418" font-size="15" fill="#1f2328" text-anchor="middle">10月</text>
+<text x="420" y="257" font-size="18" font-weight="bold" fill="#1f2328">日本の川：山の時期が違う</text>
+<text x="420" y="281" font-size="15" fill="#1f2328">融雪の春／梅雨・台風の夏〜秋</text>
+<path d="M453.3,366.8 L480.0,366.8 L506.7,343.0 L533.3,312.6 L560.0,338.2 L586.7,357.2 L613.3,347.8 L640.0,366.8 L666.7,360.1 L693.3,362.0 L720.0,362.0 L746.7,362.0" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linejoin="round"/>
+<line x1="662" y1="257" x2="688" y2="257" stroke="#2f6fd0" stroke-width="4"/>
+<text x="694" y="262" font-size="15" fill="#2f6fd0" font-weight="bold">日本海側</text>
+<path d="M453.3,385.8 L480.0,382.9 L506.7,376.2 L533.3,366.8 L560.0,362.0 L586.7,331.6 L613.3,328.8 L640.0,347.8 L666.7,319.2 L693.3,352.5 L720.0,376.2 L746.7,385.8" fill="none" stroke="#e0603a" stroke-width="4" stroke-linejoin="round"/>
+<line x1="662" y1="279" x2="688" y2="279" stroke="#e0603a" stroke-width="4"/>
+<text x="694" y="284" font-size="15" fill="#e0603a" font-weight="bold">太平洋側</text>
+
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

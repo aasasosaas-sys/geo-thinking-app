@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">貿易相手・収支の変化を読む</text>
+<rect x="20" y="46" width="760" height="190" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+
+<g data-step="1">
+<text x="163" y="72" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">2000年の輸出先</text>
+<rect x="30" y="84" width="62" height="32" rx="6" fill="#fde3d8" stroke="#e0603a" stroke-width="2"/>
+<text x="61" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">欧州</text>
+<line x1="163" y1="186" x2="61" y2="124" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<rect x="98" y="84" width="62" height="32" rx="6" fill="#fde3d8" stroke="#e0603a" stroke-width="2"/>
+<text x="129" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">日本</text>
+<line x1="163" y1="186" x2="129" y2="124" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<rect x="166" y="84" width="62" height="32" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="197" y="106" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="middle">中国</text>
+<line x1="163" y1="186" x2="197" y2="122" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<rect x="234" y="84" width="62" height="32" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="265" y="106" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="middle">インド</text>
+<line x1="163" y1="186" x2="265" y2="122" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<rect x="119" y="188" width="88" height="34" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="163" y="211" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">イラン</text>
+</g>
+
+<g data-step="2">
+<line x1="304" y1="205" x2="352" y2="205" stroke="#1f2328" stroke-width="3" marker-end="url(#ag)"/>
+<text x="493" y="72" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">2011年の輸出先</text>
+<rect x="360" y="84" width="62" height="32" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="391" y="106" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="middle">欧州</text>
+<line x1="493" y1="186" x2="391" y2="122" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<rect x="428" y="84" width="62" height="32" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="459" y="106" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="middle">日本</text>
+<line x1="493" y1="186" x2="459" y2="122" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<rect x="496" y="84" width="62" height="32" rx="6" fill="#fde3d8" stroke="#e0603a" stroke-width="2"/>
+<text x="527" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">中国</text>
+<line x1="493" y1="186" x2="527" y2="124" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<rect x="564" y="84" width="62" height="32" rx="6" fill="#fde3d8" stroke="#e0603a" stroke-width="2"/>
+<text x="595" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">インド</text>
+<line x1="493" y1="186" x2="595" y2="124" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<rect x="449" y="188" width="88" height="34" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="493" y="211" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">イラン</text>
+<rect x="632" y="58" width="138" height="168" rx="6" fill="#f3efe4"/>
+<text x="642" y="82" font-size="18" font-weight="bold" fill="#1f2328">なぜ？</text>
+<text x="642" y="108" font-size="15" fill="#1f2328">・アジアで</text>
+<text x="642" y="128" font-size="15" fill="#1f2328">　エネルギー</text>
+<text x="642" y="148" font-size="15" fill="#1f2328">　需要が拡大</text>
+<text x="642" y="182" font-size="15" fill="#1f2328">・欧米の</text>
+<text x="642" y="202" font-size="15" fill="#1f2328">　経済制裁</text>
+</g>
+
+<g data-step="3">
+<rect x="20" y="246" width="374" height="142" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="32" y="270" font-size="18" font-weight="bold" fill="#1f2328">フィンランド → ロシア</text>
+<rect x="32" y="286" width="124" height="40" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="94" y="312" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">フィンランド</text>
+<rect x="276" y="286" width="106" height="40" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="329" y="312" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ロシア</text>
+<line x1="162" y1="306" x2="266" y2="306" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<g stroke="#1f2328" stroke-width="3.5"><line x1="202" y1="292" x2="226" y2="320"/><line x1="226" y1="292" x2="202" y2="320"/></g>
+<text x="32" y="352" font-size="15" fill="#1f2328">国境を接し、かつては上位の輸出先</text>
+<text x="32" y="374" font-size="15" font-weight="bold" fill="#e0603a">2022年の制裁・国境管理で縮小</text>
+</g>
+
+<g data-step="4">
+<rect x="404" y="246" width="376" height="142" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="416" y="270" font-size="18" font-weight="bold" fill="#1f2328">中国とインドの貿易</text>
+<rect x="416" y="282" width="80" height="74" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="456" y="326" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">中国</text>
+<rect x="682" y="282" width="86" height="74" rx="6" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="725" y="326" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">インド</text>
+<line x1="500" y1="296" x2="672" y2="296" stroke="#e0603a" stroke-width="9" marker-end="url(#ao)"/>
+<text x="589" y="324" font-size="15" fill="#1f2328" text-anchor="middle">機械・電子機器</text>
+<line x1="678" y1="344" x2="502" y2="344" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="416" y="378" font-size="15" font-weight="bold" fill="#e0603a">インドの大幅な貿易赤字</text>
+<text x="768" y="378" font-size="15" fill="#8a96a8" text-anchor="end">逆向きは細い</text>
+</g>
+
+<g data-step="5">
+<rect x="20" y="398" width="690" height="38" rx="8" fill="#1f2328"/>
+<text x="365" y="424" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">相手国は「近さ・需要の伸び・制裁など政治」で変わる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">結びつきの強さは「規模」と「距離」で決まる</text>
+
+<g data-step="1">
+  <text x="30" y="66" font-size="15" fill="#8a96a8">円＝経済規模・人口　線の太さ＝流動量</text>
+  <line x1="98" y1="110" x2="172" y2="110" stroke="#e0603a" stroke-width="14"/>
+  <circle cx="70" cy="110" r="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="200" cy="110" r="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="248" y="116" font-size="18" fill="#1f2328">大きい・近い → <tspan font-weight="bold" fill="#e0603a">太い</tspan></text>
+  <line x1="84" y1="180" x2="186" y2="180" stroke="#e0603a" stroke-width="3"/>
+  <circle cx="70" cy="180" r="14" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="200" cy="180" r="14" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="248" y="186" font-size="18" fill="#1f2328">小さい → 細い</text>
+  <line x1="98" y1="255" x2="342" y2="255" stroke="#e0603a" stroke-width="3"/>
+  <circle cx="70" cy="255" r="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="370" cy="255" r="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="220" y="243" text-anchor="middle" font-size="18" fill="#1f2328">遠い → 細い</text>
+</g>
+
+<g data-step="2">
+  <line x1="470" y1="275" x2="770" y2="275" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+  <line x1="470" y1="275" x2="470" y2="62" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="480" y="70" font-size="18" fill="#1f2328">流動量</text>
+  <text x="770" y="298" text-anchor="end" font-size="18" fill="#1f2328">距離</text>
+  <path d="M478,88 C520,200 600,245 740,258" fill="none" stroke="#e0603a" stroke-width="4"/>
+  <text x="590" y="150" font-size="18" font-weight="bold" fill="#e0603a">距離減衰</text>
+  <text x="590" y="173" font-size="15" fill="#1f2328">遠いほど費用・時間が増え</text>
+  <text x="590" y="193" font-size="15" fill="#1f2328">流動は減る</text>
+</g>
+
+<line x1="30" y1="305" x2="700" y2="305" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4" data-step="3"/>
+<g data-step="3">
+  <line x1="104" y1="372" x2="276" y2="372" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <polygon points="140,395 175,335 210,395" fill="#b89a6a"/>
+  <polygon points="185,395 215,348 245,395" fill="#b89a6a"/>
+  <circle cx="80" cy="372" r="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="300" cy="372" r="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="190" y="328" text-anchor="middle" font-size="16" fill="#1f2328">山地などの障壁</text>
+  <text x="190" y="425" text-anchor="middle" font-size="18" fill="#1f2328">隣どうしでも<tspan font-weight="bold">細い</tspan></text>
+</g>
+
+<g data-step="4">
+  <rect x="450" y="352" width="290" height="40" fill="#8fc1e3" opacity="0.5"/>
+  <text x="620" y="345" text-anchor="middle" font-size="15" fill="#4f8fc9">大西洋</text>
+  <line x1="530" y1="372" x2="700" y2="372" stroke="#e0603a" stroke-width="14"/>
+  <circle cx="505" cy="372" r="30" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="725" cy="372" r="34" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="505" y="330" text-anchor="middle" font-size="18" fill="#1f2328">ロンドン</text>
+  <text x="725" y="328" text-anchor="middle" font-size="18" fill="#1f2328">北アメリカ</text>
+  <text x="600" y="425" text-anchor="middle" font-size="18" fill="#1f2328">大規模なハブどうしは遠くても<tspan font-weight="bold" fill="#e0603a">太い</tspan></text>
+</g>
+<text x="785" y="444" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

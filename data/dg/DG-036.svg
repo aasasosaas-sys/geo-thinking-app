@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">経済統合の段階とEU・ASEANの違い</text>
+
+<!-- step1: stairs -->
+<g data-step="1">
+<rect x="60" y="340" width="150" height="60" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="210" y="280" width="150" height="120" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="360" y="220" width="150" height="180" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="510" y="160" width="150" height="240" fill="#d8c7a3" stroke="#b89a6a"/>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="135" y="364">自由貿易地域</text>
+<text x="285" y="304">関税同盟</text>
+<text x="435" y="244">共同市場</text>
+<text x="585" y="184">通貨統合</text>
+</g>
+<text x="435" y="264" font-size="15" fill="#1f2328" text-anchor="middle">（単一市場）</text>
+<line x1="245" y1="262" x2="470" y2="140" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ag)"/>
+<text x="345" y="196" font-size="18" fill="#8a96a8" text-anchor="middle" transform="rotate(-28.5 345 196)">統合が深まる</text>
+</g>
+
+<!-- step2: what is added -->
+<g data-step="2" font-size="15" fill="#2f6fd0" text-anchor="middle">
+<text x="135" y="388">域内の関税を撤廃</text>
+<text x="285" y="328">＋域外に共通関税</text>
+<text x="435" y="290">＋人・資本・</text>
+<text x="435" y="308">サービスの移動自由</text>
+<text x="585" y="210">＋単一通貨</text>
+<text x="585" y="228">＋共通の金融政策</text>
+</g>
+
+<!-- step3: EU -->
+<g data-step="3">
+<line x1="600" y1="160" x2="600" y2="78" stroke="#1f2328" stroke-width="3"/>
+<rect x="600" y="78" width="46" height="30" fill="#2f6fd0"/>
+<g fill="#f3c440"><circle cx="623" cy="84" r="2.2"/><circle cx="631" cy="87" r="2.2"/><circle cx="634" cy="93" r="2.2"/><circle cx="631" cy="99" r="2.2"/><circle cx="623" cy="102" r="2.2"/><circle cx="615" cy="99" r="2.2"/><circle cx="612" cy="93" r="2.2"/><circle cx="615" cy="87" r="2.2"/></g>
+<text x="672" y="130" font-size="22" font-weight="bold" fill="#2f6fd0">EU</text>
+<text x="672" y="156" font-size="18" fill="#1f2328">ユーロまで</text>
+<text x="672" y="178" font-size="18" fill="#1f2328">到達</text>
+<text x="672" y="208" font-size="15" fill="#8a96a8">一部の加盟国は</text>
+<text x="672" y="226" font-size="15" fill="#8a96a8">未導入</text>
+</g>
+
+<!-- step4: ASEAN -->
+<g data-step="4">
+<line x1="110" y1="340" x2="110" y2="262" stroke="#1f2328" stroke-width="3"/>
+<rect x="110" y="262" width="46" height="30" fill="#e0603a"/>
+<text x="60" y="150" font-size="22" font-weight="bold" fill="#e0603a">ASEAN</text>
+<text x="60" y="178" font-size="18" fill="#1f2328">AFTA → AEC（2015）</text>
+<text x="60" y="204" font-size="18" font-weight="bold" fill="#e0603a">単一通貨はない</text>
+<text x="60" y="228" font-size="15" fill="#8a96a8">共通関税もない</text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

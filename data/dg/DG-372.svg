@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<clipPath id="honclip"><path d="M664,169 L687,164 L685,185 L696,208 L687,236 L678,242 L678,266 L674,288 L670,295 L658,312 L655,305 L643,307 L636,321 L626,321 L602,321 L598,328 L579,348 L565,337 L571,321 L554,318 L526,325 L506,337 L486,337 L488,325 L510,312 L529,299 L554,298 L571,298 L582,291 L582,279 L598,266 L607,254 L602,270 L626,263 L643,242 L655,220 L658,199 L653,183 L658,176 Z"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">平成の大合併（2000年ごろ〜2010年ごろ）</text>
+
+<!-- base: grid of small municipalities -->
+<g fill="#d8c7a3" stroke="#8a96a8" stroke-width="1.5">
+<rect x="40" y="74" width="80" height="70"/><rect x="120" y="74" width="80" height="70"/><rect x="200" y="74" width="80" height="70"/><rect x="280" y="74" width="80" height="70"/>
+<rect x="40" y="144" width="80" height="70"/><rect x="120" y="144" width="80" height="70"/><rect x="200" y="144" width="80" height="70"/><rect x="280" y="144" width="80" height="70"/>
+<rect x="40" y="214" width="80" height="70"/><rect x="120" y="214" width="80" height="70"/><rect x="200" y="214" width="80" height="70"/><rect x="280" y="214" width="80" height="70"/>
+</g>
+
+<!-- step3 colouring sits under the town-hall dots -->
+<g data-step="3">
+<rect x="120" y="144" width="80" height="70" fill="#e0603a" fill-opacity="0.55"/>
+<g fill="#8a96a8" fill-opacity="0.45"><rect x="40" y="74" width="80" height="70"/><rect x="120" y="74" width="80" height="70"/><rect x="200" y="74" width="80" height="70"/><rect x="40" y="144" width="80" height="70"/><rect x="200" y="144" width="80" height="70"/><rect x="40" y="214" width="80" height="70"/><rect x="120" y="214" width="80" height="70"/><rect x="200" y="214" width="80" height="70"/></g>
+</g>
+
+<!-- step1: town halls + count -->
+<g data-step="1">
+<g fill="#1f2328"><circle cx="80" cy="109" r="5"/><circle cx="160" cy="109" r="5"/><circle cx="240" cy="109" r="5"/><circle cx="320" cy="109" r="5"/><circle cx="80" cy="179" r="5"/><circle cx="160" cy="179" r="8"/><circle cx="240" cy="179" r="5"/><circle cx="320" cy="179" r="5"/><circle cx="80" cy="249" r="5"/><circle cx="160" cy="249" r="5"/><circle cx="240" cy="249" r="5"/><circle cx="320" cy="249" r="5"/></g>
+<text x="40" y="64" font-size="18" fill="#1f2328">市町村数 約3,200</text>
+</g>
+
+<!-- step2: merger -->
+<g data-step="2">
+<g fill="none" stroke="#1f2328" stroke-width="5"><rect x="40" y="74" width="240" height="210"/><rect x="280" y="74" width="80" height="210"/></g>
+<text x="190" y="64" font-size="18" font-weight="bold" fill="#e0603a">→ 約1,700</text>
+<text x="40" y="314" font-size="18" fill="#e0603a">国の財政上の優遇が合併を後押し</text>
+</g>
+
+<!-- step3 labels -->
+<g data-step="3">
+<rect x="40" y="334" width="18" height="18" fill="#d8c7a3"/><rect x="40" y="334" width="18" height="18" fill="#e0603a" fill-opacity="0.55"/>
+<text x="66" y="350" font-size="18" fill="#1f2328">中心部：施設・行財政の基盤が強化</text>
+<rect x="40" y="366" width="18" height="18" fill="#d8c7a3"/><rect x="40" y="366" width="18" height="18" fill="#8a96a8" fill-opacity="0.45"/>
+<text x="66" y="382" font-size="18" fill="#1f2328">周辺部：旧役場の縮小・経済の停滞</text>
+<text x="138" y="406" font-size="18" fill="#1f2328">住民自治の希薄化</text>
+</g>
+
+<!-- step4: where it progressed -->
+<g data-step="4">
+<g fill="#d8c7a3" stroke="#8a96a8" stroke-width="1.2">
+<path d="M657,150 L664,123 L685,121 L691,72 L696,75 L721,100 L759,98 L765,121 L734,129 L721,150 L685,139 L676,156 L660,164 Z"/>
+<path d="M664,169 L687,164 L685,185 L696,208 L687,236 L678,242 L678,266 L674,288 L670,295 L658,312 L655,305 L643,307 L636,321 L626,321 L602,321 L598,328 L579,348 L565,337 L571,321 L554,318 L526,325 L506,337 L486,337 L488,325 L510,312 L529,299 L554,298 L571,298 L582,291 L582,279 L598,266 L607,254 L602,270 L626,263 L643,242 L655,220 L658,199 L653,183 L658,176 Z"/>
+<path d="M518,358 L506,348 L524,332 L548,328 L558,330 L556,339 L548,351 L537,346 L526,362 Z"/>
+<path d="M486,337 L501,344 L499,362 L495,394 L482,404 L472,397 L472,380 L478,362 L468,355 L461,351 L474,344 Z"/>
+</g>
+<g clip-path="url(#honclip)"><rect x="470" y="285" width="82" height="60" fill="#e0603a" fill-opacity="0.7"/><rect x="628" y="172" width="40" height="102" fill="#e0603a" fill-opacity="0.7"/><rect x="634" y="278" width="46" height="34" fill="#2f6fd0" fill-opacity="0.7"/><rect x="560" y="306" width="24" height="22" fill="#2f6fd0" fill-opacity="0.7"/></g>
+<g fill="#e0603a" fill-opacity="0.7"><path d="M518,358 L506,348 L524,332 L548,328 L558,330 L556,339 L548,351 L537,346 L526,362 Z"/><path d="M486,337 L501,344 L499,362 L495,394 L482,404 L472,397 L472,380 L478,362 L468,355 L461,351 L474,344 Z"/></g>
+<path d="M657,150 L664,123 L685,121 L691,72 L696,75 L721,100 L759,98 L765,121 L734,129 L721,150 L685,139 L676,156 L660,164 Z" fill="#2f6fd0" fill-opacity="0.7"/>
+<rect x="440" y="64" width="18" height="18" fill="#e0603a" fill-opacity="0.7"/><text x="466" y="80" font-size="18" fill="#1f2328">合併が多い</text>
+<rect x="440" y="94" width="18" height="18" fill="#2f6fd0" fill-opacity="0.7"/><text x="466" y="110" font-size="18" fill="#1f2328">少ない</text>
+<text x="452" y="292" font-size="18" fill="#e0603a" font-weight="bold">西日本</text>
+<line x1="622" y1="208" x2="644" y2="214" stroke="#1f2328" stroke-width="1.2"/>
+<text x="616" y="206" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="end">東北の日本海側</text>
+<text x="700" y="346" font-size="18" fill="#2f6fd0" font-weight="bold">大都市圏</text>
+<line x1="698" y1="336" x2="664" y2="302" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="698" y1="342" x2="586" y2="320" stroke="#1f2328" stroke-width="1.2"/>
+<text x="744" y="176" font-size="18" fill="#2f6fd0" font-weight="bold" text-anchor="middle">北海道</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

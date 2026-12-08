@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">首位都市型と多極型の都市システム</text>
+<!-- step1: two maps -->
+<g data-step="1">
+<text x="200" y="68" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">首位都市型（フランス・韓国・タイ）</text>
+<path d="M60,140 C60,95 120,80 200,82 C290,84 345,100 345,140 C345,185 285,200 200,198 C115,196 60,182 60,140 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<circle cx="165" cy="138" r="36" fill="#e0603a" fill-opacity="0.85" stroke="#1f2328"/>
+<text x="165" y="145" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">首都</text>
+<g fill="#1f2328"><circle cx="255" cy="110" r="5"/><circle cx="290" cy="150" r="5"/><circle cx="235" cy="175" r="5"/><circle cx="100" cy="160" r="5"/><circle cx="110" cy="112" r="4"/><circle cx="315" cy="125" r="4"/></g>
+<text x="590" y="68" font-size="17" font-weight="bold" fill="#2f6fd0" text-anchor="middle">多極型（ドイツ・米・豪・ブラジル・インド）</text>
+<path d="M450,140 C450,95 510,80 590,82 C680,84 735,100 735,140 C735,185 675,200 590,198 C505,196 450,182 450,140 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<g fill="#2f6fd0" fill-opacity="0.8" stroke="#1f2328"><circle cx="510" cy="120" r="17"/><circle cx="585" cy="105" r="15"/><circle cx="670" cy="125" r="18"/><circle cx="540" cy="168" r="15"/><circle cx="635" cy="170" r="16"/></g>
+<text x="590" y="222" font-size="16" fill="#1f2328" text-anchor="middle">同じくらいの規模の都市が分散</text>
+<text x="200" y="222" font-size="16" fill="#1f2328" text-anchor="middle">首都だけが飛びぬけて大きい</text>
+</g>
+<!-- step2: history -->
+<g data-step="2">
+<text x="200" y="250" font-size="16" fill="#e0603a" text-anchor="middle">背景：政治・経済の機能が首都に集中</text>
+<text x="590" y="250" font-size="16" fill="#2f6fd0" text-anchor="middle">背景：領邦国家・連邦制で権力が分散</text>
+</g>
+<!-- step3: pros/cons -->
+<g data-step="3">
+<rect x="24" y="264" width="752" height="56" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="40" y="287" font-size="16" fill="#1f2328"><tspan font-weight="bold">集中の長所</tspan>：集積の利益、意思決定が効率的</text>
+<text x="40" y="310" font-size="16" fill="#1f2328"><tspan font-weight="bold">集中の短所</tspan>：過密、地域格差、災害などのリスクが一か所に集まる</text>
+</g>
+<!-- step4: Spain & Italy -->
+<g data-step="4">
+<text x="40" y="348" font-size="17" font-weight="bold" fill="#1f2328">スペイン：二極</text>
+<path d="M40,385 C40,362 70,356 115,356 C160,356 185,362 185,390 C185,420 160,432 110,432 C65,432 40,415 40,385 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<circle cx="100" cy="398" r="13" fill="#e0603a" stroke="#1f2328"/>
+<circle cx="160" cy="374" r="11" fill="#2f6fd0" stroke="#1f2328"/>
+<text x="198" y="376" font-size="15" fill="#1f2328"><tspan fill="#e0603a">●</tspan>マドリード（首都）</text>
+<text x="198" y="398" font-size="15" fill="#1f2328"><tspan fill="#2f6fd0">●</tspan>バルセロナ：独自の</text>
+<text x="214" y="418" font-size="15" fill="#1f2328">言語・工業をもつ</text>
+<text x="430" y="348" font-size="17" font-weight="bold" fill="#1f2328">イタリア：南北格差</text>
+<path d="M438,362 L470,352 L512,355 L522,372 L500,379 L470,376 L446,373 Z" fill="#e0603a" fill-opacity="0.7" stroke="#1f2328"/>
+<path d="M470,376 L500,379 L522,372 L548,398 L580,414 L574,423 L554,416 L558,434 L542,438 L530,420 L500,398 Z" fill="#86b46f" stroke="#1f2328"/>
+<text x="598" y="376" font-size="15" fill="#1f2328"><tspan fill="#e0603a">■</tspan>北部：工業・高所得</text>
+<text x="598" y="398" font-size="15" fill="#1f2328"><tspan fill="#86b46f">■</tspan>南部：農業中心・低所得</text>
+<text x="614" y="418" font-size="15" fill="#1f2328">国営工場の波及は小</text>
+</g>
+<text x="782" y="438" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

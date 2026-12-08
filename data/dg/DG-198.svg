@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<g id="kura"><rect x="-11" y="-9" width="22" height="18" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/><rect x="-13" y="-13" width="26" height="6" fill="#4a4f57"/></g>
+<g id="shoka"><rect x="-11" y="-9" width="22" height="18" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/><rect x="-13" y="-13" width="26" height="6" fill="#4a4f57"/></g>
+<g id="boat"><path d="M-16,-4 L16,-4 L11,5 L-11,5 Z" fill="#7a5a32" stroke="#1f2328"/><rect x="-9" y="-11" width="18" height="7" fill="#e8dcc0" stroke="#1f2328" stroke-width="1"/></g>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">舟運と河港都市：佐原（千葉県）</text>
+
+<!-- base map -->
+<rect x="20" y="52" width="540" height="384" rx="8" fill="#d8c7a3"/>
+<rect x="20" y="300" width="540" height="136" fill="#c3d7a6"/>
+<text x="34" y="324" font-size="15" fill="#1f2328">周辺の農村（水田）</text>
+<!-- Tone river -->
+<path d="M20,78 C150,90 300,70 420,84 C480,90 530,80 560,84 L560,148 C520,144 470,152 410,146 C300,136 150,156 20,142 Z" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/>
+<text x="400" y="122" font-size="20" font-weight="bold" fill="#1f2328">利根川</text>
+<path d="M486,118 L548,118" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)"/>
+<text x="404" y="172" font-size="15" fill="#1f2328">→ 銚子・太平洋へ</text>
+<!-- Ono river -->
+<path d="M300,436 C296,390 312,350 304,300 C298,250 310,200 300,146" fill="none" stroke="#4f8fc9" stroke-width="18"/>
+<path d="M300,436 C296,390 312,350 304,300 C298,250 310,200 300,146" fill="none" stroke="#8fc1e3" stroke-width="13"/>
+<text x="318" y="432" font-size="18" font-weight="bold" fill="#1f2328">小野川</text>
+<!-- north -->
+<path d="M536,226 L536,198" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="536" y="244" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+
+<!-- step2: kashi + kura along Onogawa -->
+<g data-step="2">
+<rect x="236" y="170" width="44" height="200" fill="#ece4d4"/>
+<rect x="324" y="170" width="44" height="200" fill="#ece4d4"/>
+<use href="#kura" x="262" y="190"/><use href="#shoka" x="262" y="222"/><use href="#kura" x="262" y="254"/><use href="#shoka" x="262" y="286"/><use href="#kura" x="262" y="318"/><use href="#shoka" x="262" y="350"/>
+<use href="#shoka" x="344" y="190"/><use href="#kura" x="344" y="222"/><use href="#shoka" x="344" y="254"/><use href="#kura" x="344" y="286"/><use href="#shoka" x="344" y="318"/><use href="#kura" x="344" y="350"/>
+<rect x="280" y="156" width="12" height="14" fill="#8a96a8"/><rect x="312" y="156" width="12" height="14" fill="#8a96a8"/>
+<line x1="250" y1="254" x2="206" y2="254" stroke="#1f2328" stroke-width="1.5"/>
+<text x="200" y="260" font-size="18" fill="#1f2328" text-anchor="end">蔵・商家</text>
+<line x1="279" y1="163" x2="214" y2="190" stroke="#1f2328" stroke-width="1.5"/>
+<text x="208" y="198" font-size="18" fill="#1f2328" text-anchor="end">河岸（荷揚げ場）</text>
+</g>
+
+<!-- step3: trade flows -->
+<g data-step="3">
+<use href="#boat" x="300" y="208"/>
+<use href="#boat" x="210" y="112"/>
+<use href="#boat" x="110" y="116"/>
+<path d="M190,98 C150,92 100,94 40,96" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<rect x="34" y="53" width="166" height="25" rx="6" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="117" y="72" font-size="18" fill="#e0603a" text-anchor="middle">← 江戸へ（上流側）</text>
+<path d="M120,370 C170,340 200,330 226,320" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<path d="M470,370 C420,345 400,335 378,326" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="96" y="364" font-size="18" fill="#1f2328">米</text>
+<text x="476" y="366" font-size="18" fill="#1f2328">米</text>
+<rect x="388" y="216" width="126" height="54" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="451" y="238" font-size="18" fill="#1f2328" text-anchor="middle">積み荷</text>
+<text x="451" y="261" font-size="18" fill="#1f2328" text-anchor="middle">米・酒・醤油</text>
+<line x1="388" y1="240" x2="318" y2="210" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+
+<!-- step4: rail/road, preserved townscape -->
+<g data-step="4">
+<path d="M20,412 L560,400" stroke="#1f2328" stroke-width="7"/>
+<path d="M20,412 L560,400" stroke="#fbfaf6" stroke-width="4" stroke-dasharray="14 14"/>
+<rect x="184" y="399" width="46" height="18" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<text x="160" y="396" font-size="15" fill="#1f2328" text-anchor="end">佐原駅</text>
+<path d="M510,436 C512,390 526,340 560,318" fill="none" stroke="#e0603a" stroke-width="6"/>
+<text x="466" y="432" font-size="15" fill="#1f2328">道路</text>
+<rect x="226" y="150" width="152" height="226" rx="10" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5"/>
+</g>
+
+<!-- right panel -->
+<g data-step="1">
+<text x="580" y="80" font-size="18" font-weight="bold" fill="#1f2328">① 川の位置</text>
+<text x="580" y="104" font-size="15" fill="#1f2328">支流の小野川が</text>
+<text x="580" y="124" font-size="15" fill="#1f2328">利根川に合流</text>
+</g>
+<g data-step="2">
+<text x="580" y="164" font-size="18" font-weight="bold" fill="#1f2328">② 河岸に町</text>
+<text x="580" y="188" font-size="15" fill="#1f2328">川沿いに蔵・商家</text>
+</g>
+<g data-step="3">
+<text x="580" y="228" font-size="18" font-weight="bold" fill="#e0603a">③ 舟運（江戸時代）</text>
+<text x="580" y="252" font-size="15" fill="#1f2328">周辺の物資が集まり</text>
+<text x="580" y="272" font-size="15" fill="#1f2328">船で江戸へ運ばれる</text>
+</g>
+<g data-step="4">
+<text x="580" y="312" font-size="18" font-weight="bold" fill="#2f6fd0">④ 現在</text>
+<text x="580" y="336" font-size="15" fill="#1f2328">輸送は鉄道・道路へ</text>
+<text x="580" y="356" font-size="15" fill="#1f2328">川沿いの町並みは</text>
+<text x="580" y="376" font-size="15" fill="#1f2328">保存され観光資源に</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0a030"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">南北半球の季節のずれと端境期の貿易</text>
+
+<!-- step1: earth -->
+<g data-step="1">
+<text x="165" y="82" text-anchor="middle" font-size="18" fill="#1f2328">6月ごろの地球</text>
+<text x="22" y="132" font-size="18" fill="#e0a030">太陽光</text>
+<line x1="20" y1="160" x2="62" y2="160" stroke="#e0a030" stroke-width="3" marker-end="url(#ay)"/>
+<line x1="20" y1="200" x2="66" y2="200" stroke="#e0a030" stroke-width="3" marker-end="url(#ay)"/>
+<line x1="20" y1="240" x2="66" y2="240" stroke="#e0a030" stroke-width="3" marker-end="url(#ay)"/>
+<line x1="20" y1="280" x2="62" y2="280" stroke="#e0a030" stroke-width="3" marker-end="url(#ay)"/>
+<circle cx="165" cy="215" r="95" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M165,120 A95,95 0 0 1 165,310 Z" fill="#1f2328" opacity="0.28"/>
+<ellipse cx="165" cy="215" rx="95" ry="14" transform="rotate(-23.4 165 215)" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="117" y1="105" x2="213" y2="325" stroke="#1f2328" stroke-width="2.5"/>
+<line x1="245" y1="160" x2="268" y2="152" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="272" y="158" font-size="18" font-weight="bold" fill="#e0603a">北：夏</text>
+<line x1="245" y1="272" x2="268" y2="282" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="272" y="290" font-size="18" font-weight="bold" fill="#2f6fd0">南：冬</text>
+<text x="165" y="358" text-anchor="middle" font-size="15" fill="#1f2328">12月ごろは北が冬・南が夏</text>
+</g>
+
+<!-- step2: month band + northern harvest -->
+<g data-step="2">
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="377" y="150">1</text><text x="412" y="150">2</text><text x="447" y="150">3</text><text x="482" y="150">4</text><text x="517" y="150">5</text><text x="552" y="150">6</text><text x="587" y="150">7</text><text x="622" y="150">8</text><text x="657" y="150">9</text><text x="692" y="150">10</text><text x="727" y="150">11</text><text x="762" y="150">12</text>
+</g>
+<text x="360" y="118" font-size="18" fill="#1f2328">1年の収穫期（リンゴなどの例・月）</text>
+<text x="360" y="180" font-size="18" fill="#1f2328">北半球（日本・欧米など）</text>
+<rect x="360" y="190" width="420" height="35" fill="#ffffff" stroke="#8a96a8"/>
+<g stroke="#d6d9de"><line x1="395" y1="190" x2="395" y2="225"/><line x1="430" y1="190" x2="430" y2="225"/><line x1="465" y1="190" x2="465" y2="225"/><line x1="500" y1="190" x2="500" y2="225"/><line x1="535" y1="190" x2="535" y2="225"/><line x1="570" y1="190" x2="570" y2="225"/><line x1="605" y1="190" x2="605" y2="225"/><line x1="640" y1="190" x2="640" y2="225"/><line x1="675" y1="190" x2="675" y2="225"/><line x1="710" y1="190" x2="710" y2="225"/><line x1="745" y1="190" x2="745" y2="225"/></g>
+<rect x="640" y="190" width="105" height="35" fill="#86b46f"/>
+<text x="692" y="214" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">収穫期</text>
+</g>
+
+<!-- step3: southern harvest -->
+<g data-step="3">
+<rect x="360" y="290" width="420" height="35" fill="#ffffff" stroke="#8a96a8"/>
+<g stroke="#d6d9de"><line x1="395" y1="290" x2="395" y2="325"/><line x1="430" y1="290" x2="430" y2="325"/><line x1="465" y1="290" x2="465" y2="325"/><line x1="500" y1="290" x2="500" y2="325"/><line x1="535" y1="290" x2="535" y2="325"/><line x1="570" y1="290" x2="570" y2="325"/><line x1="605" y1="290" x2="605" y2="325"/><line x1="640" y1="290" x2="640" y2="325"/><line x1="675" y1="290" x2="675" y2="325"/><line x1="710" y1="290" x2="710" y2="325"/><line x1="745" y1="290" x2="745" y2="325"/></g>
+<rect x="430" y="290" width="105" height="35" fill="#86b46f"/>
+<text x="482" y="314" text-anchor="middle" font-size="18" font-weight="bold" fill="#ffffff">収穫期</text>
+<text x="360" y="350" font-size="18" fill="#1f2328">南半球（NZ・チリ・豪など）</text>
+<text x="692" y="263" text-anchor="middle" font-size="15" fill="#8a96a8">約半年ずれる</text>
+</g>
+
+<!-- step4: off-season + cold chain -->
+<g data-step="4">
+<rect x="432" y="192" width="101" height="31" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="482" y="214" text-anchor="middle" font-size="18" font-weight="bold" fill="#e0603a">端境期</text>
+<line x1="482" y1="288" x2="482" y2="230" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="492" y="265" font-size="18" fill="#2f6fd0">冷蔵船で輸送</text>
+</g>
+
+<!-- step5: callout -->
+<g data-step="5">
+<path d="M370,372 H770 a8,8 0 0 1 8,8 V412 a8,8 0 0 1 -8,8 H370 a8,8 0 0 1 -8,-8 V380 a8,8 0 0 1 8,-8 Z" fill="#fff3ec" stroke="#e0603a" stroke-width="2"/>
+<text x="570" y="403" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">端境期は品薄 → 南半球産が<tspan fill="#e0603a">高値で売れる</tspan></text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">ニューギニア島：プレートの衝突で高い山脈ができる</text>
+<text x="28" y="70" font-size="18" font-weight="bold" fill="#1f2328">南</text>
+<text x="772" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">北</text>
+<line x1="56" y1="64" x2="744" y2="64" stroke="#8a96a8" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+
+<!-- base section -->
+<rect x="20" y="210" width="760" height="50" fill="#8fc1e3"/>
+<path d="M20,242 L240,242 L272,208 L470,208 L492,240 L600,420 L20,420 Z" fill="#d8c7a3"/>
+<path d="M20,330 L420,330 L455,345 L548,420 L20,420 Z" fill="#b89a6a" fill-opacity="0.45"/>
+<path d="M492,240 L620,248 L640,232 L660,200 L676,196 L692,218 L712,250 L780,254 L780,420 L600,420 Z" fill="#8a96a8" fill-opacity="0.7"/>
+<path d="M492,240 L600,420" stroke="#1f2328" stroke-width="2.5"/>
+<text x="26" y="204" font-size="15" fill="#4f8fc9">海面</text>
+
+<g data-step="1">
+<text x="220" y="292" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">オーストラリアプレート</text>
+<text x="220" y="314" font-size="15" fill="#1f2328" text-anchor="middle">（大陸の地殻：厚く軽い）</text>
+<text x="696" y="300" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">太平洋側の</text>
+<text x="696" y="322" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">プレート</text>
+<text x="676" y="176" font-size="18" fill="#1f2328" text-anchor="middle">島弧</text>
+<text x="130" y="232" font-size="15" fill="#1f2328" text-anchor="middle">浅い海（大陸棚）</text>
+</g>
+
+<g data-step="2">
+<line x1="90" y1="372" x2="330" y2="372" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<text x="210" y="404" font-size="18" fill="#e0603a" text-anchor="middle">北へ動く</text>
+<line x1="760" y1="372" x2="640" y2="372" stroke="#2f6fd0" stroke-width="7" marker-end="url(#ab)"/>
+<text x="692" y="404" font-size="18" fill="#2f6fd0" text-anchor="middle">相対的に近づく</text>
+</g>
+
+<g data-step="3">
+<path d="M440,212 L520,330 M400,212 L470,320 M360,212 L420,300" stroke="#e0603a" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="200" y1="160" x2="300" y2="160" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="610" y1="160" x2="520" y2="160" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="250" y="148" font-size="18" fill="#1f2328" text-anchor="middle">衝突帯で</text>
+<text x="565" y="148" font-size="18" fill="#1f2328" text-anchor="middle">押し合う</text>
+</g>
+
+<g data-step="4">
+<path d="M300,209 L330,170 L352,150 L372,112 L392,92 L410,104 L428,96 L446,128 L470,170 L490,209 Z" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M330,200 Q360,150 395,200 M380,200 Q412,150 450,200" fill="none" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="395" y1="232" x2="395" y2="122" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="292" y="104" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">4000m級の山脈</text>
+<line x1="296" y1="100" x2="366" y2="112" stroke="#8a96a8" stroke-width="1.5"/>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

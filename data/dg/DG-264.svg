@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<linearGradient id="lat" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2f7a3a"/><stop offset="0.35" stop-color="#86b46f"/><stop offset="0.68" stop-color="#4e7d5a"/><stop offset="1" stop-color="#d8c7a3"/>
+</linearGradient>
+<clipPath id="mt"><polygon points="90,410 250,300 340,215 400,165 460,215 550,300 710,410"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">標高・緯度による植生の変化（漸移と急変）</text>
+
+<g data-step="1">
+<text x="28" y="77" font-size="16" fill="#1f2328">低緯度</text>
+<rect x="90" y="58" width="610" height="26" rx="4" fill="url(#lat)"/>
+<text x="772" y="77" font-size="16" fill="#1f2328" text-anchor="end">高緯度</text>
+<text x="170" y="104" font-size="16" fill="#1f2328" text-anchor="middle">熱帯林</text>
+<text x="320" y="104" font-size="16" fill="#1f2328" text-anchor="middle">温帯林</text>
+<text x="490" y="104" font-size="16" fill="#1f2328" text-anchor="middle">針葉樹林</text>
+<text x="650" y="104" font-size="16" fill="#1f2328" text-anchor="middle">ツンドラ</text>
+<text x="400" y="128" font-size="16" fill="#8a96a8" text-anchor="middle">平地：数千kmかけて少しずつ変わる（漸移）</text>
+</g>
+
+<g data-step="2">
+<g clip-path="url(#mt)">
+<rect x="80" y="150" width="640" height="62" fill="#ffffff"/>
+<rect x="80" y="212" width="640" height="40" fill="#c9d98f"/>
+<rect x="80" y="252" width="640" height="70" fill="#4e7d5a"/>
+<rect x="80" y="322" width="640" height="88" fill="#86b46f"/>
+</g>
+<polygon points="90,410 250,300 340,215 400,165 460,215 550,300 710,410" fill="none" stroke="#1f2328" stroke-width="2"/>
+<line x1="20" y1="410" x2="780" y2="410" stroke="#b89a6a" stroke-width="3"/>
+<text x="400" y="205" font-size="18" fill="#1f2328" text-anchor="middle">氷雪</text>
+<text x="400" y="240" font-size="18" fill="#1f2328" text-anchor="middle">高山草原</text>
+<text x="400" y="294" font-size="18" fill="#ffffff" text-anchor="middle">針葉樹林</text>
+<text x="262" y="374" font-size="18" fill="#1f2328" text-anchor="middle">広葉樹林</text>
+<line x1="44" y1="405" x2="44" y2="178" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="54" y="186" font-size="16" fill="#1f2328">標高</text>
+<text x="28" y="152" font-size="16" fill="#1f2328">100m上がるごとに約0.6℃低下</text>
+<text x="780" y="152" font-size="16" fill="#e0603a" text-anchor="end">山地：短い距離で帯が入れ替わる（急変）</text>
+</g>
+
+<g data-step="3">
+<g clip-path="url(#mt)">
+<rect x="440" y="322" width="300" height="88" fill="#d9cf8a"/>
+</g>
+<polygon points="90,410 250,300 340,215 400,165 460,215 550,300 710,410" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="560" y="374" font-size="18" fill="#1f2328" text-anchor="middle">草原（乾燥）</text>
+<path d="M60,392 Q150,345 222,292" fill="none" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<text x="56" y="300" font-size="18" fill="#2f6fd0">湿った偏西風</text>
+<ellipse cx="222" cy="228" rx="48" ry="17" fill="#c7ccd4"/>
+<g stroke="#4f8fc9" stroke-width="2.5">
+<line x1="200" y1="250" x2="194" y2="268"/><line x1="220" y1="250" x2="214" y2="268"/><line x1="240" y1="250" x2="234" y2="268"/>
+</g>
+<text x="222" y="202" font-size="18" fill="#1f2328" text-anchor="middle">雨・雪が多い</text>
+<path d="M455,176 Q590,170 650,300" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="664" y="250" font-size="18" fill="#e0603a">乾いた</text>
+<text x="664" y="272" font-size="18" fill="#e0603a">吹き下ろし</text>
+</g>
+
+<g data-step="4">
+<text x="24" y="438" font-size="16" fill="#1f2328">例：ニュージーランド南アルプス＝西側に森林、東側に草原</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

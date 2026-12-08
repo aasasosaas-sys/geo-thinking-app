@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">ラテンアメリカの住民構成と移住</text>
+
+<!-- base map (simplified) -->
+<rect x="16" y="48" width="360" height="390" rx="8" fill="#8fc1e3" opacity="0.35"/>
+<!-- North America -->
+<path d="M16,48 L376,48 L376,92 L330,110 L300,140 L262,150 L232,160 L196,150 L150,156 L120,150 L80,130 L50,104 L16,96 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Mexico + Central America -->
+<path d="M120,150 L150,156 L196,150 L206,160 L196,186 L206,206 L228,214 L246,234 L262,248 L254,254 L232,236 L208,226 L182,208 L160,186 L136,166 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- South America -->
+<path d="M258,254 L300,246 L330,262 L366,290 L362,316 L338,338 L320,362 L304,392 L292,428 L282,430 L276,400 L272,360 L262,330 L250,302 L244,276 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- borders hint -->
+<line x1="40" y1="78" x2="300" y2="78" stroke="#b89a6a" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="150" y="70" font-size="15" fill="#1f2328" text-anchor="middle">カナダ</text>
+<text x="110" y="110" font-size="15" fill="#1f2328" text-anchor="middle">アメリカ合衆国</text>
+<!-- countries -->
+<g fill="#b89a6a">
+<path d="M120,150 L150,156 L196,150 L206,160 L196,186 L206,206 L228,214 L232,236 L208,226 L182,208 L160,186 L136,166 Z"/>
+<path d="M250,284 L270,280 L280,312 L266,322 L258,304 Z"/>
+<path d="M280,312 L304,306 L310,334 L286,340 Z"/>
+<path d="M286,346 L320,344 L312,372 L300,396 L292,426 L282,428 L278,392 L280,360 Z"/>
+</g>
+<text x="96" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">メキシコ</text>
+<line x1="128" y1="206" x2="160" y2="190" stroke="#1f2328" stroke-width="1.2"/>
+<text x="196" y="314" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ペルー</text>
+<line x1="226" y1="308" x2="256" y2="302" stroke="#1f2328" stroke-width="1.2"/>
+<text x="180" y="410" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アルゼンチン</text>
+<line x1="238" y1="402" x2="286" y2="390" stroke="#1f2328" stroke-width="1.2"/>
+<text x="370" y="410" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end">ボリビア</text>
+<line x1="338" y1="394" x2="300" y2="332" stroke="#1f2328" stroke-width="1.2"/>
+
+<!-- step1: Mexico, Peru composition -->
+<g data-step="1">
+<text x="400" y="66" font-size="18" font-weight="bold" fill="#1f2328">住民構成（目安）</text>
+<g font-size="15">
+<rect x="400" y="74" width="14" height="14" fill="#e0603a"/><text x="418" y="87" fill="#1f2328">混血</text>
+<rect x="466" y="74" width="14" height="14" fill="#86b46f"/><text x="484" y="87" fill="#1f2328">先住民</text>
+<rect x="548" y="74" width="14" height="14" fill="#2f6fd0"/><text x="566" y="87" fill="#1f2328">ヨーロッパ系</text>
+</g>
+<text x="400" y="124" font-size="18" font-weight="bold" fill="#1f2328">メキシコ</text>
+<rect x="510" y="106" width="156" height="26" fill="#e0603a"/>
+<rect x="666" y="106" width="78" height="26" fill="#86b46f"/>
+<rect x="744" y="106" width="26" height="26" fill="#2f6fd0"/>
+<text x="400" y="150" font-size="15" fill="#1f2328">混血 約6割・先住民 約3割・欧州系 約1割</text>
+<text x="400" y="184" font-size="18" font-weight="bold" fill="#1f2328">ペルー</text>
+<rect x="510" y="166" width="120" height="26" fill="#86b46f"/>
+<rect x="630" y="166" width="100" height="26" fill="#e0603a"/>
+<rect x="730" y="166" width="40" height="26" fill="#2f6fd0"/>
+<text x="400" y="210" font-size="15" fill="#1f2328">先住民 約4〜5割・混血 約3〜4割・欧州系 約1〜2割</text>
+</g>
+
+<!-- step2: Argentina composition -->
+<g data-step="2">
+<text x="400" y="250" font-size="18" font-weight="bold" fill="#1f2328">アルゼンチン</text>
+<rect x="518" y="232" width="218" height="26" fill="#2f6fd0"/>
+<rect x="736" y="232" width="34" height="26" fill="#8a96a8" opacity="0.5"/>
+<text x="400" y="282" font-size="15" fill="#1f2328">スペイン・イタリア系移民の子孫が大半</text>
+</g>
+
+<!-- step3: migration -->
+<g data-step="3">
+<path d="M182,170 Q200,130 222,96" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#mo)"/>
+<text x="232" y="132" font-size="15" font-weight="bold" fill="#e0603a">米国・カナダへ</text>
+<path d="M258,312 Q258,340 276,358" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#mo)"/>
+<text x="216" y="352" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">近隣国へ</text>
+<path d="M272,284 Q318,236 368,222" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#mo)"/>
+<text x="366" y="206" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="end">スペインへ</text>
+<path d="M250,294 Q150,262 30,270" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#mb)"/>
+<text x="26" y="254" font-size="15" font-weight="bold" fill="#2f6fd0">日本へ（日系人）</text>
+</g>
+
+<!-- step4: economy -->
+<g data-step="4">
+<rect x="400" y="298" width="182" height="124" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="412" y="322" font-size="18" font-weight="bold" fill="#2f6fd0">アルゼンチン</text>
+<text x="412" y="346" font-size="15" fill="#1f2328">パンパの農牧業</text>
+<text x="412" y="368" font-size="15" fill="#1f2328">中間層が比較的厚い</text>
+<text x="412" y="390" font-size="15" fill="#1f2328">所得は高い側</text>
+<text x="412" y="412" font-size="15" fill="#1f2328">経済危機をくり返す</text>
+<rect x="592" y="298" width="188" height="124" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="604" y="322" font-size="18" font-weight="bold" fill="#4d7a3a">ボリビア</text>
+<text x="604" y="346" font-size="15" fill="#1f2328">内陸国で輸送費が高い</text>
+<text x="604" y="368" font-size="15" fill="#1f2328">先住民の割合が高い</text>
+<text x="604" y="390" font-size="15" fill="#1f2328">鉱産資源・天然ガス依存</text>
+<text x="604" y="412" font-size="15" fill="#1f2328">所得は南米最低水準</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

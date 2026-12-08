@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f8f49"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" font-weight="bold">従属人口指数の谷：人口ボーナスからオーナスへ</text>
+<rect x="560" y="82" width="18" height="18" fill="#8fb3e8"/><text x="586" y="97" font-size="16" fill="#1f2328">老年（65歳以上）</text>
+<rect x="560" y="110" width="18" height="18" fill="#d8c7a3"/><text x="586" y="125" font-size="16" fill="#1f2328">生産年齢（15〜64歳）</text>
+<rect x="560" y="138" width="18" height="18" fill="#86b46f"/><text x="586" y="153" font-size="16" fill="#1f2328">年少（0〜14歳）</text>
+<text x="560" y="190" font-size="16" fill="#1f2328">従属人口指数＝</text>
+<text x="560" y="212" font-size="15" fill="#1f2328">（年少＋老年）÷生産年齢×100</text>
+<line x1="70" y1="400" x2="520" y2="400" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/><text x="522" y="420" font-size="15" fill="#1f2328" text-anchor="end">時間</text>
+<line x1="70" y1="400" x2="70" y2="262" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/><text x="52" y="330" font-size="15" fill="#1f2328" text-anchor="middle" transform="rotate(-90 52 330)">従属人口指数</text>
+<g data-step="1"><rect x="80.0" y="76.0" width="60" height="4.8" fill="#8fb3e8" stroke="#fbfaf6" stroke-width="1"/><rect x="80.0" y="80.8" width="60" height="88.0" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1"/><rect x="80.0" y="168.8" width="60" height="67.2" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/><circle cx="110" cy="288.8" r="5" fill="#1f2328"/>
+<line x1="110" y1="240" x2="110" y2="280.8" stroke="#8a96a8" stroke-dasharray="3 4"/>
+<rect x="170.0" y="76.0" width="60" height="8.0" fill="#8fb3e8" stroke="#fbfaf6" stroke-width="1"/><rect x="170.0" y="84.0" width="60" height="96.0" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1"/><rect x="170.0" y="180.0" width="60" height="56.0" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/><circle cx="200" cy="323.7" r="5" fill="#1f2328"/>
+<line x1="200" y1="240" x2="200" y2="315.7" stroke="#8a96a8" stroke-dasharray="3 4"/>
+<rect x="260.0" y="76.0" width="60" height="12.8" fill="#8fb3e8" stroke="#fbfaf6" stroke-width="1"/><rect x="260.0" y="88.8" width="60" height="108.8" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1"/><rect x="260.0" y="197.6" width="60" height="38.4" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/><circle cx="290" cy="368.8" r="5" fill="#1f2328"/>
+<line x1="290" y1="240" x2="290" y2="360.8" stroke="#8a96a8" stroke-dasharray="3 4"/>
+<path d="M110.0,288.8 L112.5,289.8 L115.4,290.8 L118.6,292.1 L122.2,293.4 L126.2,294.8 L130.4,296.4 L134.8,298.0 L139.5,299.8 L144.4,301.6 L149.4,303.4 L154.5,305.3 L159.7,307.3 L164.9,309.3 L170.2,311.4 L175.4,313.4 L180.6,315.5 L185.6,317.6 L190.6,319.6 L195.4,321.7 L200.0,323.7 L204.5,325.8 L209.0,328.0 L213.5,330.4 L218.0,332.9 L222.5,335.5 L227.0,338.2 L231.5,340.9 L236.0,343.6 L240.5,346.3 L245.0,349.0 L249.5,351.7 L254.0,354.2 L258.5,356.7 L263.0,359.0 L267.5,361.1 L272.0,363.1 L276.5,364.9 L281.0,366.5 L285.5,367.7 L290.0,368.8 L294.5,369.6 L299.0,370.2 L303.5,370.7 L308.0,371.1 L312.5,371.3 L317.0,371.4" fill="none" stroke="#e0603a" stroke-width="4"/><text x="112" y="382" font-size="18" fill="#e0603a" font-weight="bold">人口ボーナス</text>
+<text x="112" y="252" font-size="15" fill="#5f8f49">年少が減る</text>
+</g>
+<g data-step="2"><rect x="350.0" y="76.0" width="60" height="28.8" fill="#8fb3e8" stroke="#fbfaf6" stroke-width="1"/><rect x="350.0" y="104.8" width="60" height="105.6" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1"/><rect x="350.0" y="210.4" width="60" height="25.6" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/><circle cx="380" cy="358.5" r="5" fill="#1f2328"/>
+<line x1="380" y1="240" x2="380" y2="350.5" stroke="#8a96a8" stroke-dasharray="3 4"/>
+<rect x="440.0" y="76.0" width="60" height="51.2" fill="#8fb3e8" stroke="#fbfaf6" stroke-width="1"/><rect x="440.0" y="127.2" width="60" height="89.6" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1"/><rect x="440.0" y="216.8" width="60" height="19.2" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/><circle cx="470" cy="296.3" r="5" fill="#1f2328"/>
+<line x1="470" y1="240" x2="470" y2="288.3" stroke="#8a96a8" stroke-dasharray="3 4"/>
+<path d="M317.0,371.4 L321.5,371.3 L326.0,371.1 L330.5,370.8 L335.0,370.3 L339.5,369.7 L344.0,369.0 L348.5,368.1 L353.0,367.2 L357.5,366.0 L362.0,364.8 L366.5,363.4 L371.0,361.9 L375.5,360.3 L380.0,358.5 L384.6,356.5 L389.4,354.1 L394.4,351.4 L399.4,348.4 L404.6,345.2 L409.8,341.7 L415.1,338.1 L420.3,334.4 L425.5,330.6 L430.6,326.8 L435.6,322.9 L440.5,319.2 L445.2,315.5 L449.6,312.0 L453.8,308.7 L457.8,305.6 L461.4,302.7 L464.6,300.2 L467.5,298.1 L470.0,296.3" fill="none" stroke="#2f6fd0" stroke-width="4"/><text x="470" y="382" font-size="18" fill="#2f6fd0" text-anchor="end" font-weight="bold">人口オーナス</text>
+<text x="470" y="252" font-size="15" fill="#2f6fd0" text-anchor="middle">老年が増える</text>
+</g>
+<g data-step="3"><path d="M150,311.7 l-8,14 h16 z" fill="#5f8f49"/><text x="150" y="345.6588311881297" font-size="16" fill="#5f8f49" text-anchor="middle" font-weight="bold">アフリカ</text>
+<path d="M262,350.5 l-8,-14 h16 z" fill="#e0603a"/><text x="262" y="330.4658397702515" font-size="16" fill="#e0603a" text-anchor="middle" font-weight="bold">南アジア</text>
+<path d="M425,323.0 l-8,-14 h16 z" fill="#2f6fd0"/><text x="425" y="302.9584924879042" font-size="16" fill="#2f6fd0" text-anchor="middle" font-weight="bold">東アジア</text>
+</g>
+<g data-step="4"><text x="560" y="262" font-size="16" fill="#1f2328" font-weight="bold">老年人口率 7%→14% の年数</text>
+<text x="560" y="288" font-size="16" fill="#1f2328">フランス　約115〜125年</text>
+<rect x="560" y="294" width="192" height="12" fill="#8a96a8"/><text x="560" y="326" font-size="16" fill="#1f2328">日本　約24年</text>
+<rect x="560" y="332" width="38" height="12" fill="#2f6fd0"/><text x="560" y="364" font-size="16" fill="#1f2328">中国　約23年</text>
+<rect x="560" y="370" width="37" height="12" fill="#2f6fd0"/><text x="560" y="410" font-size="15" fill="#e0603a" font-weight="bold">後から高齢化する国ほど速い</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

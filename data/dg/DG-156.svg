@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">グリーンベルトで都市の広がり方が変わる</text>
+<rect x="20" y="52" width="370" height="256" rx="8" fill="#d8c7a3" fill-opacity="0.18"/>
+<rect x="410" y="52" width="370" height="256" rx="8" fill="#d8c7a3" fill-opacity="0.18"/>
+<!-- step1: sprawl -->
+<g data-step="1">
+<text x="205" y="78" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">グリーンベルトなし</text>
+<g stroke="#8a96a8" stroke-width="2.5"><path d="M205,184 L205,96"/><path d="M205,184 L330,130"/><path d="M205,184 L340,262"/><path d="M205,184 L70,250"/><path d="M205,184 L66,120"/><path d="M205,184 L250,280"/></g>
+<g fill="#e0603a" fill-opacity="0.32" stroke="#e0603a" stroke-width="1.2">
+<path d="M150,160 C160,128 200,120 240,138 C276,150 282,190 262,216 C240,244 190,240 160,224 C136,210 138,180 150,160 Z"/>
+<ellipse cx="205" cy="116" rx="12" ry="22"/>
+<ellipse cx="300" cy="143" rx="30" ry="11" transform="rotate(-23 300 143)"/>
+<ellipse cx="306" cy="238" rx="30" ry="11" transform="rotate(30 306 238)"/>
+<ellipse cx="106" cy="231" rx="30" ry="11" transform="rotate(-25 106 231)"/>
+<ellipse cx="104" cy="139" rx="30" ry="11" transform="rotate(30 104 139)"/>
+<circle cx="350" cy="190" r="9"/><circle cx="60" cy="190" r="10"/><circle cx="150" cy="96" r="8"/><circle cx="270" cy="96" r="9"/><circle cx="160" cy="268" r="8"/>
+</g>
+<circle cx="205" cy="184" r="26" fill="#8a96a8"/>
+<text x="205" y="190" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">都心</text>
+<g stroke="#e0603a" stroke-width="5" fill="none" marker-end="url(#ao)"><path d="M272,188 H318"/><path d="M140,192 H94"/></g>
+<text x="205" y="298" font-size="18" fill="#1f2328" text-anchor="middle">市街地が外へ無秩序に広がる</text>
+</g>
+<!-- step2: greenbelt -->
+<g data-step="2">
+<text x="595" y="78" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">グリーンベルトあり</text>
+<circle cx="595" cy="184" r="84" fill="none" stroke="#86b46f" stroke-width="26"/>
+<circle cx="595" cy="184" r="62" fill="#e0603a" fill-opacity="0.32" stroke="#e0603a" stroke-width="1.5"/>
+<circle cx="595" cy="184" r="26" fill="#8a96a8"/>
+<text x="595" y="190" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">都心</text>
+<text x="595" y="298" font-size="18" fill="#1f2328" text-anchor="middle">緑地帯で市街地の拡大を止める</text>
+<text x="486" y="98" font-size="15" fill="#5f8f45" text-anchor="middle">緑地帯</text>
+<path d="M500,102 L530,124" stroke="#5f8f45" stroke-width="1.2"/>
+</g>
+<!-- step3: rail + satellite -->
+<g data-step="3">
+<g stroke="#1f2328" stroke-width="3" fill="none"><path d="M572,176 L458,152"/><path d="M618,192 L734,226"/><path d="M576,200 L484,252"/></g>
+<g fill="#e0603a" fill-opacity="0.55" stroke="#e0603a" stroke-width="1.5"><circle cx="452" cy="150" r="16"/><circle cx="742" cy="228" r="16"/><circle cx="476" cy="257" r="14"/></g>
+<text x="452" y="124" font-size="16" font-weight="bold" fill="#1f2328" text-anchor="middle">衛星都市</text>
+<text x="716" y="204" font-size="15" fill="#1f2328" text-anchor="middle">鉄道</text>
+</g>
+<!-- step4: Freiburg -->
+<g data-step="4">
+<text x="24" y="340" font-size="18" font-weight="bold" fill="#1f2328">環境都市フライブルク（ドイツ）：車に頼らない中心部</text>
+<rect x="24" y="354" width="232" height="66" rx="8" fill="#8a96a8" fill-opacity="0.15"/>
+<text x="140" y="382" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">パーク・アンド・ライド</text>
+<text x="140" y="406" font-size="15" fill="#1f2328" text-anchor="middle">郊外の駐車場で乗り換え</text>
+<path d="M260,387 H290" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="296" y="354" width="208" height="66" rx="8" fill="#4f8fc9" fill-opacity="0.18"/>
+<text x="400" y="382" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">LRT（路面電車）</text>
+<text x="400" y="406" font-size="15" fill="#1f2328" text-anchor="middle">都心へ乗り入れる</text>
+<path d="M508,387 H538" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="544" y="354" width="232" height="66" rx="8" fill="#86b46f" fill-opacity="0.22"/>
+<text x="660" y="382" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">歩行者専用の中心部</text>
+<text x="660" y="406" font-size="15" fill="#1f2328" text-anchor="middle">自動車の流入を抑える</text>
+</g>
+<text x="790" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

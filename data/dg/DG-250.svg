@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">火山災害：近くは火砕流、谷は泥流、風下は降灰</text>
+<!-- base -->
+<polygon points="20,270 780,270 780,300 20,300" fill="#86b46f"/>
+<polygon points="170,270 280,150 320,150 430,270" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M280,150 Q300,160 320,150" fill="#b89a6a"/>
+<path d="M292,158 Q260,210 215,270" fill="none" stroke="#b89a6a" stroke-width="3"/>
+<path d="M310,158 Q350,215 400,270" fill="none" stroke="#b89a6a" stroke-width="3"/>
+<text x="28" y="262" font-size="18" font-weight="bold" fill="#1f2328">西</text>
+<text x="748" y="262" font-size="18" font-weight="bold" fill="#1f2328">東</text>
+<!-- step1 -->
+<g data-step="1">
+<polygon points="290,156 300,162 258,222 232,268 238,298 70,298 120,274 205,264 248,218" fill="#e0603a" fill-opacity="0.65"/>
+<path d="M296,148 Q270,110 240,150" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M304,148 Q330,108 356,168" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="240" cy="152" r="4" fill="#1f2328"/><circle cx="356" cy="170" r="4" fill="#1f2328"/>
+<text x="180" y="122" font-size="18" fill="#1f2328">噴石</text>
+<text x="30" y="200" font-size="18" fill="#e0603a" font-weight="bold">火砕流</text>
+<text x="30" y="224" font-size="18" fill="#1f2328">谷を一気に流下</text>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<path d="M292,150 C282,125 286,105 300,96 C360,84 460,88 560,96 C660,102 720,104 772,108 L772,128 C700,126 600,124 500,124 C420,124 350,128 312,150 Z" fill="#8a96a8" fill-opacity="0.6"/>
+<line x1="380" y1="70" x2="560" y2="70" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="578" y="77" font-size="18" fill="#2f6fd0" font-weight="bold">偏西風</text>
+<g stroke="#8a96a8" stroke-width="2" stroke-dasharray="2 6">
+<line x1="610" y1="132" x2="610" y2="266"/><line x1="640" y1="132" x2="640" y2="266"/><line x1="670" y1="132" x2="670" y2="266"/><line x1="700" y1="132" x2="700" y2="266"/><line x1="730" y1="132" x2="730" y2="266"/>
+</g>
+<text x="440" y="168" font-size="18" fill="#1f2328">降灰は東側へ</text>
+<text x="440" y="190" font-size="15" fill="#1f2328">（数百kmに及ぶ）</text>
+</g>
+<!-- step3 -->
+<g data-step="3">
+<path d="M266,166 L280,150 L320,150 L334,166 L322,160 L312,168 L300,159 L288,168 L278,160 Z" fill="#ffffff" stroke="#8a96a8"/>
+<polygon points="308,162 316,166 356,218 408,266 780,280 780,298 420,298 394,274 344,224" fill="#b89a6a"/>
+<text x="440" y="232" font-size="18" fill="#1f2328" font-weight="bold">融雪型泥流・土石流</text>
+<text x="440" y="256" font-size="18" fill="#1f2328">谷沿いに遠くまで</text>
+</g>
+<!-- step4 table -->
+<g data-step="4" font-size="17" fill="#1f2328">
+<line x1="24" y1="342" x2="680" y2="342" stroke="#8a96a8"/>
+<text x="30" y="334" font-weight="bold">現象</text><text x="230" y="334" font-weight="bold">範囲</text><text x="450" y="334" font-weight="bold">時間</text>
+<text x="30" y="364" fill="#e0603a">噴石・火砕流</text><text x="230" y="364">火口周辺〜山麓の谷</text><text x="450" y="364">数分</text>
+<text x="30" y="388">泥流・土石流</text><text x="230" y="388">谷沿いに下流へ</text><text x="450" y="388">数時間〜数年（雨のたび）</text>
+<text x="30" y="412">降灰</text><text x="230" y="412">風下へ数百km</text><text x="450" y="412">数時間〜数日</text>
+<text x="30" y="436" fill="#2f6fd0">気候への影響</text><text x="230" y="436">全球</text><text x="450" y="436">1〜数年</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

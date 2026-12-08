@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbfaf6"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ホットスポット：動かない供給源の上をプレートが動く</text>
+<!-- base layers -->
+<rect x="16" y="170" width="768" height="130" fill="#8fc1e3"/>
+<rect x="16" y="300" width="768" height="45" fill="#b89a6a"/>
+<rect x="16" y="345" width="768" height="91" fill="#e0603a" fill-opacity="0.08"/>
+<line x1="16" y1="170" x2="784" y2="170" stroke="#4f8fc9" stroke-width="2"/>
+<text x="28" y="194" font-size="15" fill="#1f2328">海面</text>
+<text x="28" y="290" font-size="15" fill="#1f2328">深海底</text>
+<text x="690" y="414" font-size="15" fill="#8a96a8">マントル</text>
+<text x="24" y="160" font-size="18" font-weight="bold" fill="#1f2328">← 北西</text>
+<text x="776" y="160" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">南東 →</text>
+<!-- step1: plume + newest volcano + plate motion -->
+<g data-step="1">
+<path d="M626,436 C628,390 630,350 632,300 L648,300 C650,350 652,390 654,436 Z" fill="#e0603a" fill-opacity="0.85"/>
+<path d="M640,300 L640,140" stroke="#e0603a" stroke-width="4" stroke-dasharray="6 5"/>
+<path d="M548,300 Q590,170 628,126 L652,126 Q690,170 740,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M634,124 L640,104 L646,124" fill="#e0603a"/>
+<text x="618" y="384" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">ホットスポット（位置は固定）</text>
+<text x="640" y="94" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ハワイ島（活動中）</text>
+<line x1="560" y1="323" x2="360" y2="323" stroke="#fbfaf6" stroke-width="4" marker-end="url(#aw)"/>
+<text x="250" y="329" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">太平洋プレート</text>
+</g>
+<!-- step2: older island carried away -->
+<g data-step="2">
+<path d="M400,300 Q440,210 462,152 L478,152 Q500,210 540,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<text x="470" y="140" font-size="18" fill="#1f2328" text-anchor="middle">少し古い島</text>
+<text x="40" y="414" font-size="18" fill="#1f2328">できた島はプレートに乗って北西へ運ばれ、供給源から離れる</text>
+</g>
+<!-- step3: low island -->
+<g data-step="3">
+<path d="M245,300 Q285,220 300,170 L320,170 Q335,220 375,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="294" y="164" width="32" height="7" rx="3" fill="#86b46f"/>
+<text x="310" y="150" font-size="18" fill="#1f2328" text-anchor="middle">低い島</text>
+<text x="310" y="128" font-size="15" fill="#2f6fd0" text-anchor="middle">侵食・沈降で低くなる</text>
+</g>
+<!-- step4: seamount -->
+<g data-step="4">
+<path d="M90,300 Q125,250 138,226 L172,226 Q185,250 220,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<text x="155" y="214" font-size="18" fill="#1f2328" text-anchor="middle">海山（海面下）</text>
+</g>
+<!-- step5: age arrow -->
+<g data-step="5">
+<line x1="560" y1="66" x2="110" y2="66" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="560" y="58" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">← 古いほど遠く・低い（年代が古くなる向き＝プレートの動き）</text>
+</g>
+<text x="776" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

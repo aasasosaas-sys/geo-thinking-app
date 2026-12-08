@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">隆起する山地から沈降する低地へ：土砂がたまって平野になる</text>
+<!-- base section -->
+<rect x="660" y="300" width="116" height="40" fill="#8fc1e3"/>
+<path d="M24,410 L24,250 L70,170 L130,110 L170,150 L220,250 L220,410 Z" fill="#b89a6a"/>
+<polyline points="24,250 70,170 130,110 170,150 220,250" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M220,410 L220,250 L300,286 L600,292 L660,300 L776,336 L776,410 Z" fill="#b89a6a"/>
+<line x1="24" y1="410" x2="776" y2="410" stroke="#1f2328" stroke-width="1.5"/>
+<!-- step1 uplift -->
+<g data-step="1">
+<line x1="90" y1="390" x2="90" y2="320" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="160" y1="390" x2="160" y2="320" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="150" y="98" font-size="18" font-weight="bold" fill="#e0603a">山地が隆起</text>
+</g>
+<!-- step2 erosion & transport -->
+<g data-step="2">
+<path d="M150,140 Q200,226 252,256 Q300,276 420,280 L640,286" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="250" y="196" font-size="18" fill="#2f6fd0">川が侵食し、土砂を運ぶ</text>
+</g>
+<!-- step3 subsidence & deposition -->
+<g data-step="3">
+<path d="M220,250 L300,286 L600,292 L660,300 L776,336 L776,400 Q500,380 220,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.2"/>
+<g fill="none" stroke="#b89a6a" stroke-width="1.5" stroke-dasharray="8 5">
+<path d="M240,280 Q480,320 776,356"/>
+<path d="M300,306 Q520,340 776,378"/>
+</g>
+<line x1="470" y1="330" x2="470" y2="372" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<line x1="700" y1="344" x2="700" y2="390" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="240" y="436" font-size="18" fill="#1f2328">沈降する低地・海に土砂が厚くたまる</text>
+</g>
+<!-- step4 landforms -->
+<g data-step="4">
+<text x="262" y="236" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇状地</text>
+<text x="470" y="266" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">氾濫原</text>
+<text x="640" y="272" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">三角州</text>
+<line x1="330" y1="230" x2="380" y2="230" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="530" y1="258" x2="580" y2="258" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<!-- step5 Mesopotamia -->
+<g data-step="5">
+<text x="400" y="78" font-size="18" font-weight="bold" fill="#e0603a">例：チグリス川・ユーフラテス川</text>
+<text x="400" y="104" font-size="15" fill="#1f2328">上流はトルコ東部の山地、下流は低平な</text>
+<text x="400" y="124" font-size="15" fill="#1f2328">メソポタミア平原（低く平坦）</text>
+<line x1="470" y1="132" x2="470" y2="244" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="776" y="292" font-size="18" fill="#2f6fd0" text-anchor="end">ペルシア湾</text>
+</g>
+<text x="790" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">太平洋の島国と旧宗主国・援助のつながり</text>
+
+<!-- base map -->
+<rect x="20" y="46" width="540" height="398" rx="8" fill="#e6f1f9"/>
+<line x1="20" y1="200" x2="560" y2="200" stroke="#8a96a8" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="552" y="194" font-size="15" fill="#8a96a8" text-anchor="end">赤道</text>
+<path d="M20,352 C60,338 110,342 150,354 C190,352 218,372 226,402 C224,428 204,444 184,444 L20,444 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<path d="M378,368 L392,380 L386,396 Z M382,402 L390,400 L374,428 L364,426 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<path d="M140,240 C160,228 190,230 210,242 C226,252 232,264 222,266 C200,262 180,264 162,258 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<g fill="#b89a6a">
+<circle cx="128" cy="172" r="3"/><circle cx="166" cy="140" r="3"/>
+<circle cx="196" cy="168" r="3"/><circle cx="222" cy="172" r="3"/><circle cx="248" cy="166" r="3"/><circle cx="274" cy="170" r="3"/>
+<circle cx="312" cy="148" r="3"/><circle cx="322" cy="160" r="3"/>
+<circle cx="250" cy="250" r="3"/><circle cx="264" cy="258" r="3"/><circle cx="278" cy="266" r="3"/>
+<circle cx="318" cy="302" r="3"/><circle cx="300" cy="328" r="4"/>
+<circle cx="356" cy="312" r="5"/>
+<circle cx="430" cy="262" r="4"/><circle cx="446" cy="320" r="3"/><circle cx="488" cy="310" r="3"/>
+<circle cx="476" cy="92" r="3"/><circle cx="486" cy="98" r="3"/><circle cx="496" cy="106" r="4"/>
+<circle cx="540" cy="358" r="3"/>
+</g>
+<text x="34" y="430" font-size="18" font-weight="bold" fill="#1f2328">オーストラリア</text>
+<text x="362" y="414" font-size="15" fill="#1f2328" text-anchor="end">ニュージーランド</text>
+<text x="130" y="224" font-size="15" fill="#1f2328">パプアニューギニア</text>
+
+<!-- step1: regions -->
+<g data-step="1">
+<ellipse cx="224" cy="157" rx="132" ry="36" fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="7 4"/>
+<ellipse cx="250" cy="290" rx="132" ry="62" fill="none" stroke="#5a8a44" stroke-width="2" stroke-dasharray="7 4"/>
+<path d="M492,86 L372,436 L548,362 Z" fill="none" stroke="#e0603a" stroke-width="2" stroke-dasharray="7 4" stroke-linejoin="round"/>
+<text x="122" y="112" font-size="18" font-weight="bold" fill="#2f6fd0">ミクロネシア</text>
+<text x="26" y="240" font-size="18" font-weight="bold" fill="#5a8a44">メラネシア</text>
+<text x="456" y="436" font-size="18" font-weight="bold" fill="#e0603a">ポリネシア</text>
+<text x="506" y="104" font-size="15" fill="#1f2328">ハワイ</text>
+</g>
+
+<!-- step2: US, Australia -->
+<g data-step="2">
+<rect x="372" y="56" width="70" height="30" rx="6" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="407" y="77" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">米国</text>
+<path d="M386,88 Q360,116 332,140" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<path d="M140,350 Q150,310 172,272" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="576" y="52" width="212" height="104" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="588" y="76" font-size="18" font-weight="bold" fill="#1f2328">米国</text>
+<text x="588" y="96" font-size="15" fill="#1f2328">ミクロネシア3国（自由連合）</text>
+<text x="588" y="124" font-size="18" font-weight="bold" fill="#1f2328">オーストラリア</text>
+<text x="588" y="144" font-size="15" fill="#1f2328">パプアニューギニアなど</text>
+</g>
+
+<!-- step3: NZ, UK -->
+<g data-step="3">
+<path d="M394,372 Q412,330 426,274" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<text x="440" y="267" font-size="15" fill="#1f2328">サモア</text>
+<text x="446" y="342" font-size="15" fill="#1f2328" text-anchor="middle">ニウエ</text>
+<text x="496" y="315" font-size="15" fill="#1f2328">クック</text>
+<text x="356" y="336" font-size="15" fill="#1f2328" text-anchor="middle">フィジー</text>
+<text x="288" y="274" font-size="15" fill="#1f2328">ソロモン</text>
+<rect x="576" y="164" width="212" height="104" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="588" y="188" font-size="18" font-weight="bold" fill="#1f2328">ニュージーランド</text>
+<text x="588" y="208" font-size="15" fill="#1f2328">サモア・クック・ニウエ</text>
+<text x="588" y="236" font-size="18" font-weight="bold" fill="#1f2328">英国（旧宗主国）</text>
+<text x="588" y="256" font-size="15" fill="#1f2328">フィジー・ソロモンなど</text>
+</g>
+
+<!-- step4: Japan, China -->
+<g data-step="4">
+<rect x="576" y="276" width="212" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="588" y="300" font-size="18" font-weight="bold" fill="#1f2328">日本は広く浅く</text>
+<text x="588" y="322" font-size="15" fill="#1f2328">近年は中国の援助も増加</text>
+</g>
+
+<!-- step5: island conditions -->
+<g data-step="5">
+<rect x="576" y="340" width="212" height="94" rx="8" fill="#fff3ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="588" y="362" font-size="15" fill="#1f2328">面積が小さく産業が弱い</text>
+<text x="588" y="382" font-size="15" fill="#1f2328">人口は若く増え続ける</text>
+<text x="588" y="402" font-size="15" fill="#1f2328">海面上昇・サイクロン</text>
+<text x="588" y="426" font-size="18" font-weight="bold" fill="#e0603a">→ 援助・送金に依存</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

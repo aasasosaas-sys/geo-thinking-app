@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">溶岩台地の成り立ち</text>
+
+<!-- step1 lava (behind land) -->
+<g data-step="1">
+<path d="M40,302 Q56,284 90,282 L480,282 Q514,284 530,302 L530,400 L40,400 Z" fill="#e0603a" fill-opacity="0.85"/>
+<g stroke="#e0603a" stroke-width="3" fill="none">
+<line x1="190" y1="268" x2="100" y2="268" marker-end="url(#ao)"/>
+<line x1="210" y1="268" x2="280" y2="268" marker-end="url(#ao)"/>
+<line x1="370" y1="268" x2="300" y2="268" marker-end="url(#ao)"/>
+<line x1="390" y1="268" x2="480" y2="268" marker-end="url(#ao)"/>
+</g>
+<text x="285" y="250" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">溶岩が広く流れ出す</text>
+</g>
+
+<!-- step2 stacked layers (behind land) -->
+<g data-step="2">
+<path d="M40,302 Q44,232 76,224 L494,224 Q526,232 530,302 L530,400 L40,400 Z" fill="#8a96a8"/>
+<g stroke="#1f2328" stroke-width="1" stroke-dasharray="6 4" fill="none">
+<path d="M48,252 L522,252"/><path d="M42,278 L528,278"/>
+</g>
+</g>
+
+<!-- step3 erosion cuts (behind land) -->
+<g data-step="3">
+<path d="M30,220 L86,220 L82,300 L30,330 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M540,220 L486,220 L490,301 L540,330 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M300,220 L342,220 L330,262 L326,302 L316,302 L312,262 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+</g>
+
+<!-- old land (always) -->
+<path d="M30,320 C80,290 120,300 160,325 S260,300 300,310 S420,330 460,300 S520,310 540,320 L540,400 L30,400 Z" fill="#b89a6a"/>
+
+<!-- step1 fissures -->
+<g data-step="1">
+<g stroke="#e0603a" stroke-width="5">
+<line x1="200" y1="400" x2="200" y2="284"/>
+<line x1="380" y1="400" x2="380" y2="284"/>
+</g>
+<line x1="212" y1="372" x2="250" y2="410" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="368" y1="372" x2="330" y2="410" stroke="#1f2328" stroke-width="1.2"/>
+<text x="290" y="428" font-size="18" fill="#1f2328" text-anchor="middle">割れ目からマグマが上昇</text>
+<text x="40" y="384" font-size="15" fill="#1f2328">もとの地表</text>
+</g>
+<g data-step="2">
+<g stroke="#e0603a" stroke-width="5">
+<line x1="200" y1="284" x2="200" y2="226"/>
+<line x1="380" y1="284" x2="380" y2="226"/>
+</g>
+<text x="200" y="202" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">平坦な頂面</text>
+<line x1="96" y1="212" x2="476" y2="212" stroke="#1f2328" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="40" y="84" font-size="18" fill="#1f2328">噴出をくり返し、溶岩の層が重なる</text>
+<text x="40" y="108" font-size="15" fill="#1f2328">もとの凹凸を埋めて平らになる</text>
+</g>
+
+<!-- step3 erosion -->
+<g data-step="3">
+<path d="M30,320 C80,290 120,300 160,325 S260,300 300,310 S420,330 460,300 S520,310 540,320" fill="none" stroke="#b89a6a" stroke-width="2"/>
+<path d="M314,302 Q321,309 328,302 Z" fill="#4f8fc9"/>
+<line x1="98" y1="182" x2="85" y2="236" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="472" y1="182" x2="487" y2="236" stroke="#1f2328" stroke-width="1.2"/>
+<text x="100" y="178" font-size="18" font-weight="bold" fill="#1f2328">崖</text>
+<text x="452" y="178" font-size="18" font-weight="bold" fill="#1f2328">崖</text>
+<text x="372" y="182" font-size="15" fill="#1f2328" text-anchor="end">川が刻んだ谷</text><line x1="340" y1="188" x2="324" y2="282" stroke="#1f2328" stroke-width="1.2"/>
+<text x="40" y="132" font-size="18" fill="#e0603a">河川が縁や内部を侵食 → 崖</text>
+</g>
+
+<!-- step4 heights -->
+<g data-step="4">
+<line x1="560" y1="60" x2="560" y2="410" stroke="#8a96a8" stroke-width="1"/>
+<text x="672" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">標高はさまざま</text>
+<line x1="572" y1="380" x2="786" y2="380" stroke="#4f8fc9" stroke-width="2"/>
+<text x="788" y="372" font-size="15" fill="#2f6fd0" text-anchor="end">海面</text>
+<path d="M580,380 L586,352 L650,352 L656,380 Z" fill="#8a96a8"/>
+<path d="M674,380 L680,140 L750,140 L756,380 Z" fill="#8a96a8"/>
+<text x="618" y="340" font-size="18" fill="#1f2328" text-anchor="middle">数十m</text>
+<text x="715" y="128" font-size="18" fill="#1f2328" text-anchor="middle">千m超</text>
+<text x="618" y="402" font-size="15" fill="#1f2328" text-anchor="middle">低い台地</text>
+<text x="715" y="402" font-size="15" fill="#1f2328" text-anchor="middle">高い台地</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

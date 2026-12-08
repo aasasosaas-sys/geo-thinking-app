@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">湖のでき方と形・深さの違い</text>
+<line x1="162" y1="70" x2="162" y2="400" stroke="#d6d1c4" stroke-width="1.2"/>
+<line x1="317" y1="70" x2="317" y2="400" stroke="#d6d1c4" stroke-width="1.2"/>
+<line x1="472" y1="70" x2="472" y2="400" stroke="#d6d1c4" stroke-width="1.2"/>
+<line x1="627" y1="70" x2="627" y2="400" stroke="#d6d1c4" stroke-width="1.2"/>
+<g data-step="1">
+<rect x="60" y="122" width="50" height="68" rx="0" fill="#8fc1e3" stroke="none" stroke-width="0"/>
+<path d="M15,110 L60,110 L60,190 L110,190 L110,110 L155,110 L155,200 L15,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="60" y1="100" x2="60" y2="205" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="110" y1="100" x2="110" y2="205" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="85" y="92" font-size="15" fill="#e0603a" text-anchor="middle" font-weight="bold">断層</text>
+<rect x="17" y="222" width="136" height="92" rx="6" fill="#e9dfc6" stroke="#b89a6a" stroke-width="1.2"/>
+<ellipse cx="85" cy="268" rx="13" ry="42" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5"/>
+<line x1="63" y1="226" x2="63" y2="310" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="107" y1="226" x2="107" y2="310" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="85" y="346" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">断層湖</text>
+<text x="85" y="371" font-size="18" fill="#1f2328" text-anchor="middle">深く細長い</text>
+<text x="85" y="394" font-size="15" fill="#5b6472" text-anchor="middle">バイカル湖など</text>
+</g>
+<g data-step="2">
+<path d="M204.3,125 L275.7,125 L270,175 L210,175 Z" fill="#8fc1e3" stroke="none" stroke-width="2"/>
+<path d="M168,200 L202,105 L210,175 L270,175 L278,105 L312,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M223,176 L235,121 L245,121 L257,176" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="240" y="92" font-size="15" fill="#e0603a" text-anchor="middle" font-weight="bold">火山の陥没</text>
+<rect x="172" y="222" width="136" height="92" rx="6" fill="#e9dfc6" stroke="#b89a6a" stroke-width="1.2"/>
+<circle cx="240" cy="268" r="38" fill="#8fc1e3" stroke="#b89a6a" stroke-width="5"/>
+<circle cx="246" cy="272" r="8" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="240" y="346" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">カルデラ湖</text>
+<text x="240" y="371" font-size="18" fill="#1f2328" text-anchor="middle">円形・中島</text>
+<text x="240" y="394" font-size="15" fill="#5b6472" text-anchor="middle">十和田湖・摩周湖</text>
+</g>
+<g data-step="3">
+<rect x="345" y="135" width="100" height="50" rx="0" fill="#8fc1e3" stroke="none" stroke-width="0"/>
+<path d="M323,100 L345,100 C347,192 443,192 445,100 L467,100 L467,200 L323,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="395" y="92" font-size="15" fill="#2f6fd0" text-anchor="middle" font-weight="bold">氷河が削ったU字谷</text>
+<rect x="327" y="222" width="136" height="92" rx="6" fill="#e9dfc6" stroke="#b89a6a" stroke-width="1.2"/>
+<ellipse cx="361" cy="268" rx="8" ry="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5" transform="rotate(-20 361 268)"/>
+<ellipse cx="395" cy="268" rx="8" ry="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5" transform="rotate(-20 395 268)"/>
+<ellipse cx="429" cy="268" rx="8" ry="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5" transform="rotate(-20 429 268)"/>
+<text x="395" y="346" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">氷河湖</text>
+<text x="395" y="371" font-size="18" fill="#1f2328" text-anchor="middle">U字谷・数が多い</text>
+<text x="395" y="394" font-size="15" fill="#5b6472" text-anchor="middle">五大湖・北欧の湖</text>
+</g>
+<g data-step="4">
+<path d="M510,128 L575,128 L575,163.9 Z" fill="#8fc1e3" stroke="none" stroke-width="2"/>
+<path d="M478,110.0 L622,190.0 L622,200 L478,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M550,150.0 Q580,66 616,186.7 Z" fill="#8b5a2b" stroke="#6b4420" stroke-width="1.5"/>
+<text x="580" y="92" font-size="15" fill="#8b5a2b" text-anchor="middle" font-weight="bold">山崩れ・溶岩</text>
+<text x="502" y="96" font-size="15" fill="#5b6472" text-anchor="middle">上流</text>
+<rect x="482" y="222" width="136" height="92" rx="6" fill="#e9dfc6" stroke="#b89a6a" stroke-width="1.2"/>
+<path d="M550,300 L546,270 L520,244 M546,270 L552,236 M548,284 L580,262 M534,257 L506,262 M566,274 L590,282" fill="none" stroke="#8fc1e3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="530" y="300" width="40" height="10" rx="3" fill="#8b5a2b" stroke="none" stroke-width="0"/>
+<text x="550" y="346" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">堰止湖</text>
+<text x="550" y="371" font-size="18" fill="#1f2328" text-anchor="middle">谷に沿い樹枝状</text>
+<text x="550" y="394" font-size="15" fill="#5b6472" text-anchor="middle">中禅寺湖など</text>
+</g>
+<g data-step="5">
+<rect x="655" y="135" width="122" height="65" rx="0" fill="#8fc1e3" stroke="none" stroke-width="0"/>
+<path d="M633,128 L655,128 L670,156 L717,158 Q733,104 749,152 L777,192 L777,200 L633,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="735" y="104" font-size="15" fill="#8b5a2b" text-anchor="middle" font-weight="bold">砂州</text>
+<text x="767" y="128" font-size="15" fill="#4f8fc9" text-anchor="middle" font-weight="bold">海</text>
+<rect x="637" y="222" width="136" height="92" rx="6" fill="#e9dfc6" stroke="#b89a6a" stroke-width="1.2"/>
+<path d="M735,223 L772,223 L772,313 L735,313 Z" fill="#8fc1e3" stroke="none" stroke-width="2"/>
+<rect x="726" y="223" width="9" height="90" rx="0" fill="#efe3bf" stroke="#b89a6a" stroke-width="1"/>
+<ellipse cx="701" cy="266" rx="24" ry="38" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5"/>
+<rect x="719" y="290" width="22" height="8" rx="0" fill="#8fc1e3" stroke="none" stroke-width="0"/>
+<text x="705" y="346" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">潟湖</text>
+<text x="705" y="371" font-size="18" fill="#1f2328" text-anchor="middle">砂州の内側・浅い</text>
+<text x="705" y="394" font-size="15" fill="#5b6472" text-anchor="middle">サロマ湖など</text>
+</g>
+<g data-step="6">
+<rect x="20" y="405" width="590" height="34" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="315" y="428" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">最も深いのは断層湖（1000mをこえる例も）　潟湖は浅い</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

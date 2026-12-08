@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">北へ流れる川の春の洪水（アイスジャム）</text>
+
+<!-- base map -->
+<rect x="30" y="56" width="400" height="374" fill="#efe6d2"/>
+<rect x="30" y="56" width="400" height="38" fill="#8fc1e3"/>
+<text x="130" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">北極海</text>
+
+<!-- step5 flood (drawn under the river) -->
+<g data-step="5">
+<path d="M150,215 C150,180 310,175 310,210 C315,250 150,255 150,215 Z" fill="#8fc1e3" fill-opacity="0.85" stroke="#4f8fc9" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="40" y="230" font-size="18" font-weight="bold" fill="#e0603a">洪水</text>
+<line x1="80" y1="224" x2="150" y2="218" stroke="#e0603a" stroke-width="1.5"/>
+</g>
+
+<!-- frozen river -->
+<path d="M230,430 C200,380 262,350 230,305 C200,262 262,235 230,195 C204,160 258,125 230,94" fill="none" stroke="#8a96a8" stroke-width="20"/>
+<path d="M230,430 C200,380 262,350 230,305 C200,262 262,235 230,195 C204,160 258,125 230,94" fill="none" stroke="#eef5fb" stroke-width="16"/>
+<g font-size="15" fill="#1f2328">
+<text x="60" y="160">北</text>
+</g>
+<line x1="65" y1="200" x2="65" y2="168" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+
+<g data-step="1">
+<text x="40" y="420" font-size="18" fill="#1f2328">上流（南）</text>
+<text x="270" y="122" font-size="18" fill="#1f2328">下流（北）</text>
+<text x="450" y="100" font-size="18" font-weight="bold" fill="#1f2328">冬：川全体が凍結</text>
+<text x="450" y="122" font-size="15" fill="#1f2328">南（上流）ほど暖かく、北（下流）ほど寒い</text>
+</g>
+
+<g data-step="2">
+<path d="M230,430 C200,380 262,350 230,305" fill="none" stroke="#4f8fc9" stroke-width="16"/>
+<g stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)">
+<line x1="150" y1="360" x2="196" y2="368"/><line x1="320" y1="350" x2="262" y2="358"/>
+</g>
+<text x="300" y="398" font-size="15" fill="#2f6fd0">融雪水</text>
+<text x="450" y="360" font-size="18" font-weight="bold" fill="#2f6fd0">① 春：南の上流から</text>
+<text x="450" y="382" font-size="18" font-weight="bold" fill="#2f6fd0">　先に解氷・融雪</text>
+</g>
+
+<g data-step="3">
+<path d="M230,305 C200,262 262,235 230,195" fill="none" stroke="#4f8fc9" stroke-width="16"/>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.5">
+<path d="M224,282 l9,-3 l4,7 l-8,4 z"/><path d="M236,252 l8,-2 l2,7 l-9,2 z"/><path d="M226,228 l8,-4 l4,6 l-7,5 z"/>
+</g>
+<line x1="275" y1="300" x2="275" y2="225" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="450" y="265" font-size="18" font-weight="bold" fill="#2f6fd0">② 融雪水と氷の塊が</text>
+<text x="450" y="287" font-size="18" font-weight="bold" fill="#2f6fd0">　北（下流）へ流れる</text>
+</g>
+
+<g data-step="4">
+<g fill="#ffffff" stroke="#1f2328" stroke-width="1.5">
+<path d="M218,200 l10,-6 l6,8 l-9,6 z"/><path d="M232,196 l10,-4 l4,9 l-10,3 z"/><path d="M222,188 l9,-3 l3,8 l-9,3 z"/><path d="M236,186 l8,-6 l6,7 l-8,5 z"/>
+</g>
+<text x="450" y="170" font-size="18" font-weight="bold" fill="#1f2328">③ 下流はまだ凍結</text>
+<text x="450" y="192" font-size="18" font-weight="bold" fill="#1f2328">　→氷が詰まって流れをせき止める</text>
+<line x1="446" y1="182" x2="256" y2="192" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+
+<g data-step="5">
+<text x="450" y="225" font-size="18" font-weight="bold" fill="#e0603a">④ 行き場のない水があふれ洪水</text>
+<text x="450" y="420" font-size="15" fill="#1f2328">例：シベリアのオビ川・エニセイ川・レナ川</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

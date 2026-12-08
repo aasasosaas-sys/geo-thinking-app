@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b7048"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">コロンビアの対米輸出と輸送手段</text>
+
+<!-- base map -->
+<rect x="20" y="48" width="480" height="384" rx="6" fill="#8fc1e3"/>
+<path d="M20,48 H500 V96 L430,100 L402,104 L396,150 L388,160 L376,146 L366,112 L330,104 L280,106 L230,98 L180,108 L120,112 L60,108 L20,110 Z" fill="#d8c7a3"/>
+<path d="M20,190 L70,214 L110,248 L140,282 L150,300 L130,306 L100,282 L60,250 L20,226 Z" fill="#d8c7a3"/>
+<path d="M140,282 L190,280 L226,270 L262,262 L300,250 L334,246 L344,262 L330,282 L372,296 L420,312 L452,342 L470,432 L120,432 L112,392 L128,348 L132,312 Z" fill="#d8c7a3"/>
+<text x="64" y="82" font-size="18" font-weight="bold" fill="#1f2328">アメリカ合衆国</text>
+<text x="250" y="190" font-size="18" fill="#1f5f99">カリブ海</text>
+<text x="30" y="380" font-size="15" fill="#1f5f99">太平洋</text>
+<text x="330" y="412" font-size="18" font-weight="bold" fill="#1f2328">コロンビア</text>
+<!-- Andes -->
+<path d="M150,432 L168,340 L214,300 L262,286 L300,282 L312,298 L290,330 L296,432 Z" fill="#c4a97a"/>
+<circle cx="392" cy="138" r="6" fill="#1f2328"/>
+<text x="384" y="128" font-size="15" fill="#1f2328" text-anchor="end">マイアミ</text>
+
+<!-- step1: plateau flowers -->
+<g data-step="1">
+<circle cx="246" cy="370" r="7" fill="#1f2328"/>
+<text x="246" y="398" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ボゴタ</text>
+<text x="246" y="420" font-size="15" fill="#1f2328" text-anchor="middle">高原・標高約2600m</text>
+<g fill="#e0603a"><circle cx="282" cy="352" r="5"/><circle cx="294" cy="360" r="5"/><circle cx="286" cy="366" r="5"/></g>
+<line x1="300" y1="356" x2="330" y2="350" stroke="#1f2328" stroke-width="1.2"/>
+<text x="334" y="356" font-size="18" fill="#1f2328">花卉の栽培</text>
+<line x1="110" y1="334" x2="166" y2="350" stroke="#1f2328" stroke-width="1.2"/><text x="108" y="330" font-size="15" fill="#1f2328" text-anchor="end">アンデス山脈</text>
+</g>
+
+<!-- step2: air -->
+<g data-step="2">
+<path d="M254,362 C380,320 470,250 400,150" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<path transform="translate(452,236) rotate(-25) scale(1.5)" d="M0,-12 L2,-4 L12,2 L12,4 L2,1 L2,8 L5,11 L5,12 L0,11 L-5,12 L-5,11 L-2,8 L-2,1 L-12,4 L-12,2 L-2,-4 Z" fill="#e0603a"/>
+<text x="452" y="276" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">空輸</text>
+<rect x="516" y="48" width="264" height="140" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="530" y="76" font-size="18" font-weight="bold" fill="#e0603a">航空機で運ぶ</text>
+<text x="530" y="104" font-size="18" font-weight="bold" fill="#1f2328">花卉（切り花）</text>
+<text x="530" y="130" font-size="15" fill="#1f2328">・鮮度が大事、すぐしおれる</text>
+<text x="530" y="152" font-size="15" fill="#1f2328">・軽くて値段が高い</text>
+<text x="530" y="174" font-size="15" fill="#1f2328">・北米まで短時間で届く</text>
+</g>
+
+<!-- step3: sea -->
+<g data-step="3">
+<path d="M228,282 C200,230 210,170 270,116" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#ab)"/>
+<path d="M188,206 h26 l-4,8 h-18 z" fill="#2f6fd0"/><rect x="196" y="198" width="10" height="8" fill="#2f6fd0"/>
+<circle cx="228" cy="284" r="6" fill="#1f2328"/>
+<text x="150" y="168" font-size="15" font-weight="bold" fill="#2f6fd0">船で輸送</text>
+<rect x="516" y="200" width="264" height="140" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="530" y="228" font-size="18" font-weight="bold" fill="#2f6fd0">船で運ぶ</text>
+<text x="530" y="256" font-size="18" font-weight="bold" fill="#1f2328">原油・石炭・コーヒー</text>
+<text x="530" y="282" font-size="15" fill="#1f2328">・重くて量が多い</text>
+<text x="530" y="304" font-size="15" fill="#1f2328">・日持ちする（豆は乾燥）</text>
+<text x="530" y="326" font-size="15" fill="#1f2328">・安い運賃で大量に運ぶ</text>
+<text x="240" y="300" font-size="15" fill="#1f2328">港</text>
+</g>
+
+<!-- step4: summary -->
+<g data-step="4">
+<rect x="516" y="352" width="264" height="72" rx="8" fill="#1f2328"/>
+<text x="648" y="382" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">鮮度・重さ・値段で</text>
+<text x="648" y="408" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">輸送手段が分かれる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">北米西岸の気候の緯度変化／ヒマラヤ南北の景観</text>
+<line x1="400" y1="56" x2="400" y2="430" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+<!-- LEFT: North America west coast, summer N-S section -->
+<g data-step="1">
+<text x="30" y="72" font-size="18" font-weight="bold" fill="#1f2328">① 北米西岸（夏の南北断面）</text>
+<rect x="40" y="290" width="335" height="18" fill="#d8c7a3"/>
+<line x1="40" y1="290" x2="375" y2="290" stroke="#b89a6a" stroke-width="2"/>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="70" y="328">北緯30°</text><text x="170" y="328">40°</text><text x="270" y="328">50°</text><text x="355" y="328">60°</text>
+</g>
+<line x1="70" y1="308" x2="70" y2="314" stroke="#1f2328"/><line x1="170" y1="308" x2="170" y2="314" stroke="#1f2328"/><line x1="270" y1="308" x2="270" y2="314" stroke="#1f2328"/><line x1="355" y1="308" x2="355" y2="314" stroke="#1f2328"/>
+</g>
+<g data-step="2">
+<text x="40" y="100" font-size="18" fill="#e0603a" font-weight="bold">亜熱帯高圧帯</text>
+<text x="152" y="119" font-size="15" fill="#e0603a">夏に北上</text>
+<line x1="45" y1="114" x2="145" y2="114" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<ellipse cx="125" cy="160" rx="85" ry="34" fill="#e0603a" fill-opacity="0.16" stroke="#e0603a" stroke-width="2"/>
+<text x="125" y="168" font-size="22" font-weight="bold" fill="#e0603a" text-anchor="middle">高</text>
+<g stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)">
+<line x1="85" y1="200" x2="85" y2="276"/><line x1="125" y1="200" x2="125" y2="276"/><line x1="165" y1="200" x2="165" y2="276"/>
+</g>
+<text x="178" y="245" font-size="15" fill="#e0603a">下降気流</text>
+<text x="120" y="358" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">地中海性気候</text>
+<text x="120" y="380" font-size="15" fill="#1f2328" text-anchor="middle">夏に乾燥</text>
+</g>
+<g data-step="3">
+<text x="308" y="100" font-size="18" fill="#2f6fd0" font-weight="bold" text-anchor="middle">偏西風・低気圧</text>
+<path d="M255,168 a22,22 0 0 1 28,-26 a26,26 0 0 1 46,4 a20,20 0 0 1 14,22 z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<g stroke="#2f6fd0" stroke-width="2.5" stroke-linecap="round">
+<line x1="270" y1="184" x2="262" y2="204"/><line x1="292" y1="184" x2="284" y2="204"/><line x1="314" y1="184" x2="306" y2="204"/><line x1="336" y1="184" x2="328" y2="204"/>
+<line x1="275" y1="220" x2="267" y2="240"/><line x1="297" y1="220" x2="289" y2="240"/><line x1="319" y1="220" x2="311" y2="240"/>
+</g>
+<text x="300" y="358" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">西岸海洋性気候</text>
+<text x="300" y="380" font-size="15" fill="#1f2328" text-anchor="middle">一年中湿潤</text>
+<text x="30" y="418" font-size="15" fill="#1f2328">冬は高圧帯が南下→中緯度も偏西風で雨</text>
+</g>
+
+<!-- RIGHT: Himalaya S-N section -->
+<g data-step="4">
+<text x="412" y="72" font-size="18" font-weight="bold" fill="#1f2328">② ヒマラヤの南北断面</text>
+<path d="M410,320 L530,316 C560,312 590,230 615,170 L640,118 L662,160 L680,192 L780,196 L780,342 L410,342 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M628,140 L640,118 L652,140 L645,136 L640,142 L634,136 Z" fill="#ffffff"/>
+<text x="640" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ヒマラヤ山脈</text>
+<text x="730" y="186" font-size="15" fill="#1f2328" text-anchor="middle">高原</text>
+<text x="420" y="364" font-size="18" fill="#1f2328">南：ガンジス川の低地</text>
+<text x="776" y="364" font-size="18" fill="#1f2328" text-anchor="end">北：チベット高原</text>
+</g>
+<g data-step="5">
+<path d="M420,296 C480,290 540,262 575,212" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="416" y="204" font-size="18" fill="#2f6fd0" font-weight="bold">夏の湿った季節風</text>
+<path d="M548,176 a18,18 0 0 1 22,-22 a22,22 0 0 1 38,4 a16,16 0 0 1 10,18 z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<g stroke="#2f6fd0" stroke-width="2.5" stroke-linecap="round">
+<line x1="562" y1="186" x2="556" y2="202"/><line x1="580" y1="186" x2="574" y2="202"/><line x1="598" y1="186" x2="592" y2="202"/>
+</g>
+<g stroke="#86b46f" stroke-width="2.5" stroke-linecap="round">
+<path d="M450,316 l0,-14 M450,308 l-6,-6 M450,308 l6,-6"/><path d="M480,315 l0,-14 M480,307 l-6,-6 M480,307 l6,-6"/><path d="M510,314 l0,-14 M510,306 l-6,-6 M510,306 l6,-6"/>
+</g>
+<text x="420" y="390" font-size="18" font-weight="bold" fill="#2f6fd0">多雨→稲作</text>
+</g>
+<g data-step="6">
+<path d="M655,130 C690,130 720,150 760,176" fill="none" stroke="#e0603a" stroke-width="3.5" stroke-dasharray="8 5" marker-end="url(#ao)"/>
+<text x="776" y="128" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="end">雨の影</text>
+<text x="776" y="390" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">乾燥→牧畜</text>
+<text x="776" y="412" font-size="15" fill="#1f2328" text-anchor="end">ヤク・羊など</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

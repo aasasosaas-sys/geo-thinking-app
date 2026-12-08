@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker></defs>
+<polygon points="0,450 0,130 60,80 110,62 170,95 240,150 330,215 430,250 530,272 640,285 800,292 800,450" fill="#d8c7a3"/>
+<g data-step="1">
+<polygon points="0,175 150,160 200,190 300,245 400,300 800,350 800,450 0,450" fill="#8fc1e3" opacity="0.6"/>
+<polyline points="0,175 150,160 200,190 300,245 400,300 800,350" fill="none" stroke="#4f8fc9" stroke-width="2.5" stroke-dasharray="8 5"/>
+<path d="M80 72 L110 62 L140 77 L124 76 L110 70 L96 76 Z" fill="#ffffff" stroke="#8a96a8"/>
+<line x1="60" y1="24" x2="54" y2="42" stroke="#4f8fc9" stroke-width="2.5"/>
+<line x1="95" y1="24" x2="89" y2="42" stroke="#4f8fc9" stroke-width="2.5"/>
+<line x1="130" y1="24" x2="124" y2="42" stroke="#4f8fc9" stroke-width="2.5"/>
+<line x1="165" y1="24" x2="159" y2="42" stroke="#4f8fc9" stroke-width="2.5"/>
+<text x="185" y="40" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold" >降水・雪どけ水</text>
+<line x1="130" y1="81" x2="148" y2="123" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="190" y1="119" x2="208" y2="161" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="24" y="416" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >しみこんだ水が山麓の地下水になる</text>
+<text x="470" y="330" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#2f6fd0" >地下水面</text>
+</g>
+<polyline points="0,130 60,80 110,62 170,95 240,150 330,215 430,250 530,272 640,285 800,292" fill="none" stroke="#8a6a3a" stroke-width="2.5"/>
+<g data-step="2">
+<line x1="280" y1="179" x2="280" y2="248" stroke="#4f6070" stroke-width="4"/>
+<line x1="320" y1="208" x2="320" y2="252" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="320" cy="205" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="360" y1="226" x2="360" y2="256" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="360" cy="222" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="400" y1="240" x2="400" y2="260" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="400" cy="236" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="440" y1="252" x2="440" y2="264" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="440" cy="249" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="480" y1="261" x2="480" y2="268" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="480" cy="258" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="520" y1="270" x2="520" y2="273" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="520" cy="267" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="560" y1="276" x2="560" y2="277" stroke="#4f6070" stroke-width="3"/>
+<ellipse cx="560" cy="273" rx="7" ry="3.5" fill="#b89a6a"/>
+<line x1="280" y1="248" x2="630" y2="284" stroke="#2f6fd0" stroke-width="7" stroke-linecap="round"/>
+<path d="M-5 -3.5 L5 0 L-5 3.5 Z" fill="#ffffff" transform="translate(380 258.2) rotate(5.8)"/>
+<path d="M-5 -3.5 L5 0 L-5 3.5 Z" fill="#ffffff" transform="translate(480 268.5) rotate(5.8)"/>
+<path d="M-5 -3.5 L5 0 L-5 3.5 Z" fill="#ffffff" transform="translate(580 278.7) rotate(5.8)"/>
+<line x1="634" y1="278" x2="658" y2="274" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="300" y="120" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >カナート（地下水路）</text>
+<text x="300" y="142" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >縦坑を並べ、ゆるい傾斜で導く</text>
+<line x1="400" y1="148" x2="400" y2="232" stroke="#1f2328" stroke-width="1"/>
+<circle cx="560" cy="44" r="16" fill="#f4b740"/><text x="584" y="40" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >地下を通すので</text><text x="584" y="60" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >蒸発しにくい</text>
+</g>
+<g data-step="3">
+<line x1="655" y1="286" x2="655" y2="228" stroke="#8a6a3a" stroke-width="4"/>
+<path d="M655 228 q-10 -7 -21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M655 228 q-5 -13 -11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M655 228 q6 -13 11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M655 228 q10 -7 21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<line x1="700" y1="288" x2="700" y2="230" stroke="#8a6a3a" stroke-width="4"/>
+<path d="M700 230 q-10 -7 -21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M700 230 q-5 -13 -11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M700 230 q6 -13 11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M700 230 q10 -7 21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<line x1="745" y1="290" x2="745" y2="232" stroke="#8a6a3a" stroke-width="4"/>
+<path d="M745 232 q-10 -7 -21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M745 232 q-5 -13 -11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M745 232 q6 -13 11 -5" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<path d="M745 232 q10 -7 21 6" fill="none" stroke="#5f9150" stroke-width="4" stroke-linecap="round"/>
+<line x1="640" y1="284" x2="640" y2="276" stroke="#86b46f" stroke-width="3"/>
+<line x1="650" y1="284" x2="650" y2="276" stroke="#86b46f" stroke-width="3"/>
+<line x1="660" y1="285" x2="660" y2="277" stroke="#86b46f" stroke-width="3"/>
+<line x1="670" y1="285" x2="670" y2="277" stroke="#86b46f" stroke-width="3"/>
+<line x1="680" y1="286" x2="680" y2="278" stroke="#86b46f" stroke-width="3"/>
+<line x1="690" y1="286" x2="690" y2="278" stroke="#86b46f" stroke-width="3"/>
+<line x1="700" y1="287" x2="700" y2="279" stroke="#86b46f" stroke-width="3"/>
+<line x1="710" y1="287" x2="710" y2="279" stroke="#86b46f" stroke-width="3"/>
+<line x1="720" y1="288" x2="720" y2="280" stroke="#86b46f" stroke-width="3"/>
+<line x1="730" y1="288" x2="730" y2="280" stroke="#86b46f" stroke-width="3"/>
+<line x1="740" y1="288" x2="740" y2="280" stroke="#86b46f" stroke-width="3"/>
+<line x1="750" y1="289" x2="750" y2="281" stroke="#86b46f" stroke-width="3"/>
+<line x1="760" y1="289" x2="760" y2="281" stroke="#86b46f" stroke-width="3"/>
+<line x1="770" y1="290" x2="770" y2="282" stroke="#86b46f" stroke-width="3"/>
+<line x1="780" y1="290" x2="780" y2="282" stroke="#86b46f" stroke-width="3"/>
+<line x1="790" y1="291" x2="790" y2="283" stroke="#86b46f" stroke-width="3"/>
+<text x="712" y="316" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328"><tspan font-weight="bold">オアシス</tspan><tspan font-size="15">（集落・畑）</tspan></text>
+</g>
+<g data-step="4">
+<rect x="596" y="84" width="192" height="112" rx="10" fill="#fbfaf6" stroke="#5f9150" stroke-width="2"/>
+<text x="692" y="106" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >立体的な農業</text>
+<rect x="610" y="119" width="14" height="14" fill="#5f9150"/><text x="632" y="132" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >上：ナツメヤシ</text>
+<rect x="610" y="143" width="14" height="14" fill="#86b46f"/><text x="632" y="156" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >中：果樹</text>
+<rect x="610" y="167" width="14" height="14" fill="#b5cf98"/><text x="632" y="180" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >下：小麦・野菜</text>
+<line x1="700" y1="196" x2="700" y2="218" stroke="#1f2328" stroke-width="1"/>
+</g>
+<g data-step="5">
+<rect x="420" y="372" width="290" height="58" rx="8" fill="#fbfaf6" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="434" y="396" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >乾燥地域の国：使う水の多くが</text>
+<text x="434" y="420" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold" >農業用（かんがい）</text>
+</g><text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

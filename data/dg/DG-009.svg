@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d9443"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<!-- 海 -->
+<ellipse cx="335" cy="318" rx="215" ry="20" fill="#8fc1e3"/>
+<text x="335" y="324" font-size="15" fill="#1f2328" text-anchor="middle">地中海</text>
+<text x="120" y="262" font-size="15" fill="#4f8fc9" text-anchor="middle">大西洋</text>
+<!-- 受入国 -->
+<rect x="205" y="85" width="90" height="40" rx="8" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="250" y="111" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">英国</text>
+<rect x="205" y="195" width="110" height="40" rx="8" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="260" y="221" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">フランス</text>
+<rect x="375" y="148" width="95" height="40" rx="8" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="422" y="174" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ドイツ</text>
+<!-- step1 フランス -->
+<g data-step="1">
+  <rect x="190" y="362" width="120" height="38" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+  <text x="250" y="387" font-size="18" fill="#1f2328" text-anchor="middle">マグレブ</text>
+  <text x="250" y="422" font-size="15" fill="#1f2328" text-anchor="middle">アルジェリア・モロッコ</text>
+  <rect x="25" y="370" width="110" height="38" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+  <text x="80" y="395" font-size="18" fill="#1f2328" text-anchor="middle">西アフリカ</text>
+  <line x1="252" y1="360" x2="258" y2="240" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <line x1="100" y1="368" x2="218" y2="241" stroke="#e0603a" stroke-width="4" marker-end="url(#mo)"/>
+</g>
+<!-- step2 ドイツ -->
+<g data-step="2">
+  <rect x="455" y="242" width="95" height="38" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="502" y="267" font-size="18" fill="#1f2328" text-anchor="middle">南東欧</text>
+  <rect x="620" y="282" width="90" height="38" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="665" y="307" font-size="18" fill="#1f2328" text-anchor="middle">トルコ</text>
+  <line x1="490" y1="240" x2="440" y2="194" stroke="#2f6fd0" stroke-width="5" marker-end="url(#mb)"/>
+  <line x1="635" y1="280" x2="476" y2="182" stroke="#2f6fd0" stroke-width="5" marker-end="url(#mb)"/>
+</g>
+<!-- step3 英国 -->
+<g data-step="3">
+  <rect x="25" y="105" width="105" height="38" rx="8" fill="#fff" stroke="#5d9443" stroke-width="2"/>
+  <text x="77" y="130" font-size="18" fill="#1f2328" text-anchor="middle">カリブ海</text>
+  <rect x="660" y="22" width="110" height="38" rx="8" fill="#fff" stroke="#5d9443" stroke-width="2"/>
+  <text x="715" y="47" font-size="18" fill="#1f2328" text-anchor="middle">南アジア</text>
+  <line x1="132" y1="120" x2="199" y2="108" stroke="#5d9443" stroke-width="5" marker-end="url(#mv)"/>
+  <path d="M 656 38 Q 420 10 292 80" fill="none" stroke="#5d9443" stroke-width="5" marker-end="url(#mv)"/>
+</g>
+<!-- step4 ポーランド -->
+<g data-step="4">
+  <rect x="545" y="95" width="115" height="38" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="602" y="120" font-size="18" fill="#1f2328" text-anchor="middle">ポーランド</text>
+  <path d="M 541 108 Q 420 62 301 100" fill="none" stroke="#1f2328" stroke-width="6" stroke-dasharray="12 6" marker-end="url(#mk)"/>
+</g>
+<!-- 凡例 -->
+<g data-step="1"><line x1="545" y1="338" x2="575" y2="338" stroke="#e0603a" stroke-width="5"/><text x="583" y="344" font-size="15" fill="#1f2328">仏：旧植民地から</text></g>
+<g data-step="2"><line x1="545" y1="361" x2="575" y2="361" stroke="#2f6fd0" stroke-width="5"/><text x="583" y="367" font-size="15" fill="#1f2328">独：労働者募集協定</text></g>
+<g data-step="3"><line x1="545" y1="384" x2="575" y2="384" stroke="#5d9443" stroke-width="5"/><text x="583" y="390" font-size="15" fill="#1f2328">英：旧植民地（英連邦）</text></g>
+<g data-step="4"><line x1="545" y1="407" x2="575" y2="407" stroke="#1f2328" stroke-width="5" stroke-dasharray="8 4"/><text x="583" y="413" font-size="15" fill="#1f2328">2004年EU拡大後に急増</text></g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

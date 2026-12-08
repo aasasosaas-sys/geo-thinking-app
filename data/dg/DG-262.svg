@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<pattern id="hz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#2f6fd0" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#2f6fd0" stroke-width="3"/></pattern>
+<pattern id="dt" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#8a96a8" fill-opacity="0.25"/><circle cx="4.5" cy="4.5" r="2" fill="#5b6575"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ハザードマップの読み方：凡例 → 位置 → 地形</text>
+
+<!-- base map -->
+<rect x="24" y="56" width="516" height="364" fill="#efe6d1"/>
+<path d="M24,56 L540,56 L540,150 Q480,165 440,150 Q400,170 340,140 Q260,175 180,150 Q100,170 24,150 Z" fill="#b89a6a" fill-opacity="0.75"/>
+<path d="M24,340 Q150,332 290,342 L380,342 L380,395 L500,395 L500,342 L540,342 L540,420 L24,420 Z" fill="#8fc1e3"/>
+<rect x="380" y="342" width="120" height="53" fill="#efe6d1" stroke="#8a96a8" stroke-width="1.5"/>
+<path d="M150,56 C160,110 140,140 170,180 C200,220 250,230 240,270 C232,300 270,320 290,345" fill="none" stroke="#4f8fc9" stroke-width="9"/>
+<path d="M430,90 L430,152" stroke="#4f8fc9" stroke-width="3"/>
+<rect x="24" y="56" width="516" height="364" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+
+<!-- step1: legend -->
+<g data-step="1">
+<text x="560" y="84" font-size="18" font-weight="bold" fill="#1f2328">まず凡例を確認</text>
+<rect x="560" y="110" width="30" height="20" fill="url(#hz)" stroke="#2f6fd0"/>
+<text x="600" y="127" font-size="18" fill="#1f2328">津波</text>
+<rect x="560" y="164" width="30" height="20" fill="#4f8fc9" fill-opacity="0.5" stroke="#4f8fc9"/>
+<text x="600" y="181" font-size="18" fill="#1f2328">洪水</text>
+<rect x="560" y="218" width="30" height="20" fill="#e0603a" fill-opacity="0.45" stroke="#e0603a"/>
+<text x="600" y="235" font-size="18" fill="#1f2328">土石流</text>
+<rect x="560" y="272" width="30" height="20" fill="url(#dt)" stroke="#8a96a8"/>
+<text x="600" y="289" font-size="18" fill="#1f2328">液状化</text>
+</g>
+
+<!-- step2: position + landforms -->
+<g data-step="2">
+<text x="70" y="100" font-size="18" fill="#1f2328">山地</text>
+<text x="478" y="200" font-size="15" fill="#1f2328">谷口</text>
+<text x="112" y="208" font-size="15" fill="#1f2328">川</text>
+<text x="40" y="280" font-size="15" fill="#1f2328">海沿いの低地</text>
+<text x="80" y="400" font-size="18" fill="#1f2328">海</text>
+<text x="440" y="413" font-size="15" fill="#1f2328" text-anchor="middle">埋立地</text>
+<path d="M264,256 L264,242 L273,234 L282,242 L282,256 Z" fill="#e0603a" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="336" y1="244" x2="286" y2="247" stroke="#1f2328" stroke-width="1.5"/>
+<text x="340" y="250" font-size="18" font-weight="bold" fill="#e0603a">自分の家</text>
+</g>
+
+<!-- step3: hazards -->
+<g data-step="3">
+<path d="M24,300 Q200,292 380,305 L380,342 L290,342 Q150,332 24,340 Z" fill="url(#hz)"/>
+<path d="M160,170 C190,215 210,220 205,270 C200,300 230,330 250,342 L330,342 C300,315 285,290 285,260 C290,225 230,200 195,165 Z" fill="#4f8fc9" fill-opacity="0.45"/>
+<path d="M430,152 L385,215 Q430,232 475,215 Z" fill="#e0603a" fill-opacity="0.45"/>
+<rect x="380" y="342" width="120" height="53" fill="url(#dt)"/>
+<text x="600" y="149" font-size="15" fill="#2f6fd0">→ 海沿いの低地</text>
+<text x="600" y="203" font-size="15" fill="#2f6fd0">→ 川沿いの低地</text>
+<text x="600" y="257" font-size="15" fill="#e0603a">→ 谷口（扇状地）</text>
+<text x="600" y="311" font-size="15" fill="#5b6575">→ 埋立地・旧河道</text>
+</g>
+
+<!-- step4: unmarked is not safe -->
+<g data-step="4">
+<path d="M525,165 C520,220 528,280 530,342" fill="none" stroke="#4f8fc9" stroke-width="3"/>
+<circle cx="526" cy="255" r="12" fill="#ffffff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="526" y="261" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">?</text>
+<text x="508" y="292" font-size="15" fill="#e0603a" text-anchor="end">記載なし</text>
+<rect x="556" y="330" width="224" height="88" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="568" y="356" font-size="18" font-weight="bold" fill="#e0603a">記載なし≠安全</text>
+<text x="568" y="380" font-size="15" fill="#1f2328">想定は一部の条件だけ</text>
+<text x="568" y="402" font-size="15" fill="#1f2328">ハード＋ソフト対策で備える</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

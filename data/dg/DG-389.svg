@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">伐採した木は何に使われるか</text>
+<!-- legend -->
+<rect x="24" y="56" width="18" height="18" fill="#e0603a"/>
+<text x="48" y="71" font-size="18" fill="#1f2328">薪炭材（燃料）</text>
+<rect x="200" y="56" width="18" height="18" fill="#b89a6a"/>
+<text x="224" y="71" font-size="18" fill="#1f2328">用材（建築・紙）</text>
+
+<!-- step1: developing countries -->
+<g data-step="1">
+<text x="60" y="112" font-size="20" font-weight="bold" fill="#1f2328">途上国</text>
+<rect x="60" y="122" width="340" height="46" fill="#e0603a"/>
+<rect x="400" y="122" width="80" height="46" fill="#b89a6a"/>
+<text x="230" y="152" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">薪炭材</text>
+<text x="60" y="192" font-size="15" fill="#1f2328">調理・暖房の燃料として使う（ガス・電気の普及が遅れている）</text>
+</g>
+
+<!-- step2: developed / resource countries -->
+<g data-step="2">
+<text x="60" y="300" font-size="20" font-weight="bold" fill="#1f2328">先進国・森林資源の豊かな国</text>
+<rect x="60" y="310" width="70" height="46" fill="#e0603a"/>
+<rect x="130" y="310" width="350" height="46" fill="#b89a6a"/>
+<text x="305" y="340" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">用材</text>
+<text x="60" y="380" font-size="15" fill="#1f2328">製材（建築）・パルプ（紙）として使う</text>
+</g>
+
+<!-- step3: change with development -->
+<g data-step="3">
+<line x1="36" y1="150" x2="36" y2="330" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<text x="60" y="232" font-size="18" font-weight="bold" fill="#1f2328">経済発展：燃料は薪・炭→ガス・電気へ</text>
+<text x="60" y="256" font-size="15" fill="#1f2328">製材・製紙などの産業が発達すると用材が増える</text>
+</g>
+
+<!-- step4: Asia -->
+<g data-step="4">
+<rect x="514" y="96" width="266" height="318" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="647" y="128" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">アジア</text>
+<path d="M647,232 L647,152 A80,80 0 1 1 607,301.3 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M647,232 L607,301.3 A80,80 0 0 1 647,152 Z" fill="#b89a6a" stroke="#fbfaf6" stroke-width="2"/>
+<text x="690" y="246" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">薪炭材</text>
+<text x="604" y="232" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">用材</text>
+<text x="647" y="346" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">人口が多く薪炭材が多い</text>
+<text x="647" y="372" font-size="15" fill="#1f2328" text-anchor="middle">総伐採量も地域別で最大級</text>
+<text x="647" y="394" font-size="15" fill="#1f2328" text-anchor="middle">（用材も多い）</text>
+</g>
+<text x="24" y="440" font-size="15" fill="#8a96a8">帯・円の割合は模式的</text>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

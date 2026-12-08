@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="bold" text-anchor="middle">駅前のバス結節点と都市交通の整備</text>
+
+<rect x="20" y="50" width="460" height="330" rx="8" fill="#f1ebdd" stroke="#8a96a8"/>
+<line x1="20" y1="215" x2="480" y2="215" stroke="#1f2328" stroke-width="8"/>
+<line x1="20" y1="215" x2="480" y2="215" stroke="#fff" stroke-width="3" stroke-dasharray="14 14"/>
+<text x="30" y="203" font-size="18" font-weight="bold">鉄道</text>
+
+<g data-step="1">
+<g stroke="#2f6fd0" stroke-width="5" stroke-linecap="round">
+<line x1="250" y1="215" x2="70" y2="70"/>
+<line x1="250" y1="215" x2="250" y2="62"/>
+<line x1="250" y1="215" x2="430" y2="70"/>
+<line x1="250" y1="215" x2="465" y2="130"/>
+<line x1="250" y1="215" x2="440" y2="368"/>
+<line x1="250" y1="215" x2="300" y2="372"/>
+</g>
+<g fill="#2f6fd0"><circle cx="70" cy="70" r="7"/><circle cx="250" cy="62" r="7"/><circle cx="430" cy="70" r="7"/><circle cx="465" cy="130" r="7"/><circle cx="440" cy="368" r="7"/><circle cx="300" cy="372" r="7"/></g>
+<text x="262" y="105" font-size="18" font-weight="bold">駅前に</text>
+<text x="262" y="128" font-size="18" font-weight="bold">路線が集中</text>
+</g>
+
+<rect x="226" y="198" width="48" height="34" rx="6" fill="#fff" stroke="#1f2328" stroke-width="3"/>
+<text x="250" y="222" font-size="19" font-weight="bold" text-anchor="middle">駅</text>
+
+<g data-step="2">
+<g fill="#b89a6a">
+<rect x="70" y="300" width="18" height="14"/><rect x="100" y="300" width="18" height="14"/><rect x="130" y="300" width="18" height="14"/>
+<rect x="85" y="328" width="18" height="14"/><rect x="115" y="328" width="18" height="14"/><rect x="145" y="328" width="18" height="14"/>
+</g>
+<path d="M236,232 L190,268 L60,282 L48,356 L180,362 L212,296 L244,234" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="9 6" stroke-linejoin="round"/>
+</g>
+
+<g data-step="1">
+<line x1="30" y1="400" x2="70" y2="400" stroke="#2f6fd0" stroke-width="5"/>
+<text x="80" y="406" font-size="17">民営バス：採算のとれる幹線</text>
+</g>
+<g data-step="2">
+<line x1="30" y1="428" x2="70" y2="428" stroke="#e0603a" stroke-width="4" stroke-dasharray="9 6"/>
+<text x="80" y="434" font-size="17">コミュニティバス：住宅地・撤退地域を補う</text>
+</g>
+
+<g data-step="3">
+<text x="640" y="68" font-size="19" font-weight="bold" text-anchor="middle">新興国の大都市では</text>
+<rect x="510" y="82" width="260" height="56" rx="8" fill="#eceff3" stroke="#8a96a8"/>
+<text x="640" y="117" font-size="18" text-anchor="middle">都心で渋滞が深刻</text>
+<line x1="640" y1="140" x2="640" y2="166" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="510" y="170" width="260" height="78" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="640" y="202" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">① バス専用レーン</text>
+<text x="640" y="230" font-size="15" text-anchor="middle">低コスト・短期間で導入</text>
+</g>
+<g data-step="4">
+<line x1="640" y1="250" x2="640" y2="276" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="510" y="280" width="260" height="78" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="640" y="312" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">② 地下鉄・高架鉄道</text>
+<text x="640" y="340" font-size="15" text-anchor="middle">大量輸送・環境負荷が小さい</text>
+</g>
+
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

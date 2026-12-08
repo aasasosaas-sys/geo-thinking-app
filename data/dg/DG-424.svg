@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">集団間の格差はどう生まれ、どう是正するか</text>
+
+<!-- step1: カースト制 -->
+<g data-step="1">
+<text x="24" y="102" font-size="18" font-weight="bold" fill="#1f2328">インド</text>
+<rect x="130" y="66" width="250" height="60" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="255" y="92" font-size="18" fill="#1f2328" text-anchor="middle">身分と職業が世襲で</text>
+<text x="255" y="116" font-size="18" fill="#1f2328" text-anchor="middle">結び付く（カースト制）</text>
+<line x1="384" y1="96" x2="436" y2="96" stroke="#1f2328" stroke-width="2.5" marker-end="url(#mk)"/>
+<rect x="440" y="66" width="220" height="60" rx="8" fill="#f6e3dc" stroke="#e0603a" stroke-width="1.5"/>
+<text x="550" y="92" font-size="18" fill="#1f2328" text-anchor="middle">就く職業が</text>
+<text x="550" y="116" font-size="18" fill="#1f2328" text-anchor="middle">固定されやすい</text>
+</g>
+
+<!-- step2: 先住民 -->
+<g data-step="2">
+<text x="24" y="190" font-size="18" font-weight="bold" fill="#1f2328">先住民</text>
+<rect x="130" y="154" width="250" height="60" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="255" y="180" font-size="18" fill="#1f2328" text-anchor="middle">歴史的な要因</text>
+<text x="255" y="204" font-size="15" fill="#1f2328" text-anchor="middle">（土地を失うなど）</text>
+<line x1="384" y1="184" x2="436" y2="184" stroke="#1f2328" stroke-width="2.5" marker-end="url(#mk)"/>
+<rect x="440" y="154" width="220" height="60" rx="8" fill="#f6e3dc" stroke="#e0603a" stroke-width="1.5"/>
+<text x="550" y="180" font-size="18" fill="#1f2328" text-anchor="middle">失業率が高い</text>
+<text x="550" y="204" font-size="18" fill="#1f2328" text-anchor="middle">進学率が低い</text>
+</g>
+
+<!-- step3: マレーシアの格差 -->
+<g data-step="3">
+<text x="24" y="282" font-size="18" font-weight="bold" fill="#1f2328">マレー</text>
+<text x="24" y="304" font-size="18" font-weight="bold" fill="#1f2328">シア</text>
+<rect x="130" y="242" width="160" height="80" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="210" y="276" font-size="18" fill="#1f2328" text-anchor="middle">華人が商業・</text>
+<text x="210" y="300" font-size="18" fill="#1f2328" text-anchor="middle">金融で影響力</text>
+<line x1="294" y1="282" x2="326" y2="282" stroke="#1f2328" stroke-width="2.5" marker-end="url(#mk)"/>
+<rect x="330" y="242" width="150" height="80" rx="8" fill="#f6e3dc" stroke="#e0603a" stroke-width="1.5"/>
+<text x="405" y="276" font-size="18" fill="#1f2328" text-anchor="middle">マレー系との</text>
+<text x="405" y="300" font-size="18" fill="#1f2328" text-anchor="middle">経済格差</text>
+</g>
+
+<!-- step4: ブミプトラ政策 -->
+<g data-step="4">
+<line x1="484" y1="282" x2="516" y2="282" stroke="#e0603a" stroke-width="3" marker-end="url(#mo)"/>
+<rect x="520" y="234" width="256" height="96" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="648" y="260" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">ブミプトラ政策</text>
+<text x="648" y="282" font-size="15" fill="#1f2328" text-anchor="middle">（1970年代〜）</text>
+<text x="648" y="306" font-size="15" fill="#1f2328" text-anchor="middle">雇用・教育・企業の持ち株で</text>
+<text x="648" y="324" font-size="15" fill="#1f2328" text-anchor="middle">マレー系などを優遇</text>
+</g>
+
+<!-- step5: 共通の見方 -->
+<g data-step="5">
+<rect x="130" y="352" width="560" height="68" rx="8" fill="#eef3fa" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="146" y="380" font-size="18" fill="#1f2328">格差は歴史や制度から生まれ、政策で是正が図られる</text>
+<text x="146" y="406" font-size="15" fill="#1f2328">東南アジアの華人の経済力は、各国の民族関係や優遇政策の背景になる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

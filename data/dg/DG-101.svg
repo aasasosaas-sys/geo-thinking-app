@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">スラムはなぜ斜面・低湿地にできるか</text>
+<!-- ground cross-section -->
+<path d="M20,220 H260 L420,322 H515 Q540,355 565,322 H640 L700,308 H780 V368 H20 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M515,322 Q540,355 565,322 Z" fill="#4f8fc9"/>
+<text x="540" y="390" font-size="15" fill="#4f8fc9" text-anchor="middle">川</text>
+<g fill="#8a96a8" stroke="#1f2328" stroke-width="0.8">
+<rect x="40" y="150" width="30" height="70"/><rect x="78" y="110" width="34" height="110"/><rect x="120" y="135" width="30" height="85"/><rect x="158" y="118" width="32" height="102"/><rect x="198" y="165" width="22" height="55"/>
+</g>
+<text x="130" y="390" font-size="18" fill="#1f2328" text-anchor="middle">都心（業務地区）</text>
+<!-- step1 -->
+<g data-step="1">
+<line x1="775" y1="92" x2="590" y2="92" stroke="#1f2328" stroke-width="4" marker-end="url(#a)"/>
+<text x="770" y="78" font-size="18" fill="#1f2328" text-anchor="end">農村から人口が流入</text>
+<line x1="590" y1="92" x2="240" y2="92" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 5"/>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<rect x="34" y="56" width="196" height="46" rx="6" fill="#ffffff" stroke="#2f6fd0"/>
+<text x="132" y="77" font-size="16" fill="#2f6fd0" text-anchor="middle" font-weight="bold">正規雇用（工場・</text>
+<text x="132" y="96" font-size="16" fill="#2f6fd0" text-anchor="middle" font-weight="bold">オフィス）の枠は小さい</text>
+<g stroke="#1f2328" stroke-width="0.8"><rect x="226" y="204" width="14" height="16" fill="#ffffff"/><path d="M222,204 L244,204 L240,196 L226,196 z" fill="#e0603a"/><rect x="244" y="204" width="12" height="16" fill="#ffffff"/></g>
+<line x1="275" y1="165" x2="246" y2="194" stroke="#1f2328" stroke-width="1"/>
+<text x="278" y="152" font-size="18" fill="#1f2328">露店・日雇い</text>
+<text x="278" y="172" font-size="15" fill="#1f2328">＝インフォーマル部門</text>
+</g>
+<!-- step3 -->
+<g data-step="3">
+<rect x="268" y="215" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M267,215 L275.5,209 L284,215 z" fill="#e0603a"/>
+<rect x="286" y="227" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M285,227 L293.5,221 L302,227 z" fill="#e0603a"/>
+<rect x="304" y="238" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M303,238 L311.5,232 L320,238 z" fill="#e0603a"/>
+<rect x="322" y="250" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M321,250 L329.5,244 L338,250 z" fill="#e0603a"/>
+<rect x="340" y="261" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M339,261 L347.5,255 L356,261 z" fill="#e0603a"/>
+<rect x="358" y="272" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M357,272 L365.5,266 L374,272 z" fill="#e0603a"/>
+<rect x="376" y="284" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M375,284 L383.5,278 L392,284 z" fill="#e0603a"/>
+<rect x="394" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M393,295 L401.5,289 L410,295 z" fill="#e0603a"/>
+<rect x="430" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M429,309 L437.5,303 L446,309 z" fill="#e0603a"/>
+<rect x="449" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M448,309 L456.5,303 L465,309 z" fill="#e0603a"/>
+<rect x="468" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M467,309 L475.5,303 L484,309 z" fill="#e0603a"/>
+<rect x="487" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M486,309 L494.5,303 L503,309 z" fill="#e0603a"/>
+<rect x="580" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M579,309 L587.5,303 L596,309 z" fill="#e0603a"/>
+<rect x="599" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M598,309 L606.5,303 L615,309 z" fill="#e0603a"/>
+<rect x="618" y="309" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M617,309 L625.5,303 L634,309 z" fill="#e0603a"/>
+<rect x="668" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M667,295 L675.5,289 L684,295 z" fill="#e0603a"/>
+<rect x="688" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M687,295 L695.5,289 L704,295 z" fill="#e0603a"/>
+<rect x="708" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M707,295 L715.5,289 L724,295 z" fill="#e0603a"/>
+<rect x="728" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M727,295 L735.5,289 L744,295 z" fill="#e0603a"/>
+<rect x="748" y="295" width="15" height="13" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/><path d="M747,295 L755.5,289 L764,295 z" fill="#e0603a"/>
+<text x="318" y="215" font-size="18" fill="#e0603a">急斜面</text>
+<text x="520" y="272" font-size="18" fill="#e0603a" text-anchor="middle">川沿いの低湿地</text>
+<text x="720" y="275" font-size="18" fill="#e0603a" text-anchor="middle">周縁の未利用地</text>
+<text x="400" y="414" font-size="17" fill="#1f2328" text-anchor="middle">地価が安く管理がゆるい土地に、住民が自力で家を建てる</text>
+</g>
+<!-- step4 -->
+<g data-step="4">
+<path d="M420,300 H640 V322 H420 Z" fill="#8fc1e3" fill-opacity="0.55" stroke="#2f6fd0" stroke-dasharray="5 4"/>
+<text x="640" y="250" font-size="17" fill="#2f6fd0" font-weight="bold" text-anchor="middle">洪水</text>
+<line x1="633" y1="256" x2="612" y2="294" stroke="#2f6fd0" stroke-width="1"/>
+<line x1="352" y1="234" x2="418" y2="276" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="398" y="246" font-size="17" fill="#e0603a" font-weight="bold">地すべり</text>
+<text x="400" y="438" font-size="17" fill="#1f2328" text-anchor="middle">上下水道・電気などの整備が不足しがち</text>
+</g>
+<text x="782" y="438" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

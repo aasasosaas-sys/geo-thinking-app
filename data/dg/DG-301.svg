@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<g data-step="1">
+<text x="30" y="34" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">通常の取引</text>
+<text x="135" y="34" font-size="15" fill="#8a96a8" text-anchor="start">（黒い矢印＝作物の流れ）</text>
+<rect x="30" y="48" width="120" height="50" rx="8" fill="#eef6e8" stroke="#5d8a47" stroke-width="1.5"/>
+<text x="90" y="80" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">生産者</text>
+<line x1="152" y1="73" x2="184" y2="73" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="188" y="48" width="120" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="248" y="80" font-size="18" fill="#1f2328" text-anchor="middle">仲買人</text>
+<line x1="310" y1="73" x2="342" y2="73" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="346" y="48" width="120" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="406" y="80" font-size="18" fill="#1f2328" text-anchor="middle">輸出業者</text>
+<line x1="468" y1="73" x2="500" y2="73" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="504" y="48" width="120" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="564" y="80" font-size="18" fill="#1f2328" text-anchor="middle">先進国の企業</text>
+<line x1="626" y1="73" x2="658" y2="73" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="662" y="48" width="108" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="716" y="80" font-size="18" fill="#1f2328" text-anchor="middle">消費者</text>
+</g>
+<g data-step="2">
+<path d="M40,188 L62,150 L84,176 L106,128 L128,196 L150,160" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="36" y1="200" x2="160" y2="200" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="95" y="222" font-size="15" fill="#1f2328" text-anchor="middle">国際価格が上下</text>
+<line x1="95" y1="122" x2="95" y2="104" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="180" y="140" font-size="18" fill="#1f2328" text-anchor="start">価格が下がると、その影響を</text>
+<text x="180" y="164" font-size="18" fill="#1f2328" text-anchor="start">生産者がまともに受ける</text>
+<text x="180" y="192" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">→ 収入が不安定</text>
+</g>
+<g data-step="3">
+<line x1="20" y1="240" x2="780" y2="240" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="30" y="270" font-size="18" fill="#5d8a47" text-anchor="start" font-weight="bold">フェアトレード</text>
+<text x="180" y="270" font-size="15" fill="#1f2328" text-anchor="start">コーヒー・カカオ・バナナ・綿花など</text>
+<rect x="30" y="284" width="170" height="54" rx="8" fill="#eef6e8" stroke="#5d8a47" stroke-width="1.5"/>
+<text x="115" y="308" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">生産者</text>
+<text x="115" y="328" font-size="15" fill="#1f2328" text-anchor="middle">（協同組合など）</text>
+<line x1="202" y1="311" x2="416" y2="311" stroke="#5d8a47" stroke-width="4" marker-end="url(#av)"/>
+<text x="309" y="302" font-size="18" fill="#5d8a47" text-anchor="middle" font-weight="bold">最低価格を保証して買う</text>
+<rect x="420" y="284" width="170" height="54" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="505" y="316" font-size="18" fill="#1f2328" text-anchor="middle">認証団体・企業</text>
+<line x1="592" y1="311" x2="656" y2="311" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="660" y="284" width="110" height="54" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="715" y="316" font-size="18" fill="#1f2328" text-anchor="middle">消費者</text>
+<text x="309" y="332" font-size="15" fill="#1f2328" text-anchor="middle">長期・継続の契約</text>
+</g>
+<g data-step="4">
+<path d="M715,340 L715,364 L115,364 L115,344" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="340" y="386" font-size="15" fill="#e0603a" text-anchor="middle">消費者が適正な価格を払う</text>
+<text x="30" y="394" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">生産者の収入が安定</text>
+<text x="30" y="418" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">→ 生活向上・自立</text>
+</g>
+<g data-step="5">
+<rect x="465" y="376" width="270" height="50" rx="8" fill="#ffffff" stroke="#b89a6a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="600" y="397" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">別の方法：地理的表示（GI）</text>
+<text x="600" y="417" font-size="15" fill="#1f2328" text-anchor="middle">産地名を守りブランド価値を高める</text>
+</g>
+<text x="786" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

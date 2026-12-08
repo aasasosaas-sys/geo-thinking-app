@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="us"><path d="M33,67 L39,90 L37,136 L35,153 L52,181 L68,215 L98,238 L119,236 L150,251 L174,251 L189,245 L206,269 L219,275 L233,267 L249,292 L270,309 L267,288 L291,271 L298,268 L322,273 L338,274 L334,262 L348,260 L371,268 L383,264 L394,281 L395,297 L408,317 L416,310 L412,282 L405,257 L424,230 L456,209 L449,189 L452,175 L469,160 L469,151 L488,143 L503,139 L498,129 L501,117 L529,106 L522,81 L510,78 L495,101 L463,103 L449,112 L425,122 L426,127 L391,136 L396,125 L395,100 L377,88 L345,68 L334,71 L286,60 L47,60 Z"/></clipPath>
+</defs>
+<!-- 米国本土（簡略） -->
+<path d="M33,67 L39,90 L37,136 L35,153 L52,181 L68,215 L98,238 L119,236 L150,251 L174,251 L189,245 L206,269 L219,275 L233,267 L249,292 L270,309 L267,288 L291,271 L298,268 L322,273 L338,274 L334,262 L348,260 L371,268 L383,264 L394,281 L395,297 L408,317 L416,310 L412,282 L405,257 L424,230 L456,209 L449,189 L452,175 L469,160 L469,151 L488,143 L503,139 L498,129 L501,117 L529,106 L522,81 L510,78 L495,101 L463,103 L449,112 L425,122 L426,127 L391,136 L396,125 L395,100 L377,88 L345,68 L334,71 L286,60 L47,60 Z" fill="#efe6d2" stroke="#b89a6a" stroke-width="2"/>
+<!-- step3 地域 -->
+<g data-step="3">
+  <g clip-path="url(#us)">
+    <rect x="20" y="198" width="520" height="130" fill="#e0603a" opacity="0.22"/>
+    <ellipse cx="420" cy="142" rx="82" ry="30" fill="#8a96a8" opacity="0.45"/>
+  </g>
+  <line x1="470" y1="36" x2="455" y2="118" stroke="#1f2328" stroke-width="1.5"/>
+  <text x="470" y="30" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ラストベルト</text>
+  <text x="250" y="350" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">サンベルト（南部・西部）</text>
+  <path d="M 400 165 Q 370 240 285 256" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <path d="M 432 166 Q 442 225 410 272" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <path d="M 350 134 Q 225 100 150 214" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <text x="560" y="44" font-size="18" font-weight="bold" fill="#1f2328">北東部・五大湖沿岸</text>
+  <text x="560" y="66" font-size="15" fill="#1f2328">鉄鋼・自動車などの製造業が</text>
+  <text x="560" y="86" font-size="15" fill="#1f2328">衰退 → 企業と人が流出</text>
+</g>
+<!-- step1・2 人口重心 -->
+<g data-step="1">
+  <circle cx="346" cy="171" r="8" fill="#1f2328"/>
+  <text x="338" y="160" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">1950年</text>
+</g>
+<g data-step="2">
+  <line x1="340" y1="174" x2="322" y2="181" stroke="#1f2328" stroke-width="3" marker-end="url(#mk)"/>
+  <circle cx="312" cy="184" r="8" fill="#e0603a" stroke="#1f2328" stroke-width="2"/>
+  <text x="298" y="202" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">2010年</text>
+  <text x="560" y="398" font-size="15" fill="#1f2328">● 人口重心：人口の分布の</text>
+  <text x="560" y="418" font-size="15" fill="#1f2328">　つり合う点（南西へ移動）</text>
+</g>
+<!-- step4 理由 -->
+<g data-step="4">
+  <text x="560" y="130" font-size="18" font-weight="bold" fill="#e0603a">サンベルトに集まる理由</text>
+  <text x="560" y="160" font-size="18" fill="#1f2328">・温暖な気候</text>
+  <text x="560" y="188" font-size="18" fill="#1f2328">・安い土地と労働力</text>
+  <text x="560" y="216" font-size="18" fill="#1f2328">・労働組合が弱い</text>
+  <text x="560" y="244" font-size="18" fill="#1f2328">・先端産業の立地</text>
+  <text x="575" y="264" font-size="15" fill="#1f2328">（航空宇宙・電子など）</text>
+  <text x="560" y="292" font-size="18" fill="#1f2328">・退職者の移住</text>
+</g>
+<!-- step5 黒人の大移動 -->
+<g data-step="5">
+  <path d="M 331 240 Q 365 195 354 146" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#mb)"/>
+  <path d="M 337 240 Q 405 200 392 142" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#mb)"/>
+  <circle cx="352" cy="137" r="5" fill="#2f6fd0"/>
+  <circle cx="391" cy="132" r="5" fill="#2f6fd0"/>
+  <line x1="270" y1="36" x2="350" y2="132" stroke="#2f6fd0" stroke-width="1.5"/>
+  <text x="270" y="30" font-size="18" fill="#2f6fd0" text-anchor="middle">シカゴ</text>
+  <line x1="365" y1="36" x2="389" y2="127" stroke="#2f6fd0" stroke-width="1.5"/>
+  <text x="365" y="30" font-size="18" fill="#2f6fd0" text-anchor="middle">デトロイト</text>
+  <text x="560" y="330" font-size="18" font-weight="bold" fill="#2f6fd0">黒人の大移動（20世紀）</text>
+  <text x="560" y="352" font-size="15" fill="#1f2328">南部 → 北部の工業都市（逆向き）</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

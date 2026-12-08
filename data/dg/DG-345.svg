@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<clipPath id="cc"><polygon points="330.0,87.5 316.0,119.0 326.0,161.0 352.0,203.0 380.0,245.0 392.0,287.0 410.0,318.5 440.0,350.0 462.0,366.8 470.0,366.8 488.0,350.0 520.0,318.5 545.0,287.0 560.0,245.0 585.0,203.0 612.0,161.0 624.0,119.0 614.0,87.5"/></clipPath>
+</defs>
+<text x="24" y="30" font-size="22" font-weight="bold" fill="#1f2328">仮想大陸の気候区</text>
+<line x1="20" y1="119.0" x2="780" y2="119.0" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="780" y="115.0" font-size="15" fill="#8a96a8" text-anchor="end">北緯60度</text>
+<line x1="20" y1="182.0" x2="780" y2="182.0" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="780" y="178.0" font-size="15" fill="#8a96a8" text-anchor="end">北緯30度</text>
+<line x1="20" y1="245.0" x2="780" y2="245.0" stroke="#8a96a8" stroke-width="1" stroke-dasharray="none"/>
+<text x="780" y="241.0" font-size="15" fill="#8a96a8" text-anchor="end">赤道</text>
+<line x1="20" y1="308.0" x2="780" y2="308.0" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="780" y="304.0" font-size="15" fill="#8a96a8" text-anchor="end">南緯30度</text>
+<line x1="20" y1="371.0" x2="780" y2="371.0" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="780" y="367.0" font-size="15" fill="#8a96a8" text-anchor="end">南緯60度</text>
+<polygon points="330.0,87.5 316.0,119.0 326.0,161.0 352.0,203.0 380.0,245.0 392.0,287.0 410.0,318.5 440.0,350.0 462.0,366.8 470.0,366.8 488.0,350.0 520.0,318.5 545.0,287.0 560.0,245.0 585.0,203.0 612.0,161.0 624.0,119.0 614.0,87.5" fill="#f1ebdd"/>
+<polygon data-step="5" points="300.0,161.0 300.0,106.4 650.0,106.4 650.0,161.0" fill="#a88fc9" clip-path="url(#cc)"/>
+<polygon data-step="5" points="545.0,161.0 545.0,106.4 650.0,106.4 650.0,161.0" fill="#d2a8d8" clip-path="url(#cc)"/>
+<polygon data-step="4" points="300.0,207.2 300.0,188.3 650.0,188.3 650.0,207.2" fill="#c9b8e3" clip-path="url(#cc)"/>
+<polygon data-step="4" points="440.0,190.4 440.0,161.0 650.0,161.0 650.0,190.4" fill="#7fb8e0" clip-path="url(#cc)"/>
+<polygon data-step="4" points="440.0,287.0 440.0,329.0 650.0,329.0 650.0,287.0" fill="#7fb8e0" clip-path="url(#cc)"/>
+<polygon data-step="3" points="300.0,161.0 300.0,114.8 395.0,114.8 410.0,161.0" fill="#a9d4c4" clip-path="url(#cc)"/>
+<polygon data-step="3" points="300.0,182.0 300.0,159.9 430.0,159.9 430.0,182.0" fill="#e6d84f" clip-path="url(#cc)"/>
+<polygon data-step="3" points="300.0,324.8 300.0,371.0 464.0,371.0 464.0,324.8" fill="#a9d4c4" clip-path="url(#cc)"/>
+<polygon data-step="3" points="300.0,308.0 300.0,325.9 480.0,325.9 480.0,308.0" fill="#e6d84f" clip-path="url(#cc)"/>
+<polygon data-step="1" points="300.0,287.0 300.0,207.2 650.0,207.2 650.0,287.0" fill="#9cc77f" clip-path="url(#cc)"/>
+<polygon data-step="1" points="300.0,261.8 300.0,228.2 650.0,228.2 650.0,261.8" fill="#3f8a4a" clip-path="url(#cc)"/>
+<polygon data-step="1" points="545.0,228.2 545.0,207.2 650.0,207.2 650.0,228.2" fill="#3f8a4a" clip-path="url(#cc)"/>
+<polygon data-step="1" points="522.0,261.8 522.0,287.0 650.0,287.0 650.0,261.8" fill="#3f8a4a" clip-path="url(#cc)"/>
+<polygon data-step="2" points="300.0,213.5 300.0,179.9 420.0,154.7 470.0,131.6 545.0,135.8 530.0,161.0 470.0,184.1 400.0,205.1 340.0,213.5" fill="#f2d08f" clip-path="url(#cc)"/>
+<polygon data-step="2" points="300.0,205.1 300.0,184.1 400.0,163.1 470.0,146.3 500.0,152.6 460.0,175.7 400.0,196.7 340.0,205.1" fill="#e8a25a" clip-path="url(#cc)"/>
+<polygon data-step="2" points="370.0,274.4 370.0,314.3 440.0,322.7 490.0,320.6 470.0,295.4 420.0,278.6" fill="#f2d08f" clip-path="url(#cc)"/>
+<polygon data-step="2" points="370.0,282.8 370.0,308.0 430.0,314.3 460.0,310.1 440.0,293.3 405.0,284.9" fill="#e8a25a" clip-path="url(#cc)"/>
+<polygon data-step="2" points="464.0,329.0 464.0,371.0 650.0,371.0 650.0,329.0" fill="#f2d08f" clip-path="url(#cc)"/>
+<polygon data-step="6" points="300.0,106.4 300.0,77.0 650.0,77.0 650.0,106.4" fill="#c9d3de" clip-path="url(#cc)"/>
+<polygon points="330.0,87.5 316.0,119.0 326.0,161.0 352.0,203.0 380.0,245.0 392.0,287.0 410.0,318.5 440.0,350.0 462.0,366.8 470.0,366.8 488.0,350.0 520.0,318.5 545.0,287.0 560.0,245.0 585.0,203.0 612.0,161.0 624.0,119.0 614.0,87.5" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<g data-step="6"><path d="M370,392.0 Q470,383.6 570,392.0 L590,434 L350,434 Z" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/></g>
+<text data-step="1" x="470" y="251.0" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">Af</text>
+<text data-step="1" x="400" y="224.8" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Aw</text>
+<text data-step="1" x="470" y="278.3" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Aw</text>
+<text data-step="2" x="372" y="194.3" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">BW</text>
+<text data-step="2" x="500" y="148.1" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">BS</text>
+<text data-step="2" x="418" y="306.6" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">BW</text>
+<text data-step="2" x="481" y="346.6" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">BS</text>
+<text data-step="3" x="345" y="177.5" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Cs</text>
+<text data-step="3" x="350" y="143.9" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Cfb</text>
+<text data-step="3" x="428" y="326.6" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">Cs</text>
+<text data-step="3" x="444" y="347.6" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">Cfb</text>
+<text data-step="4" x="560" y="181.7" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Cfa</text>
+<text data-step="4" x="520" y="203.8" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Cw</text>
+<text data-step="4" x="500" y="309.8" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Cfa</text>
+<text data-step="5" x="450" y="131.3" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Df</text>
+<text data-step="5" x="590" y="141.8" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Dw</text>
+<text data-step="6" x="470" y="101.9" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ET</text>
+<text data-step="6" x="470" y="419.0" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">EF</text>
+<text data-step="1" x="24" y="241.0" font-size="15" font-weight="bold" fill="#2f6fd0">熱帯収束帯（低圧）</text>
+<g data-step="1"><text x="24" y="218.5" font-size="15" fill="#1f2328">貿易風</text><line x1="216.0" y1="203.5" x2="184.0" y2="223.5" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<g data-step="1"><text x="24" y="281.5" font-size="15" fill="#1f2328">貿易風</text><line x1="216.0" y1="286.5" x2="184.0" y2="266.5" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<text data-step="2" x="24" y="178.0" font-size="15" font-weight="bold" fill="#e0603a">亜熱帯高圧帯</text>
+<text data-step="2" x="24" y="304.0" font-size="15" font-weight="bold" fill="#e0603a">亜熱帯高圧帯</text>
+<g data-step="3"><text x="24" y="155.5" font-size="15" fill="#1f2328">偏西風</text><line x1="184.0" y1="160.5" x2="216.0" y2="140.5" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<g data-step="3"><text x="24" y="344.5" font-size="15" fill="#1f2328">偏西風</text><line x1="184.0" y1="329.5" x2="216.0" y2="349.5" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<text data-step="5" x="24" y="115.0" font-size="15" font-weight="bold" fill="#2f6fd0">亜寒帯低圧帯</text>
+<text data-step="5" x="24" y="367.0" font-size="15" font-weight="bold" fill="#2f6fd0">亜寒帯低圧帯</text>
+<g data-step="6"><text x="24" y="98.8" font-size="15" fill="#1f2328">極偏東風</text><line x1="216.0" y1="87.8" x2="184.0" y2="99.8" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<g data-step="6"><text x="24" y="401.2" font-size="15" fill="#1f2328">極偏東風</text><line x1="216.0" y1="402.2" x2="184.0" y2="390.2" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/></g>
+<g data-step="2"><line x1="326" y1="179.9" x2="342" y2="213.5" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/><text x="318" y="199.6" font-size="15" fill="#2f6fd0" text-anchor="end">寒流</text><line x1="392" y1="316.4" x2="374" y2="278.6" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/></g>
+<g data-step="4"><line x1="680" y1="194.6" x2="612" y2="182.0" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/><text x="650" y="216.6" font-size="15" fill="#e0603a" text-anchor="middle">夏の季節風</text></g>
+<g data-step="5"><text x="560" y="354.0" font-size="15" fill="#1f2328">南半球にD気候なし</text></g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

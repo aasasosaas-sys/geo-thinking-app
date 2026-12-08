@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">離島の社会指標はなぜ特徴的か</text>
+
+<!-- base map -->
+<rect x="24" y="48" width="752" height="202" rx="8" fill="#8fc1e3"/>
+<path d="M32,48 H210 C240,90 255,130 238,170 C225,205 245,232 256,250 H32 Q24,250 24,242 V56 Q24,48 32,48 Z" fill="#d8c7a3"/>
+<text x="40" y="80" font-size="20" font-weight="bold" fill="#1f2328">本土</text>
+<g fill="#fbfaf6" stroke="#8a96a8" stroke-width="1.2">
+<rect x="44" y="104" width="28" height="44"/><rect x="78" y="92" width="24" height="56"/><rect x="108" y="112" width="30" height="36"/><rect x="144" y="100" width="26" height="48"/><rect x="176" y="118" width="24" height="30"/>
+</g>
+<text x="36" y="174" font-size="15" fill="#1f2328">店・学校・病院が多い</text>
+<ellipse cx="610" cy="172" rx="130" ry="58" fill="#d8c7a3"/>
+<text x="610" y="146" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">離島</text>
+<g fill="#e0603a"><path d="M520,180 l8,-8 l8,8 v8 h-16 z"/><path d="M542,186 l8,-8 l8,8 v8 h-16 z"/><path d="M564,178 l8,-8 l8,8 v8 h-16 z"/></g>
+<text x="546" y="214" font-size="15" fill="#1f2328" text-anchor="middle">人口が少ない</text>
+
+<!-- step1: sea barrier -> 域内購買率 -->
+<g data-step="1">
+<line x1="470" y1="176" x2="256" y2="176" stroke="#1f2328" stroke-width="2" stroke-dasharray="7 5" marker-start="url(#ad)" marker-end="url(#ad)"/>
+<path d="M346,184 h36 l-6,10 h-24 z" fill="#1f2328"/><rect x="356" y="176" width="14" height="8" fill="#1f2328"/>
+<text x="362" y="160" font-size="18" fill="#1f2328" text-anchor="middle">船で行き来</text>
+<text x="362" y="216" font-size="15" fill="#1f2328" text-anchor="middle">時間・運賃がかかる</text>
+<text x="362" y="240" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">海が障壁</text>
+<rect x="608" y="174" width="26" height="20" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/><rect x="606" y="168" width="30" height="7" fill="#e0603a"/>
+<text x="621" y="214" font-size="15" fill="#1f2328" text-anchor="middle">店</text>
+<rect x="24" y="262" width="240" height="164" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="290" font-size="18" font-weight="bold" fill="#1f2328">① 域内購買率</text>
+<text x="38" y="322" font-size="15" fill="#1f2328">島外へ買い物に</text>
+<text x="38" y="342" font-size="15" fill="#1f2328">行きにくい</text>
+<line x1="80" y1="352" x2="80" y2="372" stroke="#1f2328" stroke-width="2" marker-end="url(#ad)"/>
+<text x="38" y="404" font-size="18" font-weight="bold" fill="#e0603a">島内で買う割合が高い</text>
+</g>
+
+<!-- step2: few children -> 複式学級 -->
+<g data-step="2">
+<rect x="654" y="170" width="34" height="24" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/><line x1="671" y1="170" x2="671" y2="154" stroke="#1f2328" stroke-width="1.5"/><path d="M671,154 h12 l-3,4 l3,4 h-12 z" fill="#2f6fd0"/>
+<text x="671" y="214" font-size="15" fill="#1f2328" text-anchor="middle">学校</text>
+<rect x="280" y="262" width="240" height="164" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="294" y="290" font-size="18" font-weight="bold" fill="#1f2328">② 複式学級率</text>
+<rect x="300" y="300" width="200" height="66" rx="4" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="400" y1="306" x2="400" y2="360" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="350" y="324" font-size="15" fill="#1f2328" text-anchor="middle">1年生</text>
+<text x="450" y="324" font-size="15" fill="#1f2328" text-anchor="middle">2年生</text>
+<g fill="#2f6fd0"><circle cx="338" cy="344" r="8"/><circle cx="362" cy="344" r="8"/><circle cx="450" cy="344" r="8"/></g>
+<text x="294" y="388" font-size="15" fill="#1f2328">子どもが少なく学年別に組めない</text>
+<text x="294" y="412" font-size="18" font-weight="bold" fill="#e0603a">2学年以上で1学級</text>
+</g>
+
+<!-- step3: threshold -> doctors -->
+<g data-step="3">
+<rect x="150" y="196" width="44" height="34" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<path d="M168,202 h8 v8 h8 v8 h-8 v8 h-8 v-8 h-8 v-8 h8 z" fill="#e0603a"/>
+<text x="40" y="220" font-size="15" fill="#1f2328">大きな病院</text>
+<rect x="536" y="262" width="240" height="164" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="550" y="290" font-size="18" font-weight="bold" fill="#1f2328">③ 医師数</text>
+<rect x="580" y="304" width="40" height="64" fill="#8a96a8"/>
+<rect x="690" y="352" width="40" height="16" fill="#d8c7a3" stroke="#b89a6a"/>
+<line x1="556" y1="368" x2="760" y2="368" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="556" y1="336" x2="760" y2="336" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="628" y="328" font-size="15" fill="#e0603a">病院が成り立つ人口</text>
+<text x="600" y="388" font-size="15" fill="#1f2328" text-anchor="middle">本土の人口</text>
+<text x="710" y="388" font-size="15" fill="#1f2328" text-anchor="middle">島の人口</text>
+<text x="550" y="414" font-size="18" font-weight="bold" fill="#2f6fd0">医師・病院が少ない</text>
+</g>
+
+<!-- step4: common cause -->
+<g data-step="4">
+<rect x="278" y="56" width="490" height="38" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="523" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">共通の原因：人口が少ない＋海で隔てられる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

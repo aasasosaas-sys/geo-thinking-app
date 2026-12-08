@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+  <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">東アジアの国際分業：部品はどこで作られ、どこで組み立てられるか</text>
+
+<!-- step 1 stages -->
+<g data-step="1">
+  <rect x="30" y="56" width="220" height="38" rx="19" fill="#d8c7a3"/>
+  <text x="140" y="82" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">素材・中間財（部品）</text>
+  <rect x="300" y="56" width="200" height="38" rx="19" fill="#d8c7a3"/>
+  <text x="400" y="82" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">組み立て</text>
+  <rect x="550" y="56" width="220" height="38" rx="19" fill="#d8c7a3"/>
+  <text x="660" y="82" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">最終財（完成品）</text>
+  <line x1="254" y1="75" x2="294" y2="75" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+  <line x1="504" y1="75" x2="544" y2="75" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+</g>
+
+<!-- step 2 producers + assembly -->
+<g data-step="2">
+  <rect x="45" y="140" width="190" height="80" rx="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="140" y="172" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">日本・韓国・台湾</text>
+  <text x="140" y="200" text-anchor="middle" font-size="16" fill="#1f2328">高機能な部品・素材</text>
+  <rect x="305" y="140" width="190" height="80" rx="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="400" y="172" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">中国・ASEAN</text>
+  <text x="400" y="200" text-anchor="middle" font-size="16" fill="#1f2328">組立工場</text>
+  <polygon points="240,174 282,174 282,164 300,180 282,196 282,186 240,186" fill="#4f8fc9"/>
+  <text x="268" y="245" text-anchor="middle" font-size="17" fill="#4f8fc9">部品・素材</text>
+</g>
+
+<!-- step 3 market -->
+<g data-step="3">
+  <rect x="565" y="140" width="190" height="80" rx="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="660" y="172" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">アメリカ・EU</text>
+  <text x="660" y="200" text-anchor="middle" font-size="16" fill="#1f2328">大きな消費市場</text>
+  <polygon points="500,170 540,170 540,158 560,180 540,202 540,190 500,190" fill="#4f8fc9"/>
+  <text x="528" y="245" text-anchor="middle" font-size="17" fill="#4f8fc9">完成品</text>
+</g>
+
+<!-- step 4 balances -->
+<g data-step="4">
+  <rect x="55" y="268" width="170" height="40" rx="8" fill="#1f2328"/>
+  <text x="140" y="294" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">部品・素材で黒字</text>
+  <rect x="315" y="268" width="170" height="40" rx="8" fill="#1f2328"/>
+  <text x="400" y="294" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">完成品で大幅黒字</text>
+  <rect x="575" y="268" width="170" height="40" rx="8" fill="#e0603a"/>
+  <text x="660" y="294" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">完成品で赤字</text>
+  <text x="140" y="330" text-anchor="middle" font-size="15" fill="#8a96a8">（日本などの例）</text>
+  <text x="400" y="330" text-anchor="middle" font-size="15" fill="#8a96a8">（中国の例）</text>
+  <text x="660" y="330" text-anchor="middle" font-size="15" fill="#8a96a8">（アメリカの例）</text>
+</g>
+
+<!-- step 5 caveat -->
+<g data-step="5">
+  <rect x="45" y="352" width="710" height="62" rx="10" fill="#fff" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="400" y="377" text-anchor="middle" font-size="18" fill="#1f2328">同じ国でも品目で収支は変わる</text>
+  <text x="400" y="402" text-anchor="middle" font-size="16" fill="#1f2328">例：日本は輸送機械で黒字、家電は輸入が多く赤字</text>
+</g>
+<text x="785" y="440" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">施設はどこに置かれるか：民間と公共のちがい</text>
+<rect x="20" y="56" width="540" height="370" rx="8" fill="#ece4d4"/>
+<path d="M330,56 H552 Q560,56 560,64 V418 Q560,426 552,426 H330 C350,360 320,300 340,240 C355,180 320,120 330,56 Z" fill="#b9cf9c"/>
+<path d="M560,150 C500,190 470,230 420,250 C380,268 340,262 300,280 C220,316 120,330 20,340" fill="none" stroke="#8fc1e3" stroke-width="6"/>
+<text x="60" y="80" font-size="18" font-weight="bold" fill="#1f2328">平野の市街地</text>
+<text x="470" y="80" font-size="18" font-weight="bold" fill="#1f2328">山間部</text>
+<line x1="150" y1="92" x2="150" y2="426" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="290" y1="92" x2="290" y2="426" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="425" y1="92" x2="425" y2="426" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="85" y="416" font-size="15" fill="#8a96a8" text-anchor="middle">地区1</text>
+<text x="220" y="416" font-size="15" fill="#8a96a8" text-anchor="middle">地区2</text>
+<text x="357" y="416" font-size="15" fill="#8a96a8" text-anchor="middle">地区3</text>
+<text x="492" y="416" font-size="15" fill="#8a96a8" text-anchor="middle">地区4</text>
+<path d="M20,190 L330,170" stroke="#1f2328" stroke-width="5"/><path d="M20,190 L330,170" stroke="#fbfaf6" stroke-width="2.5" stroke-dasharray="10 10"/>
+<g data-step="1">
+<circle cx="45" cy="252" r="3" fill="#1f2328"/>
+<circle cx="155" cy="121" r="3" fill="#1f2328"/>
+<circle cx="227" cy="228" r="3" fill="#1f2328"/>
+<circle cx="199" cy="236" r="3" fill="#1f2328"/>
+<circle cx="72" cy="247" r="3" fill="#1f2328"/>
+<circle cx="72" cy="153" r="3" fill="#1f2328"/>
+<circle cx="143" cy="220" r="3" fill="#1f2328"/>
+<circle cx="213" cy="119" r="3" fill="#1f2328"/>
+<circle cx="58" cy="209" r="3" fill="#1f2328"/>
+<circle cx="102" cy="204" r="3" fill="#1f2328"/>
+<circle cx="164" cy="245" r="3" fill="#1f2328"/>
+<circle cx="270" cy="148" r="3" fill="#1f2328"/>
+<circle cx="179" cy="207" r="3" fill="#1f2328"/>
+<circle cx="134" cy="166" r="3" fill="#1f2328"/>
+<circle cx="219" cy="340" r="3" fill="#1f2328"/>
+<circle cx="247" cy="243" r="3" fill="#1f2328"/>
+<circle cx="188" cy="139" r="3" fill="#1f2328"/>
+<circle cx="104" cy="226" r="3" fill="#1f2328"/>
+<circle cx="190" cy="198" r="3" fill="#1f2328"/>
+<circle cx="190" cy="335" r="3" fill="#1f2328"/>
+<circle cx="192" cy="175" r="3" fill="#1f2328"/>
+<circle cx="49" cy="172" r="3" fill="#1f2328"/>
+<circle cx="127" cy="159" r="3" fill="#1f2328"/>
+<circle cx="210" cy="254" r="3" fill="#1f2328"/>
+<circle cx="59" cy="180" r="3" fill="#1f2328"/>
+<circle cx="255" cy="181" r="3" fill="#1f2328"/>
+<circle cx="195" cy="310" r="3" fill="#1f2328"/>
+<circle cx="98" cy="133" r="3" fill="#1f2328"/>
+<circle cx="174" cy="153" r="3" fill="#1f2328"/>
+<circle cx="33" cy="175" r="3" fill="#1f2328"/>
+<circle cx="242" cy="265" r="3" fill="#1f2328"/>
+<circle cx="146" cy="204" r="3" fill="#1f2328"/>
+<circle cx="103" cy="149" r="3" fill="#1f2328"/>
+<circle cx="110" cy="173" r="3" fill="#1f2328"/>
+<circle cx="162" cy="147" r="3" fill="#1f2328"/>
+<circle cx="118" cy="207" r="3" fill="#1f2328"/>
+<circle cx="139" cy="242" r="3" fill="#1f2328"/>
+<circle cx="87" cy="251" r="3" fill="#1f2328"/>
+<circle cx="208" cy="293" r="3" fill="#1f2328"/>
+<circle cx="117" cy="270" r="3" fill="#1f2328"/>
+<circle cx="179" cy="239" r="3" fill="#1f2328"/>
+<circle cx="314" cy="381" r="3" fill="#1f2328"/>
+<circle cx="159" cy="181" r="3" fill="#1f2328"/>
+<circle cx="290" cy="246" r="3" fill="#1f2328"/>
+<circle cx="116" cy="142" r="3" fill="#1f2328"/>
+<circle cx="120" cy="352" r="3" fill="#1f2328"/>
+<circle cx="188" cy="316" r="3" fill="#1f2328"/>
+<circle cx="216" cy="186" r="3" fill="#1f2328"/>
+<circle cx="128" cy="127" r="3" fill="#1f2328"/>
+<circle cx="162" cy="265" r="3" fill="#1f2328"/>
+<circle cx="198" cy="216" r="3" fill="#1f2328"/>
+<circle cx="244" cy="251" r="3" fill="#1f2328"/>
+<circle cx="69" cy="116" r="3" fill="#1f2328"/>
+<circle cx="139" cy="212" r="3" fill="#1f2328"/>
+<circle cx="265" cy="330" r="3" fill="#1f2328"/>
+<circle cx="120" cy="183" r="3" fill="#1f2328"/>
+<circle cx="141" cy="175" r="3" fill="#1f2328"/>
+<circle cx="100" cy="119" r="3" fill="#1f2328"/>
+<circle cx="235" cy="234" r="3" fill="#1f2328"/>
+<circle cx="86" cy="174" r="3" fill="#1f2328"/>
+<circle cx="202" cy="286" r="3" fill="#1f2328"/>
+<circle cx="136" cy="142" r="3" fill="#1f2328"/>
+<circle cx="226" cy="156" r="3" fill="#1f2328"/>
+<circle cx="189" cy="292" r="3" fill="#1f2328"/>
+<circle cx="136" cy="251" r="3" fill="#1f2328"/>
+<circle cx="179" cy="215" r="3" fill="#1f2328"/>
+<circle cx="256" cy="237" r="3" fill="#1f2328"/>
+<circle cx="166" cy="132" r="3" fill="#1f2328"/>
+<circle cx="176" cy="196" r="3" fill="#1f2328"/>
+<circle cx="219" cy="107" r="3" fill="#1f2328"/>
+<circle cx="101" cy="371" r="3" fill="#1f2328"/>
+<circle cx="45" cy="334" r="3" fill="#1f2328"/>
+<circle cx="90" cy="287" r="3" fill="#1f2328"/>
+<circle cx="294" cy="143" r="3" fill="#1f2328"/>
+<circle cx="88" cy="134" r="3" fill="#1f2328"/>
+<circle cx="237" cy="210" r="3" fill="#1f2328"/>
+<circle cx="234" cy="261" r="3" fill="#1f2328"/>
+<circle cx="251" cy="393" r="3" fill="#1f2328"/>
+<circle cx="53" cy="367" r="3" fill="#1f2328"/>
+<circle cx="130" cy="198" r="3" fill="#1f2328"/>
+<circle cx="123" cy="257" r="3" fill="#1f2328"/>
+<circle cx="88" cy="217" r="3" fill="#1f2328"/>
+<circle cx="119" cy="288" r="3" fill="#1f2328"/>
+<circle cx="212" cy="175" r="3" fill="#1f2328"/>
+<circle cx="171" cy="392" r="3" fill="#1f2328"/>
+<circle cx="303" cy="256" r="3" fill="#1f2328"/>
+<circle cx="132" cy="117" r="3" fill="#1f2328"/>
+<circle cx="262" cy="218" r="3" fill="#1f2328"/>
+<circle cx="165" cy="188" r="3" fill="#1f2328"/>
+<circle cx="255" cy="204" r="3" fill="#1f2328"/>
+<circle cx="45" cy="240" r="3" fill="#1f2328"/>
+<circle cx="175" cy="182" r="3" fill="#1f2328"/>
+<circle cx="162" cy="329" r="3" fill="#1f2328"/>
+<circle cx="103" cy="191" r="3" fill="#1f2328"/>
+<circle cx="90" cy="146" r="3" fill="#1f2328"/>
+<circle cx="278" cy="319" r="3" fill="#1f2328"/>
+<circle cx="237" cy="103" r="3" fill="#1f2328"/>
+<circle cx="279" cy="246" r="3" fill="#1f2328"/>
+<circle cx="204" cy="193" r="3" fill="#1f2328"/>
+<circle cx="164" cy="162" r="3" fill="#1f2328"/>
+<circle cx="200" cy="157" r="3" fill="#1f2328"/>
+<circle cx="170" cy="270" r="3" fill="#1f2328"/>
+<circle cx="102" cy="111" r="3" fill="#1f2328"/>
+<circle cx="81" cy="125" r="3" fill="#1f2328"/>
+<circle cx="143" cy="235" r="3" fill="#1f2328"/>
+<circle cx="77" cy="172" r="3" fill="#1f2328"/>
+<circle cx="211" cy="236" r="3" fill="#1f2328"/>
+<circle cx="70" cy="166" r="3" fill="#1f2328"/>
+<circle cx="114" cy="394" r="3" fill="#1f2328"/>
+<circle cx="264" cy="202" r="3" fill="#1f2328"/>
+<circle cx="92" cy="271" r="3" fill="#1f2328"/>
+<circle cx="93" cy="155" r="3" fill="#1f2328"/>
+<circle cx="101" cy="345" r="3" fill="#1f2328"/>
+<circle cx="181" cy="311" r="3" fill="#1f2328"/>
+<circle cx="175" cy="106" r="3" fill="#1f2328"/>
+<circle cx="147" cy="186" r="3" fill="#1f2328"/>
+<circle cx="119" cy="173" r="3" fill="#1f2328"/>
+<circle cx="253" cy="148" r="3" fill="#1f2328"/>
+<circle cx="282" cy="232" r="3" fill="#1f2328"/>
+<circle cx="294" cy="103" r="3" fill="#1f2328"/>
+<circle cx="269" cy="254" r="3" fill="#1f2328"/>
+<circle cx="318" cy="291" r="3" fill="#1f2328"/>
+<circle cx="59" cy="130" r="3" fill="#1f2328"/>
+<circle cx="264" cy="119" r="3" fill="#1f2328"/>
+<circle cx="131" cy="151" r="3" fill="#1f2328"/>
+<circle cx="130" cy="235" r="3" fill="#1f2328"/>
+<circle cx="79" cy="208" r="3" fill="#1f2328"/>
+<circle cx="146" cy="120" r="3" fill="#1f2328"/>
+<circle cx="84" cy="185" r="3" fill="#1f2328"/>
+<circle cx="74" cy="312" r="3" fill="#1f2328"/>
+<circle cx="178" cy="263" r="3" fill="#1f2328"/>
+<circle cx="122" cy="299" r="3" fill="#1f2328"/>
+<circle cx="192" cy="208" r="3" fill="#1f2328"/>
+<circle cx="67" cy="183" r="3" fill="#1f2328"/>
+<circle cx="212" cy="154" r="3" fill="#1f2328"/>
+<circle cx="228" cy="205" r="3" fill="#1f2328"/>
+<circle cx="65" cy="329" r="3" fill="#1f2328"/>
+<circle cx="132" cy="223" r="3" fill="#1f2328"/>
+<circle cx="224" cy="171" r="3" fill="#1f2328"/>
+<circle cx="101" cy="174" r="3" fill="#1f2328"/>
+<circle cx="178" cy="277" r="3" fill="#1f2328"/>
+<circle cx="41" cy="281" r="3" fill="#1f2328"/>
+<circle cx="198" cy="134" r="3" fill="#1f2328"/>
+<circle cx="289" cy="277" r="3" fill="#1f2328"/>
+<circle cx="189" cy="222" r="3" fill="#1f2328"/>
+<circle cx="169" cy="210" r="3" fill="#1f2328"/>
+<circle cx="198" cy="124" r="3" fill="#1f2328"/>
+<circle cx="284" cy="202" r="3" fill="#1f2328"/>
+<circle cx="45" cy="224" r="3" fill="#1f2328"/>
+<circle cx="203" cy="177" r="3" fill="#1f2328"/>
+<circle cx="372" cy="258" r="3" fill="#1f2328"/>
+<circle cx="380" cy="250" r="3" fill="#1f2328"/>
+<circle cx="392" cy="256" r="3" fill="#1f2328"/>
+<circle cx="452" cy="236" r="3" fill="#1f2328"/>
+<circle cx="460" cy="244" r="3" fill="#1f2328"/>
+<circle cx="470" cy="232" r="3" fill="#1f2328"/>
+<circle cx="520" cy="196" r="3" fill="#1f2328"/>
+<circle cx="528" cy="186" r="3" fill="#1f2328"/>
+<circle cx="512" cy="190" r="3" fill="#1f2328"/>
+<circle cx="395" cy="268" r="3" fill="#1f2328"/>
+<circle cx="540" cy="175" r="3" fill="#1f2328"/>
+</g>
+<g data-step="2">
+<rect x="113" y="153" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="183" y="143" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="133" y="233" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="198" y="228" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="93" y="198" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="168" y="268" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="233" y="188" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="73" y="258" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<rect x="253" y="248" width="14" height="14" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<path d="M164,170 l5,11 12,1 -9,8 3,12 -11,-6 -11,6 3,-12 -9,-8 12,-1 Z" fill="#f6c94a" stroke="#1f2328" stroke-width="1.5" transform="translate(0,-14)"/>
+<rect x="134" y="112" width="70" height="24" rx="5" fill="#fbfaf6" stroke="#1f2328"/><text x="169" y="130" font-size="15" fill="#1f2328" text-anchor="middle">駅前</text>
+</g>
+<g data-step="3">
+<path d="M85,319 L96,338 L74,338 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.2"/>
+<path d="M220,309 L231,328 L209,328 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.2"/>
+<path d="M357,289 L368,308 L346,308 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.2"/>
+<path d="M492,204 L503,223 L481,223 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+<g data-step="4">
+<circle cx="110" cy="135" r="38" fill="none" stroke="#7a4fb0" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="99" y="124" width="22" height="22" rx="4" fill="#fbfaf6" stroke="#7a4fb0" stroke-width="2"/><text x="110" y="141" font-size="16" fill="#7a4fb0" text-anchor="middle" font-weight="bold">文</text>
+<circle cx="250" cy="290" r="40" fill="none" stroke="#7a4fb0" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="239" y="279" width="22" height="22" rx="4" fill="#fbfaf6" stroke="#7a4fb0" stroke-width="2"/><text x="250" y="296" font-size="16" fill="#7a4fb0" text-anchor="middle" font-weight="bold">文</text>
+<circle cx="70" cy="300" r="36" fill="none" stroke="#7a4fb0" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="59" y="289" width="22" height="22" rx="4" fill="#fbfaf6" stroke="#7a4fb0" stroke-width="2"/><text x="70" y="306" font-size="16" fill="#7a4fb0" text-anchor="middle" font-weight="bold">文</text>
+<circle cx="430" cy="250" r="105" fill="none" stroke="#7a4fb0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<rect x="419" y="239" width="22" height="22" rx="4" fill="#fbfaf6" stroke="#7a4fb0" stroke-width="2"/><text x="430" y="256" font-size="16" fill="#7a4fb0" text-anchor="middle" font-weight="bold">文</text>
+<rect x="494" y="119" width="22" height="22" rx="4" fill="#fbfaf6" stroke="#8a96a8" stroke-width="2"/><text x="505" y="136" font-size="16" fill="#8a96a8" text-anchor="middle">文</text><path d="M490,115 L520,145 M520,115 L490,145" stroke="#7a4fb0" stroke-width="3"/>
+<text x="524" y="136" font-size="15" fill="#1f2328">廃校</text>
+<rect x="364" y="350" width="132" height="26" rx="5" fill="#fbfaf6" stroke="#7a4fb0"/><text x="430" y="368" font-size="15" fill="#7a4fb0" text-anchor="middle">通学区域が広い</text>
+</g>
+<g data-step="5">
+<rect x="250" y="88" width="30" height="30" rx="4" fill="#c0392b"/><path d="M265,94 V112 M256,103 H274" stroke="#fbfaf6" stroke-width="4"/>
+<text x="265" y="136" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#ece4d4" stroke-width="4" paint-order="stroke">病院</text>
+<path d="M282,96 C380,50 470,120 466,218" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ar)"/>
+<rect x="352" y="100" width="110" height="24" rx="5" fill="#fbfaf6" stroke="#c0392b"/><text x="407" y="118" font-size="15" fill="#c0392b" text-anchor="middle">ドクターヘリ</text>
+<path d="M300,300 C340,300 360,290 380,272" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#ar)"/>
+<text x="292" y="326" font-size="15" fill="#c0392b" stroke="#ece4d4" stroke-width="4" paint-order="stroke">巡回診療</text>
+</g>
+<g data-step="1">
+<circle cx="584" cy="64" r="5" fill="#1f2328"/>
+<text x="600" y="70" font-size="18" font-weight="bold" fill="#1f2328">人口（住民）</text>
+<text x="600" y="91" font-size="15" fill="#1f2328">平野に多く、山間は谷沿い</text>
+<text x="600" y="110" font-size="15" fill="#1f2328">にまばら</text>
+</g>
+<g data-step="2">
+<rect x="577" y="141" width="14" height="14" fill="#e0603a" stroke="#1f2328"/>
+<text x="600" y="154" font-size="18" font-weight="bold" fill="#e0603a">民間：コンビニなど</text>
+<text x="600" y="175" font-size="15" fill="#1f2328">人口の多い所に集まる</text>
+<text x="600" y="194" font-size="15" fill="#1f2328">★駅前：百貨店・ホテル</text>
+</g>
+<g data-step="3">
+<path d="M584,222 L594,239 L574,239 Z" fill="#2f6fd0" stroke="#1f2328"/>
+<text x="600" y="238" font-size="18" font-weight="bold" fill="#2f6fd0">公共：公民館など</text>
+<text x="600" y="259" font-size="15" fill="#1f2328">地区ごとに均等に置く</text>
+</g>
+<g data-step="4">
+<text x="584" y="303" font-size="17" fill="#7a4fb0" text-anchor="middle" font-weight="bold">文</text>
+<text x="600" y="303" font-size="18" font-weight="bold" fill="#7a4fb0">学校</text>
+<text x="600" y="324" font-size="15" fill="#1f2328">山間は統廃合で少なく</text>
+<text x="600" y="343" font-size="15" fill="#1f2328">通学区域が広い</text>
+</g>
+<g data-step="5">
+<rect x="576" y="364" width="16" height="16" rx="2" fill="#c0392b"/><path d="M584,367 V377 M579,372 H589" stroke="#fbfaf6" stroke-width="3"/>
+<text x="600" y="379" font-size="18" font-weight="bold" fill="#c0392b">医療</text>
+<text x="600" y="400" font-size="15" fill="#1f2328">山間は診療所が少ない</text>
+<text x="600" y="419" font-size="15" fill="#1f2328">→巡回診療・ヘリで補う</text>
+</g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

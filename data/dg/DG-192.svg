@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="ph"><rect x="340" y="72" width="436" height="212"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">方位・視線・太陽の位置から写真を読む</text>
+<!-- base map -->
+<text x="24" y="62" font-size="18" font-weight="bold" fill="#1f2328">地図（北が上）</text>
+<rect x="24" y="72" width="290" height="212" fill="#efe6cf" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="244" y="72" width="70" height="212" fill="#8fc1e3"/>
+<text x="279" y="190" font-size="18" fill="#1f2328" text-anchor="middle">海</text>
+<g fill="#b89a6a" stroke="#1f2328" stroke-width="1"><path d="M30,140 l18,-30 l18,30 z"/><path d="M38,200 l18,-30 l18,30 z"/><path d="M30,262 l18,-30 l18,30 z"/></g>
+<text x="64" y="96" font-size="18" fill="#1f2328" text-anchor="middle">山</text>
+<g transform="translate(210,82)"><path d="M0,24 L8,0 L16,24 L8,18 Z" fill="#1f2328"/><text x="8" y="44" font-size="15" fill="#1f2328" text-anchor="middle">北</text></g>
+<!-- step1: viewpoint + arrow -->
+<g data-step="1">
+<circle cx="150" cy="104" r="9" fill="#e0603a"/>
+<text x="166" y="110" font-size="18" fill="#1f2328">視点</text>
+<line x1="150" y1="114" x2="150" y2="262" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="160" y="268" font-size="15" fill="#e0603a">視線（南向き）</text>
+</g>
+<!-- step2: left/right of the viewer -->
+<g data-step="2">
+<line x1="150" y1="180" x2="98" y2="180" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="150" y1="180" x2="202" y2="180" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="124" y="170" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">右</text>
+<text x="176" y="170" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">左</text>
+<text x="124" y="208" font-size="18" fill="#1f2328" text-anchor="middle">＝西</text>
+<text x="176" y="208" font-size="18" fill="#1f2328" text-anchor="middle">＝東</text>
+</g>
+<!-- step3: photo -->
+<g data-step="3">
+<text x="340" y="62" font-size="18" font-weight="bold" fill="#1f2328">写真（視点から南を向いて撮影）</text>
+<g clip-path="url(#ph)">
+<rect x="340" y="62" width="436" height="222" fill="#eaf3fa"/>
+<rect x="340" y="170" width="436" height="114" fill="#d8c7a3"/>
+<path d="M340,170 L520,170 L470,284 L340,284 Z" fill="#8fc1e3"/>
+<path d="M600,170 L660,110 L700,140 L740,96 L776,120 L776,170 Z" fill="#b89a6a"/>
+<path d="M520,284 L556,170 L564,170 L620,284 Z" fill="#b8bcc4"/>
+</g>
+<rect x="340" y="72" width="436" height="212" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="560" y="100" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">奥＝矢印の先（南）</text>
+<line x1="560" y1="106" x2="560" y2="162" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+<text x="356" y="130" font-size="18" font-weight="bold" fill="#2f6fd0">左＝東</text>
+<text x="356" y="154" font-size="15" fill="#1f2328">海が見える</text>
+<text x="760" y="214" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">右＝西</text>
+<text x="760" y="238" font-size="15" fill="#1f2328" text-anchor="end">山が見える</text>
+</g>
+<!-- step4: rule -->
+<g data-step="4">
+<rect x="24" y="300" width="400" height="118" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="40" y="326" font-size="18" font-weight="bold" fill="#1f2328">向き → 写真の右側の方位</text>
+<text x="40" y="356" font-size="18" fill="#1f2328">北向き：右＝東</text>
+<text x="228" y="356" font-size="18" fill="#1f2328">南向き：右＝<tspan fill="#e0603a" font-weight="bold">西</tspan></text>
+<text x="40" y="386" font-size="18" fill="#1f2328">東向き：右＝南</text>
+<text x="228" y="386" font-size="18" fill="#1f2328">西向き：右＝北</text>
+<text x="40" y="410" font-size="15" fill="#8a96a8">進む向きを上にして地図を回すとわかる</text>
+</g>
+<!-- step5: sun -->
+<g data-step="5">
+<circle cx="490" cy="364" r="44" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="490" y="314" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+<text x="490" y="433" font-size="15" fill="#1f2328" text-anchor="middle">南</text>
+<text x="540" y="369" font-size="15" fill="#1f2328">東</text>
+<text x="440" y="369" font-size="15" fill="#1f2328" text-anchor="end">西</text>
+<g fill="#e0603a"><circle cx="521" cy="395" r="7"/><circle cx="490" cy="408" r="7"/><circle cx="459" cy="395" r="7"/></g>
+<line x1="490" y1="364" x2="490" y2="326" stroke="#1f2328" stroke-width="3"/>
+<circle cx="490" cy="364" r="3" fill="#1f2328"/>
+<text x="560" y="330" font-size="18" font-weight="bold" fill="#e0603a">太陽の位置→影の向き</text>
+<text x="560" y="356" font-size="18" fill="#1f2328">午前：東〜南東</text>
+<text x="560" y="382" font-size="18" fill="#1f2328">正午：南（影は北へ）</text>
+<text x="560" y="408" font-size="18" fill="#1f2328">午後：南西〜西</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

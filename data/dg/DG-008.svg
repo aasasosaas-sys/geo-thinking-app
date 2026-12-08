@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<!-- 送出国・受入国 -->
+<rect x="30" y="28" width="225" height="200" rx="10" fill="#f1e9d6" stroke="#b89a6a" stroke-width="2"/>
+<text x="142" y="60" font-size="24" font-weight="bold" fill="#1f2328" text-anchor="middle">送出国</text>
+<rect x="545" y="28" width="225" height="200" rx="10" fill="#f1e9d6" stroke="#b89a6a" stroke-width="2"/>
+<text x="657" y="60" font-size="24" font-weight="bold" fill="#1f2328" text-anchor="middle">受入国</text>
+<g data-step="1">
+  <text x="142" y="96" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">押し出し要因</text>
+  <text x="142" y="126" font-size="18" fill="#1f2328" text-anchor="middle">失業・貧困</text>
+  <text x="142" y="154" font-size="18" fill="#1f2328" text-anchor="middle">人口圧</text>
+  <text x="142" y="182" font-size="18" fill="#1f2328" text-anchor="middle">紛争・環境悪化</text>
+  <text x="657" y="96" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">引き付け要因</text>
+  <text x="657" y="126" font-size="18" fill="#1f2328" text-anchor="middle">高い賃金</text>
+  <text x="657" y="154" font-size="18" fill="#1f2328" text-anchor="middle">豊富な雇用</text>
+  <text x="657" y="182" font-size="18" fill="#1f2328" text-anchor="middle">労働力不足</text>
+  <text x="400" y="74" font-size="18" fill="#1f2328" text-anchor="middle">賃金・雇用の格差</text>
+  <line x1="262" y1="95" x2="536" y2="95" stroke="#8a96a8" stroke-width="3" marker-end="url(#mg)"/>
+</g>
+<g data-step="2">
+  <polygon points="262,84 510,84 510,74 540,95 510,116 510,106 262,106" fill="#e0603a" opacity="0.9"/>
+  <text x="400" y="140" font-size="15" fill="#8a96a8" text-anchor="middle">経路を太くする条件</text>
+  <text x="400" y="164" font-size="18" fill="#1f2328" text-anchor="middle">近い・言語が通じる</text>
+  <text x="400" y="188" font-size="18" fill="#1f2328" text-anchor="middle">旧宗主国・受入政策</text>
+</g>
+<g data-step="3">
+  <path d="M 540 212 Q 400 236 262 212" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#mb)"/>
+  <text x="400" y="250" font-size="18" fill="#2f6fd0" text-anchor="middle">呼び寄せ・情報 → 連鎖移動</text>
+</g>
+<line x1="30" y1="262" x2="770" y2="262" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4" data-step="4"/>
+<g data-step="4">
+  <line x1="110" y1="420" x2="455" y2="420" stroke="#1f2328" stroke-width="2" marker-end="url(#mk)"/>
+  <line x1="110" y1="420" x2="110" y2="280" stroke="#1f2328" stroke-width="2" marker-end="url(#mk)"/>
+  <text x="455" y="443" font-size="15" fill="#1f2328" text-anchor="end">受入が多い →</text>
+  <text x="100" y="296" font-size="15" fill="#1f2328" text-anchor="end">送出が</text>
+  <text x="100" y="314" font-size="15" fill="#1f2328" text-anchor="end">多い ↑</text>
+  <circle cx="150" cy="300" r="7" fill="#e0603a"/>
+  <text x="163" y="306" font-size="18" fill="#1f2328">インドネシア</text>
+  <circle cx="165" cy="338" r="7" fill="#e0603a"/>
+  <text x="178" y="344" font-size="18" fill="#1f2328">メキシコ</text>
+  <circle cx="375" cy="350" r="7" fill="#2f6fd0"/>
+  <text x="362" y="356" font-size="18" fill="#1f2328" text-anchor="end">フランス</text>
+  <circle cx="425" cy="402" r="7" fill="#2f6fd0"/>
+  <text x="412" y="408" font-size="18" fill="#1f2328" text-anchor="end">アラブ首長国連邦</text>
+</g>
+<g data-step="5">
+  <rect x="300" y="276" width="175" height="40" rx="8" fill="none" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="387" y="302" font-size="15" fill="#1f2328" text-anchor="middle">両方多い国もある</text>
+  <text x="630" y="292" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">経済発展すると…</text>
+  <rect x="490" y="310" width="110" height="46" rx="8" fill="#f1e9d6" stroke="#e0603a" stroke-width="2"/>
+  <text x="545" y="340" font-size="18" fill="#1f2328" text-anchor="middle">送出国</text>
+  <line x1="605" y1="333" x2="652" y2="333" stroke="#e0603a" stroke-width="4" marker-end="url(#mo)"/>
+  <rect x="660" y="310" width="110" height="46" rx="8" fill="#f1e9d6" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="715" y="340" font-size="18" fill="#1f2328" text-anchor="middle">受入国</text>
+  <text x="630" y="384" font-size="15" fill="#1f2328" text-anchor="middle">賃金が上がり出稼ぎが減る</text>
+  <text x="630" y="406" font-size="15" fill="#1f2328" text-anchor="middle">→ 外国人を受け入れる側へ</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

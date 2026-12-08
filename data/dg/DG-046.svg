@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">貿易ネットワーク図は「2つの向き」で読む</text>
+<g data-step="2"><line x1="201" y1="115" x2="599" y2="115" stroke="#8a96a8" stroke-width="14" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="115" x2="599" y2="190" stroke="#8a96a8" stroke-width="3" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="115" x2="599" y2="265" stroke="#8a96a8" stroke-width="2" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="190" x2="599" y2="190" stroke="#8a96a8" stroke-width="5" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="190" x2="599" y2="340" stroke="#8a96a8" stroke-width="8" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="265" x2="599" y2="190" stroke="#8a96a8" stroke-width="4" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="265" x2="599" y2="265" stroke="#8a96a8" stroke-width="9" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="340" x2="599" y2="190" stroke="#8a96a8" stroke-width="5" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="340" x2="599" y2="115" stroke="#8a96a8" stroke-width="3" stroke-linecap="butt" opacity="0.55"/><line x1="201" y1="340" x2="599" y2="340" stroke="#8a96a8" stroke-width="2" stroke-linecap="butt" opacity="0.55"/><text x="400" y="72" text-anchor="middle" font-size="15" fill="#8a96a8">線の太さ＝輸出額（架空の例）</text></g>
+<g data-step="1">
+<text x="145" y="74" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">輸出元</text>
+<text x="655" y="74" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">輸出先</text>
+<rect x="90" y="93" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="145" y="122" text-anchor="middle" font-size="19" fill="#1f2328">A国</text>
+<rect x="90" y="168" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="145" y="197" text-anchor="middle" font-size="19" fill="#1f2328">B国</text>
+<rect x="90" y="243" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="145" y="272" text-anchor="middle" font-size="19" fill="#1f2328">C国</text>
+<rect x="90" y="318" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="145" y="347" text-anchor="middle" font-size="19" fill="#1f2328">D国</text>
+<rect x="600" y="93" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="655" y="122" text-anchor="middle" font-size="19" fill="#1f2328">P国</text>
+<rect x="600" y="168" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="655" y="197" text-anchor="middle" font-size="19" fill="#1f2328">Q国</text>
+<rect x="600" y="243" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="655" y="272" text-anchor="middle" font-size="19" fill="#1f2328">R国</text>
+<rect x="600" y="318" width="110" height="44" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="655" y="347" text-anchor="middle" font-size="19" fill="#1f2328">S国</text>
+</g>
+<g data-step="3"><line x1="201" y1="115" x2="599" y2="115" stroke="#e0603a" stroke-width="14" stroke-linecap="butt" opacity="1"/><line x1="201" y1="115" x2="599" y2="190" stroke="#e0603a" stroke-width="3" stroke-linecap="butt" opacity="1"/><line x1="201" y1="115" x2="599" y2="265" stroke="#e0603a" stroke-width="2" stroke-linecap="butt" opacity="1"/><rect x="90" y="93" width="110" height="44" rx="8" fill="#fff" stroke="#e0603a" stroke-width="3.5"/><text x="145" y="122" text-anchor="middle" font-size="19" font-weight="bold" fill="#e0603a">A国</text><text x="40" y="395" font-size="18" fill="#e0603a"><tspan font-weight="bold">① 輸出元から見る：</tspan>いちばん太い線の先が主な輸出先（A国→P国）</text></g>
+<g data-step="4"><line x1="201" y1="115" x2="599" y2="190" stroke="#2f6fd0" stroke-width="3" stroke-linecap="butt" opacity="1"/><line x1="201" y1="190" x2="599" y2="190" stroke="#2f6fd0" stroke-width="5" stroke-linecap="butt" opacity="1"/><line x1="201" y1="265" x2="599" y2="190" stroke="#2f6fd0" stroke-width="4" stroke-linecap="butt" opacity="1"/><line x1="201" y1="340" x2="599" y2="190" stroke="#2f6fd0" stroke-width="5" stroke-linecap="butt" opacity="1"/><rect x="600" y="168" width="110" height="44" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="3.5"/><text x="655" y="197" text-anchor="middle" font-size="19" font-weight="bold" fill="#2f6fd0">Q国</text><text x="40" y="425" font-size="18" fill="#2f6fd0"><tspan font-weight="bold">② 輸出先から見る：</tspan>集まる線の本数で輸入先の多さ（Q国は4か国から）</text></g>
+<text x="785" y="444" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

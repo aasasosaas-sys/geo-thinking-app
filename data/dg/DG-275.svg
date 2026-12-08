@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker></defs>
+<defs><clipPath id="u275"><path d="M520,70 C530,230 660,230 670,70 Z"/></clipPath></defs>
+<g data-step="1">
+<path d="M20,70 L150,70 L205,170 L260,70 L390,70 L390,200 L20,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<circle cx="205" cy="166" r="5" fill="#4f8fc9"/>
+<text x="205" y="34" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="bold">① 川が削る → V字谷</text>
+<line x1="205" y1="82" x2="205" y2="150" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<text x="85" y="140" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#4f8fc9" font-weight="bold">川の侵食</text>
+</g>
+<g data-step="2">
+<path d="M520,70 C530,230 660,230 670,70 Z" fill="#eef6fb" stroke="none" stroke-width="1.5"/>
+<text x="595" y="105" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold">氷河</text>
+</g>
+<g data-step="3">
+<rect x="410" y="40" width="370" height="75" fill="#fbfaf6" clip-path="url(#u275)"/>
+<rect x="410" y="115" width="370" height="100" fill="#8fc1e3" clip-path="url(#u275)"/>
+<path d="M150,70 L260,70 L235,115 L175,115 Z" fill="#fbfaf6" stroke="none" stroke-width="1.5"/>
+<path d="M175,115 L235,115 L205,170 Z" fill="#8fc1e3" stroke="none" stroke-width="1.5"/>
+</g>
+<g data-step="2">
+<path d="M410,70 L520,70 C530,230 660,230 670,70 L780,70 L780,200 L410,200 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M520,70 L595,170 L670,70" fill="none" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="595" y="34" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="bold">② 氷河が削る → U字谷</text>
+</g>
+<g data-step="2">
+<text x="470" y="140" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">谷底を</text>
+<text x="470" y="162" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">深く広く</text>
+</g>
+<g data-step="3">
+<line x1="160" y1="115" x2="250" y2="115" stroke="#2f6fd0" stroke-width="2"/>
+<line x1="525" y1="115" x2="665" y2="115" stroke="#2f6fd0" stroke-width="2"/>
+<text x="205" y="224" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold">海面上昇 → リアス海岸（小さな湾）</text>
+<text x="595" y="224" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold">海面上昇 → フィヨルド（深く長い湾）</text>
+<text x="380" y="106" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#2f6fd0">海面</text>
+<path d="M340,101 L250,112" fill="none" stroke="#2f6fd0" stroke-width="1"/>
+</g>
+<g data-step="4">
+<rect x="20" y="252" width="250" height="178" fill="#8fc1e3"/>
+<path d="M20,252 L270,252 L270,330 L245,395 Q230,410 215,395 L200,300 L185,395 Q170,410 155,395 L140,300 L125,395 Q110,410 95,395 L80,300 L65,395 Q50,410 35,395 L20,330 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M50,262 L50,392" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M110,262 L110,392" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M170,262 L170,392" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M230,262 L230,392" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M80,300 L71,282 M80,300 L89,282" fill="none" stroke="#8fc1e3" stroke-width="4"/>
+<path d="M140,300 L131,282 M140,300 L149,282" fill="none" stroke="#8fc1e3" stroke-width="4"/>
+<path d="M200,300 L191,282 M200,300 L209,282" fill="none" stroke="#8fc1e3" stroke-width="4"/>
+<text x="145" y="246" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">リアス：山地が海岸と直交</text>
+<rect x="290" y="252" width="250" height="178" fill="#8fc1e3"/>
+<path d="M290,252 L540,252 L540,300 Q480,306 420,300 Q360,294 290,302 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<ellipse cx="360" cy="336" rx="55" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M315,336 L405,336" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="475" cy="340" rx="50" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M435,340 L515,340" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="320" cy="378" rx="30" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M300,378 L340,378" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="420" cy="376" rx="60" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M370,376 L470,376" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="510" cy="384" rx="26" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M494,384 L526,384" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="370" cy="412" rx="45" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M335,412 L405,412" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<ellipse cx="470" cy="414" rx="35" ry="9" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M445,414 L495,414" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M300,278 L530,278" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+<text x="415" y="246" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">ダルマチア式：山地が平行</text>
+</g>
+<g data-step="5">
+<rect x="556" y="236" width="230" height="170" rx="8" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="568" y="262" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold">フィヨルドの分布</text>
+<text x="568" y="290" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">高緯度の西岸の山地</text>
+<text x="568" y="313" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">（偏西風の風上側）</text>
+<text x="568" y="336" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">例：ノルウェー</text>
+<text x="568" y="359" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">　　チリ南部</text>
+<text x="568" y="382" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">　　ニュージーランド南島</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

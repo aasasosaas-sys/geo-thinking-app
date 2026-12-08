@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker></defs>
+<circle cx="215" cy="235" r="195" fill="#eef0e6" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="215" cy="235" r="125" fill="#f3efe4" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="215" cy="235" r="52" fill="#f6e3da" stroke="#8a96a8" stroke-width="1.5"/>
+<g data-step="1"><circle cx="215" cy="235" r="52" fill="#f2b9a3" stroke="#e0603a" stroke-width="2"/>
+<rect x="187" y="211" width="12" height="34" fill="#e0603a" opacity="0.85"/>
+<rect x="201" y="197" width="12" height="48" fill="#e0603a" opacity="0.85"/>
+<rect x="215" y="205" width="12" height="40" fill="#e0603a" opacity="0.85"/>
+<rect x="229" y="217" width="12" height="28" fill="#e0603a" opacity="0.85"/>
+<text x="215" y="269" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >都心</text>
+<rect x="430" y="40" width="22" height="22" rx="4" fill="#f2b9a3" stroke="#e0603a"/>
+<text x="462" y="58" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="start" fill="#1f2328" font-weight="bold" >中心（都心）</text>
+<text x="462" y="86" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >会社・商店（第3次産業）が集中</text>
+<text x="462" y="110" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >昼間人口が夜間人口より多い</text>
+</g>
+<g data-step="2">
+<path d="M215 110 A125 125 0 1 1 214.9 110 Z M215 183 A52 52 0 1 0 215.1 183 Z" fill="#e6d6b4" fill-rule="evenodd" stroke="#b89a6a" stroke-width="2"/>
+<path d="M299 241 V232 L307 225 L315 232 V241 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M272 306 V297 L280 290 L288 297 V306 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M207 333 V324 L215 317 L223 324 V333 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M142 306 V297 L150 290 L158 297 V306 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M115 241 V232 L123 225 L131 232 V241 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M142 176 V167 L150 160 L158 167 V176 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M207 149 V140 L215 133 L223 140 V149 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M272 176 V167 L280 160 L288 167 V176 Z" fill="#fbfaf6" stroke="#8a6a3a" stroke-width="1.5"/>
+<rect x="430" y="140" width="22" height="22" rx="4" fill="#e6d6b4" stroke="#b89a6a"/>
+<text x="462" y="158" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="start" fill="#1f2328" font-weight="bold" >郊外</text>
+<text x="462" y="186" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >住宅地が広がり人口が増加</text>
+<text x="462" y="210" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >昼は都心へ通勤（夜間人口が多い）</text>
+</g>
+<g data-step="3">
+<path d="M215 40 A195 195 0 1 1 214.9 40 Z M215 110 A125 125 0 1 0 215.1 110 Z" fill="#c9ddb8" fill-rule="evenodd" stroke="#86b46f" stroke-width="2"/>
+<path d="M370 257 L379 239 L388 257 Z" fill="#5f9150"/>
+<path d="M323 360 L332 342 L341 360 Z" fill="#5f9150"/>
+<path d="M220 407 L229 389 L238 407 Z" fill="#5f9150"/>
+<path d="M111 378 L120 360 L129 378 Z" fill="#5f9150"/>
+<path d="M47 286 L56 268 L65 286 Z" fill="#5f9150"/>
+<path d="M56 173 L65 155 L74 173 Z" fill="#5f9150"/>
+<path d="M136 93 L145 75 L154 93 Z" fill="#5f9150"/>
+<path d="M249 84 L258 66 L267 84 Z" fill="#5f9150"/>
+<path d="M341 148 L350 130 L359 148 Z" fill="#5f9150"/>
+<rect x="430" y="240" width="22" height="22" rx="4" fill="#c9ddb8" stroke="#86b46f"/>
+<text x="462" y="258" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="start" fill="#1f2328" font-weight="bold" >周辺の山間部</text>
+<text x="462" y="286" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >人口が減少し、高齢化率が高い</text>
+</g>
+<g data-step="4">
+<line x1="354" y1="292" x2="270" y2="258" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="260" y1="344" x2="238" y2="290" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<line x1="170" y1="344" x2="192" y2="290" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<line x1="106" y1="280" x2="160" y2="258" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<line x1="76" y1="178" x2="160" y2="212" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="170" y1="126" x2="192" y2="180" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<line x1="260" y1="126" x2="238" y2="180" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<line x1="324" y1="190" x2="270" y2="212" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<text x="462" y="326" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold" >通勤の流れ：郊外 → 都心</text>
+<text x="462" y="350" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >都心から遠いほど通勤時間が長い</text>
+</g>
+<g data-step="5">
+<line x1="430" y1="362" x2="790" y2="362" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<circle cx="458" cy="402" r="26" fill="#f3efe4" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="446" y="392" width="24" height="16" fill="#8a96a8"/><rect x="462" y="380" width="5" height="14" fill="#8a96a8"/>
+<line x1="419" y1="416" x2="431" y2="412" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="424" y1="378" x2="434" y2="385" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/>
+<text x="500" y="388" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >自己完結型の工業都市</text>
+<text x="500" y="410" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >例：日立市。市内に大きな職場がある</text>
+<text x="500" y="430" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >→ 通勤の出入りが少ない</text>
+</g><text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

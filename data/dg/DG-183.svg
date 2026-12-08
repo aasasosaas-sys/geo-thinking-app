@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<clipPath id="above"><rect x="0" y="0" width="800" height="200"/></clipPath>
+<clipPath id="below"><rect x="0" y="200" width="800" height="250"/></clipPath>
+<path id="og" d="M40,170 C80,130 110,110 150,110 C200,110 240,310 320,310 C400,310 430,115 500,115 C560,115 590,250 640,300 C670,330 700,350 760,360 L760,400 L40,400 Z"/>
+<path id="ol" d="M40,170 C80,130 110,110 150,110 C200,110 240,310 320,310 C400,310 430,115 500,115 C560,115 590,250 640,300 C670,330 700,350 760,360"/>
+<g id="house"><path d="M-14,0 L-14,-14 L0,-24 L14,-14 L14,0 Z" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/></g>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">丘陵地の宅地造成：切土と盛土</text>
+
+<!-- step1 original terrain (always as base) -->
+<g data-step="1">
+<use href="#og" fill="#b89a6a"/>
+<text x="150" y="98" font-size="18" fill="#1f2328" text-anchor="middle">尾根</text>
+<text x="500" y="103" font-size="18" fill="#1f2328" text-anchor="middle">尾根</text>
+<text x="320" y="290" font-size="18" fill="#1f2328" text-anchor="middle">谷</text>
+<text x="680" y="318" font-size="18" fill="#1f2328" text-anchor="middle">谷</text>
+<text x="40" y="74" font-size="18" fill="#1f2328">造成前：尾根と谷が並ぶ丘陵</text>
+</g>
+
+<!-- step2 cut and transport -->
+<g data-step="2">
+<use href="#og" fill="#e0603a" fill-opacity="0.45" clip-path="url(#above)"/>
+<line x1="40" y1="200" x2="690" y2="200" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="460" y="74" font-size="18" fill="#1f2328">点線の高さにそろえる</text>
+</g>
+
+<!-- step3 graded result -->
+<g data-step="3">
+<use href="#og" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2" clip-path="url(#above)"/>
+<path d="M40,200 L690,200 L742,357 L40,357 Z" fill="#d8c7a3"/>
+<use href="#og" fill="#b89a6a" clip-path="url(#below)"/>
+<use href="#ol" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="40" y1="200" x2="690" y2="200" stroke="#1f2328" stroke-width="2"/>
+<use href="#house" x="130" y="200"/>
+<use href="#house" x="300" y="200"/>
+<use href="#house" x="350" y="200"/>
+<use href="#house" x="500" y="200"/>
+<use href="#house" x="640" y="200"/>
+<text x="120" y="234" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">切土地</text>
+<text x="120" y="254" font-size="15" fill="#1f2328" text-anchor="middle">元の尾根</text>
+<text x="120" y="272" font-size="15" fill="#1f2328" text-anchor="middle">地盤が堅い</text>
+<text x="500" y="234" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">切土地</text>
+<text x="500" y="254" font-size="15" fill="#1f2328" text-anchor="middle">元の尾根</text>
+<text x="500" y="272" font-size="15" fill="#1f2328" text-anchor="middle">地盤が堅い</text>
+<text x="325" y="230" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">盛土地</text>
+<text x="325" y="250" font-size="15" fill="#1f2328" text-anchor="middle">元の谷</text>
+<text x="325" y="268" font-size="15" fill="#1f2328" text-anchor="middle">軟らかい</text>
+</g>
+
+<!-- step2 arrows (kept on top) -->
+<g data-step="2">
+<path d="M190,150 Q240,150 268,230" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M458,150 Q400,150 378,230" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M548,152 Q590,160 610,232" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="68" y="171" font-size="18" font-weight="bold" fill="#1f2328">削る（切土）</text>
+<text x="580" y="128" font-size="18" font-weight="bold" fill="#e0603a">谷へ運ぶ（盛土）</text>
+</g>
+
+<!-- step4 earthquake -->
+<g data-step="4">
+<g fill="#4f8fc9">
+<circle cx="290" cy="292" r="4"/><circle cx="305" cy="300" r="4"/><circle cx="322" cy="294" r="4"/><circle cx="340" cy="300" r="4"/><circle cx="356" cy="290" r="4"/>
+<circle cx="300" cy="282" r="4"/><circle cx="332" cy="282" r="4"/>
+</g>
+<path d="M290,164 l10,-12 l10,12 l10,-12 l10,12 l10,-12 l10,12 l10,-12 l10,12" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M488,166 l6,-4 l6,4 l6,-4 l6,4" fill="none" stroke="#8a96a8" stroke-width="2"/>
+<text x="330" y="138" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">揺れが増幅</text>
+<text x="500" y="152" font-size="15" fill="#1f2328" text-anchor="middle">揺れ小</text>
+<path d="M600,238 Q650,290 718,332" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="700" y="262" font-size="18" font-weight="bold" fill="#e0603a">滑動崩落</text>
+<line x1="356" y1="300" x2="420" y2="340" stroke="#1f2328" stroke-width="1.2"/>
+<text x="424" y="350" font-size="18" fill="#1f2328">水を含み液状化</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

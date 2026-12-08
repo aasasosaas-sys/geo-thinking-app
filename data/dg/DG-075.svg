@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<symbol id="cot" viewBox="0 0 30 50"><line x1="15" y1="50" x2="15" y2="12" stroke="#4f7f3a" stroke-width="3"/><path d="M15,30 L5,20 M15,24 L25,16" stroke="#4f7f3a" stroke-width="2.5"/><circle cx="15" cy="10" r="7" fill="#ffffff" stroke="#8a96a8"/><circle cx="5" cy="18" r="5" fill="#ffffff" stroke="#8a96a8"/><circle cx="25" cy="14" r="5" fill="#ffffff" stroke="#8a96a8"/></symbol>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">デカン高原：玄武岩が黒い綿花土になる</text>
+
+<!-- basement -->
+<rect x="20" y="350" width="490" height="86" fill="#b89a6a"/>
+<!-- lava layers (step1) -->
+<g data-step="1">
+<rect x="20" y="224" width="490" height="126" fill="#6f6a66"/>
+<g stroke="#4c4845" stroke-width="2"><line x1="20" y1="256" x2="510" y2="256"/><line x1="20" y1="288" x2="510" y2="288"/><line x1="20" y1="320" x2="510" y2="320"/></g>
+<path d="M300,436 L306,350 L314,350 L310,436 Z" fill="#6f6a66"/>
+<path d="M150,436 L156,350 L162,350 L158,436 Z" fill="#6f6a66"/>
+</g>
+
+<!-- labels right -->
+<g data-step="1">
+<line x1="512" y1="288" x2="536" y2="288" stroke="#1f2328" stroke-width="1.2"/>
+<text x="542" y="280" font-size="18" fill="#1f2328">① 玄武岩の溶岩台地</text>
+<text x="542" y="302" font-size="15" fill="#1f2328">溶岩が何層も重なる</text>
+<line x1="312" y1="392" x2="536" y2="392" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="542" y="388" font-size="15" fill="#1f2328">割れ目から噴出した</text>
+<text x="542" y="408" font-size="15" fill="#1f2328">溶岩の通り道</text>
+</g>
+
+<!-- step2: weathering -->
+<g data-step="2">
+<circle cx="70" cy="90" r="24" fill="#e0603a"/>
+<g stroke="#e0603a" stroke-width="3"><line x1="70" y1="54" x2="70" y2="60"/><line x1="106" y1="90" x2="100" y2="90"/><line x1="34" y1="90" x2="40" y2="90"/><line x1="96" y1="64" x2="92" y2="68"/><line x1="44" y1="64" x2="48" y2="68"/></g>
+<path d="M150,92 C140,70 170,58 184,70 C196,52 228,58 230,78 C252,76 256,100 236,104 L160,104 C146,104 142,96 150,92 Z" fill="#8a96a8"/>
+<g stroke="#4f8fc9" stroke-width="3" stroke-linecap="round"><line x1="168" y1="112" x2="162" y2="132"/><line x1="192" y1="112" x2="186" y2="132"/><line x1="216" y1="112" x2="210" y2="132"/></g>
+<text x="36" y="160" font-size="18" fill="#1f2328">② 高温＋雨季と乾季</text>
+<g stroke="#e0603a" stroke-width="3" fill="none"><path d="M80,176 L80,214" marker-end="url(#ao)"/><path d="M200,176 L200,214" marker-end="url(#ao)"/></g>
+<text x="214" y="200" font-size="15" fill="#e0603a">岩が風化</text>
+</g>
+
+<!-- step3: regur -->
+<g data-step="3">
+<rect x="20" y="214" width="490" height="18" fill="#2b2622"/>
+<line x1="512" y1="222" x2="536" y2="222" stroke="#1f2328" stroke-width="1.2"/>
+<text x="542" y="216" font-size="18" font-weight="bold" fill="#1f2328">③ レグール</text>
+<text x="542" y="238" font-size="15" fill="#1f2328">黒色・水を保ちやすい土</text>
+</g>
+
+<!-- step4: cotton -->
+<g data-step="4">
+<use href="#cot" x="300" y="164" width="30" height="50"/>
+<use href="#cot" x="350" y="164" width="30" height="50"/>
+<use href="#cot" x="400" y="164" width="30" height="50"/>
+<use href="#cot" x="450" y="164" width="30" height="50"/>
+<g fill="#4f8fc9"><circle cx="330" cy="223" r="3.5"/><circle cx="380" cy="223" r="3.5"/><circle cx="430" cy="223" r="3.5"/><circle cx="480" cy="223" r="3.5"/></g>
+<text x="300" y="94" font-size="18" font-weight="bold" fill="#1f2328">④ 綿花がよく育つ</text>
+<text x="300" y="118" font-size="15" fill="#1f2328">雨季の水を土がたくわえ</text>
+<text x="300" y="139" font-size="15" fill="#1f2328">雨の少ない時期も育つ</text>
+</g>
+
+<!-- step5: inset -->
+<g data-step="5">
+<rect x="532" y="50" width="250" height="138" rx="10" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="546" y="76" font-size="18" font-weight="bold" fill="#1f2328">⑤ 綿花：生産≠輸出</text>
+<text x="546" y="102" font-size="15" fill="#1f2328">生産：中国・インド・アメリカ</text>
+<text x="546" y="124" font-size="15" fill="#1f2328">輸出：アメリカ・ブラジルが多い</text>
+<text x="546" y="150" font-size="15" fill="#1f2328">人口大国は国内の繊維</text>
+<text x="546" y="170" font-size="15" fill="#1f2328">工業で多く使う</text>
+</g>
+<line x1="512" y1="426" x2="536" y2="426" stroke="#1f2328" stroke-width="1.2"/>
+<text x="542" y="431" font-size="15" fill="#1f2328">古い岩盤（安定陸塊）</text>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

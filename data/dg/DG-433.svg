@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">人口密度と1人当たり穀物生産量</text>
+
+<!-- step1: axes -->
+<g data-step="1">
+<path d="M110,390 V66" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ax)"/>
+<path d="M110,390 H750" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ax)"/>
+<text x="124" y="70" font-size="18" font-weight="bold" fill="#1f2328">1人当たり穀物生産量</text>
+<text x="100" y="94" font-size="15" fill="#1f2328" text-anchor="end">多い</text>
+<text x="100" y="384" font-size="15" fill="#1f2328" text-anchor="end">少ない</text>
+<text x="430" y="420" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">人口密度</text>
+<text x="116" y="412" font-size="15" fill="#1f2328">低い</text>
+<text x="740" y="412" font-size="15" fill="#1f2328" text-anchor="end">高い</text>
+</g>
+
+<!-- step2: Europe -->
+<g data-step="2">
+<ellipse cx="620" cy="220" rx="66" ry="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="620" y="226" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ヨーロッパ</text>
+<text x="620" y="270" font-size="15" fill="#1f2328" text-anchor="middle">人口が多いが収量も高い</text>
+</g>
+
+<!-- step3: North America -->
+<g data-step="3">
+<ellipse cx="220" cy="124" rx="66" ry="28" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="220" y="130" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">北アメリカ</text>
+<text x="300" y="130" font-size="15" fill="#1f2328">広い農地で大規模に生産</text>
+</g>
+
+<!-- step4: Africa -->
+<g data-step="4">
+<ellipse cx="330" cy="350" rx="58" ry="26" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="330" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アフリカ</text>
+<line x1="392" y1="352" x2="520" y2="358" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="410" y="338" font-size="15" font-weight="bold" fill="#e0603a">人口急増</text>
+<text x="530" y="364" font-size="15" fill="#1f2328">1人当たりは伸び悩む</text>
+</g>
+
+<!-- step5: South America -->
+<g data-step="5">
+<ellipse cx="200" cy="306" rx="66" ry="26" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="200" y="312" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">南アメリカ</text>
+<line x1="210" y1="278" x2="246" y2="226" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="256" y="262" font-size="15" font-weight="bold" fill="#2f6fd0">農地拡大で増加</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

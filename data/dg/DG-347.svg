@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<clipPath id="pc"><rect width="375" height="188" rx="8"/></clipPath>
+<g id="map">
+<rect width="375" height="188" rx="8" fill="#d6e8f4"/>
+<g clip-path="url(#pc)" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1">
+<path d="M-5,0 L225,0 L225,17 L195,42 L145,57 L120,82 L118,135 L88,141 L95,112 L75,102 L45,187 L35,200 L-5,200 Z"/>
+<g transform="translate(115,32)">
+<path d="M121,37 L120,32 L116,30 L111,41 L108,33 L114,22 L126,15 L129,0 L136,6 L153,15 L163,12 L168,22 L154,25 L142,36 L126,29 Z"/>
+<path d="M19,115 L24,111 L37,101 L52,100 L66,100 L70,95 L78,87 L83,80 L82,87 L100,76 L107,56 L110,45 L114,42 L124,41 L125,50 L130,59 L125,72 L119,73 L120,85 L119,98 L109,106 L104,104 L98,109 L92,109 L79,112 L68,121 L61,113 L64,109 L60,108 L34,112 L28,116 Z"/>
+<path d="M30,121 L37,116 L50,111 L56,113 L52,122 L40,128 Z"/>
+<path d="M19,116 L14,119 L6,123 L8,128 L10,135 L12,142 L17,145 L21,141 L25,135 L29,122 L27,119 Z"/>
+</g>
+</g>
+<rect width="375" height="28" rx="8" fill="#ffffff" fill-opacity="0.85"/>
+</g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">日本の四季の気圧配置</text>
+
+<!-- step1 winter -->
+<g data-step="1" transform="translate(20,46)">
+<use href="#map" xlink:href="#map"/>
+<text x="10" y="21" font-size="18" font-weight="bold" fill="#1f2328">① 冬：西高東低</text>
+<text x="366" y="21" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">北西季節風</text>
+<g fill="none" stroke="#8a96a8" stroke-width="1.5">
+<path d="M185,30 Q172,110 185,188"/><path d="M215,30 Q202,110 215,188"/><path d="M262,30 Q250,110 262,188"/>
+</g>
+<circle cx="55" cy="68" r="17" fill="#e6eef9" stroke="#2f6fd0" stroke-width="2"/>
+<text x="55" y="75" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">高</text>
+<text x="58" y="108" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#d8c7a3" stroke-width="3" paint-order="stroke">シベリア高気圧</text>
+<circle cx="330" cy="54" r="17" fill="#fbe3da" stroke="#e0603a" stroke-width="2"/>
+<text x="330" y="61" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">低</text>
+<text x="368" y="96" font-size="15" fill="#1f2328" text-anchor="end">アリューシャン</text>
+<text x="368" y="114" font-size="15" fill="#1f2328" text-anchor="end">低気圧</text>
+<line x1="160" y1="60" x2="196" y2="92" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+<line x1="138" y1="102" x2="170" y2="126" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+</g>
+
+<!-- step2 baiu -->
+<g data-step="2" transform="translate(405,46)">
+<use href="#map" xlink:href="#map"/>
+<text x="10" y="21" font-size="18" font-weight="bold" fill="#1f2328">② 梅雨（6〜7月）</text>
+<circle cx="318" cy="47" r="17" fill="#e6eef9" stroke="#2f6fd0" stroke-width="2"/>
+<text x="318" y="54" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">高</text>
+<text x="368" y="100" font-size="15" fill="#1f2328" text-anchor="end">オホーツク海</text>
+<text x="368" y="118" font-size="15" fill="#1f2328" text-anchor="end">高気圧（冷・湿）</text>
+<circle cx="330" cy="146" r="17" fill="#fbe3da" stroke="#e0603a" stroke-width="2"/>
+<text x="330" y="153" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">高</text>
+<text x="368" y="182" font-size="15" fill="#1f2328" text-anchor="end">太平洋高気圧（暖・湿）</text>
+<path d="M80,184 Q200,162 300,124" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<g fill="#2f6fd0"><path d="M101.7,179.9 L115.4,177.1 L110.7,189.3 Z"/><path d="M170.5,164.4 L184.1,161.0 L180.0,173.4 Z"/><path d="M235.8,146.1 L249.1,141.9 L245.8,154.5 Z"/></g>
+<g fill="#e0603a"><path d="M150.2,169.4 L149.3,167.4 L147.9,165.7 L146.1,164.5 L144.0,164.0 L141.8,164.1 L139.7,164.9 L138.1,166.4 L136.9,168.2 L136.4,170.3 L136.5,172.5 Z"/><path d="M217.0,151.8 L216.1,149.8 L214.6,148.2 L212.7,147.1 L210.5,146.7 L208.4,147.0 L206.4,147.9 L204.8,149.4 L203.7,151.3 L203.3,153.5 L203.6,155.6 Z"/><path d="M280.3,131.3 L279.2,129.4 L277.6,127.9 L275.7,126.9 L273.5,126.6 L271.3,127.0 L269.4,128.0 L267.9,129.6 L267.0,131.6 L266.7,133.8 L267.1,135.9 Z"/></g>
+<text x="10" y="166" font-size="18" font-weight="bold" fill="#1f2328" stroke="#d8c7a3" stroke-width="4" paint-order="stroke">梅雨前線</text>
+</g>
+<g data-step="5" transform="translate(405,46)">
+<path d="M302,56 Q270,62 252,88" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+<text x="366" y="21" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">やませ（冷たい北東風）</text>
+</g>
+
+<!-- step3 summer -->
+<g data-step="3" transform="translate(20,242)">
+<use href="#map" xlink:href="#map"/>
+<text x="10" y="21" font-size="18" font-weight="bold" fill="#1f2328">③ 夏：南高北低</text>
+<text x="366" y="21" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">南東季節風</text>
+<path d="M375,40 Q215,60 175,188 L375,188 Z" fill="#e0603a" fill-opacity="0.10" stroke="none"/>
+<path d="M375,40 Q215,60 175,188" fill="none" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="325" cy="138" r="17" fill="#fbe3da" stroke="#e0603a" stroke-width="2"/>
+<text x="325" y="145" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">高</text>
+<text x="325" y="178" font-size="15" fill="#1f2328" text-anchor="middle">太平洋高気圧</text>
+<circle cx="55" cy="68" r="17" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="55" y="75" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">低</text>
+<line x1="300" y1="118" x2="258" y2="102" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="250" y1="172" x2="208" y2="156" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+</g>
+
+<!-- step4 autumn -->
+<g data-step="4" transform="translate(405,242)">
+<use href="#map" xlink:href="#map"/>
+<text x="10" y="21" font-size="18" font-weight="bold" fill="#1f2328">④ 秋：秋雨前線と台風</text>
+<circle cx="55" cy="68" r="17" fill="#e6eef9" stroke="#2f6fd0" stroke-width="2"/>
+<text x="55" y="75" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">高</text>
+<path d="M80,184 Q200,162 300,124" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<g fill="#2f6fd0"><path d="M101.7,179.9 L115.4,177.1 L110.7,189.3 Z"/><path d="M170.5,164.4 L184.1,161.0 L180.0,173.4 Z"/><path d="M235.8,146.1 L249.1,141.9 L245.8,154.5 Z"/></g>
+<g fill="#e0603a"><path d="M150.2,169.4 L149.3,167.4 L147.9,165.7 L146.1,164.5 L144.0,164.0 L141.8,164.1 L139.7,164.9 L138.1,166.4 L136.9,168.2 L136.4,170.3 L136.5,172.5 Z"/><path d="M217.0,151.8 L216.1,149.8 L214.6,148.2 L212.7,147.1 L210.5,146.7 L208.4,147.0 L206.4,147.9 L204.8,149.4 L203.7,151.3 L203.3,153.5 L203.6,155.6 Z"/><path d="M280.3,131.3 L279.2,129.4 L277.6,127.9 L275.7,126.9 L273.5,126.6 L271.3,127.0 L269.4,128.0 L267.9,129.6 L267.0,131.6 L266.7,133.8 L267.1,135.9 Z"/></g>
+<text x="10" y="166" font-size="18" font-weight="bold" fill="#1f2328" stroke="#d8c7a3" stroke-width="4" paint-order="stroke">秋雨前線</text>
+<g transform="translate(325,166)">
+<circle r="9" fill="#e0603a"/>
+<path d="M0,-9 Q14,-11 16,-1 M0,9 Q-14,11 -16,1" stroke="#e0603a" stroke-width="3" fill="none"/>
+</g>
+<path d="M308,160 Q285,150 272,128" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#ao)"/>
+<text x="300" y="184" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">台風</text>
+</g>
+
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

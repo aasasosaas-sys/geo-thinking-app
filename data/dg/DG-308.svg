@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#7a5c34"/><circle cx="4" cy="4" r="3" fill="#a88a5e"/><circle cx="11" cy="10" r="2.6" fill="#a88a5e"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">火山灰土：水はけがよく、畑作が中心</text>
+
+<!-- volcano (always) -->
+<path d="M0,370 L60,370 L205,136 L222,130 L238,130 L255,136 L400,370 L490,370 L490,384 L0,384 Z" fill="#d8c7a3"/>
+<path d="M0,370 L60,370 L205,136 L222,130 L238,130 L255,136 L400,370 L490,370" fill="none" stroke="#b89a6a" stroke-width="3"/>
+<text x="40" y="214" font-size="18" font-weight="bold" fill="#1f2328">羊蹄山</text>
+<text x="40" y="236" font-size="15" fill="#1f2328">（成層火山）</text>
+
+<!-- step1: ash fall -->
+<g data-step="1">
+<g fill="#8a96a8" fill-opacity="0.75"><ellipse cx="250" cy="100" rx="30" ry="20"/><ellipse cx="300" cy="84" rx="38" ry="24"/><ellipse cx="360" cy="92" rx="40" ry="22"/><ellipse cx="420" cy="104" rx="34" ry="18"/></g>
+<g fill="#6b7686"><circle cx="410" cy="150" r="3"/><circle cx="440" cy="180" r="3"/><circle cx="425" cy="220" r="3"/><circle cx="460" cy="250" r="3"/><circle cx="430" cy="290" r="3"/><circle cx="455" cy="320" r="3"/><circle cx="470" cy="160" r="3"/><circle cx="395" cy="260" r="3"/><circle cx="470" cy="290" r="3"/></g>
+<path d="M330,262 L400,370 L490,370 L490,362 L404,362 L338,258 Z" fill="#6b7686"/>
+<text x="298" y="166" font-size="18" fill="#1f2328">噴火で</text><text x="298" y="190" font-size="18" fill="#1f2328">火山灰が</text><text x="298" y="214" font-size="18" fill="#1f2328">降り積もる</text>
+</g>
+
+<!-- step2: soil column + water -->
+<g data-step="2">
+<circle cx="445" cy="366" r="20" fill="none" stroke="#1f2328" stroke-width="2"/>
+<line x1="462" y1="356" x2="500" y2="130" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="465" y1="370" x2="500" y2="400" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="500" y="130" width="110" height="180" fill="url(#grain)"/>
+<rect x="500" y="310" width="110" height="90" fill="#b89a6a"/>
+<rect x="500" y="130" width="110" height="270" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="625" y="166" font-size="18" font-weight="bold" fill="#1f2328">火山灰土</text>
+<text x="625" y="188" font-size="15" fill="#1f2328">粒が粗く</text>
+<text x="625" y="208" font-size="15" fill="#1f2328">すき間が多い</text>
+<g stroke="#4f8fc9" stroke-width="4" marker-end="url(#aw)">
+<line x1="525" y1="100" x2="525" y2="392"/><line x1="555" y1="100" x2="555" y2="392"/><line x1="585" y1="100" x2="585" y2="392"/>
+</g>
+<text x="500" y="90" font-size="15" fill="#2f6fd0">雨水</text>
+<text x="625" y="300" font-size="18" font-weight="bold" fill="#2f6fd0">水がすぐ抜ける</text>
+<text x="625" y="322" font-size="15" fill="#1f2328">＝水はけがよく</text>
+<text x="625" y="342" font-size="15" fill="#1f2328">保水しにくい</text>
+</g>
+
+<!-- step3: land use -->
+<g data-step="3">
+<text x="24" y="414" font-size="18" fill="#1f2328">水をためる<tspan font-weight="bold">水田</tspan>には不向き <tspan fill="#2f6fd0" font-weight="bold">✕</tspan></text>
+<text x="24" y="438" font-size="18" fill="#1f2328">じゃがいもなどの<tspan font-weight="bold">畑作</tspan>が中心 <tspan fill="#e0603a" font-weight="bold">○</tspan></text>
+</g>
+
+<!-- step4: cool climate -->
+<g data-step="4">
+<rect x="24" y="64" width="190" height="66" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="38" y="92" font-size="18" font-weight="bold" fill="#2f6fd0">北海道：冷涼</text>
+<text x="38" y="118" font-size="15" fill="#1f2328">寒さに強い畑作物が有利</text>
+</g>
+
+<text x="776" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

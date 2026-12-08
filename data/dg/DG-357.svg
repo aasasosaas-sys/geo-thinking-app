@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<clipPath id="cq"><path d="M200,300 L212,258 L290,282 L300,258 L380,282 L380,335 L200,335 Z"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">平野の分類：侵食平野と堆積平野</text>
+
+<!-- step1 : two groups -->
+<g data-step="1">
+<rect x="20" y="46" width="370" height="32" rx="6" fill="#e0603a" fill-opacity="0.15"/>
+<rect x="410" y="46" width="370" height="32" rx="6" fill="#2f6fd0" fill-opacity="0.15"/>
+<text x="205" y="69" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">侵食平野：削られて残った平野</text>
+<text x="595" y="69" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">堆積平野：土砂がたまった平野</text>
+<line x1="400" y1="50" x2="400" y2="350" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+</g>
+
+<!-- step2 : peneplain + monadnock -->
+<g data-step="2">
+<path d="M30,140 L70,100 L105,132 L150,92 L195,128 L235,96 L262,104 L290,98 L330,124 L380,100" fill="none" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="378" y="92" font-size="15" fill="#8a96a8" text-anchor="end">かつての山地</text>
+<path d="M30,172 Q60,168 90,171 T150,170 T210,171 L238,170 L252,128 L270,122 L284,130 L298,170 Q330,168 350,171 T380,170 L380,200 L30,200 Z" fill="#b89a6a"/>
+<g stroke="#8a96a8" stroke-width="2.5"><line x1="55" y1="118" x2="55" y2="158" marker-end="url(#ag)"/><line x1="170" y1="114" x2="170" y2="158" marker-end="url(#ag)"/><line x1="362" y1="110" x2="362" y2="158" marker-end="url(#ag)"/></g>
+<text x="110" y="150" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">準平原</text>
+<line x1="290" y1="140" x2="312" y2="150" stroke="#1f2328" stroke-width="1.2"/>
+<text x="314" y="157" font-size="18" fill="#1f2328">残丘</text>
+<text x="205" y="220" font-size="15" fill="#1f2328" text-anchor="middle">硬い岩が残丘として残る（安定陸塊）</text>
+</g>
+
+<!-- step3 : structural plain + cuesta -->
+<g data-step="3">
+<rect x="30" y="270" width="160" height="13" fill="#d8c7a3"/>
+<rect x="30" y="283" width="160" height="13" fill="#b89a6a"/>
+<rect x="30" y="296" width="160" height="13" fill="#d8c7a3"/>
+<rect x="30" y="309" width="160" height="13" fill="#b89a6a"/>
+<rect x="30" y="322" width="160" height="13" fill="#d8c7a3"/>
+<path d="M200,300 L212,258 L290,282 L300,258 L380,282 L380,335 L200,335 Z" fill="#d8c7a3"/>
+<g clip-path="url(#cq)" fill="#8a6a3a">
+<path d="M200,201.6 L380,255.6 L380,264.6 L200,210.6 Z"/>
+<path d="M200,228.0 L380,282.0 L380,291.0 L200,237.0 Z"/>
+<path d="M200,254.4 L380,308.4 L380,317.4 L200,263.4 Z"/>
+<path d="M200,280.8 L380,334.8 L380,343.8 L200,289.8 Z"/>
+<path d="M200,307.2 L380,361.2 L380,370.2 L200,316.2 Z"/>
+<path d="M200,333.6 L380,387.6 L380,396.6 L200,342.6 Z"/>
+</g>
+<path d="M200,300 L212,258 L290,282 L300,258 L380,282" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="110" y="258" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">構造平野</text>
+<text x="300" y="246" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ケスタ</text>
+<text x="110" y="354" font-size="15" fill="#1f2328" text-anchor="middle">水平な地層が広がる</text>
+<text x="290" y="354" font-size="15" fill="#1f2328" text-anchor="middle">硬い層が急崖で残る</text>
+</g>
+
+<!-- step4 : alluvial plain profile -->
+<g data-step="4">
+<path d="M410,92 L470,140 Q510,160 560,176 L690,180 L745,186 L745,200 L410,200 Z" fill="#b89a6a"/>
+<path d="M470,140 Q510,160 560,176 L560,200 L470,200 Z" fill="#d8c7a3"/>
+<path d="M560,176 L690,180 L745,186 L745,200 L560,200 Z" fill="#e6d8b8"/>
+<rect x="745" y="188" width="35" height="12" fill="#8fc1e3"/>
+<text x="440" y="100" font-size="15" fill="#1f2328">山地</text>
+<text x="525" y="148" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇状地</text>
+<text x="625" y="166" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">氾濫原</text>
+<text x="717" y="172" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">三角州</text>
+<text x="763" y="180" font-size="15" fill="#1f2328" text-anchor="middle">海</text>
+<text x="595" y="218" font-size="15" fill="#1f2328" text-anchor="middle">沖積平野：川が運んだ土砂で新しく低い</text>
+</g>
+
+<!-- step5 : diluvial upland + land use -->
+<g data-step="5">
+<g transform="translate(0,8)">
+<path d="M420,262 L590,262 L604,300 L770,300 L770,330 L420,330 Z" fill="#b89a6a"/>
+<rect x="420" y="256" width="170" height="7" fill="#e0603a" fill-opacity="0.55"/>
+<rect x="604" y="294" width="166" height="7" fill="#d8c7a3"/>
+<rect x="640" y="288" width="110" height="6" fill="#8fc1e3"/>
+<g stroke="#86b46f" stroke-width="2"><line x1="650" y1="281" x2="650" y2="288"/><line x1="665" y1="281" x2="665" y2="288"/><line x1="680" y1="281" x2="680" y2="288"/><line x1="695" y1="281" x2="695" y2="288"/><line x1="710" y1="281" x2="710" y2="288"/><line x1="725" y1="281" x2="725" y2="288"/><line x1="740" y1="281" x2="740" y2="288"/></g>
+<g fill="#8a96a8"><path d="M445,256 L445,246 L452,240 L459,246 L459,256 Z"/><path d="M465,256 L465,246 L472,240 L479,246 L479,256 Z"/></g>
+<g fill="#86b46f"><circle cx="500" cy="251" r="4"/><circle cx="512" cy="251" r="4"/><circle cx="524" cy="251" r="4"/><circle cx="550" cy="248" r="7"/><circle cx="566" cy="248" r="7"/></g>
+<text x="505" y="232" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">台地（洪積台地）</text>
+<text x="695" y="268" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">低地</text>
+</g>
+<text x="505" y="354" font-size="15" fill="#1f2328" text-anchor="middle">畑・林・住宅地</text>
+<text x="695" y="354" font-size="15" fill="#1f2328" text-anchor="middle">水田</text>
+</g>
+
+<!-- step6 : scale -->
+<g data-step="6">
+<rect x="20" y="366" width="370" height="56" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="205" y="389" font-size="18" fill="#1f2328" text-anchor="middle">大陸規模の広大な平野</text>
+<text x="205" y="412" font-size="15" fill="#1f2328" text-anchor="middle">例：東ヨーロッパ平原・北米中央平原</text>
+<rect x="410" y="366" width="320" height="56" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="570" y="389" font-size="18" fill="#1f2328" text-anchor="middle">日本の平野の多くはこちら</text>
+<text x="570" y="412" font-size="15" fill="#1f2328" text-anchor="middle">小規模な沖積平野と台地</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<g data-step="1">
+<text x="220" y="40" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">生産量 ＝ 収穫面積 × 単位収量</text>
+<line x1="80" y1="392" x2="400" y2="392" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="80" y1="392" x2="80" y2="120" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="240" y="420" font-size="18" fill="#1f2328" text-anchor="middle">収穫面積 →</text>
+<text x="70" y="108" font-size="18" fill="#1f2328" text-anchor="start">単位収量 ↑</text>
+<rect x="80" y="300" width="130" height="92" rx="0" fill="#ecd89a" stroke="#b89a6a" stroke-width="2"/>
+<text x="145" y="352" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">生産量</text>
+</g>
+<g data-step="2">
+<rect x="210" y="300" width="90" height="92" fill="#fde3d8" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="222" y1="346" x2="290" y2="346" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="308" y="314" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">面積を</text>
+<text x="308" y="336" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">広げる</text>
+<text x="308" y="357" font-size="15" fill="#1f2328" text-anchor="start">未開発地</text>
+<text x="308" y="375" font-size="15" fill="#1f2328" text-anchor="start">がある地域</text>
+</g>
+<g data-step="3">
+<rect x="80" y="200" width="130" height="100" fill="#dbe7f8" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="145" y1="290" x2="145" y2="212" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="150" y="166" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">単収を上げる</text>
+<text x="150" y="188" font-size="15" fill="#1f2328" text-anchor="middle">土地が限られる地域</text>
+<rect x="226" y="200" width="178" height="88" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="315" y="224" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">緑の革命</text>
+<text x="315" y="246" font-size="15" fill="#1f2328" text-anchor="middle">1960年代後半〜</text>
+<text x="315" y="266" font-size="15" fill="#1f2328" text-anchor="middle">高収量品種＋肥料</text>
+<text x="315" y="284" font-size="15" fill="#1f2328" text-anchor="middle">＋灌漑</text>
+</g>
+<g data-step="4">
+<text x="640" y="50" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">地域ごとの位置（模式）</text>
+<line x1="500" y1="380" x2="770" y2="380" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="500" y1="380" x2="500" y2="106" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="640" y="410" font-size="15" fill="#1f2328" text-anchor="middle">労働生産性（1人あたり面積大）→</text>
+<text x="488" y="90" font-size="15" fill="#1f2328" text-anchor="start">土地生産性（単収）↑</text>
+<circle cx="570" cy="150" r="9" fill="#e0603a"/>
+<text x="570" y="182" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">アジア</text>
+<text x="570" y="202" font-size="15" fill="#1f2328" text-anchor="middle">小規模・集約的</text>
+<circle cx="685" cy="140" r="9" fill="#86b46f"/>
+<text x="685" y="172" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">西ヨーロッパ</text>
+<circle cx="735" cy="290" r="9" fill="#2f6fd0"/>
+<text x="745" y="322" font-size="18" fill="#1f2328" text-anchor="end" font-weight="bold">北アメリカ</text>
+<text x="745" y="342" font-size="15" fill="#1f2328" text-anchor="end">大規模・粗放的</text>
+</g>
+<text x="786" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

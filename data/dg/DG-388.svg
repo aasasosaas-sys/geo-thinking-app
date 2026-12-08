@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">作物カレンダーの読み方</text>
+<rect x="470" y="20" width="22" height="14" rx="3" fill="#86b46f"/><text x="498" y="33" font-size="15" fill="#1f2328">生育</text>
+<rect x="566" y="20" width="22" height="14" rx="3" fill="#e0603a"/><text x="594" y="33" font-size="15" fill="#1f2328">収穫</text>
+<rect x="662" y="20" width="22" height="14" rx="3" fill="#b8c0cc"/><text x="690" y="33" font-size="15" fill="#1f2328">貯蔵</text>
+<text x="208" y="68" font-size="15" fill="#8a96a8" text-anchor="end">月</text>
+<text x="243" y="68" font-size="15" fill="#1f2328" text-anchor="middle">1</text>
+<text x="289" y="68" font-size="15" fill="#1f2328" text-anchor="middle">2</text>
+<text x="335" y="68" font-size="15" fill="#1f2328" text-anchor="middle">3</text>
+<text x="381" y="68" font-size="15" fill="#1f2328" text-anchor="middle">4</text>
+<text x="427" y="68" font-size="15" fill="#1f2328" text-anchor="middle">5</text>
+<text x="473" y="68" font-size="15" fill="#1f2328" text-anchor="middle">6</text>
+<text x="519" y="68" font-size="15" fill="#1f2328" text-anchor="middle">7</text>
+<text x="565" y="68" font-size="15" fill="#1f2328" text-anchor="middle">8</text>
+<text x="611" y="68" font-size="15" fill="#1f2328" text-anchor="middle">9</text>
+<text x="657" y="68" font-size="15" fill="#1f2328" text-anchor="middle">10</text>
+<text x="703" y="68" font-size="15" fill="#1f2328" text-anchor="middle">11</text>
+<text x="749" y="68" font-size="15" fill="#1f2328" text-anchor="middle">12</text>
+<line x1="220" y1="76" x2="220" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="266" y1="76" x2="266" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="312" y1="76" x2="312" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="358" y1="76" x2="358" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="404" y1="76" x2="404" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="450" y1="76" x2="450" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="496" y1="76" x2="496" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="542" y1="76" x2="542" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="588" y1="76" x2="588" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="634" y1="76" x2="634" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="680" y1="76" x2="680" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="726" y1="76" x2="726" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="772" y1="76" x2="772" y2="400" stroke="#e3e6ea" stroke-width="1"/>
+<line x1="220" y1="76" x2="772" y2="76" stroke="#8a96a8" stroke-width="1.2"/>
+<g data-step="1"><text x="24" y="110" font-size="18" font-weight="bold" fill="#1f2328">冬が寒い地域</text>
+<rect x="404" y="94" width="212" height="22" fill="#86b46f"/>
+<rect x="616" y="94" width="46" height="22" fill="#e0603a"/>
+<rect x="662" y="94" width="110" height="22" fill="#b8c0cc"/>
+<rect x="220" y="94" width="184" height="22" fill="#b8c0cc"/>
+<text x="24" y="130" font-size="15" fill="#1f2328">収穫は短期に集中</text></g>
+<g data-step="2"><text x="24" y="162" font-size="18" font-weight="bold" fill="#1f2328">年中高温の熱帯</text>
+<rect x="220" y="146" width="110" height="22" fill="#86b46f"/>
+<rect x="330" y="146" width="32" height="22" fill="#e0603a"/>
+<rect x="362" y="146" width="148" height="22" fill="#86b46f"/>
+<rect x="510" y="146" width="32" height="22" fill="#e0603a"/>
+<rect x="542" y="146" width="147" height="22" fill="#86b46f"/>
+<rect x="689" y="146" width="32" height="22" fill="#e0603a"/>
+<rect x="721" y="146" width="51" height="22" fill="#86b46f"/>
+<text x="24" y="182" font-size="15" fill="#1f2328">いつでも栽培・収穫</text></g>
+<line x1="20" y1="196" x2="780" y2="196" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<g data-step="3">
+<rect x="418" y="204" width="253" height="94" rx="6" fill="#8fc1e3" fill-opacity="0.45"/>
+<text x="412" y="222" font-size="15" font-weight="bold" fill="#4f8fc9" text-anchor="end">雨季</text>
+<text x="24" y="234" font-size="18" font-weight="bold" fill="#1f2328">雨季に頼る稲作</text><text x="24" y="256" font-size="15" fill="#1f2328">（西アフリカなど）</text>
+<rect x="427" y="210" width="161" height="14" fill="#86b46f"/>
+<rect x="588" y="210" width="37" height="14" fill="#e0603a"/>
+<rect x="459" y="231" width="166" height="14" fill="#86b46f"/>
+<rect x="625" y="231" width="37" height="14" fill="#e0603a"/>
+<rect x="487" y="252" width="170" height="14" fill="#86b46f"/>
+<rect x="657" y="252" width="41" height="14" fill="#e0603a"/>
+<rect x="519" y="273" width="170" height="14" fill="#86b46f"/>
+<rect x="689" y="273" width="46" height="14" fill="#e0603a"/>
+<path d="M588,298 v8 H735 v-8" fill="none" stroke="#e0603a" stroke-width="2"/>
+<text x="662" y="326" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">作付・収穫が長く分散</text>
+</g>
+<line x1="20" y1="336" x2="780" y2="336" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<g data-step="4">
+<text x="24" y="372" font-size="18" font-weight="bold" fill="#1f2328">茶の一番茶</text>
+<text x="208" y="361" font-size="15" fill="#1f2328" text-anchor="end">鹿児島</text>
+<rect x="358" y="348" width="37" height="16" fill="#e0603a"/>
+<text x="208" y="385" font-size="15" fill="#1f2328" text-anchor="end">静岡</text>
+<rect x="386" y="372" width="41" height="16" fill="#e0603a"/>
+<text x="208" y="409" font-size="15" fill="#1f2328" text-anchor="end">埼玉</text>
+<rect x="404" y="396" width="41" height="16" fill="#e0603a"/>
+<line x1="456" y1="356" x2="456" y2="408" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="466" y="378" font-size="18" font-weight="bold" fill="#1f2328">北ほど遅い</text>
+<text x="466" y="400" font-size="15" fill="#1f2328">気温が上がる→芽が出る</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<symbol id="tree" viewBox="0 0 20 30"><rect x="8" y="20" width="4" height="10" fill="#7a5a3a"/><path d="M10,0 L20,22 L0,22 Z" fill="#86b46f"/></symbol>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">水力発電の条件：雨・落差・水量</text>
+
+<!-- ground profile -->
+<path d="M20,150 L120,140 L220,220 L330,290 L450,330 L600,350 L780,362 L780,436 L20,436 Z" fill="#d8c7a3"/>
+<g data-step="4"><path d="M450,330 L600,350 L780,362 L780,436 L450,436 Z" fill="#efe2bb"/></g>
+<!-- river along surface -->
+<path d="M120,140 L220,220 L330,290 L450,330 L600,350 L780,362" fill="none" stroke="#4f8fc9" stroke-width="5"/>
+<path d="M250,226 L296,256" stroke="#4f8fc9" stroke-width="2.5" marker-end="url(#aw)"/>
+<path d="M640,342 L700,346" stroke="#4f8fc9" stroke-width="2.5" marker-end="url(#aw)"/>
+<text x="110" y="420" font-size="18" fill="#1f2328" text-anchor="middle">上流</text>
+<text x="700" y="420" font-size="18" fill="#1f2328" text-anchor="middle">下流</text>
+
+<!-- step1: humid mountains -->
+<g data-step="1">
+<use href="#tree" x="34" y="118" width="20" height="30"/>
+<use href="#tree" x="70" y="114" width="20" height="30"/>
+<use href="#tree" x="130" y="128" width="20" height="30"/>
+<use href="#tree" x="158" y="150" width="20" height="30"/>
+<path d="M50,82 C40,62 70,50 84,62 C96,44 128,50 130,70 C152,68 156,92 136,96 L60,96 C46,96 42,88 50,82 Z" fill="#8a96a8"/>
+<g stroke="#4f8fc9" stroke-width="3" stroke-linecap="round"><line x1="66" y1="102" x2="60" y2="120"/><line x1="90" y1="102" x2="84" y2="120"/><line x1="114" y1="102" x2="108" y2="120"/></g>
+<text x="150" y="76" font-size="18" fill="#1f2328">① 湿潤な山地</text>
+<text x="150" y="98" font-size="15" fill="#1f2328">雨が多く水が集まる</text>
+</g>
+
+<!-- step2: dam in mountains -->
+<g data-step="2">
+<path d="M151,165 L185,165 L185,192 Z" fill="#4f8fc9"/><text x="120" y="210" font-size="15" fill="#1f2328" text-anchor="end">ダム湖</text><line x1="124" y1="204" x2="160" y2="176" stroke="#1f2328" stroke-width="1"/>
+<rect x="185" y="158" width="10" height="38" fill="#8a96a8"/>
+<rect x="206" y="204" width="22" height="16" fill="#1f2328"/>
+<line x1="192" y1="190" x2="208" y2="206" stroke="#1f2328" stroke-width="2"/>
+<g stroke="#e0603a" stroke-width="2.5"><line x1="246" y1="168" x2="246" y2="200" marker-start="url(#a)" marker-end="url(#a)"/></g>
+<line x1="196" y1="165" x2="254" y2="165" stroke="#e0603a" stroke-dasharray="3 3"/>
+<line x1="228" y1="212" x2="254" y2="212" stroke="#e0603a" stroke-dasharray="3 3"/>
+<text x="258" y="184" font-size="18" font-weight="bold" fill="#e0603a">② 落差</text>
+<text x="258" y="206" font-size="15" fill="#1f2328">山地のダムで発電</text>
+</g>
+
+<!-- step3: countries -->
+<g data-step="3">
+<rect x="540" y="50" width="242" height="116" rx="8" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="554" y="76" font-size="18" font-weight="bold" fill="#1f2328">③ 発電の多くが水力</text>
+<text x="554" y="102" font-size="18" fill="#1f2328">ノルウェー：多雨・氷河谷</text>
+<text x="554" y="128" font-size="18" fill="#1f2328">ブラジル：大河川</text>
+<text x="554" y="154" font-size="18" fill="#1f2328">カナダ：大河川・湖</text>
+</g>
+
+<!-- step4: exotic river through desert -->
+<g data-step="4">
+<line x1="500" y1="290" x2="532" y2="312" stroke="#1f2328" stroke-width="1.2"/>
+<circle cx="740" cy="220" r="22" fill="#e0603a"/>
+<g stroke="#e0603a" stroke-width="3"><line x1="740" y1="186" x2="740" y2="192"/><line x1="706" y1="220" x2="712" y2="220"/><line x1="716" y1="196" x2="720" y2="200"/><line x1="764" y1="196" x2="760" y2="200"/></g>
+<path d="M426,322 L535,322 L535,341 L450,330 Z" fill="#4f8fc9"/>
+<rect x="535" y="314" width="10" height="30" fill="#8a96a8"/>
+<text x="420" y="240" font-size="18" font-weight="bold" fill="#1f2328">④ 乾燥地でもダム</text>
+<text x="420" y="264" font-size="15" fill="#1f2328">上流の雨が流れてくる外来河川</text>
+<text x="420" y="284" font-size="15" fill="#1f2328">（ナイル川など）</text>
+<text x="640" y="392" font-size="15" fill="#1f2328" text-anchor="middle">乾燥地（雨が少ない）</text>
+</g>
+
+<!-- step5: contrast -->
+<g data-step="5">
+<rect x="300" y="50" width="226" height="116" rx="8" fill="#fbfaf6" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="314" y="76" font-size="18" font-weight="bold" fill="#1f2328">⑤ 成り立たない所</text>
+<text x="314" y="102" font-size="15" fill="#1f2328">雨が少なく、湿潤な上流も</text>
+<text x="314" y="122" font-size="15" fill="#1f2328">ない → 川の水量が足りない</text>
+<text x="314" y="148" font-size="15" fill="#1f2328">平坦で落差が小さい所も不利</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

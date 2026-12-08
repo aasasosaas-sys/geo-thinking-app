@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<!-- atmosphere -->
+<rect x="130" y="30" width="240" height="56" rx="28" fill="#dcebf7" stroke="#4f8fc9" stroke-width="2"/>
+<text x="250" y="65" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">大気中の CO₂</text>
+<g data-step="1">
+<rect x="20" y="206" width="150" height="58" rx="10" fill="#eef5e9" stroke="#86b46f" stroke-width="2"/>
+<path d="M44,248 L44,232" stroke="#b89a6a" stroke-width="4"/><circle cx="44" cy="226" r="11" fill="#86b46f"/>
+<text x="106" y="242" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">植物が育つ</text>
+<path d="M138,72 Q70,96 80,198" fill="none" stroke="#86b46f" stroke-width="5" marker-end="url(#ag)"/>
+<text x="112" y="132" font-size="18" fill="#1f2328">光合成で</text>
+<text x="112" y="156" font-size="18" fill="#1f2328">CO₂を吸収</text>
+</g>
+<g data-step="2">
+<rect x="90" y="362" width="320" height="66" rx="10" fill="#fff8e8" stroke="#b89a6a" stroke-width="2"/>
+<text x="250" y="390" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">バイオ燃料・木質燃料</text>
+<text x="250" y="414" font-size="15" fill="#1f2328" text-anchor="middle">トウモロコシ・サトウキビ・間伐材・生ごみ</text>
+<path d="M95,268 L95,354" fill="none" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<text x="106" y="318" font-size="18" fill="#1f2328">収穫・加工</text>
+</g>
+<g data-step="3">
+<rect x="330" y="206" width="150" height="58" rx="10" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="405" y="242" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">燃やして利用</text>
+<path d="M405,358 L405,272" fill="none" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<text x="394" y="318" font-size="18" fill="#1f2328" text-anchor="end">使う</text>
+<path d="M420,200 Q432,96 364,72" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="392" y="132" font-size="18" fill="#1f2328" text-anchor="end">燃焼で</text>
+<text x="392" y="156" font-size="18" fill="#1f2328" text-anchor="end">CO₂を排出</text>
+</g>
+<g data-step="4">
+<text x="250" y="224" font-size="22" fill="#2f6fd0" text-anchor="middle" font-weight="bold">吸収 ＝ 排出</text>
+<text x="250" y="252" font-size="18" fill="#2f6fd0" text-anchor="middle">カーボン</text>
+<text x="250" y="276" font-size="18" fill="#2f6fd0" text-anchor="middle">ニュートラル</text>
+<text x="268" y="294" font-size="15" fill="#8a96a8" text-anchor="middle">※栽培・輸送の排出は別</text>
+</g>
+<g data-step="5">
+<line x1="496" y1="30" x2="496" y2="420" stroke="#8a96a8" stroke-dasharray="5 5"/>
+<text x="642" y="58" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">化石燃料の場合</text>
+<rect x="516" y="84" width="252" height="66" rx="10" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="642" y="112" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">地中の石炭・石油</text>
+<text x="642" y="136" font-size="15" fill="#1f2328" text-anchor="middle">大昔に閉じ込められた炭素</text>
+<path d="M642,156 L642,206" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<text x="656" y="188" font-size="18" fill="#1f2328">燃やす</text>
+<rect x="516" y="214" width="252" height="66" rx="10" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="642" y="244" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">大気中の CO₂ が</text>
+<text x="642" y="268" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">新たに増える</text>
+<text x="642" y="320" font-size="18" fill="#1f2328" text-anchor="middle">地中 → 大気 の一方通行</text>
+<text x="642" y="346" font-size="18" fill="#1f2328" text-anchor="middle">（循環しない）</text>
+</g>
+<text x="784" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

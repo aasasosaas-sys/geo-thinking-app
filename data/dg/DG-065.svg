@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<!-- step1: family trunks -->
+<g data-step="1" font-size="18" fill="#1f2328">
+  <rect x="20" y="100" width="150" height="60" rx="8" fill="#2f6fd0"/>
+  <text x="95" y="125" fill="#ffffff" text-anchor="middle" font-size="17" font-weight="bold">インド・</text>
+  <text x="95" y="148" fill="#ffffff" text-anchor="middle" font-size="17" font-weight="bold">ヨーロッパ語族</text>
+  <rect x="20" y="245" width="150" height="50" rx="8" fill="#e0603a"/>
+  <text x="95" y="276" fill="#ffffff" text-anchor="middle" font-weight="bold">ウラル語族</text>
+  <rect x="20" y="345" width="150" height="50" rx="8" fill="#b89a6a"/>
+  <text x="95" y="376" fill="#ffffff" text-anchor="middle" font-weight="bold">テュルク諸語</text>
+  <text x="95" y="430" font-size="15" fill="#8a96a8" text-anchor="middle">それぞれ別の系統</text>
+</g>
+<!-- step2: IE branches -->
+<g data-step="2" font-size="18" fill="#1f2328" stroke-linecap="round">
+  <path d="M170,130 C185,130 185,60 200,60 M170,130 C185,130 185,140 200,140" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+  <rect x="200" y="42" width="118" height="36" rx="6" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="259" y="67" text-anchor="middle" font-size="17">北ゲルマン</text>
+  <rect x="200" y="122" width="118" height="36" rx="6" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="259" y="147" text-anchor="middle">スラブ</text>
+  <path d="M318,60 C330,60 330,40 342,40 M318,60 C330,60 330,80 342,80 M318,140 C330,140 330,122 342,122 M318,140 C330,140 330,160 342,160" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+  <rect x="340" y="24" width="140" height="70" rx="8" fill="#86b46f" opacity="0.3"/>
+  <text x="348" y="46">ノルウェー語</text>
+  <text x="348" y="86">スウェーデン語</text>
+  <rect x="340" y="105" width="140" height="72" rx="8" fill="#86b46f" opacity="0.3"/>
+  <text x="348" y="128">ロシア語</text>
+  <text x="348" y="167">ウクライナ語</text>
+</g>
+<!-- step3: Uralic, Turkic -->
+<g data-step="3" font-size="18" fill="#1f2328">
+  <path d="M170,270 C250,270 250,240 342,240 M170,270 L342,270 M170,270 C250,270 250,300 342,300" fill="none" stroke="#e0603a" stroke-width="2"/>
+  <text x="348" y="246">フィンランド語</text>
+  <text x="348" y="276">エストニア語</text>
+  <text x="348" y="306">ハンガリー語</text>
+  <path d="M170,370 C250,370 250,355 342,355 M170,370 C250,370 250,388 342,388" fill="none" stroke="#b89a6a" stroke-width="2"/>
+  <text x="348" y="361">トルコ語</text>
+  <text x="348" y="394">ウズベク語</text>
+</g>
+<!-- map base (always) -->
+<g>
+  <rect x="490" y="30" width="295" height="400" rx="10" fill="#8fc1e3" opacity="0.6"/>
+  <path d="M525,85 C545,75 560,90 558,115 C556,140 535,150 522,138 C510,125 512,95 525,85 Z" fill="#d8c7a3"/>
+  <path d="M592,45 C612,42 618,62 610,82 C625,100 640,130 640,160 C650,175 645,192 612,194 C592,196 575,190 585,178 L566,170 C560,152 575,142 586,140 C578,120 586,100 580,80 C574,62 578,48 592,45 Z" fill="#d8c7a3"/>
+  <path d="M605,215 C640,205 680,200 720,205 L760,215 L760,300 L735,334 L632,334 L622,290 C605,275 595,262 588,256 L552,247 C556,236 578,230 600,232 Z" fill="#d8c7a3"/>
+  <path d="M632,332 L736,332 C735,380 712,415 685,425 L590,425 C570,415 555,385 560,355 C580,342 605,336 632,332 Z" fill="#d8c7a3"/>
+  <path d="M632,338 l10,-14 l10,14 z M652,338 l10,-15 l10,15 z M672,339 l10,-14 l10,14 z M692,340 l10,-13 l10,13 z" fill="#8a96a8"/>
+  <text x="690" y="368" font-size="15" fill="#1f2328" text-anchor="middle">ピレネー山脈</text>
+</g>
+<!-- step4: Celtic branch + past extent -->
+<g data-step="4" font-size="18" fill="#1f2328">
+  <path d="M170,130 C185,130 185,210 200,210" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+  <rect x="200" y="192" width="118" height="36" rx="6" fill="#86b46f"/>
+  <text x="259" y="217" text-anchor="middle" fill="#ffffff" font-weight="bold">ケルト</text>
+  <path d="M318,210 L342,210" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="348" y="216">アイルランド語</text>
+  <ellipse cx="640" cy="200" rx="128" ry="150" fill="#86b46f" opacity="0.18" stroke="#86b46f" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="778" y="62" font-size="15" text-anchor="end">かつてケルト系</text>
+  <text x="778" y="82" font-size="15" text-anchor="end">が広く分布</text>
+</g>
+<!-- step5: pushed to periphery -->
+<g data-step="5">
+  <path d="M525,85 C545,75 560,90 558,115 C556,140 535,150 522,138 C510,125 512,95 525,85 Z" fill="#86b46f"/>
+  <path d="M586,140 C575,142 560,152 566,170 L585,178 C590,165 592,150 586,140 Z" fill="#86b46f"/>
+  <path d="M600,232 C578,230 556,236 552,247 L588,256 C595,248 600,240 600,232 Z" fill="#86b46f"/>
+  <line x1="700" y1="130" x2="636" y2="150" stroke="#e0603a" stroke-width="3" marker-end="url(#ahr)"/>
+  <line x1="740" y1="265" x2="612" y2="248" stroke="#e0603a" stroke-width="3" marker-end="url(#ahr)"/>
+  <text x="706" y="128" font-size="15" fill="#e0603a">支配の拡大</text>
+  <text x="535" y="172" font-size="15" fill="#1f2328" text-anchor="middle">アイルランド</text>
+  <text x="560" y="205" font-size="15" fill="#1f2328" text-anchor="middle">ウェールズ</text>
+  <line x1="565" y1="190" x2="572" y2="172" stroke="#1f2328" stroke-width="1"/>
+  <text x="545" y="280" font-size="15" fill="#1f2328" text-anchor="middle">ブルターニュ</text>
+</g>
+<!-- step6: Basque -->
+<g data-step="6">
+  <circle cx="630" cy="338" r="9" fill="#e0603a" stroke="#ffffff" stroke-width="2"/>
+  <line x1="566" y1="314" x2="622" y2="334" stroke="#1f2328" stroke-width="1"/>
+  <text x="500" y="308" font-size="18" fill="#e0603a" font-weight="bold">バスク語</text>
+  <text x="500" y="327" font-size="15" fill="#1f2328">系統不明</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

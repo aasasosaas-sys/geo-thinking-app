@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<pattern id="ice" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#cfe1ef"/><line x1="0" y1="0" x2="0" y2="10" stroke="#9fc0dc" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">永久凍土の活動層と湿地・海岸侵食</text>
+<line x1="395" y1="56" x2="395" y2="395" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+<!-- LEFT: winter / summer columns -->
+<g data-step="1">
+<text x="30" y="72" font-size="18" font-weight="bold" fill="#1f2328">① 地面の断面</text>
+<text x="90" y="118" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">冬</text>
+<rect x="50" y="140" width="80" height="220" fill="url(#ice)" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="40" y1="140" x2="140" y2="140" stroke="#1f2328" stroke-width="2"/>
+<text x="90" y="384" font-size="15" fill="#1f2328" text-anchor="middle">全部凍る</text>
+</g>
+<g data-step="2">
+<text x="210" y="118" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">夏</text>
+<rect x="170" y="140" width="80" height="220" fill="url(#ice)" stroke="#4f8fc9" stroke-width="2"/>
+<rect x="170" y="140" width="80" height="46" fill="#b89a6a" stroke="#8a5a2b" stroke-width="2"/>
+<line x1="160" y1="140" x2="260" y2="140" stroke="#1f2328" stroke-width="2"/>
+<line x1="252" y1="163" x2="270" y2="163" stroke="#1f2328" stroke-width="1.5"/>
+<text x="274" y="160" font-size="18" font-weight="bold" fill="#8a5a2b">活動層</text>
+<text x="274" y="180" font-size="15" fill="#1f2328">夏だけ融ける</text>
+<line x1="252" y1="270" x2="270" y2="270" stroke="#1f2328" stroke-width="1.5"/>
+<text x="274" y="267" font-size="18" font-weight="bold" fill="#2f6fd0">永久凍土</text>
+<text x="274" y="287" font-size="15" fill="#1f2328">一年中凍る</text>
+<text x="210" y="384" font-size="15" fill="#1f2328" text-anchor="middle">表層だけ融ける</text>
+</g>
+
+<!-- RIGHT: flat land, wetlands, coast -->
+<g data-step="3">
+<text x="410" y="72" font-size="18" font-weight="bold" fill="#1f2328">② 平らな凍土地帯と海岸</text>
+<path d="M410,220 L705,220 L705,370 L410,370 Z" fill="url(#ice)" stroke="#4f8fc9" stroke-width="2"/>
+<rect x="410" y="220" width="295" height="18" fill="#b89a6a"/>
+<path d="M440,220 Q475,244 510,220 Z" fill="#4f8fc9"/>
+<path d="M600,220 Q625,236 650,220 Z" fill="#8fc1e3"/>
+<g stroke="#86b46f" stroke-width="2.5" stroke-linecap="round"><path d="M596,218 l-3,-10 M602,218 l0,-11 M655,218 l3,-10 M650,218 l0,-11"/></g>
+<text x="420" y="196" font-size="18" font-weight="bold" fill="#4f8fc9">湖沼</text>
+<text x="598" y="196" font-size="18" font-weight="bold" fill="#4f8fc9">湿地</text>
+<line x1="555" y1="120" x2="555" y2="232" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M547,240 l16,12 M563,240 l-16,12" stroke="#e0603a" stroke-width="3.5"/>
+<text x="525" y="112" font-size="15" fill="#1f2328">融けた水・雨</text>
+<text x="420" y="392" font-size="15" fill="#1f2328">凍土が水を通さない（不透水層）</text>
+<line x1="530" y1="376" x2="553" y2="258" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<g data-step="4">
+<rect x="705" y="262" width="75" height="108" fill="#8fc1e3"/>
+<path d="M742,256 h26 v6 h-26 z" fill="#ffffff" stroke="#8a96a8" stroke-dasharray="3 3"/>
+<path d="M705,250 L692,262 L705,262 Z" fill="#fbfaf6"/>
+<path d="M705,280 L692,262 L705,262 Z" fill="#fbfaf6"/>
+<path d="M708,262 l10,-10 l8,6 l-4,8 z" fill="#b89a6a" stroke="#8a5a2b"/>
+<path d="M776,276 Q760,268 744,276 Q732,282 716,272" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="776" y="140" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">海氷が減る</text>
+<text x="776" y="162" font-size="15" fill="#1f2328" text-anchor="end">→波が強く当たる</text>
+<text x="776" y="184" font-size="15" fill="#e0603a" text-anchor="end">凍土の海岸が崩れる</text>
+<line x1="728" y1="190" x2="710" y2="244" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<g data-step="5">
+<rect x="30" y="402" width="690" height="30" rx="6" fill="#ffffff" stroke="#8a96a8"/>
+<text x="42" y="423" font-size="15" fill="#1f2328">東シベリア：冬の冷え込みが強く、連続した永久凍土が南（低緯度側）まで広がる</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+  <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+  <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<!-- axes -->
+<line x1="80" y1="380" x2="430" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="80" y1="380" x2="80" y2="50" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<text x="430" y="410" font-size="18" fill="#1f2328" text-anchor="end">1人当たり所得 →高い</text>
+<text x="60" y="215" font-size="18" fill="#1f2328" text-anchor="middle" transform="rotate(-90 60 215)">都市人口率 →高い</text>
+<!-- step1: general curve -->
+<g data-step="1">
+  <path d="M95,350 C170,340 210,250 260,180 C300,125 350,105 415,100" fill="none" stroke="#8a96a8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="80" y1="100" x2="420" y2="100" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="300" y="88" font-size="15" fill="#8a96a8">8〜9割で頭打ち</text>
+  <circle cx="125" cy="343" r="9" fill="#86b46f"/>
+  <text x="138" y="335" font-size="18" fill="#1f2328">後発の農業国</text>
+  <circle cx="255" cy="187" r="9" fill="#b89a6a"/>
+  <text x="270" y="215" font-size="18" fill="#1f2328">新興国（中位）</text>
+  <circle cx="395" cy="102" r="9" fill="#2f6fd0"/>
+  <text x="395" y="135" font-size="18" fill="#1f2328" text-anchor="middle">先進国</text>
+</g>
+<!-- step2: Latin America above curve -->
+<g data-step="2">
+  <line x1="225" y1="232" x2="225" y2="128" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ahr)"/>
+  <circle cx="225" cy="118" r="11" fill="#e0603a"/>
+  <text x="100" y="78" font-size="18" fill="#e0603a" font-weight="bold">ラテンアメリカ</text>
+  <text x="214" y="170" font-size="15" fill="#e0603a" text-anchor="end">所得のわりに</text>
+  <text x="214" y="190" font-size="15" fill="#e0603a" text-anchor="end">都市化が先行</text>
+</g>
+<!-- step3: rural push -->
+<g data-step="3">
+  <rect x="470" y="300" width="300" height="80" rx="10" fill="#d8c7a3"/>
+  <text x="620" y="330" font-size="18" fill="#1f2328" text-anchor="middle">農村：貧困・土地不足</text>
+  <text x="620" y="358" font-size="15" fill="#1f2328" text-anchor="middle">大土地所有・人口増加</text>
+  <line x1="620" y1="298" x2="620" y2="232" stroke="#e0603a" stroke-width="4" marker-end="url(#ahr)"/>
+  <text x="632" y="272" font-size="18" fill="#e0603a" font-weight="bold">押し出し型の移動</text>
+</g>
+<!-- step4: city lacks jobs -->
+<g data-step="4">
+  <rect x="470" y="50" width="300" height="176" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+  <text x="620" y="80" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">大都市</text>
+  <rect x="488" y="94" width="126" height="56" rx="6" fill="#8a96a8"/>
+  <text x="551" y="118" font-size="15" fill="#ffffff" text-anchor="middle">工業の雇用</text>
+  <text x="551" y="139" font-size="15" fill="#ffffff" text-anchor="middle">は少ない</text>
+  <rect x="626" y="94" width="128" height="56" rx="6" fill="#e0603a"/>
+  <text x="690" y="118" font-size="15" fill="#ffffff" text-anchor="middle">インフォーマル</text>
+  <text x="690" y="139" font-size="15" fill="#ffffff" text-anchor="middle">部門</text>
+  <rect x="488" y="160" width="266" height="50" rx="6" fill="#d8c7a3"/>
+  <text x="621" y="191" font-size="18" fill="#1f2328" text-anchor="middle">スラムの拡大</text>
+</g>
+<!-- step5: summary label -->
+<g data-step="5">
+  <text x="620" y="415" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">工業化を上回る都市人口＝過剰都市化</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

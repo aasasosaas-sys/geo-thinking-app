@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<pattern id="jori" x="0" y="0" width="34" height="34" patternUnits="userSpaceOnUse">
+<rect width="34" height="34" fill="#b9d3a0"/>
+<path d="M0,0 H34 M0,0 V34" stroke="#5f8a48" stroke-width="2"/>
+<path d="M0,17 H34" stroke="#5f8a48" stroke-width="0.7" stroke-opacity="0.6"/>
+</pattern>
+<clipPath id="basin"><path d="M70,100 C190,80 390,80 520,100 C545,200 542,320 512,398 C390,418 180,418 78,398 C52,300 50,190 70,100 Z"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">景観の歴史的な層：同じ盆地を時代ごとに重ねる</text>
+
+<!-- base: mountains + basin + river -->
+<rect x="20" y="52" width="540" height="384" rx="8" fill="#b89a6a"/>
+<path d="M70,100 C190,80 390,80 520,100 C545,200 542,320 512,398 C390,418 180,418 78,398 C52,300 50,190 70,100 Z" fill="#d8c7a3"/>
+<text x="290" y="76" font-size="18" fill="#fbfaf6" text-anchor="middle" font-weight="bold">山地</text>
+
+<!-- step1: jori grid -->
+<g data-step="1">
+<rect x="20" y="52" width="540" height="384" fill="url(#jori)" clip-path="url(#basin)"/>
+</g>
+
+<!-- river (always on top of grid) -->
+<path d="M560,212 C490,228 430,206 370,240 C310,276 230,256 170,288 C120,314 70,298 20,318" fill="none" stroke="#4f8fc9" stroke-width="6"/>
+<text x="40" y="300" font-size="18" fill="#1f2328" font-weight="bold">川</text>
+
+<!-- step2: castle town and temple town -->
+<g data-step="2">
+<g clip-path="url(#basin)">
+<path d="M150,128 L262,120 L282,150 L276,208 L238,232 L160,226 L138,180 Z" fill="#ece4d4" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M150,160 L198,156 L198,140 M198,156 L240,152 L246,178 L276,176 M160,198 L206,194 L210,214 L240,210 M206,194 L208,170 L246,178 M180,226 L184,200 M240,152 L238,128" fill="none" stroke="#8a96a8" stroke-width="3"/>
+<rect x="215" y="168" width="26" height="24" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<rect x="209" y="162" width="38" height="36" fill="none" stroke="#4f8fc9" stroke-width="3"/>
+</g>
+<circle cx="230" cy="356" r="32" fill="#ece4d4" stroke="#4f8fc9" stroke-width="4"/>
+<path d="M204,346 L218,344 L220,334 M242,334 L244,344 L256,346 M206,368 L220,368 L222,380 M240,382 L242,368 L254,366" stroke="#8a96a8" stroke-width="3" fill="none"/>
+<text x="231" y="363" font-size="20" fill="#1f2328" text-anchor="middle">卍</text>
+<rect x="290" y="138" width="72" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="326" y="158" font-size="18" fill="#1f2328" text-anchor="middle">城下町</text>
+<rect x="272" y="342" width="72" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="308" y="362" font-size="18" fill="#1f2328" text-anchor="middle">寺内町</text>
+</g>
+
+<!-- step3: postwar suburbanization -->
+<g data-step="3">
+<g clip-path="url(#basin)">
+<path d="M362,80 L385,200 L430,320 L478,420" fill="none" stroke="#e0603a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M20,334 L560,252" fill="none" stroke="#1f2328" stroke-width="7"/>
+<path d="M20,334 L560,252" fill="none" stroke="#fbfaf6" stroke-width="4" stroke-dasharray="14 14"/>
+<rect x="448" y="330" width="78" height="54" fill="#cfd4dc" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="456" y="338" width="28" height="16" fill="#8a96a8"/>
+<rect x="490" y="338" width="28" height="16" fill="#8a96a8"/>
+<rect x="456" y="360" width="62" height="14" fill="#8a96a8"/>
+<path d="M420,132 C468,116 506,124 526,150 L526,196 L436,200 C420,180 414,156 420,132 Z" fill="#f3e9e1" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M430,150 C460,138 490,142 512,158 M432,176 C460,164 492,168 518,182" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+</g>
+<rect x="420" y="310" width="20" height="20" fill="#fbfaf6" stroke="#e0603a" stroke-width="3"/>
+<text x="414" y="326" font-size="15" fill="#1f2328" text-anchor="end">IC</text>
+<rect x="452" y="296" width="80" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="492" y="316" font-size="18" fill="#1f2328" text-anchor="middle">工業団地</text>
+<rect x="426" y="96" width="92" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="472" y="116" font-size="18" fill="#1f2328" text-anchor="middle">住宅団地</text>
+<rect x="266" y="92" width="88" height="26" rx="6" fill="#fbfaf6" stroke="#e0603a"/>
+<text x="310" y="111" font-size="18" fill="#e0603a" text-anchor="middle">高速道路</text>
+<rect x="476" y="262" width="56" height="26" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="504" y="281" font-size="18" fill="#1f2328" text-anchor="middle">鉄道</text>
+</g>
+
+<!-- right panel: timeline labels -->
+<line x1="586" y1="70" x2="586" y2="400" stroke="#8a96a8" stroke-width="3" marker-end="url(#a)"/>
+<text x="596" y="418" font-size="15" fill="#8a96a8">時代が新しい</text>
+<g data-step="1">
+<circle cx="586" cy="96" r="7" fill="#5f8a48"/>
+<text x="600" y="90" font-size="18" font-weight="bold" fill="#1f2328">① 古代</text>
+<text x="600" y="114" font-size="18" fill="#1f2328">条里制の田</text>
+<text x="600" y="136" font-size="15" fill="#1f2328">碁盤目状の区画</text>
+</g>
+<g data-step="2">
+<circle cx="586" cy="182" r="7" fill="#8a96a8"/>
+<text x="600" y="176" font-size="18" font-weight="bold" fill="#1f2328">② 中世末〜近世</text>
+<text x="600" y="200" font-size="18" fill="#1f2328">城下町（堀と城）</text>
+<text x="600" y="222" font-size="18" fill="#1f2328">寺内町（環濠・卍）</text>
+<text x="600" y="244" font-size="15" fill="#1f2328">不規則な街区</text>
+</g>
+<g data-step="3">
+<circle cx="586" cy="288" r="7" fill="#e0603a"/>
+<text x="600" y="282" font-size="18" font-weight="bold" fill="#1f2328">③ 戦後</text>
+<text x="600" y="306" font-size="18" fill="#1f2328">鉄道・高速道路</text>
+<text x="600" y="330" font-size="18" fill="#1f2328">IC近くの工業団地</text>
+<text x="600" y="354" font-size="18" fill="#1f2328">郊外の住宅団地</text>
+<text x="600" y="376" font-size="15" fill="#1f2328">碁盤目を斜めに横切る</text>
+</g>
+<g data-step="4">
+<circle cx="108" cy="250" r="30" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="7 5"/>
+<line x1="108" y1="280" x2="108" y2="394" stroke="#2f6fd0" stroke-width="2"/>
+<rect x="40" y="394" width="250" height="30" rx="6" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="165" y="415" font-size="18" fill="#2f6fd0" text-anchor="middle">碁盤目の区画は今も残る</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

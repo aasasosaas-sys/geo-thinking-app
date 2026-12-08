@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ぶり街道：塩ぶりが峠を越えて内陸の信州へ</text>
+
+<!-- elevation axis -->
+<line x1="44" y1="340" x2="44" y2="104" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ag)"/>
+<text x="52" y="112" font-size="15" fill="#8a96a8">標高</text>
+<line x1="40" y1="156" x2="760" y2="156" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="52" y="150" font-size="15" fill="#8a96a8">約1700m</text>
+<line x1="150" y1="276" x2="760" y2="276" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 5" opacity="0.6"/>
+
+<!-- sea + land profile -->
+<rect x="46" y="340" width="112" height="60" fill="#8fc1e3"/>
+<path d="M150,340 L190,332 L230,318 L270,300 L310,284 L330,278 L390,277 L420,268 L470,226 L520,182 L560,156 L600,186 L640,232 L670,268 L690,275 L760,275 L760,400 L158,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2.5"/>
+<text x="60" y="390" font-size="18" font-weight="bold" fill="#1f2328">富山湾</text>
+<text x="52" y="333" font-size="15" fill="#8a96a8">0m</text>
+
+<!-- place labels (above ground, leader lines) -->
+<line x1="360" y1="277" x2="360" y2="252" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="360" y="246" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">高山</text>
+<text x="360" y="300" font-size="15" fill="#1f2328" text-anchor="middle">飛騨の盆地</text>
+<circle cx="560" cy="156" r="5" fill="#1f2328"/>
+<text x="560" y="136" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">野麦峠</text>
+<line x1="720" y1="275" x2="720" y2="252" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="720" y="246" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">松本</text>
+<text x="720" y="300" font-size="15" fill="#1f2328" text-anchor="middle">信州の盆地</text>
+<text x="250" y="360" font-size="15" fill="#1f2328" text-anchor="middle">川沿いの谷をさかのぼる</text>
+<text x="560" y="240" font-size="15" fill="#1f2328" text-anchor="middle">飛騨山脈の南端</text>
+
+<!-- step2: catch & salting -->
+<g data-step="2">
+<rect x="66" y="168" width="168" height="104" rx="10" fill="#fff" stroke="#4f8fc9" stroke-width="2"/>
+<text x="150" y="196" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">冬にブリが獲れる</text>
+<text x="150" y="226" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">→ 塩漬け</text>
+<text x="150" y="256" font-size="15" fill="#1f2328" text-anchor="middle">腐りにくくする</text>
+<line x1="130" y1="338" x2="130" y2="278" stroke="#4f8fc9" stroke-width="2" marker-end="url(#a)"/>
+</g>
+
+<!-- step3: route over the pass -->
+<g data-step="3">
+<path d="M165,325 L230,307 L270,289 L310,273 L330,267 L390,266 L420,257 L470,215 L520,171 L560,144 L600,174 L640,220 L670,256 L700,263" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#ao)"/>
+<rect x="370" y="74" width="140" height="56" rx="10" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="440" y="98" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">人や牛の背で</text>
+<text x="440" y="122" font-size="15" fill="#1f2328" text-anchor="middle">雪の峠を何日も</text>
+</g>
+
+<!-- step4: consumption -->
+<g data-step="4">
+<rect x="600" y="62" width="176" height="78" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="688" y="92" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">年取り魚として</text>
+<text x="688" y="122" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">正月に食べる</text>
+<line x1="710" y1="140" x2="718" y2="228" stroke="#2f6fd0" stroke-width="2" marker-end="url(#a)"/>
+</g>
+
+<!-- step5: summary flow -->
+<g data-step="5">
+<rect x="160" y="408" width="540" height="34" rx="8" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="430" y="432" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">保存加工（塩）＋ 長い陸路 ＝ 海のない地域へ届く</text>
+</g>
+
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

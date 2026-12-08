@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4f2a"/></marker></defs>
+<path d="M20,140 L200,200 L400,262 L600,318 L660,330 L660,450 L20,450 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2" />
+<path d="M640,326 L780,326 L780,430 L660,430 L660,330 Z" fill="#8fc1e3" stroke="none" stroke-width="2" />
+<text x="722" y="380" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="middle" fill="#1f4f80" font-weight="bold" >海</text>
+<path d="M20,132 L200,192 L400,254 L600,310 L645,326 L660,330 L600,318 L400,262 L200,200 L20,140 Z" fill="#4f8fc9" stroke="none" stroke-width="2" />
+<circle cx="40" cy="153" r="4" fill="#9c8a6a"/>
+<circle cx="54" cy="157" r="4" fill="#9c8a6a"/>
+<circle cx="68" cy="162" r="4" fill="#9c8a6a"/>
+<circle cx="82" cy="167" r="4" fill="#9c8a6a"/>
+<circle cx="96" cy="171" r="4" fill="#9c8a6a"/>
+<circle cx="110" cy="176" r="4" fill="#9c8a6a"/>
+<circle cx="124" cy="181" r="4" fill="#9c8a6a"/>
+<circle cx="138" cy="185" r="4" fill="#9c8a6a"/>
+<circle cx="152" cy="190" r="4" fill="#9c8a6a"/>
+<circle cx="166" cy="195" r="4" fill="#9c8a6a"/>
+<line x1="105" y1="236" x2="100" y2="178" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="30" y="258" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >上流：産卵場・成育場</text>
+<text x="30" y="282" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >（砂利の川底）</text>
+<text x="200" y="120" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#8a96a8" >← 上流</text>
+<text x="600" y="270" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#8a96a8" >下流 →</text>
+<g data-step="1"><path d="M700,232 L600,210 L400,156 L200,96 L55,50" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)" stroke-dasharray="9 6"/>
+<g transform="translate(545,300) scale(1.0,1.0)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#5a6b80"/><path d="M11,0 L20,-6 L20,6 Z" fill="#5a6b80"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<g transform="translate(605,311) scale(0.9,0.9)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#5a6b80"/><path d="M11,0 L20,-6 L20,6 Z" fill="#5a6b80"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<text x="440" y="70" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold" >サケ・アユが海から川をさかのぼる</text>
+<text x="440" y="94" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#2f6fd0" >（遡上）</text></g>
+<g data-step="4"><path d="M560,303 L538,303 L538,285 L515,285 L515,267 L493,267 L493,249 L471,249 L471,232 L448,232 L448,214 L426,214 L426,196 L424,196 L424,315 L560,315 Z" fill="#bfe0f2" stroke="#2f6f9f" stroke-width="2" /></g>
+<g data-step="2"><path d="M185,195 L398,195 L398,262 L400,262 L200,200 Z" fill="#8fc1e3" stroke="none" stroke-width="2" />
+<text x="290" y="186" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f4f80" >ダム湖</text>
+<rect x="398" y="178" width="26" height="92" fill="#9aa3ad" stroke="#5b6470" stroke-width="2"/>
+<text x="392" y="292" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#1f2328" font-weight="bold" >ダム・堰</text>
+<g transform="translate(448,272) scale(1.0,1.0)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#e0603a"/><path d="M11,0 L20,-6 L20,6 Z" fill="#e0603a"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<g transform="translate(482,282) scale(0.9,0.9)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#e0603a"/><path d="M11,0 L20,-6 L20,6 Z" fill="#e0603a"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<path d="M437,232 l16,16 M453,232 l-16,16" fill="none" stroke="#e0603a" stroke-width="4" />
+<text x="392" y="316" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#e0603a" font-weight="bold" >壁で上れない</text></g>
+<g data-step="3"><rect x="26" y="300" width="256" height="62" rx="8" fill="#fbe7df" stroke="#e0603a" stroke-width="1.5"/>
+<text x="36" y="326" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold" >産卵場にたどり着けない</text>
+<text x="36" y="350" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >→ 次の世代が減り資源減少</text></g>
+<g data-step="4"><path d="M550,300 C520,280 480,250 440,200" fill="none" stroke="#2f8f5f" stroke-width="3.5" />
+<line x1="450" y1="213" x2="418" y2="186" stroke="#2f8f5f" stroke-width="3.5" marker-end="url(#av)"/>
+<g transform="translate(520,272) scale(0.9,0.9)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#2f8f5f"/><path d="M11,0 L20,-6 L20,6 Z" fill="#2f8f5f"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<g transform="translate(470,236) scale(0.9,0.9)"><ellipse cx="0" cy="0" rx="13" ry="5.5" fill="#2f8f5f"/><path d="M11,0 L20,-6 L20,6 Z" fill="#2f8f5f"/><circle cx="-8" cy="-1.5" r="1.4" fill="#fbfaf6"/></g>
+<line x1="520" y1="352" x2="505" y2="318" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="420" y="352" width="232" height="62" rx="8" fill="#e6f2ea" stroke="#2f8f5f" stroke-width="1.5"/>
+<text x="432" y="378" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f6f45" font-weight="bold" >魚道（ダムの脇の水路）</text>
+<text x="432" y="402" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >小さな段差を一段ずつ上る</text></g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

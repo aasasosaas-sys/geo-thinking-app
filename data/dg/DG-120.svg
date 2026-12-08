@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">原料を掘る国と、金属をつくる国は同じではない</text>
+<text x="24" y="66" font-size="18" font-weight="bold" fill="#b89a6a">鉄鋼</text>
+<line x1="70" y1="60" x2="776" y2="60" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="24" y="262" font-size="18" font-weight="bold" fill="#8a96a8">アルミ</text>
+<line x1="86" y1="256" x2="776" y2="256" stroke="#8a96a8" stroke-width="1.5"/>
+
+<!-- step1 iron ore -> China -->
+<g data-step="1">
+<rect x="24" y="80" width="170" height="70" rx="8" fill="#d8c7a3"/>
+<text x="109" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">鉄鉱石の輸出</text>
+<text x="109" y="134" font-size="18" fill="#1f2328" text-anchor="middle">豪・ブラジル</text>
+<path d="M196,115 L306,115" stroke="#e0603a" stroke-width="10" marker-end="url(#ao)"/>
+<rect x="320" y="76" width="200" height="78" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="3"/>
+<text x="420" y="106" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="middle">中国</text>
+<text x="420" y="134" font-size="15" fill="#1f2328" text-anchor="middle">粗鋼の過半・最大の輸入国</text>
+</g>
+<!-- step2 India, old producers -->
+<g data-step="2">
+<rect x="320" y="166" width="200" height="50" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="420" y="198" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">インド：第2位に成長</text>
+<rect x="566" y="86" width="196" height="58" rx="8" fill="#fbfaf6" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="650" y="112" font-size="18" fill="#5a6474" text-anchor="middle">日本・アメリカ・</text>
+<text x="650" y="134" font-size="18" fill="#5a6474" text-anchor="middle">ドイツ</text>
+<path d="M748,100 L748,136" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="664" y="170" font-size="15" fill="#5a6474" text-anchor="middle">生産は減少</text>
+</g>
+<!-- step3 manganese -->
+<g data-step="3">
+<rect x="24" y="176" width="170" height="56" rx="8" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="109" y="200" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">マンガン</text>
+<text x="109" y="222" font-size="15" fill="#1f2328" text-anchor="middle">鋼の脱酸・強化</text>
+<path d="M313,78 L313,216" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M194,208 L306,208" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="540" y="206" font-size="15" fill="#1f2328">マンガンの需要は</text>
+<text x="540" y="226" font-size="15" fill="#1f2328">粗鋼の生産量と連動</text>
+</g>
+
+<!-- step4 aluminium chain -->
+<g data-step="4">
+<rect x="24" y="280" width="140" height="56" rx="8" fill="#d8c7a3"/>
+<text x="94" y="314" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ボーキサイト</text>
+<path d="M166,308 L196,308" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="206" y="280" width="120" height="56" rx="8" fill="#fbfaf6" stroke="#8a96a8" stroke-width="2"/>
+<text x="266" y="314" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アルミナ</text>
+<path d="M328,308 L358,308" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="368" y="274" width="180" height="68" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="3"/>
+<text x="458" y="302" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">製錬（電気分解）</text>
+<path d="M392,312 L382,326 L390,326 L380,340" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="468" y="330" font-size="15" fill="#e0603a" text-anchor="middle">電力を大量に使う</text>
+<path d="M550,308 L580,308" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="590" y="280" width="140" height="56" rx="8" fill="#8a96a8" fill-opacity="0.35"/>
+<text x="660" y="314" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アルミ地金</text>
+</g>
+<!-- step5 electricity cost thermometers -->
+<g data-step="5">
+<text x="40" y="378" font-size="18" font-weight="bold" fill="#1f2328">製錬所は</text>
+<text x="40" y="402" font-size="18" font-weight="bold" fill="#1f2328">どこに立地？</text>
+<text x="40" y="424" font-size="15" fill="#1f2328">電気代で決まる</text>
+<!-- cheap -->
+<rect x="236" y="356" width="14" height="66" rx="7" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="238" y="400" width="10" height="20" rx="5" fill="#2f6fd0"/>
+<circle cx="243" cy="424" r="9" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<text x="262" y="378" font-size="18" font-weight="bold" fill="#2f6fd0">電気代が安い</text>
+<text x="262" y="400" font-size="15" fill="#1f2328">水力・天然ガス</text>
+<text x="262" y="422" font-size="18" font-weight="bold" fill="#2f6fd0">○ 立地しやすい</text>
+<!-- expensive -->
+<rect x="486" y="356" width="14" height="66" rx="7" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="488" y="362" width="10" height="58" rx="5" fill="#e0603a"/>
+<circle cx="493" cy="424" r="9" fill="#e0603a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="512" y="378" font-size="18" font-weight="bold" fill="#e0603a">電気代が高い</text>
+<text x="512" y="402" font-size="18" font-weight="bold" fill="#e0603a">× 不利</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

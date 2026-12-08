@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<!-- region above the snow line -->
+<clipPath id="above"><path d="M90,147 C102,146 138,147 162,143 C186,139 216,128 234,124 C252,120 258,117 270,118 C282,119 288,118 306,132 C324,146 354,181 378,203 C402,225 426,245 450,263 C474,281 498,296 522,310 C546,324 570,337 594,347 C618,357 642,362 666,368 C690,374 726,378 738,380 L738,60 L90,60 Z"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">雪線と氷河の高さは緯度で変わる</text>
+
+<!-- axes -->
+<line x1="90" y1="380" x2="752" y2="380" stroke="#1f2328" stroke-width="2"/>
+<line x1="90" y1="380" x2="90" y2="70" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="82" y="76" font-size="15" fill="#1f2328" text-anchor="end">標高</text>
+<g font-size="15" fill="#1f2328" text-anchor="end">
+<text x="82" y="385">0m</text><text x="82" y="292">2000m</text><text x="82" y="198">4000m</text><text x="82" y="105">6000m</text>
+</g>
+<g stroke="#8a96a8" stroke-width="1"><line x1="86" y1="287" x2="94" y2="287"/><line x1="86" y1="193" x2="94" y2="193"/><line x1="86" y1="100" x2="94" y2="100"/></g>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="90" y="402">赤道</text><text x="306" y="402">30°</text><text x="522" y="402">60°</text><text x="738" y="402">北極</text>
+</g>
+<text x="414" y="428" font-size="15" fill="#1f2328" text-anchor="middle">緯度（北半球）→ 高緯度</text>
+
+<!-- mountains (base) -->
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="2">
+<path d="M100,380 L140,105 L180,380 Z"/>
+<path d="M380,380 L430,156 L480,380 Z"/>
+<path d="M508,380 L558,263 L608,380 Z"/>
+<path d="M640,380 L650,300 L690,270 L730,290 L738,320 L738,380 Z"/>
+</g>
+
+<!-- step1: temperature falls with height -->
+<g data-step="1">
+<line x1="225" y1="365" x2="225" y2="230" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="235" y="300" font-size="18" font-weight="bold" fill="#2f6fd0">高いほど寒い</text>
+<text x="235" y="322" font-size="15" fill="#1f2328">100m上がるごとに</text>
+<text x="235" y="341" font-size="15" fill="#1f2328">約0.6℃下がる</text>
+</g>
+
+<!-- step2: snow line on the equatorial mountain -->
+<g data-step="2">
+<line x1="96" y1="147" x2="200" y2="147" stroke="#e0603a" stroke-width="3"/>
+<text x="140" y="94" font-size="15" fill="#2f6fd0" text-anchor="middle">降雪＞融雪</text>
+<text x="168" y="200" font-size="15" fill="#e0603a">融雪＞降雪</text>
+<text x="20" y="152" font-size="15" fill="#e0603a">約5000m</text>
+</g>
+
+<!-- step3: snow line curve across latitudes -->
+<g data-step="3">
+<path d="M90,147 C102,146 138,147 162,143 C186,139 216,128 234,124 C252,120 258,117 270,118 C282,119 288,118 306,132 C324,146 354,181 378,203 C402,225 426,245 450,263 C474,281 498,296 522,310 C546,324 570,337 594,347 C618,357 642,362 666,368 C690,374 726,378 738,380" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="300" y="84" font-size="18" font-weight="bold" fill="#e0603a">雪線</text>
+<text x="340" y="84" font-size="15" fill="#1f2328">＝降雪と融雪がつりあう高さ</text>
+<text x="560" y="160" font-size="18" font-weight="bold" fill="#1f2328">高緯度ほど低い</text>
+<line x1="640" y1="196" x2="640" y2="250" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="560" y="182" font-size="15" fill="#1f2328">極付近では海面近くまで</text>
+</g>
+
+<!-- step4: glaciers above the snow line -->
+<g data-step="4">
+<g clip-path="url(#above)" fill="#ffffff" stroke="#4f8fc9" stroke-width="2">
+<path d="M100,380 L140,105 L180,380 Z"/>
+<path d="M380,380 L430,156 L480,380 Z"/>
+<path d="M508,380 L558,263 L608,380 Z"/>
+<path d="M640,380 L650,300 L690,270 L730,290 L738,320 L738,380 Z"/>
+</g>
+<text x="492" y="222" font-size="18" font-weight="bold" fill="#4f8fc9">氷河</text>
+<line x1="490" y1="216" x2="440" y2="210" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="510" y1="228" x2="554" y2="282" stroke="#4f8fc9" stroke-width="2"/>
+<text x="788" y="264" font-size="15" fill="#4f8fc9" text-anchor="end">氷床（グリーンランド等）</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

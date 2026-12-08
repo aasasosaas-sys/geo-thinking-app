@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">指標のセットで国を見分ける</text>
+<text x="776" y="34" font-size="15" fill="#1f2328" text-anchor="end">◎多い　○中程度　△少ない</text>
+
+<!-- step1: different leaders -->
+<g data-step="1">
+<text x="24" y="68" font-size="18" font-weight="bold" fill="#1f2328">① 指標ごとに首位の国が違う</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="24" y="80" width="240" height="46" rx="8"/><rect x="280" y="80" width="240" height="46" rx="8"/><rect x="536" y="80" width="240" height="46" rx="8"/>
+</g>
+<g font-size="18" fill="#1f2328">
+<text x="38" y="110">技術貿易</text><text x="300" y="110">工業のCO₂</text><text x="550" y="110">産業用ロボット</text>
+</g>
+<g stroke="#8a96a8" stroke-width="2"><line x1="118" y1="104" x2="158" y2="104" marker-end="url(#ag)"/><line x1="392" y1="104" x2="432" y2="104" marker-end="url(#ag)"/><line x1="680" y1="104" x2="708" y2="104" marker-end="url(#ag)"/></g>
+<g font-size="20" font-weight="bold" fill="#e0603a">
+<text x="166" y="111">アメリカ</text><text x="442" y="111">中国</text><text x="716" y="111">日本</text>
+</g>
+</g>
+
+<!-- step2: Africa 3 indicators -->
+<g data-step="2">
+<text x="24" y="164" font-size="18" font-weight="bold" fill="#1f2328">② アフリカの3か国を3指標で</text>
+<rect x="24" y="174" width="364" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="184" y="198">原油</text><text x="264" y="198">CO₂</text><text x="345" y="198">農産物</text>
+</g>
+<g font-size="15" fill="#8a96a8" text-anchor="middle">
+<text x="184" y="218">資源</text><text x="264" y="218">石炭・工業</text><text x="345" y="218">人口・耕地</text>
+</g>
+<line x1="32" y1="228" x2="380" y2="228" stroke="#8a96a8" stroke-width="1"/>
+<g font-size="18" fill="#1f2328">
+<text x="34" y="248">北アフリカ</text><text x="34" y="268">の産油国</text>
+<text x="34" y="314">南アフリカ</text>
+<text x="34" y="360">ナイジェリア</text>
+</g>
+<g stroke="#d8c7a3" stroke-width="1"><line x1="32" y1="280" x2="380" y2="280"/><line x1="32" y1="326" x2="380" y2="326"/></g>
+<g font-size="24" fill="#1f2328" text-anchor="middle">
+<text x="184" y="264">◎</text><text x="264" y="264">○</text><text x="345" y="264">○</text>
+<text x="184" y="312">△</text><text x="264" y="312">◎</text><text x="345" y="312">○</text>
+<text x="184" y="358">◎</text><text x="264" y="358">○</text><text x="345" y="358">◎</text>
+</g>
+</g>
+
+<g data-step="3">
+<rect x="236" y="288" width="56" height="34" rx="6" fill="#e0603a" fill-opacity="0.2" stroke="#e0603a" stroke-width="2"/>
+<rect x="317" y="334" width="56" height="34" rx="6" fill="#e0603a" fill-opacity="0.2" stroke="#e0603a" stroke-width="2"/>
+</g>
+<!-- step4: island countries -->
+<g data-step="4">
+<text x="404" y="164" font-size="18" font-weight="bold" fill="#1f2328">③ 同じ島国でも指標が違う</text>
+<rect x="404" y="174" width="372" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="566" y="198">所得</text><text x="648" y="198">医師数</text><text x="730" y="198">農業人口</text>
+</g>
+<g font-size="15" fill="#8a96a8" text-anchor="middle">
+<text x="566" y="218">1人当たり</text><text x="648" y="218">人口当たり</text><text x="730" y="218">の割合</text>
+</g>
+<line x1="412" y1="226" x2="768" y2="226" stroke="#8a96a8" stroke-width="1"/>
+<g font-size="18" fill="#1f2328">
+<text x="414" y="254">アイスランド</text><text x="414" y="290">フィリピン</text><text x="414" y="326">キューバ</text><text x="414" y="362">マダガスカル</text>
+</g>
+<g stroke="#d8c7a3" stroke-width="1"><line x1="412" y1="264" x2="768" y2="264"/><line x1="412" y1="300" x2="768" y2="300"/><line x1="412" y1="336" x2="768" y2="336"/></g>
+<g font-size="24" fill="#1f2328" text-anchor="middle">
+<text x="566" y="255">◎</text><text x="648" y="255">◎</text><text x="730" y="255">△</text>
+<text x="566" y="291">○</text><text x="648" y="291">△</text><text x="730" y="291">○</text>
+<text x="566" y="327">○</text><text x="648" y="327">◎</text><text x="730" y="327">○</text>
+<text x="566" y="363">△</text><text x="648" y="363">△</text><text x="730" y="363">◎</text>
+</g>
+</g>
+
+<!-- step4: Cuba highlight -->
+<g data-step="5">
+<rect x="410" y="302" width="360" height="32" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<rect x="614" y="304" width="68" height="28" rx="6" fill="#e0603a" fill-opacity="0.18"/>
+</g>
+
+<!-- step5: conclusion -->
+<g data-step="6">
+<rect x="24" y="386" width="752" height="40" rx="8" fill="#2f6fd0" fill-opacity="0.12" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="400" y="413" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">1つの指標で決めず、別々の要因を表す指標を重ねて国を絞り込む</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

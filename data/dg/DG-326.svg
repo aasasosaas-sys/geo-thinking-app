@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">養蚕農家の断面：屋根の上の「越屋根」は何のため？</text>
+<!-- ground -->
+<rect x="20" y="380" width="560" height="14" fill="#b89a6a"/>
+<!-- house body (always) -->
+<g>
+<rect x="110" y="290" width="340" height="90" fill="#efe4cc" stroke="#1f2328" stroke-width="2"/>
+<rect x="110" y="200" width="340" height="90" fill="#f5eedf" stroke="#1f2328" stroke-width="2"/>
+<path d="M85,205 L280,120 L475,205" fill="none" stroke="#1f2328" stroke-width="3"/>
+<path d="M110,200 L280,126 L450,200 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<!-- step1 labels -->
+<g data-step="1">
+<text x="280" y="342" font-size="18" fill="#1f2328" text-anchor="middle">1階：人が暮らす（居住）</text>
+<text x="280" y="250" font-size="18" fill="#1f2328" text-anchor="middle">2階：蚕室（蚕を飼う）</text>
+<g stroke="#8a96a8" stroke-width="2">
+<line x1="135" y1="262" x2="185" y2="262"/><line x1="135" y1="276" x2="185" y2="276"/>
+<line x1="375" y1="262" x2="425" y2="262"/><line x1="375" y1="276" x2="425" y2="276"/>
+</g>
+<text x="280" y="190" font-size="15" fill="#1f2328" text-anchor="middle">屋根裏も蚕室</text>
+</g>
+<!-- step2: tall roof / wide room -->
+<g data-step="2">
+<line x1="470" y1="128" x2="470" y2="288" stroke="#e0603a" stroke-width="2" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<text x="488" y="190" font-size="18" fill="#1f2328">2階・屋根裏を</text>
+<text x="488" y="214" font-size="18" fill="#1f2328">高く広くして</text>
+<text x="488" y="238" font-size="18" fill="#1f2328">蚕棚を多く置く</text>
+</g>
+<!-- step3: koshiyane -->
+<g data-step="3">
+<rect x="230" y="96" width="100" height="40" fill="#f5eedf" stroke="#1f2328" stroke-width="2"/>
+<path d="M216,100 L280,76 L344,100" fill="#d8c7a3" stroke="#1f2328" stroke-width="2.5"/>
+<rect x="240" y="102" width="22" height="16" fill="#8fc1e3" stroke="#1f2328"/>
+<rect x="298" y="102" width="22" height="16" fill="#8fc1e3" stroke="#1f2328"/>
+<line x1="340" y1="84" x2="420" y2="70" stroke="#1f2328" stroke-width="1.5"/>
+<text x="426" y="68" font-size="20" font-weight="bold" fill="#e0603a">越屋根（こしやね）</text>
+<text x="426" y="92" font-size="15" fill="#1f2328">棟の上の小さな屋根と高窓</text>
+</g>
+<!-- step4: airflow -->
+<g data-step="4">
+<rect x="104" y="232" width="10" height="26" fill="#8fc1e3" stroke="#1f2328"/>
+<rect x="446" y="232" width="10" height="26" fill="#8fc1e3" stroke="#1f2328"/>
+<path d="M40,246 L100,246" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="30" y="226" font-size="15" fill="#2f6fd0">外気</text>
+<path d="M165,232 C200,200 245,170 266,140" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M395,232 C360,200 315,170 294,140" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M280,72 L280,46" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="190" y="60" font-size="18" fill="#e0603a" text-anchor="end">湿気・熱い空気が</text>
+<text x="190" y="82" font-size="18" fill="#e0603a" text-anchor="end">上から抜ける</text>
+<line x1="196" y1="66" x2="270" y2="56" stroke="#e0603a" stroke-width="1.5"/>
+<text x="300" y="424" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">換気・採光で、蚕室の温度・湿度を整える</text>
+</g>
+<!-- step5: decline -->
+<g data-step="5">
+<rect x="596" y="262" width="184" height="134" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="688" y="288" font-size="15" fill="#1f2328" text-anchor="middle">化学繊維・輸入生糸</text>
+<path d="M688,296 L688,312" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="688" y="334" font-size="18" fill="#1f2328" text-anchor="middle">養蚕が急減</text>
+<path d="M688,342 L688,358" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="688" y="382" font-size="18" fill="#1f2328" text-anchor="middle">桑畑も減少</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

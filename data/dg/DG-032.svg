@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<g id="fac"><path d="M0,30 V8 L12,0 V8 L24,0 V8 L36,0 V8 L48,0 V30 Z" fill="#e0603a"/><rect x="30" y="-12" width="8" height="14" fill="#e0603a"/></g>
+</defs>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">縫製業の移転と後発国のキャッチアップ</text>
+
+<!-- step1: staircase -->
+<g data-step="1">
+<line x1="50" y1="390" x2="50" y2="80" stroke="#1f2328" stroke-width="2" marker-end="url(#ag)"/>
+<text x="40" y="190" font-size="18" fill="#1f2328" text-anchor="middle" writing-mode="tb">賃金水準</text>
+<text x="62" y="86" font-size="15" fill="#8a96a8">高</text>
+<line x1="50" y1="390" x2="535" y2="390" stroke="#1f2328" stroke-width="2"/>
+<rect x="70" y="120" width="105" height="270" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="180" y="185" width="105" height="205" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="290" y="250" width="105" height="140" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="400" y="315" width="130" height="75" fill="#d8c7a3" stroke="#b89a6a"/>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="122" y="413">日本</text>
+<text x="232" y="413">韓国・台湾</text>
+<text x="342" y="413">中国</text>
+<text x="465" y="413">ベトナム・</text>
+<text x="465" y="435">バングラデシュ</text>
+</g>
+</g>
+
+<!-- step2: Japan -> Korea/Taiwan -->
+<g data-step="2">
+<use href="#fac" x="98" y="90"/>
+<path d="M150,82 Q200,70 218,148" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<use href="#fac" x="208" y="155"/>
+<text x="235" y="100" font-size="18" font-weight="bold" fill="#e0603a">賃金が上がると次の国へ</text>
+</g>
+
+<!-- step3: further moves -->
+<g data-step="3">
+<path d="M262,148 Q310,140 328,213" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<use href="#fac" x="318" y="220"/>
+<path d="M372,213 Q425,205 442,278" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<use href="#fac" x="440" y="285"/>
+<text x="235" y="122" font-size="15" fill="#8a96a8">労働集約的 → 低賃金を求める</text>
+</g>
+
+<!-- step4: Dhaka cluster -->
+<g data-step="4">
+<rect x="380" y="136" width="172" height="66" rx="8" fill="#fff3ec" stroke="#e0603a" stroke-width="2"/>
+<text x="466" y="162" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ダッカ周辺に集積</text>
+<text x="466" y="189" font-size="18" fill="#e0603a" text-anchor="middle">輸出の大半が衣料品</text>
+<line x1="490" y1="202" x2="490" y2="268" stroke="#8a96a8" stroke-width="1.5"/>
+</g>
+
+<!-- step5: growth loop -->
+<g data-step="5">
+<text x="665" y="82" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">後発国の成長ループ</text>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<rect x="580" y="98" width="180" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/><text x="670" y="124">外資の工場が進出</text>
+<rect x="580" y="168" width="180" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/><text x="670" y="194">衣料品の輸出が増加</text>
+<rect x="580" y="238" width="180" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/><text x="670" y="264">雇用・所得が増加</text>
+<rect x="580" y="308" width="180" height="40" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/><text x="670" y="334">技術習得・高度化</text>
+</g>
+<line x1="670" y1="138" x2="670" y2="164" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="670" y1="208" x2="670" y2="234" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="670" y1="278" x2="670" y2="304" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M580,328 H562 V118 H576" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="670" y="374" font-size="15" fill="#8a96a8" text-anchor="middle">賃金が上がれば、縫製は</text>
+<text x="670" y="392" font-size="15" fill="#8a96a8" text-anchor="middle">さらに低賃金の国へ移りうる</text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

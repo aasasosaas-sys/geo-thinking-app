@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<text x="24" y="44" font-size="19" font-weight="bold">観光収支の型</text>
+<g data-step="1">
+<path d="M85,192 L125,192 L105,176 Z" fill="#8a96a8"/>
+<path d="M105,178 L105,112" stroke="#8a96a8" stroke-width="4"/>
+<path d="M50,124 L160,100" stroke="#1f2328" stroke-width="5" stroke-linecap="round"/>
+<circle cx="105" cy="112" r="5" fill="#1f2328"/>
+<path d="M50,124 L50,138" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M160,100 L160,114" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="20" y="138" width="60" height="36" rx="4" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2"/>
+<text x="50" y="163" font-size="18" text-anchor="middle">収入</text>
+<rect x="130" y="114" width="60" height="24" rx="4" fill="#2f6fd0" fill-opacity="0.25" stroke="#2f6fd0" stroke-width="2"/>
+<text x="160" y="133" font-size="18" text-anchor="middle">支出</text>
+<text x="105" y="222" font-size="20" font-weight="bold" text-anchor="middle">受入型</text>
+<text x="105" y="246" font-size="18" text-anchor="middle">スペイン・タイ</text>
+</g>
+<g data-step="2">
+<path d="M275,192 L315,192 L295,176 Z" fill="#8a96a8"/>
+<path d="M295,178 L295,112" stroke="#8a96a8" stroke-width="4"/>
+<path d="M240,100 L350,124" stroke="#1f2328" stroke-width="5" stroke-linecap="round"/>
+<circle cx="295" cy="112" r="5" fill="#1f2328"/>
+<path d="M240,100 L240,114" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M350,124 L350,138" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="210" y="114" width="60" height="24" rx="4" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2"/>
+<text x="240" y="133" font-size="18" text-anchor="middle">収入</text>
+<rect x="320" y="138" width="60" height="36" rx="4" fill="#2f6fd0" fill-opacity="0.25" stroke="#2f6fd0" stroke-width="2"/>
+<text x="350" y="163" font-size="18" text-anchor="middle">支出</text>
+<text x="295" y="222" font-size="20" font-weight="bold" text-anchor="middle">送出型</text>
+<text x="295" y="246" font-size="18" text-anchor="middle">ドイツ</text>
+<text x="24" y="276" font-size="15">日本は2010年代に支出超過→収入超過へ</text>
+</g>
+
+<g data-step="3">
+<path d="M404,24 L404,280" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="420" y="44" font-size="19" font-weight="bold">どこから来やすい？</text>
+<g fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5">
+<rect x="420" y="62" width="150" height="34" rx="6"/><rect x="420" y="108" width="150" height="34" rx="6"/><rect x="420" y="154" width="150" height="34" rx="6"/>
+</g>
+<text x="495" y="85" font-size="18" text-anchor="middle">近い国</text>
+<text x="495" y="131" font-size="18" text-anchor="middle">旧宗主国</text>
+<text x="495" y="177" font-size="18" text-anchor="middle">移民が住む国</text>
+<circle cx="710" cy="125" r="48" fill="#86b46f" fill-opacity="0.3" stroke="#86b46f" stroke-width="2.5"/>
+<text x="710" y="132" font-size="20" font-weight="bold" text-anchor="middle">受入国</text>
+<g stroke="#1f2328" stroke-width="3" fill="none">
+<path d="M574,79 L660,108" marker-end="url(#ak)"/><path d="M574,125 L656,125" marker-end="url(#ak)"/><path d="M574,171 L660,142" marker-end="url(#ak)"/>
+</g>
+</g>
+
+<g data-step="4">
+<path d="M420,212 L456,212 L456,204 L472,218 L456,232 L456,224 L420,224 Z" fill="#e0603a"/>
+<text x="482" y="225" font-size="18">格安航空・ビザ緩和→<tspan fill="#e0603a" font-weight="bold">増える</tspan></text>
+<path d="M420,248 L470,248" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<path d="M438,239 L452,257 M452,239 L438,257" stroke="#1f2328" stroke-width="3"/>
+<text x="482" y="255" font-size="18">制裁・国交断絶→<tspan fill="#2f6fd0" font-weight="bold">減る</tspan></text>
+<text x="482" y="280" font-size="15">日本：入国制限（2020〜21年）→激減</text>
+</g>
+
+<g data-step="5">
+<path d="M24,296 L776,296" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="24" y="324" font-size="19" font-weight="bold">高速交通が整うと</text>
+<circle cx="60" cy="378" r="10" fill="#1f2328"/>
+<text x="60" y="414" font-size="18" text-anchor="middle">大都市</text>
+<path d="M76,378 L226,378" stroke="#1f2328" stroke-width="5" marker-end="url(#ak)"/>
+<text x="150" y="366" font-size="15" text-anchor="middle">短時間で到着</text>
+<circle cx="244" cy="378" r="12" fill="#86b46f"/>
+<text x="244" y="414" font-size="18" text-anchor="middle">観光地</text>
+<text x="282" y="368" font-size="18">日帰り客 <tspan fill="#e0603a" font-weight="bold">増</tspan></text>
+<text x="282" y="396" font-size="18">宿泊客 <tspan fill="#2f6fd0" font-weight="bold">減</tspan>？</text>
+<text x="282" y="420" font-size="15">（場合による）</text>
+</g>
+
+<g data-step="6">
+<path d="M404,304 L404,430" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="420" y="324" font-size="19" font-weight="bold">人口が減る地域では</text>
+<path d="M430,420 L620,420" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="446" y="336" width="54" height="84" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<rect x="546" y="372" width="54" height="48" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<rect x="546" y="338" width="54" height="34" fill="#e0603a" fill-opacity="0.35" stroke="#e0603a" stroke-width="1.5"/>
+<text x="473" y="440" font-size="15" text-anchor="middle">以前</text>
+<text x="573" y="440" font-size="15" text-anchor="middle">現在</text>
+<text x="624" y="398" font-size="18">定住人口</text>
+<path d="M620,392 L604,398" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="624" y="352" font-size="18" fill="#e0603a">交流人口で</text>
+<text x="624" y="374" font-size="18" fill="#e0603a">補う</text>
+<path d="M620,350 L604,354" stroke="#8a96a8" stroke-width="1.2"/>
+</g>
+<text x="784" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

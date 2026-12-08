@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="agr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">焼畑の循環：森が戻るまで待てるかが分かれ目</text>
+<text x="290" y="270" font-size="20" font-weight="bold" fill="#8a96a8" text-anchor="middle">焼畑の循環</text>
+
+<g data-step="1">
+<rect x="210" y="93" width="160" height="58" rx="10" fill="#ffffff" stroke="#86b46f" stroke-width="3"/>
+<text x="290" y="117" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">森林を伐採</text>
+<text x="290" y="140" font-size="15" fill="#1f2328" text-anchor="middle">熱帯・亜熱帯の森</text>
+<path d="M373,136 A190,140 0 0 1 436,172" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+</g>
+
+<g data-step="2">
+<rect x="391" y="190" width="160" height="58" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="3"/>
+<text x="471" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">乾かして火入れ</text>
+<text x="471" y="237" font-size="15" fill="#e0603a" text-anchor="middle">灰が肥料になる</text>
+<path d="M480,272 A190,140 0 0 1 451,336" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+</g>
+
+<g data-step="3">
+<rect x="322" y="346" width="160" height="58" rx="10" fill="#ffffff" stroke="#b89a6a" stroke-width="3"/>
+<text x="402" y="370" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">数年だけ栽培</text>
+<text x="402" y="393" font-size="15" fill="#1f2328" text-anchor="middle">しだいに地力が低下</text>
+<line x1="320" y1="375" x2="262" y2="375" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+</g>
+
+<g data-step="4">
+<rect x="98" y="346" width="160" height="58" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="3"/>
+<text x="178" y="370" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">耕地を放棄</text>
+<text x="178" y="393" font-size="15" fill="#1f2328" text-anchor="middle">別の場所へ移動</text>
+<path d="M129,336 A190,140 0 0 1 100,272" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="29" y="190" width="160" height="58" rx="10" fill="#ffffff" stroke="#86b46f" stroke-width="3"/>
+<text x="109" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">森林が回復</text>
+<text x="109" y="237" font-size="15" fill="#1f2328" text-anchor="middle">数十年の休閑</text>
+<path d="M144,172 A190,140 0 0 1 204,137" fill="none" stroke="#86b46f" stroke-width="3" marker-end="url(#agr)"/>
+</g>
+
+<g data-step="5">
+<path d="M200,344 L252,156" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#ao)"/>
+<text x="232" y="318" font-size="15" font-weight="bold" fill="#e0603a">休閑が短い</text>
+<rect x="572" y="84" width="204" height="46" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="674" y="114" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">人口が増える</text>
+<line x1="674" y1="132" x2="674" y2="156" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="572" y="158" width="204" height="46" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="674" y="188" font-size="18" fill="#1f2328" text-anchor="middle">休閑期間が短くなる</text>
+<line x1="674" y1="206" x2="674" y2="230" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="572" y="232" width="204" height="46" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="674" y="262" font-size="18" fill="#1f2328" text-anchor="middle">森が回復しきらない</text>
+<line x1="674" y1="280" x2="674" y2="304" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="572" y="306" width="204" height="46" rx="8" fill="#e0603a"/>
+<text x="674" y="336" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">森林破壊・地力低下</text>
+</g>
+
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="aC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4e7d3a"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<text x="24" y="34" font-size="20" font-weight="bold">宗教の伝わり方と、地域ごとの優勢な宗派</text>
+<rect x="24" y="50" width="438" height="380" rx="8" fill="#f4f1e8" stroke="#d8c7a3"/>
+<text x="36" y="74" font-size="18" font-weight="bold">アジア：仏教の2つのルート</text>
+<rect x="476" y="50" width="300" height="380" rx="8" fill="#f4f1e8" stroke="#d8c7a3"/>
+<text x="488" y="74" font-size="18" font-weight="bold">ヨーロッパ：言語と宗派</text>
+<!-- India origin -->
+<rect x="56" y="190" width="84" height="36" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="98" y="214" font-size="18" font-weight="bold" text-anchor="middle">インド</text>
+<text x="148" y="214" font-size="15" fill="#8a96a8">仏教の発祥地</text>
+
+<!-- step1 north -->
+<g data-step="1">
+<rect x="196" y="140" width="64" height="36" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="228" y="164" font-size="18" text-anchor="middle">中国</text>
+<rect x="282" y="96" width="90" height="36" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="327" y="120" font-size="18" text-anchor="middle">朝鮮半島</text>
+<rect x="392" y="118" width="58" height="36" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="421" y="142" font-size="18" text-anchor="middle">日本</text>
+<path d="M120,188 Q150,160 192,158" stroke="#e0603a" stroke-width="3" fill="none" marker-end="url(#aW)"/>
+<path d="M262,150 L280,124" stroke="#e0603a" stroke-width="3" fill="none" marker-end="url(#aW)"/>
+<path d="M374,114 L390,126" stroke="#e0603a" stroke-width="3" fill="none" marker-end="url(#aW)"/>
+<text x="36" y="110" font-size="18" font-weight="bold" fill="#e0603a">北伝</text>
+<text x="36" y="132" font-size="18" fill="#e0603a">大乗仏教</text>
+</g>
+<!-- step2 south -->
+<g data-step="2">
+<rect x="56" y="282" width="100" height="36" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="106" y="306" font-size="18" text-anchor="middle">スリランカ</text>
+<rect x="180" y="232" width="162" height="56" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="261" y="255" font-size="18" text-anchor="middle">東南アジア大陸部</text>
+<text x="261" y="278" font-size="15" text-anchor="middle">タイ・ミャンマーなど</text>
+<path d="M98,228 L102,278" stroke="#2f6fd0" stroke-width="3" fill="none" marker-end="url(#aC)"/>
+<path d="M158,294 Q166,274 176,266" stroke="#2f6fd0" stroke-width="3" fill="none" marker-end="url(#aC)"/>
+<text x="36" y="344" font-size="18" font-weight="bold" fill="#2f6fd0">南伝</text>
+<text x="80" y="344" font-size="18" fill="#2f6fd0">上座仏教</text>
+</g>
+<!-- step3 Islam / Bali -->
+<g data-step="3">
+<rect x="186" y="318" width="232" height="56" rx="8" fill="#eef6e8" stroke="#4e7d3a" stroke-width="2"/>
+<text x="302" y="341" font-size="18" text-anchor="middle">マレーシア・インドネシア</text>
+<text x="302" y="364" font-size="18" font-weight="bold" text-anchor="middle" fill="#4e7d3a">イスラーム</text>
+<path d="M36,392 Q110,385 180,362" stroke="#4e7d3a" stroke-width="3" fill="none" stroke-dasharray="7 4" marker-end="url(#aG)"/>
+<text x="36" y="416" font-size="15" fill="#4e7d3a">海の交易でイスラームが広がる</text>
+<rect x="262" y="384" width="190" height="34" rx="8" fill="#fff" stroke="#e0603a" stroke-dasharray="4 3"/>
+<text x="357" y="407" font-size="18" text-anchor="middle">バリ島：ヒンドゥー教</text>
+</g>
+<!-- step4 Philippines -->
+<g data-step="4">
+<rect x="350" y="216" width="106" height="88" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="2"/>
+<text x="403" y="240" font-size="18" text-anchor="middle">フィリピン</text>
+<text x="403" y="266" font-size="18" font-weight="bold" text-anchor="middle">カトリック</text>
+<text x="403" y="292" font-size="15" text-anchor="middle" fill="#8a96a8">旧スペイン領</text>
+</g>
+<!-- step5 Europe -->
+<g data-step="5">
+<rect x="488" y="88" width="150" height="150" rx="6" fill="#dbe8f7"/>
+<text x="563" y="132" font-size="18" font-weight="bold" text-anchor="middle">ゲルマン語派</text>
+<text x="563" y="160" font-size="18" text-anchor="middle" fill="#2f6fd0">プロテスタント</text>
+<text x="563" y="186" font-size="15" text-anchor="middle">北欧・英・独北部</text>
+<text x="563" y="208" font-size="15" text-anchor="middle" fill="#8a96a8">（北）</text>
+<rect x="488" y="244" width="150" height="150" rx="6" fill="#fbe3d6"/>
+<text x="563" y="292" font-size="18" font-weight="bold" text-anchor="middle">ラテン語派</text>
+<text x="563" y="320" font-size="18" text-anchor="middle" fill="#c04a26">カトリック</text>
+<text x="563" y="346" font-size="15" text-anchor="middle">仏・伊・西など</text>
+<text x="563" y="368" font-size="15" text-anchor="middle" fill="#8a96a8">（南西）</text>
+<rect x="644" y="88" width="122" height="306" rx="6" fill="#e3efdb"/>
+<text x="705" y="220" font-size="18" font-weight="bold" text-anchor="middle">スラブ語派</text>
+<text x="705" y="248" font-size="18" text-anchor="middle" fill="#4e7d3a">正教</text>
+<text x="705" y="274" font-size="15" text-anchor="middle">ロシアなど</text>
+<text x="705" y="296" font-size="15" text-anchor="middle" fill="#8a96a8">（東）</text>
+<text x="705" y="340" font-size="15" text-anchor="middle" fill="#c04a26">例外：ポーランド</text>
+<text x="705" y="362" font-size="15" text-anchor="middle" fill="#c04a26">はカトリック</text>
+<text x="488" y="418" font-size="15" fill="#8a96a8">例外：ドイツは南北で二分</text>
+</g>
+<text x="785" y="443" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

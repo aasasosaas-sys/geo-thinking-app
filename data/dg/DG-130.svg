@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">人口ピラミッドは「同じ世代が上へずれる」</text>
+<text x="58" y="312" font-size="15" fill="#1f2328" text-anchor="end">0〜9</text>
+<text x="58" y="286" font-size="15" fill="#1f2328" text-anchor="end">10代</text>
+<text x="58" y="260" font-size="15" fill="#1f2328" text-anchor="end">20代</text>
+<text x="58" y="234" font-size="15" fill="#1f2328" text-anchor="end">30代</text>
+<text x="58" y="208" font-size="15" fill="#1f2328" text-anchor="end">40代</text>
+<text x="58" y="182" font-size="15" fill="#1f2328" text-anchor="end">50代</text>
+<text x="58" y="156" font-size="15" fill="#1f2328" text-anchor="end">60代</text>
+<text x="58" y="130" font-size="15" fill="#1f2328" text-anchor="end">70代</text>
+<text x="58" y="104" font-size="15" fill="#1f2328" text-anchor="end">80〜</text>
+<text x="58" y="76" font-size="15" fill="#8a96a8" text-anchor="end">年齢</text>
+<g data-step="1">
+<rect x="105" y="294" width="120" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="100" y="268" width="130" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="95" y="242" width="140" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="90" y="216" width="150" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="75" y="190" width="180" height="24" fill="#e0603a" stroke="#b89a6a" stroke-width="1"/>
+<rect x="95" y="164" width="140" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="105" y="138" width="120" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="120" y="112" width="90" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="140" y="86" width="50" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<line x1="165" y1="80" x2="165" y2="322" stroke="#8a96a8" stroke-width="1"/>
+<text x="115" y="340" font-size="15" fill="#8a96a8" text-anchor="middle">男</text>
+<text x="215" y="340" font-size="15" fill="#8a96a8" text-anchor="middle">女</text>
+<text x="165" y="72" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">現在</text>
+</g>
+<g data-step="1"><text x="165" y="372" font-size="18" fill="#1f2328" text-anchor="middle">40代に膨らみ（人数の多い世代）</text></g>
+<g data-step="2">
+<rect x="370" y="294" width="100" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="365" y="268" width="110" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="360" y="242" width="120" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="355" y="216" width="130" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="350" y="190" width="140" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="345" y="164" width="150" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="334" y="138" width="172" height="24" fill="#e0603a" stroke="#b89a6a" stroke-width="1"/>
+<rect x="360" y="112" width="120" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<rect x="380" y="86" width="80" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<line x1="420" y1="80" x2="420" y2="322" stroke="#8a96a8" stroke-width="1"/>
+<text x="370" y="340" font-size="15" fill="#8a96a8" text-anchor="middle">男</text>
+<text x="470" y="340" font-size="15" fill="#8a96a8" text-anchor="middle">女</text>
+<text x="420" y="72" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">20年後</text>
+<line x1="260" y1="202" x2="326" y2="154" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="293" y="222" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">20歳分</text>
+<text x="293" y="239" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">上の段へ</text>
+<text x="420" y="372" font-size="18" fill="#1f2328" text-anchor="middle">膨らみは60代へ移る</text>
+</g>
+<g data-step="3">
+<rect x="360" y="242" width="26" height="24" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="454" y="242" width="26" height="24" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="484" y1="254" x2="526" y2="254" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="356" y1="254" x2="314" y2="254" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="390" y="398" font-size="18" fill="#2f6fd0" text-anchor="middle">農村：20代がへこむ＝都市へ流出</text>
+<text x="390" y="424" font-size="18" fill="#e0603a" text-anchor="middle">（都市では逆に20代が膨らむ）</text>
+</g>
+<g data-step="4">
+<rect x="548" y="56" width="236" height="132" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="666" y="82" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">高齢化率＝割合</text>
+<text x="666" y="116" font-size="18" fill="#1f2328" text-anchor="middle">65歳以上の人口</text>
+<line x1="586" y1="126" x2="746" y2="126" stroke="#1f2328" stroke-width="2"/>
+<text x="666" y="150" font-size="18" fill="#1f2328" text-anchor="middle">総人口</text>
+<text x="666" y="177" font-size="15" fill="#1f2328" text-anchor="middle">若者が減るだけでも上がる</text>
+</g>
+<g data-step="5">
+<rect x="548" y="200" width="236" height="140" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="666" y="226" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">老年人口増加率</text>
+<text x="666" y="260" font-size="18" fill="#1f2328" text-anchor="middle">増えた65歳以上</text>
+<line x1="586" y1="270" x2="746" y2="270" stroke="#1f2328" stroke-width="2"/>
+<text x="666" y="294" font-size="18" fill="#1f2328" text-anchor="middle">もとの65歳以上</text>
+<text x="666" y="321" font-size="15" fill="#1f2328" text-anchor="middle">65歳に達する人数で決まる</text>
+<text x="666" y="372" font-size="15" fill="#1f2328" text-anchor="middle">農村：率は高いが増え方は小</text>
+<text x="666" y="394" font-size="15" fill="#1f2328" text-anchor="middle">都市郊外：率は低くても増え方大</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

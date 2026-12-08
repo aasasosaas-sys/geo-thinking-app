@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">1品目に頼る輸出（モノカルチャー）は、なぜ不安定か</text>
+<!-- step1: pie -->
+<g data-step="1">
+<path d="M150,205 L150,110 A95,95 0 1 1 59.6,175.6 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M150,205 L59.6,175.6 A95,95 0 0 1 150,110 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="2"/>
+<text x="150" y="330" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ある国の輸出品目</text>
+<text x="150" y="356" font-size="18" fill="#e0603a" text-anchor="middle">1品目（一次産品）が大半</text>
+<text x="150" y="380" font-size="15" fill="#1f2328" text-anchor="middle">例：砂糖・コーヒー・銅など</text>
+<line x1="70" y1="140" x2="48" y2="100" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="44" y="92" font-size="15" fill="#1f2328">その他</text>
+</g>
+<!-- step2: price graph -->
+<g data-step="2">
+<line x1="300" y1="300" x2="530" y2="300" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="300" y1="300" x2="300" y2="72" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="324" font-size="15" fill="#1f2328" text-anchor="end">時間</text>
+<path d="M305,110 L370,104 L405,116 L440,226 L520,236" fill="none" stroke="#e0603a" stroke-width="4"/>
+<path d="M305,148 L370,142 L405,154 L440,262 L520,272" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="10 5"/>
+<text x="310" y="96" font-size="18" fill="#e0603a">国際価格</text>
+<text x="310" y="180" font-size="18" fill="#2f6fd0">輸出収入</text>
+<text x="452" y="150" font-size="18" font-weight="bold" fill="#1f2328">一緒に急落</text>
+<path d="M470,158 L470,214" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<path d="M250,205 L292,205" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<!-- step3: Cuba -->
+<g data-step="3">
+<rect x="560" y="60" width="220" height="168" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="670" y="88" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">例：キューバ</text>
+<text x="670" y="116" font-size="15" fill="#1f2328" text-anchor="middle">砂糖をソ連へ輸出</text>
+<path d="M670,124 L670,142" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="670" y="164" font-size="15" fill="#1f2328" text-anchor="middle">ソ連崩壊で売り先を失う</text>
+<path d="M670,172 L670,190" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="670" y="214" font-size="18" fill="#e0603a" text-anchor="middle">砂糖の生産が減少</text>
+</g>
+<!-- step4: Brazil diversification -->
+<g data-step="4">
+<text x="670" y="268" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">例：ブラジルは多角化</text>
+<path d="M610,330 L610,290 A40,40 0 0 1 610,370 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M610,330 L610,370 A40,40 0 0 1 610,290 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M655,330 L672,330" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<path d="M720,330 L720.0,290.0 A40,40 0 0 1 759.3,322.5 Z" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M720,330 L759.3,322.5 A40,40 0 0 1 739.3,365.1 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M720,330 L739.3,365.1 A40,40 0 0 1 692.6,359.2 Z" fill="#b89a6a" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M720,330 L692.6,359.2 A40,40 0 0 1 682.0,317.6 Z" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<path d="M720,330 L682.0,317.6 A40,40 0 0 1 720.0,290.0 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="610" y="396" font-size="15" fill="#1f2328" text-anchor="middle">かつて</text>
+<text x="610" y="416" font-size="15" fill="#1f2328" text-anchor="middle">コーヒー中心</text>
+<text x="720" y="396" font-size="15" fill="#1f2328" text-anchor="middle">現在</text>
+<text x="720" y="416" font-size="15" fill="#1f2328" text-anchor="middle">大豆・肉類など</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

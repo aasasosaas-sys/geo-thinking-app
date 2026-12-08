@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="cl"><rect x="30" y="80" width="350" height="190"/></clipPath>
+<clipPath id="cr"><rect x="420" y="80" width="350" height="190"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">日本の炭鉱はなぜ消えたのか</text>
+
+<!-- step1: Japan underground -->
+<g data-step="1">
+<text x="205" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">日本：坑内掘り</text>
+<g clip-path="url(#cl)">
+<path d="M30,108 Q90,92 140,104 T260,100 T380,106 V270 H30 Z" fill="#d8c7a3"/>
+<path d="M30,170 C120,150 220,220 380,180" fill="none" stroke="#1f2328" stroke-width="5"/>
+<path d="M30,205 C120,185 220,255 380,215" fill="none" stroke="#1f2328" stroke-width="5"/>
+<path d="M30,238 C120,218 220,288 380,248" fill="none" stroke="#1f2328" stroke-width="5"/>
+</g>
+<rect x="30" y="80" width="350" height="190" fill="none" stroke="#8a96a8"/>
+<rect x="96" y="98" width="14" height="150" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="110" y="196" width="150" height="9" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="110" y="236" width="200" height="9" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<path d="M90,100 L94,72 L112,72 L116,100" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="122" y="132" font-size="15" fill="#1f2328">深い立坑と坑道</text>
+<text x="292" y="146" font-size="15" fill="#1f2328">薄い炭層</text>
+<line x1="322" y1="150" x2="330" y2="184" stroke="#1f2328" stroke-width="1.2"/>
+<g fill="#4f8fc9"><path d="M62,224 q5,-10 10,0 a5,5 0 1,1 -10,0Z"/><path d="M76,242 q5,-10 10,0 a5,5 0 1,1 -10,0Z"/></g>
+<text x="40" y="262" font-size="15" fill="#2f6fd0">地下水</text>
+<text x="40" y="294" font-size="15" fill="#1f2328">排水・ガス・落盤対策 → 採掘費が高い</text>
+</g>
+
+<!-- step2: open pit -->
+<g data-step="2">
+<text x="595" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">オーストラリアなど：露天掘り</text>
+<g clip-path="url(#cr)">
+<rect x="420" y="80" width="350" height="190" fill="#d8c7a3"/>
+<rect x="420" y="148" width="350" height="60" fill="#1f2328"/>
+<path d="M500,104 L530,104 L540,128 L570,128 L580,148 L700,148 L700,104 L770,104 V80 H420 V104 Z" fill="#fbfaf6"/>
+<path d="M580,148 L700,148 L700,120 L680,120" fill="#fbfaf6"/>
+</g>
+<rect x="420" y="80" width="350" height="190" fill="none" stroke="#8a96a8"/>
+<rect x="612" y="126" width="34" height="16" rx="3" fill="#e0603a"/>
+<circle cx="620" cy="144" r="4" fill="#1f2328"/><circle cx="640" cy="144" r="4" fill="#1f2328"/>
+<path d="M612,130 L594,118 L586,138" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="640" y="186" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">地表近くの厚い炭層</text>
+<text x="430" y="97" font-size="15" fill="#1f2328">表土をはぎ取る</text>
+<text x="430" y="294" font-size="15" fill="#1f2328">大型重機で一度に大量 → 安い</text>
+</g>
+
+<!-- step3: cost bars -->
+<g data-step="3">
+<text x="40" y="326" font-size="18" font-weight="bold" fill="#1f2328">採掘・輸入コスト（模式）</text>
+<line x1="150" y1="336" x2="150" y2="420" stroke="#1f2328" stroke-width="2"/>
+<rect x="150" y="344" width="200" height="26" fill="#e0603a"/>
+<rect x="150" y="384" width="90" height="26" fill="#2f6fd0"/>
+<text x="140" y="363" font-size="18" fill="#1f2328" text-anchor="end">国内炭</text>
+<text x="140" y="403" font-size="18" fill="#1f2328" text-anchor="end">輸入炭</text>
+<text x="150" y="434" font-size="15" fill="#1f2328">石炭が尽きたのではなく採算で負けた</text>
+</g>
+
+<!-- step4: imports -->
+<g data-step="4">
+<text x="420" y="326" font-size="18" font-weight="bold" fill="#1f2328">1960年代〜 エネルギー革命</text>
+<text x="420" y="350" font-size="15" fill="#1f2328">主役は石油へ。石炭はほぼ全量を輸入に</text>
+<text x="420" y="378" font-size="15" fill="#1f2328">輸入先：米国など</text>
+<line x1="548" y1="373" x2="580" y2="373" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="586" y="378" font-size="15" font-weight="bold" fill="#2f6fd0">豪州が最大に</text>
+<text x="420" y="406" font-size="15" fill="#1f2328">2022年以降ロシア炭を減らし豪州依存が高まる</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

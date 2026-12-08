@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<pattern id="g" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#d8c7a3"/><circle cx="3" cy="3" r="1.4" fill="#b89a6a"/><circle cx="8" cy="6" r="1.2" fill="#b89a6a"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">河岸段丘ができる順序</text>
+
+<!-- bedrock (always) -->
+<path d="M30,110 L90,110 L125,210 L465,210 L500,110 L560,110 L560,380 L30,380 Z" fill="#b89a6a"/>
+
+<!-- step1 : wide valley floor with gravel -->
+<g data-step="1">
+<path d="M114.5,180 L475.5,180 L465,210 L125,210 Z" fill="url(#g)" stroke="#b89a6a" stroke-width="1"/>
+<path d="M280,180 Q295,189 310,180 Z" fill="#4f8fc9"/>
+<text x="210" y="146" font-size="18" fill="#1f2328" text-anchor="middle">広い谷底に</text>
+<text x="210" y="168" font-size="18" fill="#1f2328" text-anchor="middle">砂礫が堆積</text>
+</g>
+
+<!-- step2 : incision -->
+<g data-step="2">
+<path d="M285,180 L305,180 L303,256 L287,256 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+<rect x="287" y="249" width="16" height="7" fill="#4f8fc9"/>
+<g stroke="#e0603a" stroke-width="3">
+<line x1="120" y1="430" x2="120" y2="392" marker-end="url(#ao)"/>
+<line x1="470" y1="430" x2="470" y2="392" marker-end="url(#ao)"/>
+</g>
+<text x="295" y="418" font-size="18" fill="#1f2328" text-anchor="middle">土地の隆起（または海面低下）</text>
+</g>
+
+<!-- step3 : old floor remains as terrace, new floor widens -->
+<g data-step="3">
+<path d="M180,180 L410,180 L404,240 L186,240 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M186,240 L404,240 L402,262 L188,262 Z" fill="url(#g)" stroke="#b89a6a" stroke-width="1"/>
+<path d="M280,240 Q295,249 310,240 Z" fill="#4f8fc9"/>
+<line x1="140" y1="100" x2="140" y2="178" stroke="#1f2328" stroke-width="1.2"/>
+<text x="80" y="94" font-size="18" fill="#1f2328">段丘面（平坦）</text>
+<line x1="418" y1="100" x2="406" y2="210" stroke="#1f2328" stroke-width="1.2"/>
+<text x="392" y="94" font-size="18" fill="#1f2328">段丘崖（急）</text>
+</g>
+
+<!-- step4 : repeat -->
+<g data-step="4">
+<path d="M240,240 L350,240 L346,300 L244,300 Z" fill="#fbfaf6" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M244,300 L346,300 L345,318 L245,318 Z" fill="url(#g)" stroke="#b89a6a" stroke-width="1"/>
+<path d="M280,300 Q295,309 310,300 Z" fill="#4f8fc9"/>
+<text x="442" y="172" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">古</text>
+<text x="200" y="232" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">中</text>
+<text x="295" y="290" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">新</text>
+<text x="295" y="66" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">川に近いほど低く・新しい</text>
+</g>
+
+<!-- step5 : Kanto loam, Musashino -->
+<g data-step="5">
+<g fill="#e0603a" fill-opacity="0.55">
+<rect x="30" y="103" width="60" height="7"/><rect x="500" y="103" width="60" height="7"/>
+<path d="M112,174 L180,174 L180,180 L114.5,180 Z"/>
+<path d="M410,174 L477.5,174 L475.5,180 L410,180 Z"/>
+<rect x="186" y="236" width="54" height="4"/><rect x="350" y="236" width="54" height="4"/>
+</g>
+<rect x="580" y="62" width="204" height="170" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="594" y="88" font-size="18" font-weight="bold" fill="#1f2328">武蔵野台地</text>
+<text x="594" y="114" font-size="15" fill="#1f2328">多摩川の扇状地が</text>
+<text x="594" y="134" font-size="15" fill="#1f2328">段丘になった台地</text>
+<rect x="594" y="146" width="18" height="10" fill="#e0603a" fill-opacity="0.55"/>
+<text x="618" y="156" font-size="15" fill="#1f2328">関東ローム（火山灰）</text>
+<text x="618" y="174" font-size="15" fill="#1f2328">が表面を覆う</text>
+<line x1="600" y1="196" x2="764" y2="214" stroke="#b89a6a" stroke-width="4"/>
+<text x="596" y="222" font-size="15" fill="#1f2328">西</text>
+<text x="766" y="206" font-size="15" fill="#1f2328" text-anchor="end">東</text>
+<text x="682" y="198" font-size="15" fill="#1f2328" text-anchor="middle">緩く傾く</text>
+</g>
+
+<!-- step6 : plateau vs hills -->
+<g data-step="6">
+<text x="584" y="262" font-size="18" font-weight="bold" fill="#1f2328">台地と丘陵の断面</text>
+<path d="M584,300 L640,300 L646,316 L660,316 L666,300 L716,300 L722,314 L732,314 L738,300 L784,300 L784,330 L584,330 Z" fill="#b89a6a"/>
+<text x="584" y="350" font-size="15" fill="#1f2328">台地：平らな面が広い</text>
+<path d="M584,400 L596,378 L606,396 L618,372 L630,398 L642,380 L654,400 L666,376 L678,396 L690,382 L702,402 L714,376 L728,398 L740,380 L752,398 L766,378 L784,396 L784,410 L584,410 Z" fill="#b89a6a"/>
+<text x="584" y="430" font-size="15" fill="#1f2328">丘陵：尾根と谷が細かく上下</text>
+</g>
+<g data-step="2">
+<line x1="322" y1="160" x2="304" y2="232" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="300" y="152" font-size="18" font-weight="bold" fill="#e0603a">川が下刻</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

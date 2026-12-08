@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<pattern id="pf" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#cfe2f3"/><path d="M0,10 L10,0" stroke="#2f6fd0" stroke-width="1.2"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">青蔵鉄道の縦断面</text>
+
+<!-- base: terrain profile -->
+<path d="M40,292 L90,279 C120,250 140,224 160,222 C200,224 250,236 300,241 C330,220 350,180 370,158 C390,136 400,128 430,130 C460,134 480,122 510,118 C530,112 545,98 560,96 C580,98 590,118 610,126 C630,132 650,150 670,172 C685,184 695,186 705,186 C725,183 745,178 760,177 L760,400 L40,400 Z" fill="#d8c7a3"/>
+<path d="M40,360 C200,350 400,345 760,352 L760,400 L40,400 Z" fill="#b89a6a"/>
+<g fill="#1f2328"><circle cx="90" cy="279" r="5"/><circle cx="300" cy="241" r="5"/><circle cx="705" cy="186" r="5"/></g>
+<text x="96" y="306" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">西寧</text>
+<text x="300" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ゴルムド</text>
+<text x="40" y="428" font-size="15" fill="#1f2328">西寧からラサまでの断面（高さは模式）</text>
+
+<!-- step1: Xining - Golmud -->
+<g data-step="1">
+<path d="M90,279 C120,250 140,224 160,222 C200,224 250,236 300,241" fill="none" stroke="#e0603a" stroke-width="5"/>
+<text x="180" y="272" font-size="15" fill="#1f2328" text-anchor="middle">標高は比較的低め</text>
+</g>
+
+<!-- step2: high plateau + permafrost -->
+<g data-step="2">
+<path d="M352,180 C360,170 365,164 370,158 C390,136 400,128 430,130 C460,134 480,122 510,118 C530,112 545,98 560,96 C580,98 590,118 610,126 C630,132 645,144 652,152 L652,178 C640,166 625,156 610,152 C590,144 580,124 560,122 C545,124 530,138 510,144 C480,148 460,160 430,156 C400,154 390,162 370,184 Z" fill="url(#pf)"/>
+<path d="M300,241 C330,220 350,180 370,158 C390,136 400,128 430,130 C460,134 480,122 510,118 C530,112 545,98 560,96 C580,98 590,118 610,126 C630,132 650,150 670,172" fill="none" stroke="#e0603a" stroke-width="5"/>
+<text x="420" y="74" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">チベット高原</text>
+<text x="420" y="96" font-size="15" fill="#1f2328" text-anchor="middle">標高が非常に高い・寒冷</text>
+<line x1="500" y1="146" x2="500" y2="200" stroke="#1f2328" stroke-width="1.2"/>
+<text x="500" y="222" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">永久凍土</text>
+</g>
+
+<!-- step3: to Lhasa, 2006 -->
+<g data-step="3">
+<path d="M670,172 C685,184 695,186 705,186" fill="none" stroke="#e0603a" stroke-width="5"/>
+<text x="705" y="168" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ラサ</text>
+<line x1="310" y1="320" x2="690" y2="320" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="505" y="308" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">2006年 全線開通</text>
+</g>
+
+<!-- step4: policy -> railway -> connection -->
+<g data-step="4">
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<rect x="40" y="50" width="260" height="30" rx="6" fill="#ffffff" stroke="#8a96a8"/><text x="170" y="72">国の政策（西部大開発）</text>
+<line x1="170" y1="82" x2="170" y2="98" stroke="#1f2328" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="40" y="100" width="260" height="30" rx="6" fill="#ffffff" stroke="#8a96a8"/><text x="170" y="122">鉄道の敷設</text>
+<line x1="170" y1="132" x2="170" y2="148" stroke="#1f2328" stroke-width="2" marker-end="url(#ad)"/>
+<rect x="40" y="150" width="260" height="30" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/><text x="170" y="172" font-weight="bold">チベットと各地が結ばれる</text>
+</g>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

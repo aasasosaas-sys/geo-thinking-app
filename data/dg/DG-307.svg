@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ネパールの南北断面</text>
+<text x="24" y="60" font-size="15" fill="#8a96a8">南（左）から北（右）へ切った模式断面</text>
+
+<!-- profile -->
+<path d="M0,358 L120,356 L200,352 L225,318 L245,305 L262,335 L290,300 L320,285 L350,295 L380,270 L410,282 L440,262 L470,275 L500,230 L530,170 L555,110 L575,140 L600,95 L625,150 L650,130 L680,185 L720,180 L800,182 L800,396 L0,396 Z" fill="#d8c7a3"/>
+<path d="M0,358 L120,356 L200,352 L225,318 L245,305 L262,335 L290,300 L320,285 L350,295 L380,270 L410,282 L440,262 L470,275 L500,230 L530,170 L555,110 L575,140 L600,95 L625,150 L650,130 L680,185 L720,180 L800,182" fill="none" stroke="#b89a6a" stroke-width="3"/>
+<path d="M549,120 L555,110 L561,119 Z M594,105 L600,95 L606,104 Z M645,138 L650,130 L655,138 Z" fill="#fff" stroke="#8a96a8"/>
+<text x="20" y="384" font-size="18" font-weight="bold" fill="#1f2328">南</text>
+<text x="760" y="384" font-size="18" font-weight="bold" fill="#1f2328">北</text>
+<text x="694" y="172" font-size="15" fill="#1f2328">チベット高原</text>
+
+<!-- step1: plates -->
+<g data-step="1">
+<line x1="30" y1="430" x2="420" y2="430" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="40" y="420" font-size="15" font-weight="bold" fill="#e0603a">インド・オーストラリアプレート（北へ）</text>
+<line x1="715" y1="430" x2="500" y2="430" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="715" y="420" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="end">ユーラシアプレート</text>
+<text x="460" y="436" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">衝突</text>
+</g>
+
+<!-- step2: Himalaya uplift -->
+<g data-step="2">
+<line x1="620" y1="390" x2="620" y2="200" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="630" y="350" font-size="18" font-weight="bold" fill="#1f2328">隆起</text>
+<text x="590" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ヒマラヤ山脈（8000m級）</text>
+</g>
+
+<!-- step3: mid hills -->
+<g data-step="3">
+<text x="290" y="330" font-size="18" font-weight="bold" fill="#1f2328">丘陵（ミッドヒル）</text>
+</g>
+
+<!-- step4: rivers & Terai -->
+<g data-step="4">
+<path d="M535,165 C470,200 360,230 270,282 C235,302 215,322 188,344" fill="none" stroke="#4f8fc9" stroke-width="4" marker-end="url(#aw)"/>
+<text x="290" y="200" font-size="15" fill="#1f2328">川が土砂を南へ運ぶ</text>
+<g fill="#b89a6a"><circle cx="40" cy="352" r="3"/><circle cx="70" cy="350" r="3"/><circle cx="100" cy="351" r="3"/><circle cx="130" cy="349" r="3"/><circle cx="160" cy="348" r="3"/><circle cx="55" cy="346" r="2.5"/><circle cx="115" cy="345" r="2.5"/><circle cx="145" cy="343" r="2.5"/></g>
+<text x="24" y="300" font-size="18" font-weight="bold" fill="#1f2328">タライ平原</text>
+<text x="24" y="322" font-size="15" fill="#1f2328">川の堆積でできた低地</text>
+</g>
+
+<!-- step5: climate & land use -->
+<g data-step="5" font-size="15">
+<text x="60" y="384" fill="#e0603a" font-weight="bold">温暖・稲作・人口が多い</text>
+<text x="300" y="362" fill="#1f2328">段々畑・古くからの集落</text>
+<text x="528" y="216" fill="#2f6fd0" font-weight="bold">寒冷</text>
+<text x="528" y="236" fill="#1f2328">人口少ない</text>
+<line x1="230" y1="104" x2="500" y2="104" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="230" y="96" font-size="15" fill="#1f2328">標高が上がるほど気温が下がる</text>
+</g>
+
+<text x="776" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

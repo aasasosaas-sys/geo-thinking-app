@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker></defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">農業産出額の構成比を読む</text>
+<g font-size="15" fill="#8a96a8" text-anchor="middle"><text x="90" y="312">0%</text><text x="280" y="312">50%</text><text x="470" y="312">100%</text></g>
+<line x1="280" y1="100" x2="280" y2="296" stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 4"/>
+<g data-step="1">
+<rect x="90" y="58" width="16" height="16" fill="#d8c7a3"/><text x="111" y="72" font-size="18" fill="#1f2328">米</text>
+<rect x="149" y="58" width="16" height="16" fill="#86b46f"/><text x="170" y="72" font-size="18" fill="#1f2328">野菜</text>
+<rect x="226" y="58" width="16" height="16" fill="#e0603a"/><text x="247" y="72" font-size="18" fill="#1f2328">果実</text>
+<rect x="303" y="58" width="16" height="16" fill="#8b7048"/><text x="324" y="72" font-size="18" fill="#1f2328">畜産</text>
+<rect x="380" y="58" width="16" height="16" fill="#c9ced6"/><text x="401" y="72" font-size="18" fill="#1f2328">その他</text>
+<text x="70" y="132" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">ア県</text>
+<rect x="90" y="108" width="209" height="34" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="299" y="108" width="57" height="34" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="356" y="108" width="19" height="34" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="375" y="108" width="57" height="34" fill="#8b7048" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="432" y="108" width="38" height="34" fill="#c9ced6" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="70" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">イ県</text>
+<rect x="90" y="158" width="38" height="34" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="128" y="158" width="57" height="34" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="185" y="158" width="247" height="34" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="432" y="158" width="19" height="34" fill="#8b7048" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="451" y="158" width="19" height="34" fill="#c9ced6" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="70" y="232" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">ウ県</text>
+<rect x="90" y="208" width="30" height="34" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="120" y="208" width="57" height="34" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="177" y="208" width="8" height="34" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="185" y="208" width="247" height="34" fill="#8b7048" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="432" y="208" width="38" height="34" fill="#c9ced6" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="70" y="282" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">エ県</text>
+<rect x="90" y="258" width="38" height="34" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="128" y="258" width="209" height="34" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="337" y="258" width="30" height="34" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="367" y="258" width="57" height="34" fill="#8b7048" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="424" y="258" width="46" height="34" fill="#c9ced6" stroke="#fbfaf6" stroke-width="1.5"/>
+</g>
+<g data-step="2">
+<line x1="24" y1="326" x2="776" y2="326" stroke="#8a96a8" stroke-width="1"/>
+<text x="40" y="360" font-size="20" font-weight="bold" fill="#1f2328">％は「金額」の構成比</text>
+<text x="40" y="388" font-size="18" fill="#1f2328">面積や生産量の割合とは違う</text>
+<text x="40" y="414" font-size="18" fill="#1f2328">単価の高い品目は割合が大きく出る</text>
+<path d="M595,368 L578,412 L612,412 Z" fill="#8a96a8"/>
+<line x1="495" y1="366" x2="695" y2="366" stroke="#1f2328" stroke-width="3"/>
+<g stroke="#8a96a8" stroke-width="1.2"><line x1="500" y1="366" x2="476" y2="396"/><line x1="500" y1="366" x2="524" y2="396"/><line x1="690" y1="366" x2="660" y2="396"/><line x1="690" y1="366" x2="720" y2="396"/></g>
+<line x1="470" y1="396" x2="530" y2="396" stroke="#1f2328" stroke-width="3"/>
+<line x1="654" y1="396" x2="726" y2="396" stroke="#1f2328" stroke-width="3"/>
+<rect x="492" y="382" width="16" height="13" fill="#e0603a"/>
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"><rect x="660" y="383" width="20" height="12"/><rect x="680" y="383" width="20" height="12"/><rect x="700" y="383" width="20" height="12"/><rect x="670" y="371" width="20" height="12"/><rect x="690" y="371" width="20" height="12"/></g>
+<text x="500" y="424" font-size="15" fill="#1f2328" text-anchor="middle">少量・高単価</text>
+<text x="690" y="424" font-size="15" fill="#1f2328" text-anchor="middle">多量・低単価</text>
+<text x="595" y="348" font-size="15" fill="#1f2328" text-anchor="middle">金額はつり合う</text>
+</g>
+<g data-step="3">
+<rect x="185" y="156" width="247" height="38" fill="none" stroke="#1f2328" stroke-width="3"/>
+<text x="490" y="173" font-size="18" font-weight="bold" fill="#e0603a">果実が約3分の2</text>
+<text x="490" y="196" font-size="18" fill="#1f2328">→ 果樹県（例：和歌山県）</text>
+</g>
+<g data-step="4">
+<text x="490" y="94" font-size="18" font-weight="bold" fill="#2f6fd0">残りは消去法で</text>
+<text x="490" y="131" font-size="18" fill="#1f2328">米が過半 → 稲作中心</text>
+<text x="490" y="231" font-size="18" fill="#1f2328">畜産が大部分 → 畜産県</text>
+<text x="490" y="281" font-size="18" fill="#1f2328">野菜が過半 → 野菜の産地</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

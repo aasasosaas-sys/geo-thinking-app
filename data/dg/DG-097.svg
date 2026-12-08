@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a97k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker>
+<marker id="a97r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+
+<g data-step="1">
+<text x="265" y="228" font-size="22" font-weight="bold" text-anchor="middle" fill="#b89a6a">資源収入</text>
+<text x="265" y="252" font-size="15" text-anchor="middle" fill="#8a96a8">産油国・鉱業国</text>
+<rect x="185" y="40" width="160" height="76" rx="10" fill="#d8c7a3"/>
+<text x="265" y="70" font-size="18" font-weight="bold" text-anchor="middle">資源の開発・輸出</text>
+<text x="265" y="93" font-size="15" text-anchor="middle">原油・天然ガス</text>
+<text x="265" y="111" font-size="15" text-anchor="middle">ダイヤモンドなど</text>
+</g>
+
+<g data-step="2">
+<path d="M347,82 Q410,92 408,188" fill="none" stroke="#b89a6a" stroke-width="4" marker-end="url(#a97k)"/>
+<rect x="325" y="194" width="160" height="76" rx="10" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+<text x="405" y="226" font-size="18" font-weight="bold" text-anchor="middle">政府の収入</text>
+<text x="405" y="251" font-size="15" text-anchor="middle">税・配当が入る</text>
+</g>
+
+<g data-step="3">
+<path d="M408,274 Q410,366 350,372" fill="none" stroke="#b89a6a" stroke-width="4" marker-end="url(#a97k)"/>
+<rect x="185" y="336" width="160" height="76" rx="10" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+<text x="265" y="366" font-size="18" font-weight="bold" text-anchor="middle">国内へ投資</text>
+<text x="265" y="390" font-size="15" text-anchor="middle">道路・教育・医療</text>
+<text x="265" y="408" font-size="15" text-anchor="middle">福祉</text>
+</g>
+
+<g data-step="4">
+<path d="M182,372 Q122,366 122,280" fill="none" stroke="#b89a6a" stroke-width="4" marker-end="url(#a97k)"/>
+<rect x="45" y="194" width="160" height="76" rx="10" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+<text x="125" y="222" font-size="18" font-weight="bold" text-anchor="middle">都市化・建設</text>
+<text x="125" y="244" font-size="15" text-anchor="middle">食料・製品は輸入</text>
+<text x="125" y="263" font-size="15" text-anchor="middle">農業の割合は低下</text>
+<path d="M122,190 Q120,90 180,80" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#a97r)"/>
+<text x="22" y="120" font-size="15" fill="#e0603a">資源への</text>
+<text x="22" y="140" font-size="15" fill="#e0603a">依存が続く</text>
+</g>
+
+<g data-step="5">
+<line x1="512" y1="30" x2="512" y2="420" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="650" y="54" font-size="18" font-weight="bold" text-anchor="middle">収入をどう使うか</text>
+<rect x="528" y="70" width="252" height="102" rx="10" fill="#f2dccf"/>
+<text x="542" y="97" font-size="18" font-weight="bold" fill="#b5442a">資源だけに頼ると</text>
+<text x="542" y="121" font-size="15">資源価格の上下に左右される</text>
+<text x="542" y="142" font-size="15">研究開発や他の産業が育ちにくい</text>
+<text x="542" y="163" font-size="15" fill="#8a96a8">例：UAEの課題</text>
+<rect x="528" y="182" width="252" height="126" rx="10" fill="#dcead2"/>
+<text x="542" y="209" font-size="18" font-weight="bold" fill="#4f7a3a">将来に備える使い方</text>
+<text x="542" y="234" font-size="15" font-weight="bold">ノルウェー（北海油田）</text>
+<text x="542" y="254" font-size="15">　基金で運用し福祉に使う</text>
+<text x="542" y="278" font-size="15" font-weight="bold">ボツワナ（ダイヤモンド）</text>
+<text x="542" y="298" font-size="15">　教育・道路に投資し成長</text>
+<rect x="528" y="318" width="252" height="80" rx="10" fill="#d3e3f4"/>
+<text x="542" y="345" font-size="18" font-weight="bold" fill="#2f6fd0">比べる：資源の少ない国</text>
+<text x="542" y="368" font-size="15">高付加価値の産業で稼ぐ</text>
+<text x="542" y="388" font-size="15" fill="#8a96a8">例：スイス・日本</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

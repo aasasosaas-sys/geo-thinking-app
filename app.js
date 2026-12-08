@@ -21,15 +21,22 @@ function emph(t, id) {
   return h.replace(/\{\{EM(\d+)\}\}/g, (m, i) => `<mark class="em">${marks[+i]}</mark>`);
 }
 
+// 読み込みは2段階: ホームに必要な軽いデータだけ先に読んで表示し、重いデータ（過去問・地図・統計など）は裏で読む。
+// 重いデータが要る画面は、読み終わるまで「読み込み中」を出して待つ（ui.js の route）。
+const CORE = ['knowledge', 'patterns', 'misconceptions', 'images', 'emph', 'iso', 'diagrams'];
+const REST = ['drills', 'ox', 'oxseg', 'visual', 'crops', 'world', 'flows', 'plates'];
+const fetchSet = ns => Promise.all(ns.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null))).then(r => ns.forEach((n, i) => D[n] = r[i]));
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images', 'visual', 'emph', 'diagrams'];
-  const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
-  names.forEach((n, i) => D[n] = r[i]);
+  await fetchSet(CORE);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));
   D.tp = Object.fromEntries(D.patterns.map(p => [p.id, p]));
   D.mc = Object.fromEntries(D.misconceptions.map(m => [m.id, m]));
   D.knByTp = {}; D.knowledge.forEach(k => (k.tp || []).forEach(t => (D.knByTp[t] = D.knByTp[t] || []).push(k.id)));
-  D.drillByTp = {}; D.drills.forEach(q => q.steps.forEach(s => s.tp && (D.drillByTp[s.tp] = D.drillByTp[s.tp] || new Set()).add(q.id)));
+  D.drillByTp = {};
+  D._rest = fetchSet(REST).then(() => {
+    (D.drills || []).forEach(q => q.steps.forEach(s => s.tp && (D.drillByTp[s.tp] = D.drillByTp[s.tp] || new Set()).add(q.id)));
+    D._ox = null; D._ready = true;
+  });
 }
 
 // ---------- 画像（写真: Wikimedia Commons の自由ライセンス / AI生成イメージ）----------
@@ -129,8 +136,8 @@ function qLabel(id) { const m = id.match(/^(\d{4}|sample)_(\w+?)_(hon|tsui|trial
 function types() {
   const ups = [...new Set(D.patterns.map(p => p.up))];
   const miss = store.get('tpMiss', {});
-  $v.innerHTML = `<h1>思考の型</h1><p class="sub">842問の解き方から抽出した、分野をこえて使える考え方。</p>` + ups.map(u => `<h2>${esc(u)}</h2><div class="grid">${D.patterns.filter(p => p.up === u).sort((a, b) => b.freq - a.freq).map(p => `
-    <div class="card click" onclick="go('type/${p.id}')"><div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">${p.pri}</span><span class="sub">${esc(p.low || '')}</span><span class="sub">・${p.freq}問</span>${miss[p.id] ? `<span class="sub" style="color:var(--ng)">ミス${miss[p.id]}</span>` : ''}</div>
+  $v.innerHTML = `<h1>思考の型</h1><p class="sub">842問の解き方から抽出した、分野をこえて使える考え方。タップするとスライドで解説します。</p>` + ups.map(u => `<h2>${esc(u)}</h2><div class="grid">${D.patterns.filter(p => p.up === u).sort((a, b) => b.freq - a.freq).map(p => `
+    <div class="card click" onclick="go('tps/${p.id}')"><div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">${p.pri}</span><span class="sub">${esc(p.low || '')}</span><span class="sub">・${p.freq}問</span>${miss[p.id] ? `<span class="sub" style="color:var(--ng)">ミス${miss[p.id]}</span>` : ''}</div>
     <div style="font-weight:600;margin-top:4px">${esc(p.name)}</div><div class="sub">${esc(p.principle || p.def_ || '')}</div></div>`).join('')}</div>`).join('');
 }
 function type(id) {
@@ -140,7 +147,7 @@ function type(id) {
   $v.innerHTML = `<button class="back" onclick="history.back()">← 戻る</button>
   <div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">重要度 ${p.pri}</span><span class="tag">${esc(p.up)} / ${esc(p.low || '')}</span><span class="sub">過去問 ${p.freq}問で使用</span></div>
   <h1>${esc(p.name)}</h1><p>${esc(p.principle || p.def_)}</p>
-  <div class="row"><button class="btn" ${nd ? '' : 'disabled'} onclick="startDrill({tp:'${id}'})">この型を使う問題で練習（${nd}問）</button></div>
+  <div class="row"><button class="btn" onclick="go('tps/${id}')">スライドで学ぶ</button><button class="btn ghost" ${nd ? '' : 'disabled'} onclick="startDrill({tp:'${id}'})">この型を使う問題で練習（${nd}問）</button></div>
   <div class="two"><div>
     <h2>こんな手がかりを見たら使う</h2>${list(p.triggers)}
     <h2>手順</h2>${p.steps && p.steps.length ? `<ol class="tight">${p.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '—'}

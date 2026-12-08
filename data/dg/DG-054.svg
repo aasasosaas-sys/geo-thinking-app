@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<!-- step1: scene -->
+<g data-step="1">
+<line x1="20" y1="250" x2="410" y2="250" stroke="#b89a6a" stroke-width="2"/>
+<path d="M30,250 L150,110 L300,250 Z" fill="#b89a6a"/>
+<path d="M66,208 L150,110 L240,194 L210,186 L180,200 L150,188 L120,204 L95,196 Z" fill="#ffffff" stroke="#8a96a8" stroke-width="1"/>
+<path d="M150,118 L130,160 L148,200 L128,240" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M158,122 L185,170 L170,210 L200,245" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="20" y="84" font-size="18" fill="#1f2328">スキー場（粉雪）</text>
+<line x1="80" y1="90" x2="112" y2="150" stroke="#1f2328" stroke-width="1"/>
+<rect x="318" y="234" width="16" height="16" fill="#d8c7a3" stroke="#8a96a8"/>
+<rect x="342" y="236" width="14" height="14" fill="#d8c7a3" stroke="#8a96a8"/>
+<rect x="364" y="234" width="16" height="16" fill="#d8c7a3" stroke="#8a96a8"/>
+<text x="355" y="276" font-size="18" fill="#1f2328" text-anchor="middle">ふもとの町</text>
+</g>
+<!-- step1: demand -->
+<g data-step="2">
+<text x="232" y="62" font-size="18" fill="#2f6fd0">海外からのスキー客</text>
+<path d="M330,70 Q395,120 362,222" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="520" y="70" width="170" height="44" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="605" y="98" font-size="18" fill="#1f2328" text-anchor="middle">外国人客が増える</text>
+</g>
+<!-- step2: land price, investment -->
+<g data-step="3">
+<path d="M690,96 Q725,115 715,156" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="635" y="160" width="150" height="44" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="710" y="188" font-size="18" fill="#1f2328" text-anchor="middle">地価が上がる</text>
+<path d="M710,206 L705,306" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="612" y="310" width="176" height="58" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="700" y="334" font-size="18" fill="#1f2328" text-anchor="middle">外国資本が</text>
+<text x="700" y="358" font-size="18" fill="#1f2328" text-anchor="middle">ホテル・別荘を建設</text>
+<rect x="300" y="188" width="22" height="62" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<rect x="384" y="198" width="22" height="52" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+</g>
+<!-- step3: employment, more visitors -->
+<g data-step="4">
+<path d="M612,339 L578,339" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="425" y="317" width="150" height="44" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="500" y="345" font-size="18" fill="#1f2328" text-anchor="middle">雇用が増える</text>
+<path d="M500,315 L500,208" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="425" y="160" width="150" height="44" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="500" y="188" font-size="18" fill="#1f2328" text-anchor="middle">さらに集客</text>
+<path d="M510,158 Q520,110 516,96" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<text x="605" y="255" font-size="22" font-weight="bold" fill="#e0603a" text-anchor="middle">連鎖</text>
+</g>
+<!-- step4: seasonal bars -->
+<g data-step="5">
+<text x="30" y="304" font-size="18" fill="#1f2328">月別の外国人客</text>
+<line x1="40" y1="410" x2="392" y2="410" stroke="#1f2328" stroke-width="1.5"/>
+<g fill="#8a96a8">
+<rect x="54" y="392" width="20" height="18"/><rect x="82" y="402" width="20" height="8"/><rect x="110" y="400" width="20" height="10"/>
+<rect x="138" y="392" width="20" height="18"/><rect x="166" y="388" width="20" height="22"/><rect x="194" y="398" width="20" height="12"/>
+<rect x="222" y="402" width="20" height="8"/><rect x="250" y="400" width="20" height="10"/>
+</g>
+<g fill="#e0603a">
+<rect x="278" y="345" width="20" height="65"/><rect x="306" y="325" width="20" height="85"/><rect x="334" y="325" width="20" height="85"/><rect x="362" y="352" width="20" height="58"/>
+</g>
+<text x="64" y="430" font-size="15" fill="#1f2328" text-anchor="middle">4月</text>
+<text x="176" y="430" font-size="15" fill="#1f2328" text-anchor="middle">8月</text>
+<text x="288" y="430" font-size="15" fill="#1f2328" text-anchor="middle">12月</text>
+<text x="372" y="430" font-size="15" fill="#1f2328" text-anchor="middle">3月</text>
+<text x="200" y="340" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">冬に集中</text>
+<line x1="246" y1="334" x2="272" y2="342" stroke="#e0603a" stroke-width="1.5"/>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

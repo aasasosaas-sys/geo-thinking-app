@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">製造業の品目構成とばらつき</text>
+<g><circle cx="31.0" cy="57.0" r="7" fill="#e0603a"/><text x="44" y="63" font-size="18" fill="#1f2328">中国</text><rect x="103.0" y="51.0" width="12" height="12" fill="#2f6fd0"/><text x="122" y="63" font-size="18" fill="#1f2328">ロシア</text><path d="M205.0,50.0 l7,11 h-14 z" fill="#5f8a4c"/><text x="218" y="63" font-size="18" fill="#1f2328">ブラジル</text><path d="M319.0,50.0 l7,7 l-7,7 l-7,-7 z" fill="#b8862e"/><text x="332" y="63" font-size="18" fill="#1f2328">インド</text></g>
+<rect x="24" y="80" width="452" height="60" fill="#efe9dc"/>
+<text x="138" y="116" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">食料品</text>
+<text x="138" y="176" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">繊維</text>
+<rect x="24" y="200" width="452" height="60" fill="#efe9dc"/>
+<text x="138" y="236" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">石油製品</text>
+<text x="138" y="296" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">金属</text>
+<rect x="24" y="320" width="452" height="60" fill="#efe9dc"/>
+<text x="138" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">機械</text>
+<line x1="150" y1="380" x2="476" y2="380" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="150" y1="80" x2="150" y2="380" stroke="#1f2328" stroke-width="1.5"/>
+<text x="150" y="400" font-size="15" fill="#1f2328">小</text><text x="470" y="400" font-size="15" fill="#1f2328" text-anchor="end">大</text><text x="310" y="400" font-size="15" fill="#1f2328" text-anchor="middle">構成比（各国の製造業に占める割合）</text>
+<g data-step="1"><circle cx="240.0" cy="95.0" r="6" fill="#e0603a"/><rect x="247.0" y="100.0" width="10" height="10" fill="#2f6fd0"/><path d="M282.0,109.0 l6,10 h-12 z" fill="#5f8a4c"/><path d="M246.0,119.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/><circle cx="240.0" cy="155.0" r="6" fill="#e0603a"/><rect x="163.0" y="160.0" width="10" height="10" fill="#2f6fd0"/><path d="M198.0,169.0 l6,10 h-12 z" fill="#5f8a4c"/><path d="M282.0,179.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/><circle cx="180.0" cy="215.0" r="6" fill="#e0603a"/><rect x="391.0" y="220.0" width="10" height="10" fill="#2f6fd0"/><path d="M270.0,229.0 l6,10 h-12 z" fill="#5f8a4c"/><path d="M336.0,239.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/><circle cx="246.0" cy="275.0" r="6" fill="#e0603a"/><rect x="313.0" y="280.0" width="10" height="10" fill="#2f6fd0"/><path d="M228.0,289.0 l6,10 h-12 z" fill="#5f8a4c"/><path d="M258.0,299.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/><circle cx="360.0" cy="335.0" r="6" fill="#e0603a"/><rect x="217.0" y="340.0" width="10" height="10" fill="#2f6fd0"/><path d="M258.0,349.0 l6,10 h-12 z" fill="#5f8a4c"/><path d="M252.0,359.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/></g>
+<g data-step="2">
+<path d="M232.0,131.0 v6 H290.0 v-6" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="306.0" y="116.0" font-size="18" font-weight="bold" fill="#2f6fd0">狭い</text>
+<path d="M172.0,251.0 v6 H404.0 v-6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="418.0" y="236.0" font-size="18" font-weight="bold" fill="#e0603a">広い</text>
+</g>
+<g data-step="3">
+<circle cx="360.0" cy="335.0" r="11" fill="none" stroke="#e0603a" stroke-width="2"/>
+<circle cx="396.0" cy="225.0" r="11" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="318.0" cy="285.0" r="11" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="282.0" cy="115.0" r="11" fill="none" stroke="#5f8a4c" stroke-width="2"/>
+<circle cx="282.0" cy="185.0" r="11" fill="none" stroke="#b8862e" stroke-width="2"/>
+<circle cx="336.0" cy="245.0" r="11" fill="none" stroke="#b8862e" stroke-width="2"/>
+<rect x="494" y="80" width="282" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="508" y="106" font-size="18" font-weight="bold" fill="#1f2328">各国で目立つ品目</text>
+<circle cx="516.0" cy="128.0" r="6" fill="#e0603a"/><text x="530" y="134" font-size="18" fill="#1f2328">中国：機械が最大</text>
+<rect x="511.0" y="150.0" width="10" height="10" fill="#2f6fd0"/><text x="530" y="161" font-size="18" fill="#1f2328">ロシア：石油製品・金属</text>
+<path d="M516.0,176.0 l6,10 h-12 z" fill="#5f8a4c"/><text x="530" y="188" font-size="18" fill="#1f2328">ブラジル：食料品</text>
+<path d="M516.0,203.0 l6,6 l-6,6 l-6,-6 z" fill="#b8862e"/><text x="530" y="215" font-size="18" fill="#1f2328">インド：繊維・石油製品</text>
+</g>
+<g data-step="4">
+<rect x="494" y="244" width="282" height="112" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="508" y="270" font-size="18" font-weight="bold" fill="#1f2328">ほかの国では</text>
+<text x="508" y="297" font-size="18" fill="#1f2328">日本：機械（加工貿易）</text>
+<text x="508" y="324" font-size="18" fill="#1f2328">オーストラリア：食料品・金属</text>
+<text x="508" y="345" font-size="15" fill="#1f2328">（国内市場が小さい）</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

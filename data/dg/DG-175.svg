@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">熱帯低気圧：発生のしくみと進路・回転の向き</text>
+<!-- left panel -->
+<text x="200" y="66" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">発生のしくみ（断面）</text>
+<rect x="30" y="330" width="340" height="40" fill="#4f8fc9" fill-opacity="0.7"/>
+<g data-step="1">
+<text x="200" y="396" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="middle">海面水温 約26〜27℃以上の暖かい海</text>
+<g fill="none" stroke="#4f8fc9" stroke-width="2.5">
+<path d="M100,326 q6,-8 0,-16 q-6,-8 0,-16 q6,-8 0,-16" marker-end="url(#ab)"/>
+<path d="M145,326 q6,-8 0,-16 q-6,-8 0,-16 q6,-8 0,-16" marker-end="url(#ab)"/>
+<path d="M195,326 q6,-8 0,-16 q-6,-8 0,-16 q6,-8 0,-16" marker-end="url(#ab)"/>
+<path d="M245,326 q6,-8 0,-16 q-6,-8 0,-16 q6,-8 0,-16" marker-end="url(#ab)"/>
+</g>
+<text x="318" y="302" font-size="18" fill="#4f8fc9" font-weight="bold" text-anchor="middle">水蒸気</text>
+</g>
+<g data-step="2">
+<path d="M100,265 L260,265 C285,255 280,230 268,220 C285,205 275,180 258,172 C270,160 262,146 250,142 L300,128 C290,112 240,110 180,110 C120,110 70,112 60,128 L110,142 C98,146 90,160 102,172 C85,180 75,205 92,220 C80,230 75,255 100,265 Z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<line x1="180" y1="255" x2="180" y2="132" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"/>
+<text x="200" y="94" font-size="18" fill="#1f2328" text-anchor="middle">上昇して凝結 → 出る熱でさらに上昇</text>
+</g>
+<g data-step="3">
+<circle cx="325" cy="165" r="22" fill="none" stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M347,165 A22,22 0 1,0 325,187" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="325" y="212" font-size="15" fill="#1f2328" text-anchor="middle">コリオリの力</text>
+<text x="325" y="231" font-size="15" fill="#1f2328" text-anchor="middle">で渦を巻く</text>
+</g>
+<!-- right panel -->
+<text x="595" y="66" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">進路と回転の向き（上から見た図）</text>
+<rect x="410" y="80" width="370" height="350" fill="#8fc1e3" fill-opacity="0.4"/>
+<line x1="410" y1="255" x2="780" y2="255" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="418" y="100" font-size="15" fill="#1f2328">北半球</text>
+<text x="418" y="422" font-size="15" fill="#1f2328">南半球</text>
+<g data-step="3">
+<rect x="410" y="240" width="370" height="30" fill="#8a96a8" fill-opacity="0.22"/>
+<rect x="414" y="246" width="36" height="20" fill="#fbfaf6"/><text x="418" y="261" font-size="15" fill="#e0603a">赤道</text>
+<rect x="510" y="246" width="266" height="20" fill="#fbfaf6"/>
+<text x="772" y="261" font-size="15" fill="#1f2328" text-anchor="end">赤道付近（約5度以内）は発生しにくい</text>
+</g>
+<g data-step="4">
+<ellipse cx="610" cy="150" rx="62" ry="30" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-dasharray="4 3"/>
+<text x="610" y="156" font-size="15" fill="#e0603a" text-anchor="middle">亜熱帯高圧帯</text>
+<path d="M690,215 C600,212 520,200 505,160 C495,125 540,100 630,92" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<circle cx="700" cy="216" r="13" fill="#fbfaf6" stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M713,216 A13,13 0 1,0 700,229" fill="none" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="752" y="208" font-size="15" fill="#1f2328" text-anchor="middle">反時計</text>
+<text x="752" y="226" font-size="15" fill="#1f2328" text-anchor="middle">回り</text>
+<text x="600" y="232" font-size="15" fill="#1f2328" text-anchor="middle">貿易風で西へ</text>
+<text x="496" y="148" font-size="15" fill="#1f2328" text-anchor="end">北へ</text>
+<text x="645" y="104" font-size="15" fill="#1f2328">偏西風で東へ</text>
+</g>
+<g data-step="5">
+<path d="M690,295 C600,298 520,310 505,350 C495,385 540,410 630,418" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ac)"/>
+<circle cx="700" cy="294" r="13" fill="#fbfaf6" stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M713,294 A13,13 0 1,1 700,281" fill="none" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="752" y="294" font-size="15" fill="#1f2328" text-anchor="middle">時計</text>
+<text x="752" y="312" font-size="15" fill="#1f2328" text-anchor="middle">回り</text>
+<text x="600" y="290" font-size="15" fill="#1f2328" text-anchor="middle">西へ</text>
+<text x="496" y="364" font-size="15" fill="#1f2328" text-anchor="end">南へ</text>
+<text x="645" y="410" font-size="15" fill="#1f2328">南東へ</text>
+</g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

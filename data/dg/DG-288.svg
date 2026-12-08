@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<clipPath id="m288"><path d="M55,390 L155,110 L255,390 Z"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">標高・緯度による植生と農作物の垂直分布</text>
+<line x1="38" y1="390" x2="38" y2="92" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="38" y="82" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">標高</text>
+<g data-step="1">
+<path d="M55,390 L155,110 L255,390 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="50" y="420" font-size="18" fill="#2f6fd0" text-anchor="start" font-weight="bold">100m上がるごとに気温が約0.6℃下がる</text>
+</g>
+<g data-step="2">
+<g clip-path="url(#m288)">
+<rect x="0" y="110" width="400" height="70" rx="0" fill="#cfd9c4" stroke="none" stroke-width="0"/>
+<rect x="0" y="180" width="400" height="70" rx="0" fill="#5e8f4c" stroke="none" stroke-width="0"/>
+<rect x="0" y="250" width="400" height="70" rx="0" fill="#86b46f" stroke="none" stroke-width="0"/>
+<rect x="0" y="320" width="400" height="70" rx="0" fill="#a9cf8f" stroke="none" stroke-width="0"/>
+</g>
+<path d="M55,390 L155,110 L255,390 Z" fill="none" stroke="#b89a6a" stroke-width="2"/>
+<text x="365" y="80" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">植生</text>
+<text x="365" y="99" font-size="15" fill="#1f2328" text-anchor="middle">（日本の例）</text>
+<text x="365" y="143.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ハイマツ・高山植物</text>
+<text x="365" y="165.0" font-size="15" fill="#1f2328" text-anchor="middle">高山帯</text>
+<text x="365" y="213.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">針葉樹林</text>
+<text x="365" y="235.0" font-size="15" fill="#1f2328" text-anchor="middle">亜高山帯</text>
+<text x="365" y="283.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">落葉広葉樹林</text>
+<text x="365" y="305.0" font-size="15" fill="#1f2328" text-anchor="middle">山地帯</text>
+<text x="365" y="353.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">照葉樹林</text>
+<text x="365" y="375.0" font-size="15" fill="#1f2328" text-anchor="middle">丘陵帯</text>
+</g>
+<g data-step="2">
+<line x1="186" y1="180" x2="600" y2="180" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="4 5"/>
+<line x1="211" y1="250" x2="600" y2="250" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="4 5"/>
+<line x1="236" y1="320" x2="600" y2="320" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="4 5"/>
+</g>
+<g data-step="3">
+<line x1="46" y1="180" x2="610" y2="180" stroke="#e0603a" stroke-width="3"/>
+<text x="92" y="170" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">森林限界</text>
+</g>
+<g data-step="4">
+<text x="540" y="80" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">農作物</text>
+<text x="540" y="99" font-size="15" fill="#8b5a2b" text-anchor="middle">（低緯度の高地）</text>
+<text x="540" y="143.0" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">放牧</text>
+<text x="540" y="165.0" font-size="15" fill="#8b5a2b" text-anchor="middle">リャマ・ヤクなど</text>
+<text x="540" y="213.0" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">ジャガイモ・大麦</text>
+<text x="540" y="235.0" font-size="15" fill="#8b5a2b" text-anchor="middle">寒さに強い作物</text>
+<text x="540" y="283.0" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">トウモロコシ・小麦</text>
+<text x="540" y="305.0" font-size="15" fill="#8b5a2b" text-anchor="middle">温帯の作物</text>
+<text x="540" y="353.0" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">米</text>
+<text x="540" y="375.0" font-size="15" fill="#8b5a2b" text-anchor="middle">温暖な低地</text>
+</g>
+<g data-step="5">
+<rect x="632" y="60" width="158" height="360" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="711" y="86" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">緯度による違い</text>
+<path d="M640,360 L659,120 L678,360 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M640,360 L654.6,175 L663.4,175 L678,360 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M640,360 L659,120 L678,360 Z" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="638" y1="175" x2="680" y2="175" stroke="#e0603a" stroke-width="3"/>
+<text x="659" y="384" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">低緯度</text>
+<path d="M692,360 L711,120 L730,360 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M692,360 L701.1,245 L720.9,245 L730,360 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M692,360 L711,120 L730,360 Z" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="690" y1="245" x2="732" y2="245" stroke="#e0603a" stroke-width="3"/>
+<text x="711" y="384" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">中緯度</text>
+<path d="M744,360 L763,120 L782,360 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M744,360 L747.6,315 L778.4,315 L782,360 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M744,360 L763,120 L782,360 Z" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="742" y1="315" x2="784" y2="315" stroke="#e0603a" stroke-width="3"/>
+<text x="763" y="384" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">高緯度</text>
+<path d="M659,175 L763,315" fill="none" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="711" y="408" font-size="15" fill="#e0603a" text-anchor="middle" font-weight="bold">森林限界が下がる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

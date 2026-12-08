@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<!-- panel 1 -->
+<g data-step="1" transform="translate(20,0)">
+<text x="130" y="48" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">先進国</text>
+<path d="M35,72 L35,225 L235,225" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="76" font-size="15" fill="#8a96a8">普及率</text>
+<text x="235" y="245" font-size="15" fill="#8a96a8" text-anchor="end">年 →</text>
+<path d="M40,220 C80,218 85,110 120,102 C150,96 170,108 225,150" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<path d="M40,222 L110,221 C150,218 160,95 225,85" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="62" y="128" font-size="18" fill="#2f6fd0">固定</text>
+<text x="190" y="74" font-size="18" fill="#e0603a">携帯</text>
+</g>
+<!-- panel 2 -->
+<g data-step="2" transform="translate(280,0)">
+<text x="130" y="48" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">新興国</text>
+<path d="M35,72 L35,225 L235,225" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="76" font-size="15" fill="#8a96a8">普及率</text>
+<text x="235" y="245" font-size="15" fill="#8a96a8" text-anchor="end">年 →</text>
+<path d="M40,220 C90,212 120,190 225,186" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<path d="M40,222 L130,221 C165,218 170,95 225,80" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="95" y="188" font-size="18" fill="#2f6fd0">固定</text>
+<text x="190" y="72" font-size="18" fill="#e0603a">携帯</text>
+<text x="150" y="150" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">急増</text>
+</g>
+<!-- panel 3 -->
+<g data-step="3" transform="translate(540,0)">
+<text x="125" y="48" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">人口希薄な低所得国</text>
+<path d="M35,72 L35,225 L235,225" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="76" font-size="15" fill="#8a96a8">普及率</text>
+<text x="235" y="245" font-size="15" fill="#8a96a8" text-anchor="end">年 →</text>
+<path d="M40,221 L225,215" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<path d="M40,222 L140,221 C175,218 185,130 225,118" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="45" y="208" font-size="18" fill="#2f6fd0">固定</text>
+<text x="190" y="108" font-size="18" fill="#e0603a">携帯</text>
+<path d="M62,196 Q110,105 168,178" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ak)"/>
+<text x="112" y="118" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">固定を飛ばす</text>
+</g>
+<!-- step 4: infrastructure -->
+<g data-step="4">
+<line x1="400" y1="275" x2="400" y2="430" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="30" y="298" font-size="18" fill="#2f6fd0">固定：電柱とケーブルを家ごとに</text>
+<rect x="30" y="335" width="50" height="65" fill="#d8c7a3" stroke="#8a96a8"/>
+<text x="55" y="422" font-size="15" fill="#1f2328" text-anchor="middle">電話局</text>
+<g stroke="#b89a6a" stroke-width="4">
+<line x1="130" y1="330" x2="130" y2="400"/><line x1="210" y1="330" x2="210" y2="400"/><line x1="290" y1="330" x2="290" y2="400"/>
+</g>
+<path d="M80,345 Q105,350 130,334 Q170,348 210,334 Q250,348 290,334 Q330,345 352,372" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<path d="M340,400 L340,378 L355,366 L370,378 L370,400 Z" fill="#d8c7a3" stroke="#8a96a8"/>
+<line x1="30" y1="400" x2="390" y2="400" stroke="#b89a6a" stroke-width="2"/>
+<text x="210" y="425" font-size="15" fill="#8a96a8" text-anchor="middle">遠い家ほど線が長く費用大</text>
+<text x="420" y="298" font-size="18" fill="#e0603a">携帯：基地局を建てれば周りで通話</text>
+<path d="M505,400 L520,325 L535,400 M510,375 L530,375 M514,352 L527,352" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<g fill="none" stroke="#e0603a" stroke-width="2.5">
+<path d="M545,315 A30,30 0 0 1 545,345"/><path d="M558,305 A45,45 0 0 1 558,355"/>
+<path d="M495,315 A30,30 0 0 0 495,345"/><path d="M482,305 A45,45 0 0 0 482,355"/>
+</g>
+<line x1="420" y1="400" x2="780" y2="400" stroke="#b89a6a" stroke-width="2"/>
+<path d="M600,400 L600,380 L614,369 L628,380 L628,400 Z" fill="#d8c7a3" stroke="#8a96a8"/>
+<path d="M680,400 L680,380 L694,369 L708,380 L708,400 Z" fill="#d8c7a3" stroke="#8a96a8"/>
+<path d="M740,400 L740,380 L754,369 L768,380 L768,400 Z" fill="#d8c7a3" stroke="#8a96a8"/>
+<line x1="562" y1="340" x2="596" y2="372" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="565" y1="332" x2="676" y2="372" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="567" y1="326" x2="738" y2="372" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="600" y="425" font-size="15" fill="#8a96a8" text-anchor="middle">ケーブル不要・早く安く広がる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

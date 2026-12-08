@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">経営規模の比べ方：実数・割合・1経営体当たり</text>
+
+<!-- panel frames -->
+
+<!-- step1: decline of farm households -->
+<g data-step="1">
+<rect x="24" y="50" width="356" height="200" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="76" font-size="18" font-weight="bold" fill="#1f2328">① 農家数の推移（実数）</text>
+<line x1="60" y1="214" x2="364" y2="214" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60" y1="214" x2="60" y2="88" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="364" y="238" font-size="15" fill="#8a96a8" text-anchor="end">年 →</text>
+<text x="66" y="96" font-size="15" fill="#8a96a8">戸数</text>
+<path d="M70,112 C140,120 220,144 350,164" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<path d="M70,150 C150,160 240,176 350,188" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="196" y="112" font-size="18" fill="#2f6fd0" font-weight="bold">農家数</text>
+<text x="90" y="198" font-size="18" fill="#e0603a" font-weight="bold">主業農家数</text>
+<text x="36" y="240" font-size="15" fill="#1f2328">どちらも減少し、高齢化も進む</text>
+</g>
+
+<!-- step2: Hokkaido vs other prefectures -->
+<g data-step="2">
+<rect x="396" y="50" width="380" height="200" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="408" y="76" font-size="18" font-weight="bold" fill="#1f2328">② 北海道と都府県</text>
+<!-- ratio bars -->
+<text x="408" y="100" font-size="15" fill="#1f2328">主業農家の割合</text>
+<line x1="414" y1="214" x2="566" y2="214" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="430" y="112" width="44" height="102" fill="#e0603a"/>
+<rect x="508" y="182" width="44" height="32" fill="#8a96a8"/>
+<text x="452" y="238" font-size="15" fill="#1f2328" text-anchor="middle">北海道</text>
+<text x="530" y="238" font-size="15" fill="#1f2328" text-anchor="middle">都府県</text>
+<text x="484" y="132" font-size="15" fill="#e0603a" font-weight="bold">高い</text>
+<!-- counts lines -->
+<line x1="584" y1="88" x2="584" y2="214" stroke="#d6dbe2" stroke-width="1"/>
+<text x="600" y="100" font-size="15" fill="#1f2328">主業農家の実数</text>
+<line x1="600" y1="214" x2="762" y2="214" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ax)"/>
+<path d="M606,112 C650,118 700,130 754,140" fill="none" stroke="#8a96a8" stroke-width="3"/>
+<path d="M606,174 C650,180 700,188 754,196" fill="none" stroke="#e0603a" stroke-width="3"/>
+<text x="754" y="125" font-size="15" fill="#1f2328" text-anchor="end">都府県</text>
+<text x="608" y="160" font-size="15" fill="#e0603a" font-weight="bold">北海道も減少</text>
+<text x="762" y="238" font-size="15" fill="#8a96a8" text-anchor="end">年 →</text>
+</g>
+
+<!-- step3: fisheries -->
+<g data-step="3">
+<rect x="24" y="264" width="752" height="160" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="290" font-size="18" font-weight="bold" fill="#1f2328">③ 漁業の経営規模</text>
+<rect x="40" y="310" width="120" height="48" rx="6" fill="#8fc1e3"/>
+<text x="100" y="341" font-size="18" fill="#1f2328" text-anchor="middle">漁船数</text>
+<text x="182" y="344" font-size="26" fill="#1f2328" text-anchor="middle">÷</text>
+<rect x="204" y="310" width="120" height="48" rx="6" fill="#d8c7a3"/>
+<text x="264" y="341" font-size="18" fill="#1f2328" text-anchor="middle">経営体数</text>
+<text x="346" y="344" font-size="26" fill="#1f2328" text-anchor="middle">＝</text>
+<rect x="368" y="310" width="132" height="48" rx="6" fill="#fbfaf6" stroke="#e0603a" stroke-width="2.5"/>
+<text x="434" y="331" font-size="15" fill="#1f2328" text-anchor="middle">1経営体当たり</text>
+<text x="434" y="350" font-size="15" fill="#1f2328" text-anchor="middle">漁船数</text>
+<text x="40" y="390" font-size="15" fill="#1f2328">大きいほど1経営体の規模が大きい</text>
+<text x="40" y="410" font-size="15" fill="#1f2328">（経営体数が多い地域が大規模とは限らない）</text>
+<!-- composition -->
+<line x1="524" y1="280" x2="524" y2="412" stroke="#d6dbe2" stroke-width="1"/>
+<text x="540" y="290" font-size="18" fill="#1f2328">漁業種別の構成比</text>
+<g>
+<text x="540" y="327" font-size="15" fill="#1f2328">地域ア</text>
+<rect x="596" y="310" width="120" height="24" fill="#8fc1e3"/><rect x="716" y="310" width="30" height="24" fill="#86b46f"/><rect x="746" y="310" width="16" height="24" fill="#2f6fd0"/>
+<text x="540" y="365" font-size="15" fill="#1f2328">地域イ</text>
+<rect x="596" y="348" width="40" height="24" fill="#8fc1e3"/><rect x="636" y="348" width="56" height="24" fill="#86b46f"/><rect x="692" y="348" width="70" height="24" fill="#2f6fd0"/>
+</g>
+<rect x="540" y="392" width="14" height="14" fill="#8fc1e3"/><text x="558" y="405" font-size="15" fill="#1f2328">沿岸</text>
+<rect x="602" y="392" width="14" height="14" fill="#86b46f"/><text x="620" y="405" font-size="15" fill="#1f2328">養殖</text>
+<rect x="664" y="392" width="14" height="14" fill="#2f6fd0"/><text x="682" y="405" font-size="15" fill="#1f2328">沖合・遠洋</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

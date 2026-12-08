@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">林野火災の三条件：地域ごとに「主因」がちがう</text>
+
+<!-- step1: triangle -->
+<g data-step="1">
+<path d="M200,98 L76,316 M200,98 L334,316 M126,337 L284,337" stroke="#8a96a8" stroke-width="3" fill="none"/>
+<rect x="150" y="58" width="100" height="40" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="200" y="85" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">燃料</text>
+<text x="260" y="84" font-size="15" fill="#1f2328">枯れ草・落葉・有機物</text>
+<rect x="24" y="318" width="102" height="40" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="75" y="345" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">乾燥</text>
+<text x="75" y="380" font-size="15" fill="#1f2328" text-anchor="middle">高温・少雨</text>
+<rect x="284" y="318" width="102" height="40" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="335" y="345" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">着火源</text>
+<text x="335" y="380" font-size="15" fill="#1f2328" text-anchor="middle">落雷・人の火</text>
+</g>
+
+<!-- step2: ignition + wind -->
+<g data-step="2">
+<path d="M198,246 C178,226 184,200 202,180 C204,200 216,202 214,188 C232,206 230,232 210,246 Z" fill="#e0603a"/>
+<text x="205" y="276" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">3つがそろうと発火</text>
+<g stroke="#8a96a8" stroke-width="3" fill="none" marker-end="url(#ag)">
+<path d="M40,406 Q80,396 120,406 T200,406 L232,406"/>
+<path d="M60,428 Q100,418 140,428 T220,428 L240,428"/>
+</g>
+<text x="250" y="424" font-size="18" fill="#1f2328">強風で<tspan font-weight="bold" fill="#e0603a">延焼</tspan></text>
+</g>
+
+<!-- step3: boreal -->
+<g data-step="3">
+<circle cx="138" cy="78" r="8" fill="#2f6fd0"/>
+<circle cx="358" cy="304" r="8" fill="#2f6fd0"/>
+<rect x="440" y="58" width="336" height="108" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<rect x="440" y="58" width="10" height="108" fill="#2f6fd0"/>
+<text x="464" y="88" font-size="20" font-weight="bold" fill="#2f6fd0">亜寒帯林</text>
+<text x="464" y="120" font-size="18" fill="#1f2328">落雷が着火源になる</text>
+<text x="464" y="148" font-size="18" fill="#1f2328">厚く積もった有機物層が燃える</text>
+</g>
+
+<!-- step4: mediterranean -->
+<g data-step="4">
+<circle cx="40" cy="304" r="8" fill="#e0603a"/>
+<rect x="440" y="178" width="336" height="108" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<rect x="440" y="178" width="10" height="108" fill="#e0603a"/>
+<text x="464" y="208" font-size="20" font-weight="bold" fill="#e0603a">地中海性気候</text>
+<text x="464" y="240" font-size="18" fill="#1f2328">夏に高温で雨が少なく乾燥</text>
+<text x="464" y="268" font-size="18" fill="#1f2328">強風で一気に延焼する</text>
+</g>
+
+<!-- step5: tropical -->
+<g data-step="5">
+<circle cx="378" cy="304" r="8" fill="#5f9448"/>
+<rect x="440" y="298" width="336" height="108" rx="8" fill="#ffffff" stroke="#5f9448" stroke-width="2"/>
+<rect x="440" y="298" width="10" height="108" fill="#86b46f"/>
+<text x="464" y="328" font-size="20" font-weight="bold" fill="#5f9448">熱帯林</text>
+<text x="464" y="360" font-size="18" fill="#1f2328">焼畑・農地造成の火入れ（人の火）</text>
+<text x="464" y="388" font-size="18" fill="#1f2328">乾季に燃え広がり森林火災に</text>
+</g>
+
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

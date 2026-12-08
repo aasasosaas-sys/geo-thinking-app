@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">東京一極集中と都市の機能分担</text>
+<!-- schematic Japan -->
+<ellipse cx="375" cy="98" rx="42" ry="28" fill="#d8c7a3"/>
+<path d="M100,318 C165,300 240,312 300,272 C338,244 350,205 360,148" fill="none" stroke="#d8c7a3" stroke-width="30" stroke-linecap="round"/>
+<ellipse cx="62" cy="356" rx="20" ry="28" fill="#d8c7a3"/>
+<g fill="#1f2328"><circle cx="372" cy="98" r="5"/><circle cx="350" cy="196" r="5"/><circle cx="242" cy="298" r="5"/><circle cx="192" cy="309" r="5"/><circle cx="122" cy="313" r="5"/><circle cx="62" cy="350" r="5"/></g>
+<circle cx="305" cy="266" r="15" fill="#e0603a" stroke="#1f2328"/>
+<text x="375" y="62" font-size="18" fill="#1f2328" text-anchor="middle">札幌</text>
+<text x="380" y="202" font-size="18" fill="#1f2328">仙台</text>
+<text x="324" y="304" font-size="18" fill="#1f2328" font-weight="bold">東京</text>
+<text x="242" y="342" font-size="18" fill="#1f2328" text-anchor="middle">名古屋</text>
+<text x="196" y="342" font-size="18" fill="#1f2328" text-anchor="end">大阪</text>
+<text x="120" y="346" font-size="18" fill="#1f2328" text-anchor="middle">広島</text>
+<text x="96" y="372" font-size="18" fill="#1f2328">福岡</text>
+<!-- step1: HQ to branches -->
+<g data-step="1" fill="none" stroke="#e0603a" stroke-width="2.5">
+<path d="M298,252 C270,170 300,110 356,100" marker-end="url(#ao)"/>
+<path d="M316,253 C330,232 338,214 344,206" marker-end="url(#ao)"/>
+<path d="M292,258 C230,230 170,240 130,300" marker-end="url(#ao)"/>
+<path d="M292,256 C200,170 100,220 68,336" marker-end="url(#ao)"/>
+</g>
+<g data-step="1">
+<rect x="24" y="52" width="220" height="62" rx="8" fill="#ffffff" stroke="#e0603a"/>
+<text x="36" y="76" font-size="17" fill="#e0603a" font-weight="bold">東京の本社→各地の支店</text>
+<text x="36" y="102" font-size="16" fill="#1f2328">東京圏に総人口の約3割</text>
+</g>
+<!-- step2: regional centers -->
+<g data-step="2" fill="none" stroke="#2f6fd0" stroke-width="3">
+<circle cx="372" cy="98" r="12"/><circle cx="350" cy="196" r="12"/><circle cx="122" cy="313" r="12"/><circle cx="62" cy="350" r="12"/>
+</g>
+<g data-step="2">
+<rect x="24" y="390" width="400" height="50" rx="8" fill="#ffffff" stroke="#2f6fd0"/>
+<text x="36" y="411" font-size="16" fill="#2f6fd0" font-weight="bold">◯ 広域中心都市＝支店経済</text>
+<text x="36" y="431" font-size="15" fill="#1f2328">支店が多く、卸売・サービス業の割合が高い</text>
+</g>
+<!-- step3: Tokyo area inset -->
+<g data-step="3">
+<rect x="456" y="52" width="324" height="270" rx="10" fill="#ffffff" stroke="#8a96a8"/>
+<text x="470" y="76" font-size="17" fill="#1f2328" font-weight="bold">東京圏（拡大）</text>
+<circle cx="620" cy="190" r="34" fill="#e0603a" fill-opacity="0.85" stroke="#1f2328"/>
+<text x="620" y="197" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">都心</text>
+<circle cx="620" cy="100" r="15" fill="#d8c7a3" stroke="#1f2328"/>
+<circle cx="725" cy="200" r="15" fill="#d8c7a3" stroke="#1f2328"/>
+<circle cx="560" cy="275" r="15" fill="#d8c7a3" stroke="#1f2328"/>
+<text x="642" y="106" font-size="17" fill="#1f2328">さいたま</text>
+<text x="725" y="236" font-size="17" fill="#1f2328" text-anchor="middle">千葉</text>
+<text x="583" y="300" font-size="17" fill="#1f2328">横浜・川崎</text>
+<g stroke="#2f6fd0" stroke-width="3" fill="none">
+<line x1="620" y1="117" x2="620" y2="152" marker-end="url(#ab)"/>
+<line x1="708" y1="198" x2="658" y2="193" marker-end="url(#ab)"/>
+<line x1="572" y1="262" x2="596" y2="220" marker-end="url(#ab)"/>
+</g>
+<text x="608" y="140" font-size="15" fill="#2f6fd0" text-anchor="end">通勤・通学</text>
+</g>
+<!-- step4: day/night ratio -->
+<g data-step="4">
+<rect x="456" y="334" width="324" height="96" rx="10" fill="#ffffff" stroke="#8a96a8"/>
+<text x="470" y="355" font-size="15" fill="#1f2328">昼夜間人口比率＝昼間人口÷夜間人口×100</text>
+<text x="470" y="377" font-size="16" fill="#1f2328"><tspan fill="#e0603a" font-weight="bold">100超</tspan>：都心・工業都市（流入が多い）</text>
+<text x="470" y="399" font-size="16" fill="#1f2328"><tspan fill="#2f6fd0" font-weight="bold">100未満</tspan>：住宅都市（流出が多い）</text>
+<text x="470" y="421" font-size="15" fill="#8a96a8">住宅都市は人口が多くても本社は少ない</text>
+</g>
+<g data-step="4" fill="none" stroke="#2f6fd0" stroke-width="3">
+<circle cx="620" cy="100" r="19"/><circle cx="725" cy="200" r="19"/><circle cx="560" cy="275" r="19"/>
+</g>
+<g data-step="4">
+<rect x="250" y="268" width="12" height="12" fill="#e0603a" stroke="#1f2328" transform="rotate(45 256 274)"/>
+<line x1="258" y1="282" x2="300" y2="356" stroke="#1f2328" stroke-width="1"/>
+<text x="300" y="374" font-size="15" fill="#1f2328" text-anchor="middle">製造業集積地：外国人が多い</text>
+</g>
+<text x="782" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

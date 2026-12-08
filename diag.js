@@ -4,10 +4,17 @@ const dgFor = kid => (D.diagrams || []).filter(L => (L.kn || []).includes(kid)).
 function dgHTML(L, j) {
   const n = L.steps.length;
   const steps = L.steps.slice(0, j + 1).map((s, i) => i === j ? `<li class="on"><span class="vn">${j + 1}/${n}</span>${emph(s.say, L.id)}</li>` : `<li class="past"><span class="vn">${i + 1}</span>${emph(s.say, L.id)}</li>`).join('');
-  return `<div class="vwrap"><div class="vfig"><div class="dg">${L.svg}</div></div><ol class="vsteps">${steps}</ol></div>`;
+  return `<div class="vwrap"><div class="vfig"><div class="dg" data-id="${L.id}"><div class="dg-wait"></div></div></div><ol class="vsteps">${steps}</ol></div>`;
 }
-function dgRender(root, j) {
-  const svg = root.querySelector('.dg svg'); if (!svg) return;
+// SVG本体は data/dg/<id>.svg を必要なときだけ読む（1回読んだら覚えておく）
+const _dgSvg = {};
+const dgSvg = id => _dgSvg[id] || (_dgSvg[id] = fetch(`data/dg/${id}.svg`).then(r => r.text()));
+// 次に開きそうな図を先に読んでおく
+const dgPrefetch = ids => ids.forEach(id => setTimeout(() => dgSvg(id), 300));
+async function dgRender(root, j) {
+  const box = root.querySelector('.dg'); if (!box) return;
+  if (!box.querySelector('svg')) { const t = await dgSvg(box.dataset.id); if (!document.contains(box)) return; box.innerHTML = t }
+  const svg = box.querySelector('svg'); if (!svg) return;
   svg.removeAttribute('width'); svg.removeAttribute('height');
   svg.querySelectorAll('[data-step]').forEach(e => { const k = +e.getAttribute('data-step'); e.style.display = k <= j + 1 ? '' : 'none'; e.classList.toggle('dgnew', k === j + 1) });
   const st = root.querySelector('.vsteps'); if (st) st.scrollTop = st.scrollHeight;
@@ -20,7 +27,7 @@ function diag(id) {
       ${gs.map(g => `<h2>${esc(g)}</h2><div class="grid big">${LS.filter(x => x.g === g).map(x => `<div class="card click tile" onclick="go('diag/${x.id}')"><div class="tt">${esc(x.title)}</div><div class="sub">${esc(x.q || '')}</div></div>`).join('')}</div>`).join('')}`;
     return;
   }
-  let p = -1; const n = L.steps.length;
+  let p = -1; const n = L.steps.length; dgSvg(L.id);
   $v.innerHTML = `<div class="slide" id="dslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button><div class="sl-dots" id="ddots"></div><span></span></div>
     <div class="sl-title">${esc(L.title)}</div><div class="sl-body" id="dbody"></div>
     <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();dPrev()">←</button><span class="sub">タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();dNext()">→</button></div></div>`;

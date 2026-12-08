@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">島の周りの水深を断面図で見分ける</text>
+<!-- step1 continental shelf island -->
+<g data-step="1">
+  <text x="20" y="84" font-size="18" font-weight="bold" fill="#1f2328">大陸棚上の島</text>
+  <text x="20" y="106" font-size="15" fill="#1f2328">浅い海が続く</text>
+  <rect x="180" y="70" width="600" height="75" fill="#8fc1e3"/>
+  <path d="M180,88 L430,87 L455,62 L480,56 L505,62 L530,87 L700,87 L722,62 L780,60 L780,145 L180,145 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+  <line x1="180" y1="70" x2="780" y2="70" stroke="#4f8fc9" stroke-width="1.5"/>
+  <text x="480" y="50" font-size="15" fill="#1f2328" text-anchor="middle">島</text>
+  <text x="745" y="54" font-size="15" fill="#1f2328" text-anchor="middle">大陸</text>
+</g>
+<!-- step2 island arc -->
+<g data-step="2">
+  <text x="20" y="190" font-size="18" font-weight="bold" fill="#1f2328">島弧</text>
+  <text x="20" y="212" font-size="15" fill="#1f2328">海溝〜浅海が混在</text>
+  <rect x="180" y="175" width="600" height="80" fill="#8fc1e3"/>
+  <path d="M180,230 L300,230 L335,251 L370,215 L420,185 L450,166 L480,161 L510,167 L540,182 L570,196 L780,196 L780,255 L180,255 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+  <line x1="180" y1="175" x2="780" y2="175" stroke="#4f8fc9" stroke-width="1.5"/>
+  <text x="300" y="170" font-size="15" fill="#1f2328" text-anchor="middle">海溝</text>
+  <line x1="308" y1="173" x2="333" y2="244" stroke="#1f2328" stroke-width="1"/>
+  <text x="585" y="170" font-size="15" fill="#1f2328" text-anchor="middle">島弧</text>
+</g>
+<!-- step3 oceanic island -->
+<g data-step="3">
+  <text x="20" y="300" font-size="18" font-weight="bold" fill="#1f2328">海洋島</text>
+  <text x="20" y="322" font-size="15" fill="#1f2328">3000〜6000m</text>
+  <text x="20" y="342" font-size="15" fill="#1f2328">の大洋底が広い</text>
+  <rect x="180" y="280" width="600" height="80" fill="#8fc1e3"/>
+  <path d="M180,346 L432,346 L466,296 L480,269 L492,269 L506,296 L540,346 L780,346 L780,360 L180,360 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+  <line x1="180" y1="280" x2="780" y2="280" stroke="#4f8fc9" stroke-width="1.5"/>
+  <text x="545" y="274" font-size="15" fill="#1f2328" text-anchor="middle">火山島</text>
+</g>
+<!-- step4 diagnostics -->
+<g data-step="4">
+  <g stroke="#e0603a" stroke-width="2.5">
+    <line x1="186" y1="80" x2="424" y2="80" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <line x1="335" y1="210" x2="335" y2="244" marker-end="url(#ar)"/>
+    <line x1="372" y1="240" x2="566" y2="240" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <line x1="436" y1="353" x2="536" y2="353" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <line x1="160" y1="88" x2="178" y2="88" marker-end="url(#ar)"/>
+    <line x1="160" y1="230" x2="178" y2="230" marker-end="url(#ar)"/>
+    <line x1="160" y1="346" x2="178" y2="346" marker-end="url(#ar)"/>
+  </g>
+  <g fill="#e0603a"><circle cx="150" cy="88" r="10"/><circle cx="150" cy="230" r="10"/><circle cx="150" cy="346" r="10"/><circle cx="335" cy="199" r="10"/><circle cx="586" cy="240" r="10"/><circle cx="556" cy="353" r="10"/><circle cx="305" cy="58" r="10"/></g>
+  <g fill="#fbfaf6" font-size="15" font-weight="bold" text-anchor="middle"><text x="150" y="93">1</text><text x="150" y="235">1</text><text x="150" y="351">1</text><text x="335" y="204">2</text><text x="586" y="245">3</text><text x="556" y="358">3</text><text x="305" y="63">4</text></g>
+  <text x="20" y="392" font-size="16" fill="#1f2328">見る順：①始点の深さ　②海溝の有無　③高まりの幅　④手前の浅い部分の長さ</text>
+  <text x="20" y="418" font-size="15" fill="#e0603a">注意：断面図は縦方向が強く誇張され、実際の斜面はずっとゆるやか</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

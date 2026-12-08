@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">大陸どうしの衝突で山脈と高原ができる</text>
+<!-- step1: before collision -->
+<g data-step="1">
+<text x="34" y="78" font-size="18" font-weight="bold" fill="#1f2328">① 衝突前（断面）</text>
+<rect x="34" y="132" width="116" height="30" fill="#d8c7a3" stroke="#1f2328" stroke-width="1"/>
+<rect x="150" y="132" width="130" height="18" fill="#8fc1e3"/>
+<rect x="150" y="150" width="130" height="12" fill="#b89a6a"/>
+<g stroke="#fbfaf6" stroke-width="1.2"><line x1="150" y1="154" x2="280" y2="154"/><line x1="150" y1="158" x2="280" y2="158"/></g>
+<rect x="280" y="132" width="114" height="30" fill="#d8c7a3" stroke="#1f2328" stroke-width="1"/>
+<text x="34" y="104" font-size="18" fill="#1f2328">アラビア・インド</text>
+<text x="394" y="104" font-size="18" fill="#1f2328" text-anchor="end">ユーラシア</text>
+<text x="215" y="126" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">テチス海</text>
+<line x1="44" y1="180" x2="140" y2="180" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="152" y="186" font-size="18" fill="#1f2328">北〜北東へ動く</text>
+</g>
+<!-- step2: after collision, folded mountains -->
+<g data-step="2">
+<text x="34" y="222" font-size="18" font-weight="bold" fill="#1f2328">② 衝突後（断面）</text>
+<path d="M34,420 L34,382 L110,376 L140,340 L160,300 L176,318 L196,288 L214,312 L232,296 L250,330 L250,420 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<g fill="none" stroke="#b89a6a" stroke-width="3">
+<path d="M120,400 Q145,350 165,385 Q185,420 205,370 Q225,330 245,380"/>
+<path d="M140,370 Q160,320 178,350 Q195,380 212,340 Q228,305 246,350"/>
+</g>
+<line x1="44" y1="408" x2="104" y2="408" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="180" y="248" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">褶曲して隆起した山脈</text>
+<text x="180" y="268" font-size="15" fill="#1f2328" text-anchor="middle">例：ザグロス山脈・ヒマラヤ山脈</text>
+</g>
+<!-- step3: plateau behind -->
+<g data-step="3">
+<path d="M250,330 L262,320 L394,320 L394,420 L250,420 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="250" y1="330" x2="250" y2="420" stroke="#d8c7a3" stroke-width="3"/>
+<text x="328" y="306" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">背後の高原</text>
+<text x="328" y="358" font-size="15" fill="#1f2328" text-anchor="middle">例：イラン高原</text>
+<text x="328" y="382" font-size="15" fill="#1f2328" text-anchor="middle">チベット高原</text>
+</g>
+<!-- step4: Africa plan view + Atlas -->
+<g data-step="4">
+<line x1="414" y1="60" x2="414" y2="430" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<text x="430" y="78" font-size="18" font-weight="bold" fill="#1f2328">③ アフリカ（平面図）</text>
+<g transform="translate(440,112) scale(0.9)">
+<path d="M30,40 L70,15 L130,20 L170,30 L178,55 L205,120 L220,140 L250,140 L225,190 L205,240 L190,270 L165,295 L140,290 L125,240 L115,185 L100,150 L60,150 L20,125 L10,80 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M190,28 L260,40 L260,112 L226,120 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M32,46 L42,32 L50,44 L58,28 L68,40 L78,24 L88,36" fill="none" stroke="#7d6644" stroke-width="4" stroke-linejoin="miter"/>
+</g>
+<line x1="510" y1="220" x2="510" y2="160" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="520" y="206" font-size="15" fill="#1f2328">北へ押す</text>
+<text x="430" y="106" font-size="18" fill="#1f2328">アトラス山脈：衝突でできる</text>
+</g>
+<!-- step5: rift side -->
+<g data-step="5">
+<g transform="translate(440,112) scale(0.9)">
+<path d="M176,44 L202,112" stroke="#4f8fc9" stroke-width="8"/>
+<path d="M205,132 L196,180 L186,230 L178,262" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="7 5"/>
+<ellipse cx="200" cy="150" rx="22" ry="17" fill="#e0603a" fill-opacity="0.55" stroke="#e0603a" stroke-width="1.5"/>
+</g>
+<line x1="604" y1="300" x2="584" y2="300" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="632" y1="300" x2="652" y2="300" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="684" y1="150" x2="625" y2="160" stroke="#1f2328" stroke-width="1.2"/>
+<text x="688" y="156" font-size="18" fill="#2f6fd0">紅海</text>
+<line x1="684" y1="226" x2="642" y2="246" stroke="#1f2328" stroke-width="1.2"/>
+<text x="688" y="222" font-size="18" fill="#e0603a">エチオピア</text>
+<text x="688" y="244" font-size="18" fill="#e0603a">高原</text>
+<text x="688" y="266" font-size="15" fill="#1f2328">ドーム状</text>
+<line x1="684" y1="330" x2="622" y2="320" stroke="#1f2328" stroke-width="1.2"/>
+<text x="688" y="336" font-size="18" fill="#2f6fd0">大地溝帯</text>
+<text x="430" y="412" font-size="18" fill="#1f2328">東部は大陸が<tspan fill="#2f6fd0" font-weight="bold">裂ける</tspan>、北西は<tspan fill="#e0603a" font-weight="bold">押される</tspan></text>
+</g>
+<text x="790" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

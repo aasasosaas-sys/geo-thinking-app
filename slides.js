@@ -7,7 +7,7 @@ function cardSlides(k) {
   const exc = [...nonEmpty(k.exceptions), ...nonEmpty(k.counter)], cond = nonEmpty(k.cond);
   const S = [];
   S.push({ kind: 'q', title: '説明できる？', items: [k.summary + (k.detail && k.detail !== k.summary ? `\n\n${k.detail}` : '')], q: k.name });
-  (typeof dgFor === 'function' ? dgFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'diag', title: '図で考える：' + L.title, items: L.steps, L }));
+  (typeof dgFor === 'function' ? dgFor(k.id) : []).slice(0, 1).forEach(L => dgSvg(L.id) && S.push({ kind: 'diag', title: '図で考える：' + L.title, items: L.steps, L }));
   (typeof visFor === 'function' ? visFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'vis', title: '図解：' + L.title, items: vScenes(L) }));
   if (causes.length) S.push({ kind: 'causes', title: 'なぜ？ ― 要因', note: causes.length > 1 ? '要因は並んで働く（1つだけで決まるわけではない）' : '', items: causes });
   if (steps.length) S.push({ kind: 'process', title: 'どう進む？ ― 過程', items: steps });

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">都市人口率 × 自然増加率 の2軸で国を分ける</text>
+<!-- axes -->
+<line x1="90" y1="400" x2="510" y2="400" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="90" y1="400" x2="90" y2="62" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="300" y="432" font-size="18" fill="#1f2328" text-anchor="middle">自然増加率（低い → 高い）</text>
+<text x="56" y="231" font-size="18" fill="#1f2328" text-anchor="middle" transform="rotate(-90 56 231)">都市人口率（低い → 高い）</text>
+<!-- step1: separate indicators -->
+<g data-step="1">
+<path d="M352,324 C320,290 295,262 262,230" fill="none" stroke="#8a96a8" stroke-width="3" stroke-dasharray="9 6" marker-end="url(#ag)"/>
+<text x="322" y="268" font-size="16" fill="#8a96a8">よくある道筋</text>
+<rect x="540" y="70" width="240" height="118" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="555" y="98" font-size="17" fill="#1f2328">横軸＝人口転換の段階</text>
+<text x="555" y="124" font-size="17" fill="#1f2328">縦軸＝都市化の段階</text>
+<text x="555" y="156" font-size="16" fill="#e0603a" font-weight="bold">2つは別の指標。</text>
+<text x="555" y="178" font-size="16" fill="#e0603a" font-weight="bold">道筋から外れる国がある</text>
+</g>
+<!-- step2: typical -->
+<g data-step="2">
+<rect x="104" y="175" width="150" height="50" rx="10" fill="#2f6fd0" fill-opacity="0.15" stroke="#2f6fd0"/>
+<text x="179" y="197" font-size="18" fill="#1f2328" text-anchor="middle">先進国</text>
+<text x="179" y="217" font-size="15" fill="#1f2328" text-anchor="middle">西欧・日本など</text>
+<rect x="340" y="330" width="160" height="56" rx="10" fill="#86b46f" fill-opacity="0.25" stroke="#86b46f"/>
+<text x="420" y="353" font-size="17" fill="#1f2328" text-anchor="middle">サハラ以南アフリカ</text>
+<text x="420" y="375" font-size="17" fill="#1f2328" text-anchor="middle">南アジアなど</text>
+</g>
+<!-- step3: exceptions -->
+<g data-step="3">
+<rect x="240" y="120" width="130" height="50" rx="10" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="2"/>
+<text x="305" y="142" font-size="17" fill="#1f2328" text-anchor="middle">ラテン</text>
+<text x="305" y="163" font-size="17" fill="#1f2328" text-anchor="middle">アメリカ</text>
+<rect x="390" y="72" width="112" height="50" rx="10" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="2"/>
+<text x="446" y="94" font-size="17" fill="#1f2328" text-anchor="middle">乾燥地の</text>
+<text x="446" y="115" font-size="17" fill="#1f2328" text-anchor="middle">産油国</text>
+<rect x="540" y="200" width="240" height="112" rx="8" fill="#ffffff" stroke="#e0603a"/>
+<text x="555" y="224" font-size="15" fill="#e0603a" font-weight="bold">例外：増加率が高めでも都市率高</text>
+<text x="555" y="246" font-size="15" fill="#1f2328">産油国：農地が乏しく石油収入</text>
+<text x="555" y="265" font-size="15" fill="#1f2328">で都市に雇用（サウジなど）</text>
+<text x="555" y="284" font-size="15" fill="#1f2328">ラテンアメリカ：農村から</text>
+<text x="555" y="303" font-size="15" fill="#1f2328">首位都市へ人口が集中</text>
+</g>
+<!-- step4: primary exporters -->
+<g data-step="4">
+<rect x="104" y="80" width="126" height="50" rx="10" fill="#2f6fd0" fill-opacity="0.08" stroke="#2f6fd0" stroke-dasharray="5 3"/>
+<text x="167" y="102" font-size="17" fill="#1f2328" text-anchor="middle">豪・加・</text>
+<text x="167" y="123" font-size="17" fill="#1f2328" text-anchor="middle">ノルウェー</text>
+<rect x="540" y="322" width="240" height="94" rx="8" fill="#ffffff" stroke="#2f6fd0"/>
+<text x="555" y="345" font-size="16" fill="#2f6fd0" font-weight="bold">一次産品輸出国でも</text>
+<text x="555" y="366" font-size="15" fill="#1f2328">高所得で第3次産業が中心。</text>
+<text x="555" y="386" font-size="15" fill="#1f2328">豪は乾燥した内陸を避け</text>
+<text x="555" y="406" font-size="15" fill="#1f2328">沿岸の大都市に集中</text>
+</g>
+<text x="782" y="438" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">集落の形は「何のために作ったか」で決まる</text>
+<g data-step="1">
+<rect x="25" y="54" width="160" height="32" rx="16" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="1.5"/>
+<text x="105" y="77" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">目的：防御</text>
+<line x1="105" y1="88" x2="105" y2="100" stroke="#e0603a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="15" y="104" width="180" height="180" rx="6" fill="#e9dfc4" stroke="#b89a6a" stroke-width="1"/>
+<circle cx="105" cy="194" r="62" fill="none" stroke="#4f8fc9" stroke-width="9"/>
+<circle cx="105" cy="194" r="56" fill="#d8c7a3"/>
+<rect x="65.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="61.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="65.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="74.5" y="163.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="78.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="74.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="78.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="74.5" y="215.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="91.5" y="150.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="87.5" y="163.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="91.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="87.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="91.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="87.5" y="215.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="91.5" y="228.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="104.5" y="150.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="100.5" y="163.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="104.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="100.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="104.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="100.5" y="215.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="104.5" y="228.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="117.5" y="150.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="113.5" y="163.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="117.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="113.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="117.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="113.5" y="215.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="117.5" y="228.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="126.5" y="163.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="130.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="126.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="130.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="126.5" y="215.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="143.5" y="176.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="139.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="143.5" y="202.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<text x="185" y="124" font-size="15" fill="#2f6fd0" text-anchor="end">濠</text>
+<line x1="172" y1="128" x2="149" y2="150" stroke="#2f6fd0" stroke-width="1.2"/>
+<text x="105" y="308" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">環濠集落</text>
+<text x="105" y="330" font-size="15" fill="#1f2328" text-anchor="middle">奈良盆地・佐賀平野</text>
+</g>
+<g data-step="2">
+<rect x="220" y="54" width="160" height="32" rx="16" fill="#4f8a3a" fill-opacity="0.15" stroke="#4f8a3a" stroke-width="1.5"/>
+<text x="300" y="77" font-size="18" font-weight="bold" fill="#4f8a3a" text-anchor="middle">目的：開墾の効率</text>
+<line x1="300" y1="88" x2="300" y2="100" stroke="#4f8a3a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="210" y="104" width="180" height="180" rx="6" fill="#e9dfc4" stroke="#b89a6a" stroke-width="1"/>
+<rect x="210" y="110" width="180" height="22" fill="#fbfaf6" stroke="#8a96a8" stroke-width="1"/>
+<text x="300" y="127" font-size="15" fill="#1f2328" text-anchor="middle">道路</text>
+<rect x="217" y="153" width="22" height="98" fill="#c9d9a8" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="223.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="241" y="153" width="22" height="98" fill="#e2d39b" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="247.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="265" y="153" width="22" height="98" fill="#c9d9a8" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="271.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="289" y="153" width="22" height="98" fill="#e2d39b" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="295.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="313" y="153" width="22" height="98" fill="#c9d9a8" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="319.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="337" y="153" width="22" height="98" fill="#e2d39b" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="343.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="361" y="153" width="22" height="98" fill="#c9d9a8" stroke="#b89a6a" stroke-width="0.8"/>
+<rect x="367.0" y="136.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="221.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="241.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="261.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="281.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="301.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="321.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="341.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="361.0" cy="265.0" r="8" fill="#86b46f"/>
+<circle cx="381.0" cy="265.0" r="8" fill="#86b46f"/>
+<text stroke="#fbfaf6" stroke-width="4" paint-order="stroke" x="300" y="200" font-size="15" fill="#1f2328" text-anchor="middle">短冊状の耕地</text>
+<text x="300" y="308" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">林地村・新田集落</text>
+<text x="300" y="330" font-size="15" fill="#1f2328" text-anchor="middle">中部ヨーロッパ・武蔵野</text>
+</g>
+<g data-step="3">
+<rect x="415" y="54" width="160" height="32" rx="16" fill="#2f6fd0" fill-opacity="0.15" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="495" y="77" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">目的：家畜を守る</text>
+<line x1="495" y1="88" x2="495" y2="100" stroke="#2f6fd0" stroke-width="2" marker-end="url(#a)"/>
+<rect x="405" y="104" width="180" height="180" rx="6" fill="#e9dfc4" stroke="#b89a6a" stroke-width="1"/>
+<circle cx="495" cy="194" r="58" fill="#d8c7a3"/>
+<circle cx="495" cy="194" r="34" fill="#fbfaf6" stroke="#8a96a8"/>
+<rect x="533.5" y="188.5" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="529.1" y="207.6" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="516.9" y="222.9" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="499.3" y="231.4" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="479.7" y="231.4" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="462.1" y="222.9" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="449.9" y="207.6" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="445.5" y="188.5" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="449.9" y="169.4" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="462.1" y="154.1" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="479.7" y="145.6" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="499.3" y="145.6" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="516.9" y="154.1" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<rect x="529.1" y="169.4" width="11" height="11" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<path d="M489,202 L489,190 L495,182 L501,190 L501,202 Z" fill="#8a96a8"/>
+<text x="495" y="220" font-size="15" fill="#1f2328" text-anchor="middle">広場</text>
+<text x="555" y="130" font-size="15" fill="#1f2328" text-anchor="middle">耕地</text>
+<text x="495" y="308" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">円村</text>
+<text x="495" y="330" font-size="15" fill="#1f2328" text-anchor="middle">ドイツ東部〜ポーランド</text>
+</g>
+<g data-step="4">
+<rect x="610" y="54" width="160" height="32" rx="16" fill="#b06a1a" fill-opacity="0.15" stroke="#b06a1a" stroke-width="1.5"/>
+<text x="690" y="77" font-size="18" font-weight="bold" fill="#b06a1a" text-anchor="middle">目的：耕地のそば</text>
+<line x1="690" y1="88" x2="690" y2="100" stroke="#b06a1a" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="104" width="180" height="180" rx="6" fill="#e9dfc4" stroke="#b89a6a" stroke-width="1"/>
+<line x1="600" y1="104" x2="600" y2="284" stroke="#8a96a8" stroke-width="2"/>
+<line x1="600" y1="104" x2="780" y2="104" stroke="#8a96a8" stroke-width="2"/>
+<line x1="660" y1="104" x2="660" y2="284" stroke="#8a96a8" stroke-width="2"/>
+<line x1="600" y1="164" x2="780" y2="164" stroke="#8a96a8" stroke-width="2"/>
+<line x1="720" y1="104" x2="720" y2="284" stroke="#8a96a8" stroke-width="2"/>
+<line x1="600" y1="224" x2="780" y2="224" stroke="#8a96a8" stroke-width="2"/>
+<line x1="780" y1="104" x2="780" y2="284" stroke="#8a96a8" stroke-width="2"/>
+<line x1="600" y1="284" x2="780" y2="284" stroke="#8a96a8" stroke-width="2"/>
+<circle cx="623.4" cy="132.5" r="4" fill="#86b46f"/>
+<circle cx="630.9" cy="123.7" r="4" fill="#86b46f"/>
+<circle cx="626.5" cy="113.1" r="4" fill="#86b46f"/>
+<circle cx="615.0" cy="112.2" r="4" fill="#86b46f"/>
+<circle cx="609.0" cy="122.0" r="4" fill="#86b46f"/>
+<rect x="615.5" y="117.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="703.4" cy="154.5" r="4" fill="#86b46f"/>
+<circle cx="710.9" cy="145.7" r="4" fill="#86b46f"/>
+<circle cx="706.5" cy="135.1" r="4" fill="#86b46f"/>
+<circle cx="695.0" cy="134.2" r="4" fill="#86b46f"/>
+<circle cx="689.0" cy="144.0" r="4" fill="#86b46f"/>
+<rect x="695.5" y="139.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="738.4" cy="152.5" r="4" fill="#86b46f"/>
+<circle cx="745.9" cy="143.7" r="4" fill="#86b46f"/>
+<circle cx="741.5" cy="133.1" r="4" fill="#86b46f"/>
+<circle cx="730.0" cy="132.2" r="4" fill="#86b46f"/>
+<circle cx="724.0" cy="142.0" r="4" fill="#86b46f"/>
+<rect x="730.5" y="137.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="641.4" cy="196.5" r="4" fill="#86b46f"/>
+<circle cx="648.9" cy="187.7" r="4" fill="#86b46f"/>
+<circle cx="644.5" cy="177.1" r="4" fill="#86b46f"/>
+<circle cx="633.0" cy="176.2" r="4" fill="#86b46f"/>
+<circle cx="627.0" cy="186.0" r="4" fill="#86b46f"/>
+<rect x="633.5" y="181.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="681.4" cy="204.5" r="4" fill="#86b46f"/>
+<circle cx="688.9" cy="195.7" r="4" fill="#86b46f"/>
+<circle cx="684.5" cy="185.1" r="4" fill="#86b46f"/>
+<circle cx="673.0" cy="184.2" r="4" fill="#86b46f"/>
+<circle cx="667.0" cy="194.0" r="4" fill="#86b46f"/>
+<rect x="673.5" y="189.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="765.4" cy="190.5" r="4" fill="#86b46f"/>
+<circle cx="772.9" cy="181.7" r="4" fill="#86b46f"/>
+<circle cx="768.5" cy="171.1" r="4" fill="#86b46f"/>
+<circle cx="757.0" cy="170.2" r="4" fill="#86b46f"/>
+<circle cx="751.0" cy="180.0" r="4" fill="#86b46f"/>
+<rect x="757.5" y="175.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="625.4" cy="274.5" r="4" fill="#86b46f"/>
+<circle cx="632.9" cy="265.7" r="4" fill="#86b46f"/>
+<circle cx="628.5" cy="255.1" r="4" fill="#86b46f"/>
+<circle cx="617.0" cy="254.2" r="4" fill="#86b46f"/>
+<circle cx="611.0" cy="264.0" r="4" fill="#86b46f"/>
+<rect x="617.5" y="259.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="703.4" cy="254.5" r="4" fill="#86b46f"/>
+<circle cx="710.9" cy="245.7" r="4" fill="#86b46f"/>
+<circle cx="706.5" cy="235.1" r="4" fill="#86b46f"/>
+<circle cx="695.0" cy="234.2" r="4" fill="#86b46f"/>
+<circle cx="689.0" cy="244.0" r="4" fill="#86b46f"/>
+<rect x="695.5" y="239.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<circle cx="743.4" cy="256.5" r="4" fill="#86b46f"/>
+<circle cx="750.9" cy="247.7" r="4" fill="#86b46f"/>
+<circle cx="746.5" cy="237.1" r="4" fill="#86b46f"/>
+<circle cx="735.0" cy="236.2" r="4" fill="#86b46f"/>
+<circle cx="729.0" cy="246.0" r="4" fill="#86b46f"/>
+<rect x="735.5" y="241.5" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="0.8"/>
+<text x="690" y="308" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">散村</text>
+<text x="690" y="330" font-size="15" fill="#1f2328" text-anchor="middle">米国中西部・砺波平野</text>
+</g>
+<g data-step="5">
+<line x1="20" y1="348" x2="780" y2="348" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="20" y="358" width="560" height="66" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="34" y="384" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#e0603a">集村</tspan>：共同作業・防御に有利／耕地まで遠い</text>
+<text x="34" y="412" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#2f6fd0">散村</tspan>：耕地がすぐそば・延焼しにくい／共同に不利</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

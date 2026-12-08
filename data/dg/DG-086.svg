@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<clipPath id="cp"><rect width="370" height="300" rx="8"/></clipPath>
+<g id="map">
+<rect width="370" height="300" fill="#8fc1e3"/>
+<path d="M0,0 L60,0 L115,88 L158,104 L112,152 L82,222 L66,300 L0,300 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M82,0 L225,0 L240,32 L218,72 L162,94 L126,80 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M245,0 L370,0 L370,40 L340,62 L298,155 L288,150 L268,92 L252,62 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<ellipse cx="312" cy="172" rx="7" ry="10" fill="#d8c7a3" stroke="#b89a6a"/>
+<text x="30" y="270" font-size="18">アフリカ</text>
+<text x="150" y="40" font-size="16" text-anchor="middle">アラビア半島</text>
+<text x="305" y="80" font-size="18" text-anchor="middle">インド</text>
+</g>
+</defs>
+<text x="400" y="34" font-size="22" font-weight="bold" text-anchor="middle">インド洋のモンスーンと帆船の往復</text>
+
+<g transform="translate(20,50)">
+<g clip-path="url(#cp)"><use href="#map"/></g>
+<rect width="370" height="300" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="350" y="285" font-size="26" font-weight="bold" text-anchor="end" fill="#e0603a">夏</text>
+<g data-step="1">
+<text x="300" y="30" font-size="22" font-weight="bold" text-anchor="middle" fill="#e0603a">低圧</text>
+<text x="310" y="54" font-size="15" text-anchor="middle">陸が暖まる</text>
+</g>
+<g data-step="2" stroke="#1f2328" stroke-width="5" marker-end="url(#aw)">
+<line x1="130" y1="285" x2="195" y2="225"/>
+<line x1="205" y1="290" x2="270" y2="230"/>
+<text x="228" y="200" font-size="20" font-weight="bold" stroke="none" fill="#1f2328" text-anchor="middle">南西風</text>
+</g>
+<g data-step="3">
+<path d="M98,192 Q185,170 262,104" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#as)"/>
+<text x="150" y="160" font-size="18" font-weight="bold" fill="#e0603a">帆船</text>
+</g>
+</g>
+<text data-step="3" x="205" y="376" font-size="18" text-anchor="middle">南西風が追い風 → アフリカからインドへ</text>
+
+<g transform="translate(410,50)">
+<g clip-path="url(#cp)"><use href="#map"/></g>
+<rect width="370" height="300" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="350" y="285" font-size="26" font-weight="bold" text-anchor="end" fill="#2f6fd0">冬</text>
+<g data-step="4">
+<text x="300" y="30" font-size="22" font-weight="bold" text-anchor="middle" fill="#2f6fd0">高圧</text>
+<text x="310" y="54" font-size="15" text-anchor="middle">陸が冷える</text>
+<g stroke="#1f2328" stroke-width="5" marker-end="url(#aw)">
+<line x1="195" y1="225" x2="130" y2="285"/>
+<line x1="270" y1="230" x2="205" y2="290"/>
+</g>
+<text x="228" y="200" font-size="20" font-weight="bold" text-anchor="middle">北東風</text>
+</g>
+<g data-step="5">
+<path d="M262,108 Q185,175 100,196" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#as)"/>
+<text x="150" y="160" font-size="18" font-weight="bold" fill="#e0603a">帆船</text>
+</g>
+</g>
+<text data-step="5" x="595" y="376" font-size="18" text-anchor="middle">北東風が追い風 → インドからアフリカへ</text>
+
+<g data-step="6">
+<rect x="55" y="390" width="690" height="36" rx="8" fill="#fff" stroke="#e0603a"/>
+<text x="400" y="414" font-size="18" text-anchor="middle">風向が季節で逆転 → 往復できる（東アフリカ沿岸の交易とスワヒリ語）</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

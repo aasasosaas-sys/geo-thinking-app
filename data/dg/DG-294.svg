@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">資源を回して使う（都市鉱山とデポジット）</text>
+<line x1="232" y1="62" x2="232" y2="420" stroke="#d6d1c4" stroke-width="1.5"/>
+<line x1="578" y1="62" x2="578" y2="420" stroke="#d6d1c4" stroke-width="1.5"/>
+<g data-step="1">
+<text x="126" y="80" font-size="20" fill="#8a96a8" text-anchor="middle" font-weight="bold">一方通行型</text>
+<rect x="36" y="100" width="180" height="58" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="126.0" y="126.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">鉱山で採掘</text>
+<text x="126.0" y="148.0" font-size="15" fill="#5b6472" text-anchor="middle">天然の鉱石</text>
+<rect x="36" y="185" width="180" height="58" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="126.0" y="220.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">製造・使用</text>
+<rect x="36" y="270" width="180" height="58" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="126.0" y="296.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">廃棄・埋め立て</text>
+<text x="126.0" y="318.0" font-size="15" fill="#5b6472" text-anchor="middle">金属も捨てられる</text>
+<line x1="126" y1="160" x2="126" y2="182" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="126" y1="245" x2="126" y2="267" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="126" y="360" font-size="15" fill="#5b6472" text-anchor="middle">資源はいつか尽きる</text>
+<text x="126" y="380" font-size="15" fill="#5b6472" text-anchor="middle">ごみも増える</text>
+</g>
+<g data-step="2">
+<text x="405" y="80" font-size="20" fill="#2f6fd0" text-anchor="middle" font-weight="bold">循環型：都市鉱山</text>
+<rect x="305" y="96" width="200" height="56" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="405.0" y="121.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">電子機器・家電を使う</text>
+<text x="405.0" y="143.0" font-size="15" fill="#5b6472" text-anchor="middle">スマホ・パソコンなど</text>
+<rect x="452" y="214" width="116" height="76" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="510.0" y="249.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">回収・解体</text>
+<text x="510.0" y="271.0" font-size="15" fill="#5b6472" text-anchor="middle">選別する</text>
+<path d="M505,124 Q545,140 528,210" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+</g>
+<g data-step="3">
+<rect x="305" y="350" width="200" height="58" rx="10" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="405.0" y="376.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">製錬で金属を取り出す</text>
+<text x="405.0" y="398.0" font-size="15" fill="#5b6472" text-anchor="middle">金・銀・銅・レアメタル</text>
+<rect x="242" y="214" width="116" height="76" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="300.0" y="249.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">再び原料に</text>
+<text x="300.0" y="271.0" font-size="15" fill="#5b6472" text-anchor="middle">新しい製品へ</text>
+<path d="M528,292 Q545,360 508,376" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M302,378 Q262,360 282,294" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M282,212 Q265,140 302,124" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="405" y="246" font-size="15" fill="#5b6472" text-anchor="middle">廃家電に</text>
+<text x="405" y="266" font-size="15" fill="#5b6472" text-anchor="middle">眠る金属</text>
+</g>
+<g data-step="4">
+<text x="680" y="80" font-size="20" fill="#3f7a2e" text-anchor="middle" font-weight="bold">デポジット制度</text>
+<rect x="592" y="100" width="172" height="62" rx="10" fill="#ffffff" stroke="#3f7a2e" stroke-width="2"/>
+<text x="678.0" y="128.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">購入</text>
+<text x="678.0" y="150.0" font-size="15" fill="#5b6472" text-anchor="middle">代金に預り金を上乗せ</text>
+<rect x="592" y="205" width="172" height="62" rx="10" fill="#ffffff" stroke="#3f7a2e" stroke-width="2"/>
+<text x="678.0" y="233.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">容器を返却</text>
+<text x="678.0" y="255.0" font-size="15" fill="#5b6472" text-anchor="middle">預り金が戻ってくる</text>
+<rect x="592" y="310" width="172" height="62" rx="10" fill="#ffffff" stroke="#3f7a2e" stroke-width="2"/>
+<text x="678.0" y="338.0" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">回収・再利用</text>
+<text x="678.0" y="360.0" font-size="15" fill="#5b6472" text-anchor="middle">容器が集まりやすい</text>
+<line x1="678" y1="164" x2="678" y2="201" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<line x1="678" y1="269" x2="678" y2="306" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<path d="M764,341 Q792,236 764,131" fill="none" stroke="#3f7a2e" stroke-width="3" marker-end="url(#a)"/>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

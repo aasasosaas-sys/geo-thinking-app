@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f7a2a"/></marker>
+<clipPath id="over"><rect x="0" y="0" width="800" height="230"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">オーバーツーリズムとピークの分散</text>
+
+<!-- axes -->
+<line x1="70" y1="380" x2="590" y2="380" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="380" x2="70" y2="66" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="590" y="406" font-size="15" fill="#8a96a8" text-anchor="end">時刻・時期 →</text>
+<text x="78" y="72" font-size="15" fill="#8a96a8">来訪需要</text>
+
+<!-- step1: sharp peak -->
+<g data-step="1">
+<path d="M90,370 C200,368 260,352 290,250 C310,170 318,112 340,112 C362,112 370,170 390,250 C420,352 480,368 580,370" fill="none" stroke="#1f2328" stroke-width="3.5"/>
+<text x="372" y="104" font-size="18" fill="#1f2328">特定の時間・時期に集中</text>
+</g>
+
+<!-- step2: capacity & congestion -->
+<g data-step="2">
+<path d="M90,370 C200,368 260,352 290,250 C310,170 318,112 340,112 C362,112 370,170 390,250 C420,352 480,368 580,370 Z" fill="#e0603a" fill-opacity="0.75" clip-path="url(#over)"/>
+<line x1="70" y1="230" x2="580" y2="230" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="82" y="222" font-size="18" fill="#2f6fd0">交通・道路の容量</text>
+<line x1="356" y1="170" x2="420" y2="140" stroke="#1f2328" stroke-width="1.2"/>
+<text x="424" y="140" font-size="18" font-weight="bold" fill="#e0603a">容量を超えた混雑</text>
+<text x="424" y="162" font-size="15" fill="#1f2328">住民の生活を圧迫</text>
+</g>
+
+<!-- step3: spreading the peak -->
+<g data-step="3">
+<path d="M90,362 C170,354 220,300 335,292 C450,300 500,354 580,362" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5"/>
+<path d="M318,200 Q260,232 236,300" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M362,200 Q420,232 444,300" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="606" y="88" width="172" height="96" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="618" y="114" font-size="18" font-weight="bold" fill="#2f6fd0">対策1 山を崩す</text>
+<text x="618" y="138" font-size="15" fill="#1f2328">時期・時間・場所の</text>
+<text x="618" y="158" font-size="15" fill="#1f2328">分散、予約制</text>
+<text x="618" y="176" font-size="15" fill="#8a96a8">（点線＝分散後）</text>
+</g>
+
+<!-- step4: raising capacity -->
+<g data-step="4">
+<line x1="70" y1="176" x2="580" y2="176" stroke="#3f7a2a" stroke-width="2.5" stroke-dasharray="10 5"/>
+<line x1="548" y1="226" x2="548" y2="182" stroke="#3f7a2a" stroke-width="3" marker-end="url(#ag)"/>
+<text x="82" y="168" font-size="18" fill="#3f7a2a">拡充後の容量</text>
+<rect x="606" y="200" width="172" height="96" rx="8" fill="#ffffff" stroke="#3f7a2a" stroke-width="2"/>
+<text x="618" y="226" font-size="18" font-weight="bold" fill="#3f7a2a">対策2 線を上げる</text>
+<text x="618" y="250" font-size="15" fill="#1f2328">パークアンドライド</text>
+<text x="618" y="270" font-size="15" fill="#1f2328">などで受け入れ</text>
+<text x="618" y="288" font-size="15" fill="#1f2328">容量を増やす</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

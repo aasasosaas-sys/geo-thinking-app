@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<pattern id="g" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#e3d2a6"/><circle cx="3" cy="3" r="1.8" fill="#b89a6a"/><circle cx="9" cy="7" r="1.5" fill="#b89a6a"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">扇状地の断面と土地利用</text>
+
+<!-- base section: bedrock + gravel fan -->
+<path d="M24,92 L80,76 L130,140 C230,200 400,268 560,290 L560,394 L24,394 Z" fill="#b89a6a"/>
+<path d="M130,140 C230,200 400,268 560,290 L560,330 C420,330 250,300 130,150 Z" fill="url(#g)" stroke="#8b7048" stroke-width="1"/>
+<text x="40" y="384" font-size="15" fill="#fbfaf6">基盤の岩石</text>
+<line x1="24" y1="404" x2="560" y2="404" stroke="#8a96a8" stroke-width="1"/>
+
+<!-- step1: zones + plan view -->
+<g data-step="1">
+<g stroke="#8a96a8" stroke-width="1.2"><line x1="130" y1="398" x2="130" y2="410"/><line x1="250" y1="398" x2="250" y2="410"/><line x1="440" y1="398" x2="440" y2="410"/><line x1="560" y1="398" x2="560" y2="410"/></g>
+<text x="190" y="428" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇頂</text>
+<text x="345" y="428" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇央</text>
+<text x="500" y="428" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇端</text>
+<line x1="420" y1="306" x2="470" y2="338" stroke="#1f2328" stroke-width="1.2"/>
+<text x="472" y="352" font-size="15" font-weight="bold" fill="#fbfaf6">砂礫の層</text>
+<text x="140" y="128" font-size="18" fill="#1f2328">谷口</text>
+<!-- plan view -->
+<rect x="584" y="50" width="200" height="186" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<path d="M650,58 L664,70 L676,56 L687,68 L698,56 L710,70 L724,58" fill="none" stroke="#8b7048" stroke-width="2"/>
+<path d="M687,68 L767,183 A140,140 0 0 1 607,183 Z" fill="url(#g)" stroke="#8b7048" stroke-width="1.2"/>
+<path d="M716,109 A50,50 0 0 1 658,109" fill="none" stroke="#8b7048" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M741,146 A95,95 0 0 1 633,146" fill="none" stroke="#8b7048" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="684" y="226" font-size="15" fill="#1f2328" text-anchor="middle">上から見ると扇形</text>
+</g>
+
+<!-- step2: river seeps -> 伏流, 水無川 -->
+<g data-step="2">
+<path d="M70,80 L100,104 L130,140 C160,158 190,176 212,186" fill="none" stroke="#4f8fc9" stroke-width="5"/>
+<path d="M212,186 C260,210 330,240 400,258" fill="none" stroke="#4f8fc9" stroke-width="2.5" stroke-dasharray="6 5"/>
+<g stroke="#2f6fd0" stroke-width="2.5"><line x1="222" y1="196" x2="222" y2="232" marker-end="url(#ab)"/><line x1="258" y1="210" x2="258" y2="248" marker-end="url(#ab)"/></g>
+<path d="M150,180 C260,290 380,310 470,290" fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="150" y="250" font-size="18" font-weight="bold" fill="#2f6fd0">伏流</text>
+<line x1="330" y1="166" x2="330" y2="234" stroke="#1f2328" stroke-width="1.2"/>
+<text x="306" y="160" font-size="18" fill="#1f2328">水無川</text>
+<line x1="344" y1="300" x2="400" y2="300" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/>
+<line x1="300" y1="294" x2="262" y2="340" stroke="#fbfaf6" stroke-width="1.2"/><text x="200" y="358" font-size="15" font-weight="bold" fill="#fbfaf6">地下水面</text>
+</g>
+
+<!-- step3: spring zone -->
+<g data-step="3">
+<g stroke="#2f6fd0" stroke-width="2.5"><line x1="478" y1="300" x2="478" y2="268" marker-end="url(#ab)"/><line x1="500" y1="304" x2="500" y2="272" marker-end="url(#ab)"/></g>
+<path d="M466,278 Q500,286 540,288" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<text x="480" y="236" font-size="18" font-weight="bold" fill="#2f6fd0">湧水帯</text>
+</g>
+
+<!-- step4: land use -->
+<g data-step="4">
+<g fill="#e0603a"><path d="M150,150 l8,-8 l8,8 v8 h-16 z"/><path d="M170,158 l8,-8 l8,8 v8 h-16 z"/></g>
+<text x="196" y="150" font-size="18" fill="#1f2328">谷口集落</text>
+<g fill="#86b46f"><circle cx="352" cy="226" r="7"/><circle cx="374" cy="234" r="7"/><circle cx="396" cy="241" r="7"/></g>
+<g stroke="#8b7048" stroke-width="2"><line x1="352" y1="233" x2="352" y2="240"/><line x1="374" y1="241" x2="374" y2="247"/><line x1="396" y1="248" x2="396" y2="253"/></g>
+<text x="362" y="198" font-size="18" fill="#1f2328">果樹園・畑</text>
+<g fill="#e0603a"><path d="M508,268 l8,-8 l8,8 v8 h-16 z"/></g>
+<g stroke="#86b46f" stroke-width="2"><line x1="532" y1="282" x2="532" y2="274"/><line x1="540" y1="283" x2="540" y2="275"/><line x1="548" y1="284" x2="548" y2="276"/><line x1="556" y1="285" x2="556" y2="277"/></g>
+<text x="486" y="210" font-size="18" fill="#1f2328">集落・水田</text>
+</g>
+
+<!-- step5: 天井川 -->
+<g data-step="5">
+<rect x="584" y="250" width="200" height="176" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="596" y="276" font-size="18" font-weight="bold" fill="#1f2328">天井川</text>
+<text x="596" y="296" font-size="15" fill="#1f2328">河床が周りより高い</text>
+<rect x="592" y="384" width="184" height="34" fill="#d8c7a3"/>
+<path d="M624,384 L660,326 L716,326 L752,384 Z" fill="url(#g)" stroke="#8b7048" stroke-width="1"/>
+<path d="M666,326 L710,326 L706,340 L670,340 Z" fill="#fbfaf6"/>
+<path d="M668,333 L708,333 L706,340 L670,340 Z" fill="#4f8fc9"/>
+<line x1="592" y1="384" x2="776" y2="384" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<g fill="#e0603a"><path d="M598,376 l7,-7 l7,7 v8 h-14 z"/><path d="M758,376 l7,-7 l7,7 v8 h-14 z"/></g>
+<text x="642" y="412" font-size="15" fill="#1f2328">周りの土地</text>
+<line x1="740" y1="318" x2="702" y2="338" stroke="#1f2328" stroke-width="1.2"/>
+<text x="716" y="314" font-size="15" fill="#1f2328">河床</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

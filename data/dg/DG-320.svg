@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4f2a"/></marker></defs>
+<text x="285" y="236" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#8a96a8" font-weight="bold" >日本の人工林</text>
+<text x="685" y="40" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >木材自給率（概念図）</text>
+<line x1="600" y1="330" x2="600" y2="76" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="600" y1="330" x2="778" y2="330" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="594" y="94" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" >高</text>
+<text x="594" y="330" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" >低</text>
+<text x="600" y="352" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >1960</text>
+<text x="700" y="352" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >2000</text>
+<text x="770" y="352" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >現在</text>
+<g data-step="1"><rect x="183" y="57" width="204" height="60" rx="10" fill="#e7f1df" stroke="#86b46f" stroke-width="2"/><text x="285" y="81" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >①人工林が成長</text><text x="285" y="106" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >蓄積が増える</text></g>
+<g data-step="2"><line x1="348" y1="123" x2="398" y2="151" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="359" y="157" width="204" height="60" rx="10" fill="#fbe7df" stroke="#e0603a" stroke-width="2"/><text x="461" y="181" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >②国産材の採算悪化</text><text x="461" y="206" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >担い手が減る・高齢化</text>
+<path d="M600,110 C625,140 655,255 685,288 C695,298 700,300 707,300" fill="none" stroke="#e0603a" stroke-width="3" />
+<line x1="610.0" y1="100" x2="610.0" y2="330" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="616.0" y="84" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >1964 輸入自由化</text></g>
+<g data-step="3"><line x1="446" y1="223" x2="409" y2="313" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="292" y="319" width="204" height="60" rx="10" fill="#fbe7df" stroke="#e0603a" stroke-width="2"/><text x="394" y="343" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >③間伐・伐採が停滞</text><text x="394" y="368" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >森林が荒れる</text>
+<circle cx="707" cy="300" r="5" fill="#e0603a"/>
+<text x="685" y="376" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#e0603a" >2000年代前半：約2割で底</text></g>
+<g data-step="4"><line x1="286" y1="349" x2="284" y2="349" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="74" y="319" width="204" height="60" rx="10" fill="#e3ecfa" stroke="#2f6fd0" stroke-width="2"/><text x="176" y="343" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >④間伐材をペレットに</text><text x="176" y="368" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >燃料にして整備費を確保</text>
+<path d="M707,300 C730,298 748,258 770,226" fill="none" stroke="#2f6fd0" stroke-width="3" />
+<circle cx="770" cy="226" r="5" fill="#2f6fd0"/>
+<text x="770" y="212" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#2f6fd0" font-weight="bold" >近年：約4割</text></g>
+<g data-step="5"><line x1="161" y1="313" x2="124" y2="223" stroke="#86b46f" stroke-width="3" marker-end="url(#av)"/>
+<rect x="7" y="157" width="204" height="60" rx="10" fill="#e7f1df" stroke="#86b46f" stroke-width="2"/><text x="109" y="181" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >⑤伐採・植林で</text><text x="109" y="206" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >森林を更新</text>
+<line x1="172" y1="151" x2="222" y2="123" stroke="#86b46f" stroke-width="3" marker-end="url(#av)"/></g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

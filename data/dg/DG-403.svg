@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">総量と1人当たり：分母で結論が変わる</text>
+
+<!-- step1: population squares (area proportional) -->
+<g data-step="1">
+<text x="24" y="72" font-size="18" font-weight="bold" fill="#1f2328">主要国の人口（正方形の面積で表す）</text>
+<g fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5">
+<rect x="30" y="120" width="130" height="130"/>
+<rect x="170" y="120" width="130" height="130"/>
+<rect x="318" y="187" width="63" height="63"/>
+<rect x="411" y="193" width="57" height="57"/>
+<rect x="505" y="200" width="50" height="50"/>
+<rect x="592" y="210" width="40" height="40"/>
+<rect x="666" y="218" width="32" height="32"/>
+<rect x="737" y="228" width="22" height="22"/>
+</g>
+<g font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="95" y="272">中国</text><text x="235" y="272">インド</text><text x="350" y="272">アメリカ</text><text x="440" y="272">インドネシア</text>
+<text x="530" y="272">ブラジル</text><text x="612" y="272">日本</text><text x="682" y="272">ドイツ</text><text x="748" y="272">カナダ</text>
+</g>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="95" y="292">約14億</text><text x="235" y="292">約14億</text><text x="350" y="292">約3.3億</text><text x="440" y="292">約2.7億</text>
+<text x="530" y="292">約2.1億</text><text x="612" y="292">約1.2億</text><text x="682" y="292">約0.8億</text><text x="748" y="292">約0.4億</text>
+</g>
+</g>
+
+<!-- step2: per capita -->
+<g data-step="2">
+<rect x="24" y="310" width="236" height="116" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="142" y="338" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">1人当たり＝総量÷人口</text>
+<text x="38" y="366" font-size="15" fill="#1f2328">総量：人口大国が上位に</text>
+<text x="38" y="390" font-size="15" fill="#1f2328">なりやすい</text>
+<text x="38" y="414" font-size="15" fill="#1f2328">1人当たり：別の国が上位に</text>
+</g>
+
+<!-- step3: composition ratio -->
+<g data-step="3">
+<rect x="282" y="310" width="236" height="116" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="400" y="338" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">構成比＝内訳÷全体</text>
+<text x="296" y="366" font-size="15" fill="#1f2328">その国の全体に占める割合</text>
+<text x="296" y="390" font-size="15" fill="#1f2328">総量が小さい国でも</text>
+<text x="296" y="414" font-size="15" fill="#1f2328">上位になることがある</text>
+</g>
+
+<!-- step4: R&D example -->
+<g data-step="4">
+<rect x="540" y="310" width="236" height="116" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="658" y="338" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">例：研究開発費</text>
+<text x="554" y="366" font-size="15" fill="#1f2328">1人当たり・GDP比で高い：</text>
+<text x="554" y="390" font-size="15" fill="#1f2328">日本・韓国・ドイツ</text>
+<text x="554" y="414" font-size="15" fill="#1f2328">北欧・スイスなど</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

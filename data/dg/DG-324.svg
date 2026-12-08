@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4f2a"/></marker></defs>
+<rect x="80" y="95" width="390" height="205" fill="#dcecf7"/>
+<path d="M20,95 L80,95 L80,300 L20,300 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2" />
+<text x="48" y="205" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >沿岸国</text>
+<text x="445" y="200" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f4f80" font-weight="bold" >公海</text>
+<line x1="80" y1="325" x2="470" y2="325" stroke="#8a96a8" stroke-width="1.5"/>
+<line x1="80" y1="320" x2="80" y2="330" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="80" y="347" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >0</text>
+<line x1="125" y1="320" x2="125" y2="330" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="125" y="347" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >12</text>
+<line x1="165" y1="320" x2="165" y2="330" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="165" y="347" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >24</text>
+<line x1="420" y1="320" x2="420" y2="330" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="420" y="347" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >200海里</text>
+<text x="250" y="369" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#8a96a8" >（距離は模式的。200海里≒約370km）</text>
+<g data-step="1"><rect x="80" y="95" width="45" height="205" fill="#4f8fc9" opacity="0.85"/>
+<rect x="125" y="95" width="40" height="205" fill="#8fc1e3"/>
+<line x1="102" y1="88" x2="102" y2="62" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="102" y="56" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >領海</text>
+<line x1="145" y1="88" x2="160" y2="62" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="175" y="56" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >接続水域</text></g>
+<g data-step="2"><rect x="165" y="95" width="255" height="205" fill="#b9d9ee"/>
+<line x1="420" y1="95" x2="420" y2="300" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="292" y="140" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >排他的経済水域</text>
+<text x="292" y="164" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >（EEZ）</text>
+<text x="292" y="196" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >水産・鉱産資源は</text>
+<text x="292" y="216" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >沿岸国が管理</text>
+<text x="292" y="30" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold" >EEZは1970年代後半に各国が設定</text></g>
+<g data-step="3"><path d="M312,262 L348,262 L342,271 L318,271 Z" fill="#5b6470" stroke="none" stroke-width="2" /><rect x="326" y="250" width="8" height="12" fill="#5b6470"/>
+<path d="M345,262 C390,262 410,250 452,250" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)" />
+<text x="368" y="238" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold" >締め出し</text>
+<text x="300" y="292" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >日本の遠洋漁船</text></g>
+<g data-step="4"><text x="660" y="60" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >漁業種類別の漁獲量</text>
+<text x="660" y="82" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >（概念図・日本）</text>
+<line x1="545" y1="300" x2="545" y2="87" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="545" y1="300" x2="778" y2="300" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="539" y="105" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" >多</text>
+<text x="539" y="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" >少</text>
+<text x="590" y="320" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >1970</text>
+<text x="635" y="320" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >1980</text>
+<text x="680" y="320" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >1990</text>
+<text x="725" y="320" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >2000</text>
+<rect x="617" y="95" width="18" height="205" fill="#2f6fd0" opacity="0.12"/>
+<path d="M545,250 C576,200 594,175 608,175 C626,178 658,225 725,275 L770,282" fill="none" stroke="#e0603a" stroke-width="3" />
+<text x="572" y="168" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold" >遠洋</text>
+<path d="M545,240 C590,215 635,150 666,118 C684,120 698,200 725,225 L770,238" fill="none" stroke="#2f6fd0" stroke-width="3" />
+<text x="705" y="120" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold" >沖合</text>
+<text x="705" y="142" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#2f6fd0" >マイワシ</text>
+<text x="626" y="292" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#2f6fd0" >EEZ設定</text></g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

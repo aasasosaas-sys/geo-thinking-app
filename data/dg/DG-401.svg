@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">資本集約型と労働集約型</text>
+
+<!-- step1: axes -->
+<g data-step="1">
+<line x1="90" y1="380" x2="530" y2="380" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="90" y1="380" x2="90" y2="62" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="520" y="408" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">労働力の比重 → 大</text>
+<text x="104" y="70" font-size="18" font-weight="bold" fill="#1f2328">設備投資の比重 ↑ 大</text>
+<text x="96" y="408" font-size="15" fill="#8a96a8">小</text>
+</g>
+
+<!-- step2: regions -->
+<g data-step="2">
+<ellipse cx="200" cy="180" rx="100" ry="62" fill="#2f6fd0" fill-opacity="0.13" stroke="#2f6fd0" stroke-width="2"/>
+<text x="200" y="174" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">資本集約型</text>
+<text x="200" y="200" font-size="15" fill="#1f2328" text-anchor="middle">鉄鋼・石油化学など</text>
+<ellipse cx="410" cy="306" rx="100" ry="54" fill="#e0603a" fill-opacity="0.13" stroke="#e0603a" stroke-width="2"/>
+<text x="410" y="300" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">労働集約型</text>
+<text x="410" y="326" font-size="15" fill="#1f2328" text-anchor="middle">衣類の縫製・組立など</text>
+</g>
+
+<!-- step3: solar power -->
+<g data-step="3">
+<circle cx="140" cy="100" r="11" fill="#e0603a" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="152" y1="100" x2="300" y2="100" stroke="#1f2328" stroke-width="1.2"/>
+<text x="306" y="106" font-size="18" font-weight="bold" fill="#1f2328">太陽光発電</text>
+<text x="306" y="130" font-size="15" fill="#1f2328">設置には多額の資本</text>
+<text x="306" y="152" font-size="15" fill="#1f2328">運営に必要な人手は少ない</text>
+</g>
+
+<!-- step4: regional effects -->
+<g data-step="4">
+<rect x="560" y="70" width="220" height="300" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="670" y="100" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地域への効果</text>
+<line x1="576" y1="112" x2="764" y2="112" stroke="#8a96a8" stroke-width="1"/>
+<text x="578" y="146" font-size="18" font-weight="bold" fill="#86b46f">＋ 遊休地を活用</text>
+<text x="598" y="170" font-size="15" fill="#1f2328">耕作放棄地・屋根など</text>
+<text x="578" y="214" font-size="18" font-weight="bold" fill="#e0603a">− 地元の雇用は</text>
+<text x="598" y="238" font-size="18" font-weight="bold" fill="#e0603a">増えにくい</text>
+<text x="578" y="282" font-size="18" font-weight="bold" fill="#e0603a">− 出力が不安定</text>
+<text x="598" y="306" font-size="15" fill="#1f2328">天候・昼夜で変わる</text>
+<line x1="500" y1="160" x2="552" y2="210" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ao)"/>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

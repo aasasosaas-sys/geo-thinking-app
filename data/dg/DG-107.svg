@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">大都市の人口増加地域はどう移ったか</text>
+<!-- legend -->
+<rect x="560" y="18" width="20" height="16" fill="#e0603a" fill-opacity="0.75"/>
+<text x="586" y="32" font-size="15" fill="#1f2328">人口増加</text>
+<rect x="666" y="18" width="20" height="16" fill="#2f6fd0" fill-opacity="0.55"/>
+<text x="692" y="32" font-size="15" fill="#1f2328">人口減少</text>
+
+<!-- base rings (3 panels) -->
+<g fill="none" stroke="#8a96a8" stroke-width="1.5">
+<circle cx="140" cy="148" r="82"/><circle cx="140" cy="148" r="54"/><circle cx="140" cy="148" r="26"/>
+<circle cx="400" cy="148" r="82"/><circle cx="400" cy="148" r="54"/><circle cx="400" cy="148" r="26"/>
+<circle cx="660" cy="148" r="82"/><circle cx="660" cy="148" r="54"/><circle cx="660" cy="148" r="26"/>
+</g>
+
+<!-- panel 1 -->
+<g data-step="1">
+<path d="M140,94 a54,54 0 1,0 0.01,0 Z M140,122 a26,26 0 1,1 -0.01,0 Z" fill="#e0603a" fill-opacity="0.75" fill-rule="evenodd"/>
+</g>
+<g data-step="1">
+<text x="140" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">① 戦前〜関東大震災後</text>
+<text x="140" y="292" font-size="15" fill="#1f2328" text-anchor="middle">山手線の外側（旧郊外）が増加</text>
+</g>
+
+<!-- panel 2 -->
+<g data-step="2">
+<circle cx="400" cy="148" r="26" fill="#2f6fd0" fill-opacity="0.55"/>
+<path d="M400,66 a82,82 0 1,0 0.01,0 Z M400,94 a54,54 0 1,1 -0.01,0 Z" fill="#e0603a" fill-opacity="0.75" fill-rule="evenodd"/>
+<text x="400" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">② 高度経済成長期</text>
+<text x="400" y="292" font-size="15" fill="#1f2328" text-anchor="middle">地価高騰で都心が減り外縁が増加</text>
+</g>
+
+<!-- panel 3 -->
+<g data-step="3">
+<circle cx="660" cy="148" r="26" fill="#e0603a" fill-opacity="0.75"/>
+<text x="660" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">③ 1990年代後半〜</text>
+<text x="660" y="292" font-size="15" fill="#1f2328" text-anchor="middle">工場跡地にマンション→都心回帰</text>
+</g>
+
+<!-- ring labels (always) -->
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="140" y="153" font-weight="bold">都心</text>
+<text x="140" y="113">旧郊外</text>
+<text x="140" y="84">外縁</text>
+<text x="400" y="153" font-weight="bold">都心</text>
+<text x="400" y="113">旧郊外</text>
+<text x="400" y="84">外縁</text>
+<text x="660" y="153" font-weight="bold">都心</text>
+<text x="660" y="113">旧郊外</text>
+<text x="660" y="84">外縁</text>
+</g>
+
+<!-- concept graph -->
+<g data-step="4">
+<line x1="80" y1="420" x2="690" y2="420" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="80" y1="420" x2="80" y2="312" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="70" y="330" font-size="15" fill="#1f2328" text-anchor="end">人口</text>
+<text x="80" y="440" font-size="15" fill="#8a96a8" text-anchor="middle">1920</text>
+<text x="320" y="440" font-size="15" fill="#8a96a8" text-anchor="middle">1960</text>
+<text x="500" y="440" font-size="15" fill="#8a96a8" text-anchor="middle">1990</text>
+<text x="660" y="440" font-size="15" fill="#8a96a8" text-anchor="middle">年</text>
+<line x1="320" y1="318" x2="320" y2="420" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<line x1="500" y1="318" x2="500" y2="420" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<path d="M80,412 C180,404 250,392 320,376 C400,356 450,342 500,338 C570,334 620,333 670,332" fill="none" stroke="#e0603a" stroke-width="4"/>
+<path d="M80,396 C160,388 240,368 300,366 C360,368 430,398 500,402 C560,404 610,388 670,378" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<text x="600" y="322" font-size="18" font-weight="bold" fill="#e0603a">郊外</text>
+<text x="560" y="390" font-size="18" font-weight="bold" fill="#2f6fd0">都心</text>
+<text x="200" y="336" font-size="15" fill="#1f2328" text-anchor="middle">（傾向のみを示す模式）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

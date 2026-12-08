@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">地方都市の中心市街地はなぜ空洞化したか</text>
+
+<!-- panel frames + rail (always) -->
+<g fill="#86b46f" fill-opacity="0.18" stroke="#8a96a8" stroke-width="1.5">
+<rect x="20" y="78" width="240" height="210" rx="8"/>
+<rect x="280" y="78" width="240" height="210" rx="8"/>
+<rect x="540" y="78" width="240" height="210" rx="8"/>
+</g>
+<g stroke="#1f2328" stroke-width="4">
+<line x1="20" y1="150" x2="260" y2="150"/><line x1="280" y1="150" x2="520" y2="150"/><line x1="540" y1="150" x2="780" y2="150"/>
+</g>
+<g fill="#fbfaf6" stroke="#1f2328" stroke-width="2.5">
+<rect x="128" y="143" width="24" height="14"/><rect x="388" y="143" width="24" height="14"/><rect x="648" y="143" width="24" height="14"/>
+</g>
+
+<!-- panel 1 -->
+<g data-step="1">
+<text x="140" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">① 昔</text>
+<g fill="#d8c7a3" stroke="#b89a6a">
+<rect x="90" y="104" width="100" height="36"/><rect x="90" y="162" width="100" height="36"/>
+</g>
+<g fill="#e0603a"><rect x="110" y="126" width="12" height="10"/><rect x="126" y="126" width="12" height="10"/><rect x="142" y="126" width="12" height="10"/><rect x="158" y="126" width="12" height="10"/>
+<rect x="110" y="166" width="12" height="10"/><rect x="126" y="166" width="12" height="10"/><rect x="142" y="166" width="12" height="10"/><rect x="158" y="166" width="12" height="10"/></g>
+<text x="140" y="312" font-size="15" fill="#1f2328" text-anchor="middle">駅前に商店街と住宅が密集</text>
+<text x="140" y="332" font-size="15" fill="#1f2328" text-anchor="middle">鉄道・バスで人が集まる</text>
+</g>
+
+<!-- panel 2 -->
+<g data-step="2">
+<text x="400" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">② 自動車の普及後</text>
+<line x1="280" y1="266" x2="520" y2="266" stroke="#8a96a8" stroke-width="10"/>
+<text x="292" y="257" font-size="15" fill="#1f2328">バイパス</text>
+<rect x="452" y="204" width="56" height="40" fill="#e0603a"/>
+<text x="480" y="198" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">大型店</text>
+<g fill="#d8c7a3" stroke="#b89a6a">
+<rect x="296" y="96" width="30" height="22"/><rect x="470" y="96" width="30" height="22"/><rect x="300" y="186" width="30" height="22"/>
+<rect x="352" y="214" width="30" height="22"/><rect x="420" y="96" width="30" height="22"/><rect x="480" y="160" width="24" height="18"/>
+</g>
+<g fill="#8a96a8"><rect x="370" y="126" width="12" height="10"/><rect x="386" y="126" width="12" height="10"/><rect x="402" y="126" width="12" height="10"/><rect x="418" y="126" width="12" height="10"/>
+<rect x="370" y="166" width="12" height="10"/><rect x="386" y="166" width="12" height="10"/><rect x="402" y="166" width="12" height="10"/><rect x="418" y="166" width="12" height="10"/></g>
+<text x="400" y="312" font-size="15" fill="#1f2328" text-anchor="middle">郊外へ大型店・住宅が拡散</text>
+<text x="400" y="332" font-size="15" fill="#1f2328" text-anchor="middle">駅前は閉店が続きシャッター通りに</text>
+</g>
+
+<!-- panel 3 -->
+<g data-step="3">
+<text x="660" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">③ コンパクトシティ</text>
+<line x1="540" y1="266" x2="780" y2="266" stroke="#8a96a8" stroke-width="10"/>
+<circle cx="660" cy="150" r="40" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2"/>
+<circle cx="744" cy="236" r="18" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2"/>
+<circle cx="576" cy="236" r="18" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2"/>
+<path d="M690,178 L728,222" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#ab)" marker-start="url(#ab)"/>
+<path d="M630,178 L592,222" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#ab)" marker-start="url(#ab)"/>
+<text x="660" y="104" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">拠点に集約</text>
+<text x="660" y="226" font-size="15" fill="#2f6fd0" text-anchor="middle">バス・</text>
+<text x="660" y="244" font-size="15" fill="#2f6fd0" text-anchor="middle">デマンド交通</text>
+<text x="660" y="312" font-size="15" fill="#1f2328" text-anchor="middle">機能と居住を拠点へ誘導</text>
+<text x="660" y="332" font-size="15" fill="#1f2328" text-anchor="middle">拠点どうしを公共交通で結ぶ</text>
+</g>
+
+<!-- step4: density vs mode -->
+<g data-step="4">
+<line x1="150" y1="372" x2="650" y2="372" stroke="#1f2328" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="400" y="360" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">人口密度</text>
+<text x="140" y="378" font-size="18" fill="#1f2328" text-anchor="end">低い</text>
+<text x="660" y="378" font-size="18" fill="#1f2328">高い</text>
+<text x="40" y="408" font-size="18" fill="#e0603a">自家用車が中心（地方都市）</text>
+<text x="760" y="408" font-size="18" fill="#2f6fd0" text-anchor="end">鉄道・バスが成り立つ（大都市）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

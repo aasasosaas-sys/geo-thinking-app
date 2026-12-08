@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">豊かになるほどCO2は増え続けるのか</text>
+<!-- axes -->
+<line x1="70" y1="320" x2="470" y2="320" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="70" y1="320" x2="70" y2="62" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="470" y="390" font-size="18" fill="#1f2328" text-anchor="end">1人当たりGDP（所得）</text>
+<text x="80" y="72" font-size="18" fill="#1f2328">1人当たりCO2排出</text>
+<!-- step1 -->
+<g data-step="1">
+<rect x="72" y="80" width="118" height="238" fill="#86b46f" fill-opacity="0.12"/>
+<path d="M75,305 C110,303 150,300 190,290" fill="none" stroke="#1f2328" stroke-width="5" stroke-linecap="round"/>
+<text x="131" y="345" font-size="15" fill="#1f2328" text-anchor="middle">農業・</text>
+<text x="131" y="363" font-size="15" fill="#1f2328" text-anchor="middle">軽工業</text>
+<text x="131" y="270" font-size="18" fill="#1f2328" text-anchor="middle">低い</text>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<rect x="190" y="80" width="125" height="238" fill="#e0603a" fill-opacity="0.08"/>
+<path d="M190,290 C230,280 255,200 280,165 C292,150 302,146 315,145" fill="none" stroke="#e0603a" stroke-width="5" stroke-linecap="round"/>
+<text x="252" y="345" font-size="15" fill="#1f2328" text-anchor="middle">重工業化</text>
+<path d="M210,250 L238,180" fill="none" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="196" y="232" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">急増</text>
+</g>
+<!-- step3 -->
+<g data-step="3">
+<rect x="315" y="80" width="150" height="238" fill="#2f6fd0" fill-opacity="0.07"/>
+<path d="M315,145 C340,144 360,152 390,170 C420,188 440,200 462,208" fill="none" stroke="#2f6fd0" stroke-width="5" stroke-linecap="round"/>
+<text x="390" y="345" font-size="15" fill="#1f2328" text-anchor="middle">先進国</text>
+<text x="390" y="363" font-size="15" fill="#1f2328" text-anchor="middle">（脱工業化）</text>
+<path d="M360,190 L420,222" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="390" y="254" font-size="15" fill="#2f6fd0" text-anchor="middle">燃料転換・再エネ</text>
+<text x="390" y="276" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">所得↑でも排出↓</text>
+</g>
+<!-- step4 resource countries -->
+<g data-step="4">
+<circle cx="372" cy="98" r="8" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<circle cx="398" cy="112" r="8" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<circle cx="420" cy="92" r="8" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="356" y="98" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">資源国</text>
+<text x="356" y="120" font-size="15" fill="#1f2328" text-anchor="end">燃料が安く高い位置</text>
+</g>
+<!-- step5 right panel -->
+<g data-step="5">
+<line x1="492" y1="60" x2="492" y2="420" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="640" y="78" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">総消費＝人口×1人当たり</text>
+<text x="640" y="100" font-size="15" fill="#1f2328" text-anchor="middle">（長方形の面積で比べる）</text>
+<line x1="512" y1="320" x2="770" y2="320" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="516" y="298" width="120" height="22" fill="#e0603a" fill-opacity="0.35" stroke="#1f2328" stroke-width="1.5"/>
+<text x="576" y="342" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アフリカ</text>
+<text x="576" y="362" font-size="15" fill="#1f2328" text-anchor="middle">人口：多</text><text x="576" y="381" font-size="15" fill="#1f2328" text-anchor="middle">1人当たり：少</text>
+<rect x="690" y="170" width="60" height="150" fill="#2f6fd0" fill-opacity="0.35" stroke="#1f2328" stroke-width="1.5"/>
+<text x="720" y="342" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ヨーロッパ</text>
+<text x="720" y="362" font-size="15" fill="#1f2328" text-anchor="middle">人口：少</text><text x="720" y="381" font-size="15" fill="#1f2328" text-anchor="middle">1人当たり：多</text>
+<path d="M516,288 L636,288" fill="none" stroke="#1f2328" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="576" y="280" font-size="15" fill="#1f2328" text-anchor="middle">横＝人口</text>
+<path d="M766,320 L766,176" fill="none" stroke="#1f2328" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="732" y="160" font-size="15" fill="#1f2328" text-anchor="middle">縦＝1人当たり</text>
+</g>
+<!-- step6 Asia -->
+<g data-step="6">
+<rect x="506" y="114" width="168" height="52" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="590" y="137" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">アジア：縦も横も拡大</text>
+<text x="590" y="157" font-size="15" fill="#1f2328" text-anchor="middle">消費が急増</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

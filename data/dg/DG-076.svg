@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ffffff"/></marker>
+<clipPath id="cl"><rect x="20" y="50" width="760" height="386"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">地熱発電はなぜ変動帯に限られるか</text>
+
+<g clip-path="url(#cl)">
+<!-- mantle -->
+<rect x="20" y="150" width="760" height="290" fill="#efe3cf"/>
+<!-- ocean water -->
+<rect x="20" y="150" width="330" height="36" fill="#8fc1e3"/>
+<!-- oceanic plate -->
+<path d="M20,186 L340,194 L640,446 L600,446 L320,222 L20,214 Z" fill="#b89a6a"/>
+<!-- continental plate -->
+<path d="M350,150 L490,150 L560,90 L630,150 L780,150 L780,268 L470,268 L340,194 Z" fill="#d8c7a3"/>
+</g>
+<text x="40" y="240" font-size="15" fill="#1f2328">海洋プレート</text>
+<path d="M70,201 L318,208 L420,288" fill="none" stroke="#ffffff" stroke-width="3" marker-end="url(#aw)"/>
+<text x="384" y="318" font-size="15" fill="#1f2328" text-anchor="end">沈み込む</text>
+<text x="392" y="184" font-size="15" fill="#1f2328">大陸プレート</text>
+<text x="60" y="176" font-size="15" fill="#4f8fc9">海</text>
+<text x="352" y="146" font-size="15" fill="#1f2328">海溝</text>
+
+<!-- step1: water release and magma generation -->
+<g data-step="1">
+<g stroke="#2f6fd0" stroke-width="2.5"><line x1="470" y1="330" x2="490" y2="312" marker-end="url(#ab)"/><line x1="496" y1="352" x2="516" y2="334" marker-end="url(#ab)"/></g>
+<ellipse cx="540" cy="306" rx="26" ry="16" fill="#e0603a"/>
+<line x1="568" y1="310" x2="606" y2="322" stroke="#1f2328" stroke-width="1.2"/>
+<text x="612" y="320" font-size="18" fill="#1f2328">① 水が出て</text>
+<text x="612" y="344" font-size="18" fill="#1f2328">マグマが発生</text>
+</g>
+
+<!-- step2: magma chamber heats rock and groundwater -->
+<g data-step="2">
+<path d="M540,290 C548,260 556,240 560,222" fill="none" stroke="#e0603a" stroke-width="4" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<ellipse cx="562" cy="206" rx="60" ry="30" fill="#e0603a" fill-opacity="0.22"/>
+<ellipse cx="562" cy="208" rx="32" ry="15" fill="#e0603a"/>
+<path d="M560,193 L560,96" stroke="#e0603a" stroke-width="5"/>
+<g stroke="#4f8fc9" stroke-width="2" fill="none"><path d="M626,180 q8,-6 16,0 t16,0 t16,0"/><path d="M626,194 q8,-6 16,0 t16,0 t16,0"/></g>
+<text x="604" y="238" font-size="18" fill="#1f2328">② マグマだまりが</text>
+<text x="604" y="260" font-size="18" fill="#1f2328">岩盤と地下水を加熱</text>
+</g>
+
+<!-- step3: power plant -->
+<g data-step="3">
+<line x1="700" y1="150" x2="622" y2="204" stroke="#1f2328" stroke-width="4"/>
+<rect x="680" y="118" width="54" height="32" fill="#8a96a8"/>
+<rect x="740" y="104" width="14" height="46" fill="#8a96a8"/>
+<g stroke="#8a96a8" stroke-width="3" fill="none"><path d="M690,112 C682,100 698,92 690,80" marker-end="url(#ag)"/><path d="M712,112 C704,100 720,92 712,80" marker-end="url(#ag)"/></g>
+<text x="600" y="68" font-size="18" fill="#1f2328">③ 井戸で蒸気→発電</text>
+</g>
+
+<!-- step4: countries -->
+<g data-step="4">
+<rect x="20" y="52" width="320" height="92" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="32" y="75" font-size="18" font-weight="bold" fill="#1f2328">④ プレート境界・火山帯の国</text>
+<text x="32" y="98" font-size="15" fill="#1f2328">日本・インドネシア・フィリピン・</text>
+<text x="32" y="117" font-size="15" fill="#1f2328">ニュージーランド・アメリカ西部・</text>
+<text x="32" y="136" font-size="15" fill="#1f2328">イタリア・アイスランド・ケニア</text>
+</g>
+
+<!-- step5: stable land -->
+<g data-step="5">
+<rect x="20" y="330" width="290" height="104" rx="8" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="34" y="356" font-size="18" font-weight="bold" fill="#2f6fd0">⑤ 安定陸塊では？</text>
+<text x="34" y="382" font-size="18" fill="#1f2328">地下浅くにマグマがない</text>
+<text x="34" y="408" font-size="18" fill="#1f2328">→ 熱源がなく不向き</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

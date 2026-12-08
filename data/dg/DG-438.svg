@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">世帯統計の読み方：隠居制と平均世帯人員</text>
+
+<g data-step="1">
+<rect x="24" y="58" width="390" height="176" rx="8" fill="#eef3e6" stroke="#86b46f" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="36" y="82" font-size="15" fill="#5f8f4a">同じ敷地</text>
+<text x="66" y="108" font-size="18" font-weight="bold" fill="#1f2328">母屋</text>
+<rect x="60" y="116" width="190" height="104" rx="4" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<circle cx="92" cy="180.0" r="6.0" fill="#2f6fd0"/><path d="M84.0,206 L84.0,194.0 Q84.0,188.0 92,188.0 Q100.0,188.0 100.0,194.0 L100.0,206 Z" fill="#2f6fd0"/><circle cx="124" cy="180.0" r="6.0" fill="#2f6fd0"/><path d="M116.0,206 L116.0,194.0 Q116.0,188.0 124,188.0 Q132.0,188.0 132.0,194.0 L132.0,206 Z" fill="#2f6fd0"/><circle cx="162" cy="186.5" r="4.5" fill="#2f6fd0"/><path d="M156.0,206 L156.0,197.0 Q156.0,192.5 162,192.5 Q168.0,192.5 168.0,197.0 L168.0,206 Z" fill="#2f6fd0"/><circle cx="192" cy="186.5" r="4.5" fill="#2f6fd0"/><path d="M186.0,206 L186.0,197.0 Q186.0,192.5 192,192.5 Q198.0,192.5 198.0,197.0 L198.0,206 Z" fill="#2f6fd0"/>
+<text x="290" y="124" font-size="18" font-weight="bold" fill="#1f2328">隠居屋</text>
+<rect x="284" y="132" width="110" height="88" rx="4" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<circle cx="318" cy="180.0" r="6.0" fill="#e0603a"/><path d="M310.0,206 L310.0,194.0 Q310.0,188.0 318,188.0 Q326.0,188.0 326.0,194.0 L326.0,206 Z" fill="#e0603a"/><circle cx="356" cy="180.0" r="6.0" fill="#e0603a"/><path d="M348.0,206 L348.0,194.0 Q348.0,188.0 356,188.0 Q364.0,188.0 364.0,194.0 L364.0,206 Z" fill="#e0603a"/>
+<text x="155" y="140" font-size="15" fill="#1f2328" text-anchor="middle">子の夫婦と孫</text>
+<text x="339" y="154" font-size="15" fill="#1f2328" text-anchor="middle">親の夫婦</text>
+</g>
+
+<g data-step="2">
+<rect x="52" y="88" width="206" height="138" rx="6" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="278" y="104" width="124" height="122" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="24" y="262" font-size="15" fill="#1f2328">住まいと家計が別なので、統計では別の世帯</text>
+<rect x="24" y="272" width="232" height="40" rx="6" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="140" y="298" font-size="18" fill="#1f2328" text-anchor="middle">世帯① 夫婦と子</text>
+<rect x="266" y="272" width="148" height="40" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="340" y="298" font-size="18" fill="#1f2328" text-anchor="middle">世帯② 高齢夫婦</text>
+</g>
+
+<g data-step="3">
+<rect x="24" y="326" width="390" height="98" rx="8" fill="#fff4ec" stroke="#e0603a" stroke-width="1.5"/>
+<text x="38" y="354" font-size="18" fill="#1f2328">3世代世帯</text>
+<text x="170" y="354" font-size="18" font-weight="bold" fill="#2f6fd0">→ 少なく見える</text>
+<text x="38" y="384" font-size="18" fill="#1f2328">高齢者のみ世帯</text>
+<text x="170" y="384" font-size="18" font-weight="bold" fill="#e0603a">→ 多く見える</text>
+<text x="38" y="412" font-size="15" fill="#1f2328">実際は親子が同じ敷地で近くに暮らす</text>
+</g>
+
+<g data-step="4">
+<line x1="432" y1="60" x2="432" y2="424" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="450" y="78" font-size="18" font-weight="bold" fill="#1f2328">平均世帯人員を比べる</text>
+<text x="450" y="104" font-size="15" fill="#1f2328">平均が大きい地域</text>
+<circle cx="690" cy="89.8" r="4.199999999999999" fill="#e0603a"/><path d="M684.4,108 L684.4,99.6 Q684.4,95.4 690,95.4 Q695.6,95.4 695.6,99.6 L695.6,108 Z" fill="#e0603a"/><text x="702" y="104" font-size="15" fill="#1f2328">＝高齢者</text>
+<path d="M446,196 L446,152 L489.0,126 L532,152 L532,196 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="459.75" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M453.35,192 L453.35,182.4 Q453.35,177.6 459.75,177.6 Q466.15,177.6 466.15,182.4 L466.15,192 Z" fill="#2f6fd0"/><circle cx="479.25" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M472.85,192 L472.85,182.4 Q472.85,177.6 479.25,177.6 Q485.65,177.6 485.65,182.4 L485.65,192 Z" fill="#2f6fd0"/><circle cx="498.75" cy="171.2" r="4.800000000000001" fill="#e0603a"/><path d="M492.35,192 L492.35,182.4 Q492.35,177.6 498.75,177.6 Q505.15,177.6 505.15,182.4 L505.15,192 Z" fill="#e0603a"/><circle cx="518.25" cy="177.44" r="3.3599999999999994" fill="#2f6fd0"/><path d="M513.77,192 L513.77,185.28 Q513.77,181.92000000000002 518.25,181.92000000000002 Q522.73,181.92000000000002 522.73,185.28 L522.73,192 Z" fill="#2f6fd0"/><path d="M542,196 L542,152 L585.0,126 L628,152 L628,196 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="553.8" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M547.4,192 L547.4,182.4 Q547.4,177.6 553.8,177.6 Q560.1999999999999,177.6 560.1999999999999,182.4 L560.1999999999999,192 Z" fill="#2f6fd0"/><circle cx="569.4" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M563.0,192 L563.0,182.4 Q563.0,177.6 569.4,177.6 Q575.8,177.6 575.8,182.4 L575.8,192 Z" fill="#2f6fd0"/><circle cx="585.0" cy="171.2" r="4.800000000000001" fill="#e0603a"/><path d="M578.6,192 L578.6,182.4 Q578.6,177.6 585.0,177.6 Q591.4,177.6 591.4,182.4 L591.4,192 Z" fill="#e0603a"/><circle cx="600.6" cy="171.2" r="4.800000000000001" fill="#e0603a"/><path d="M594.2,192 L594.2,182.4 Q594.2,177.6 600.6,177.6 Q607.0,177.6 607.0,182.4 L607.0,192 Z" fill="#e0603a"/><circle cx="616.2" cy="177.44" r="3.3599999999999994" fill="#2f6fd0"/><path d="M611.72,192 L611.72,185.28 Q611.72,181.92000000000002 616.2,181.92000000000002 Q620.6800000000001,181.92000000000002 620.6800000000001,185.28 L620.6800000000001,192 Z" fill="#2f6fd0"/><path d="M638,196 L638,152 L681.0,126 L724,152 L724,196 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="655.0" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M648.6,192 L648.6,182.4 Q648.6,177.6 655.0,177.6 Q661.4,177.6 661.4,182.4 L661.4,192 Z" fill="#2f6fd0"/><circle cx="681.0" cy="171.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M674.6,192 L674.6,182.4 Q674.6,177.6 681.0,177.6 Q687.4,177.6 687.4,182.4 L687.4,192 Z" fill="#2f6fd0"/><circle cx="707.0" cy="177.44" r="3.3599999999999994" fill="#2f6fd0"/><path d="M702.52,192 L702.52,185.28 Q702.52,181.92000000000002 707.0,181.92000000000002 Q711.48,181.92000000000002 711.48,185.28 L711.48,192 Z" fill="#2f6fd0"/>
+<text x="450" y="224" font-size="15" fill="#1f2328">→ 3世代同居・大家族が多い</text>
+<text x="450" y="268" font-size="15" fill="#1f2328">平均が小さい地域</text>
+<path d="M450,360 L450,316 L478.0,290 L506,316 L506,360 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="478.0" cy="335.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M471.6,356 L471.6,346.4 Q471.6,341.6 478.0,341.6 Q484.4,341.6 484.4,346.4 L484.4,356 Z" fill="#2f6fd0"/><path d="M520,360 L520,316 L548.0,290 L576,316 L576,360 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="548.0" cy="335.2" r="4.800000000000001" fill="#e0603a"/><path d="M541.6,356 L541.6,346.4 Q541.6,341.6 548.0,341.6 Q554.4,341.6 554.4,346.4 L554.4,356 Z" fill="#e0603a"/><path d="M590,360 L590,316 L618.0,290 L646,316 L646,360 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="606.0" cy="335.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M599.6,356 L599.6,346.4 Q599.6,341.6 606.0,341.6 Q612.4,341.6 612.4,346.4 L612.4,356 Z" fill="#2f6fd0"/><circle cx="630.0" cy="335.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M623.6,356 L623.6,346.4 Q623.6,341.6 630.0,341.6 Q636.4,341.6 636.4,346.4 L636.4,356 Z" fill="#2f6fd0"/><path d="M660,360 L660,316 L688.0,290 L716,316 L716,360 Z" fill="#ffffff" stroke="#b89a6a" stroke-width="2"/><circle cx="688.0" cy="335.2" r="4.800000000000001" fill="#2f6fd0"/><path d="M681.6,356 L681.6,346.4 Q681.6,341.6 688.0,341.6 Q694.4,341.6 694.4,346.4 L694.4,356 Z" fill="#2f6fd0"/>
+<text x="450" y="390" font-size="15" fill="#1f2328">→ 単身・核家族の世帯が多い</text>
+<text x="450" y="414" font-size="15" fill="#1f2328">（大都市・高齢単身の多い過疎地）</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

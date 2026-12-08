@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a5a2b"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ダム・開墾と土砂の流れ（源流から河口まで）</text>
+
+<!-- base profile -->
+<rect x="700" y="252" width="76" height="38" fill="#8fc1e3"/>
+<text x="738" y="286" font-size="15" fill="#1f2328" text-anchor="middle">海</text>
+<path d="M30,290 L30,150 L110,88 L175,132 L212,168 L240,166 L252,176 L264,166 L300,168 L312,178 L324,168 L360,172 L405,200 L470,212 L480,222 L650,246 L700,256 L700,290 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M160,122 L212,168 L360,172 L405,200 L470,212 M480,222 L650,246 L700,256" fill="none" stroke="#4f8fc9" stroke-width="4" stroke-linecap="round"/>
+<text x="40" y="423" font-size="15" fill="#1f2328">上流</text>
+<line x1="80" y1="418" x2="700" y2="418" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="708" y="423" font-size="15" fill="#1f2328">河口</text>
+<text x="40" y="318" font-size="15" fill="#1f2328">川が運ぶ土砂の量（模式）</text>
+
+<!-- step1 uplifting mountains -->
+<g data-step="1">
+<text x="30" y="72" font-size="18" font-weight="bold" fill="#1f2328">隆起する山地</text>
+<line x1="60" y1="270" x2="60" y2="200" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="110" y1="270" x2="110" y2="150" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="74" y="246" font-size="15" fill="#e0603a">隆起</text>
+<path d="M140,112 L170,140" stroke="#8a5a2b" stroke-width="3" marker-end="url(#ad)"/>
+<text x="150" y="96" font-size="15" fill="#8a5a2b">侵食が速い</text>
+<path d="M40,346 L200,340 L200,360 L40,354 Z" fill="#a0703c"/>
+</g>
+
+<!-- step2 cultivation on loess plateau -->
+<g data-step="2">
+<path d="M212,168 L240,166 L252,176 L264,166 L300,168 L312,178 L324,168 L360,172 L376,182 L212,182 Z" fill="#ecd9a2"/>
+<path d="M212,168 L360,172 L405,200" fill="none" stroke="#4f8fc9" stroke-width="4" stroke-linecap="round"/>
+<text x="300" y="116" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">黄土高原：開墾・伐採</text>
+<text x="300" y="138" font-size="15" fill="#1f2328" text-anchor="middle">レスは細粒で崩れやすい</text>
+<g stroke="#8a5a2b" stroke-width="3" marker-end="url(#ad)">
+<line x1="232" y1="146" x2="244" y2="164"/><line x1="286" y1="146" x2="300" y2="164"/><line x1="336" y1="146" x2="348" y2="164"/>
+</g>
+<path d="M200,340 L370,330 L370,370 L200,360 Z" fill="#a0703c"/>
+<text x="285" y="390" font-size="15" fill="#8a5a2b" text-anchor="middle">開墾で増える</text>
+<text x="120" y="390" font-size="15" fill="#8a5a2b" text-anchor="middle">山地の侵食</text>
+</g>
+
+<!-- step3 dam -->
+<g data-step="3">
+<path d="M405,200 L466,194 L466,212 L430,206 Z" fill="#8fc1e3"/>
+<path d="M415,203 L466,206 L466,212 L430,208 Z" fill="#a0703c"/>
+<rect x="466" y="178" width="12" height="44" fill="#8a96a8"/>
+<text x="472" y="150" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ダム</text>
+<text x="472" y="170" font-size="15" fill="#1f2328" text-anchor="middle">土砂をため込む</text>
+<path d="M370,330 L466,330 L478,346 L478,354 L466,370 L370,370 Z" fill="#a0703c"/>
+<path d="M478,346 L770,346 L770,354 L478,354 Z" fill="#a0703c"/>
+<text x="560" y="390" font-size="15" fill="#8a5a2b" text-anchor="middle">ダムで激減</text>
+</g>
+
+<!-- step4 downstream effects -->
+<g data-step="4">
+<path d="M490,223 L650,246 L650,254 L490,231 Z" fill="#fbfaf6"/>
+<path d="M490,231 L650,254" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<path d="M490,223 L650,246" fill="none" stroke="#4f8fc9" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="575" y1="208" x2="575" y2="236" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="575" y="200" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">河床低下</text>
+<path d="M652,246 L700,256 L712,252 L690,244 Z" fill="#b89a6a"/>
+<path d="M770,232 l-12,6 12,6 M755,232 l-12,6 12,6" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<line x1="776" y1="238" x2="722" y2="246" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="776" y="200" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">デルタ・</text>
+<text x="776" y="221" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">海岸侵食</text>
+<text x="690" y="390" font-size="15" fill="#8a5a2b" text-anchor="middle">河口へ届かない</text>
+</g>
+
+<!-- step5 conservation -->
+<g data-step="5">
+<g fill="#86b46f">
+<circle cx="266" cy="160" r="6"/><circle cx="322" cy="161" r="6"/><circle cx="222" cy="160" r="6"/>
+</g>
+<path d="M378,186 h10 v6 h10 v6 h10" fill="none" stroke="#86b46f" stroke-width="3"/>
+<text x="390" y="72" font-size="18" font-weight="bold" fill="#5f8f4a" text-anchor="middle">対策：植林・段々畑で流出を抑える</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

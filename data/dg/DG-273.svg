@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker></defs>
+<g data-step="1">
+<rect x="20" y="75" width="770" height="143" fill="#8fc1e3"/>
+<rect x="20" y="182" width="770" height="36" fill="#f2c9a8"/>
+<path d="M790,155 L430,157 L335,190 L220,218 L300,218 L420,184 L790,182 Z" fill="#b89a6a" stroke="#8a6a3a" stroke-width="1.5"/>
+<path d="M20,55 L205,68 L215,75 L250,86 L305,165 L335,190 L220,218 L20,218 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="30" y="32" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="start" fill="#1f2328" font-weight="bold">A：プレートの境界（沈み込み帯）</text>
+<path d="M215,82 L250,82" fill="none" stroke="#e0603a" stroke-width="4"/>
+<path d="M240,80 L300,104" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="304" y="112" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold">大陸棚がごく狭い</text>
+<text x="110" y="150" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">大陸</text>
+</g>
+<g data-step="2">
+<line x1="720" y1="143" x2="470" y2="146" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+<text x="600" y="175" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#fbfaf6" font-weight="bold">海洋プレート</text>
+<path d="M335,191 L380,150" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="384" y="148" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">海溝</text>
+<text x="480" y="132" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#2f6fd0" font-weight="bold">沈み込む</text>
+</g>
+<g data-step="3">
+<g transform="translate(0,12)"><rect x="20" y="265" width="770" height="145" fill="#8fc1e3"/>
+<path d="M20,245 L150,255 L160,265 L170,266 L560,340 L700,405 L790,408 L790,410 L20,410 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M160,265 L560,285 L680,375 L790,385 L790,408 L700,405 L560,340 L170,266 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M165,266 L560,305 L688,388" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M168,266 L560,322 L694,398" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="30" y="236" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="start" fill="#1f2328" font-weight="bold">B：プレートの内部（大西洋岸など）</text>
+<path d="M160,262 L160,254 L560,254 L560,282" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="470" y="246" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold">大陸棚が広い</text>
+<text x="80" y="340" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">大陸</text>
+</g></g>
+<g data-step="4">
+<g transform="translate(0,12)"><path d="M420,316 L400,360" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="250" y="380" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">長い時間をかけて</text>
+<text x="250" y="402" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">堆積物が厚く重なる</text>
+<text x="785" y="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#1f2328" font-weight="bold">海溝なし</text>
+</g></g>
+<g data-step="5">
+<text x="785" y="32" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#2f6fd0" font-weight="bold">例：日本海溝側・南米西岸</text>
+<text x="785" y="248" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#2f6fd0" font-weight="bold">例：大西洋岸・北海</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

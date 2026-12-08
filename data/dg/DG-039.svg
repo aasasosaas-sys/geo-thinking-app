@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+  <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">原料はどこから運ばれ、工場はどこに立つか</text>
+<!-- regions -->
+<rect x="110" y="48" width="160" height="262" fill="#d8c7a3" opacity="0.45"/>
+<rect x="270" y="48" width="160" height="262" fill="#8fc1e3" opacity="0.45"/>
+<rect x="430" y="48" width="355" height="262" fill="#d8c7a3" opacity="0.45"/>
+<line x1="430" y1="48" x2="430" y2="310" stroke="#b89a6a" stroke-width="3"/>
+<text x="190" y="70" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">海外</text>
+<text x="350" y="70" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">海上輸送</text>
+<text x="607" y="70" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">日本</text>
+<text x="437" y="88" font-size="15" fill="#8a96a8">海岸線</text>
+
+<!-- lane 1 limestone -->
+<g data-step="1">
+  <text x="60" y="122" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">石灰石</text>
+  <text x="190" y="122" text-anchor="middle" font-size="15" fill="#8a96a8">輸入ほぼなし</text>
+  <rect x="670" y="97" width="108" height="46" rx="8" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+  <text x="724" y="117" text-anchor="middle" font-size="18" fill="#1f2328">石灰石鉱山</text>
+  <text x="724" y="136" text-anchor="middle" font-size="15" fill="#8a96a8">露天掘り</text>
+  <rect x="510" y="99" width="128" height="42" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="574" y="126" text-anchor="middle" font-size="18" fill="#1f2328">セメント工場</text>
+  <line x1="668" y1="120" x2="642" y2="120" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="508" y1="120" x2="436" y2="120" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ak)"/>
+  <text x="472" y="110" text-anchor="middle" font-size="15" fill="#1f2328">出荷</text>
+</g>
+
+<!-- lane 2 salt -->
+<g data-step="2">
+  <text x="60" y="202" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">原塩</text>
+  <rect x="122" y="173" width="136" height="46" rx="8" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+  <text x="190" y="193" text-anchor="middle" font-size="18" fill="#1f2328">天日塩田</text>
+  <text x="190" y="212" text-anchor="middle" font-size="15" fill="#8a96a8">乾燥地</text>
+  <line x1="260" y1="196" x2="438" y2="196" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+  <text x="350" y="186" text-anchor="middle" font-size="16" fill="#2f6fd0">大型船</text>
+  <rect x="442" y="175" width="120" height="42" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="502" y="202" text-anchor="middle" font-size="18" fill="#1f2328">ソーダ工場</text>
+</g>
+
+<!-- lane 3 coal/oil -->
+<g data-step="3">
+  <text x="60" y="262" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">石炭</text>
+  <text x="60" y="284" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">原油</text>
+  <rect x="122" y="248" width="136" height="46" rx="8" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+  <text x="190" y="268" text-anchor="middle" font-size="18" fill="#1f2328">炭鉱・油田</text>
+  <text x="190" y="287" text-anchor="middle" font-size="15" fill="#8a96a8">産出国</text>
+  <line x1="260" y1="271" x2="438" y2="271" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+  <text x="350" y="261" text-anchor="middle" font-size="16" fill="#2f6fd0">大型船</text>
+  <rect x="442" y="250" width="150" height="42" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+  <text x="517" y="277" text-anchor="middle" font-size="18" fill="#1f2328">製鉄所・製油所</text>
+  <line x1="594" y1="271" x2="660" y2="271" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ak)"/>
+  <text x="668" y="267" font-size="15" fill="#1f2328">内航船で</text>
+  <text x="668" y="285" font-size="15" fill="#1f2328">各地へ</text>
+</g>
+
+<!-- step 4 contrast -->
+<g data-step="4">
+  <rect x="505" y="92" width="278" height="56" rx="10" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <text x="644" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#e0603a">自給原料 → 産地の近く</text>
+  <rect x="436" y="170" width="132" height="128" rx="10" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <text x="680" y="208" text-anchor="middle" font-size="16" font-weight="bold" fill="#2f6fd0">輸入原料 → 臨海部</text>
+</g>
+
+<!-- step 5 crude route -->
+<g data-step="5">
+  <text x="30" y="340" font-size="18" font-weight="bold" fill="#1f2328">原油の航路（大部分が中東から）</text>
+  <rect x="40" y="370" width="720" height="34" rx="6" fill="#8fc1e3" opacity="0.45"/>
+  <line x1="95" y1="387" x2="705" y2="387" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+  <circle cx="90" cy="387" r="9" fill="#b89a6a"/>
+  <text x="90" y="425" text-anchor="middle" font-size="16" fill="#1f2328">ペルシア湾</text>
+  <rect x="240" y="364" width="10" height="12" fill="#b89a6a"/><rect x="240" y="398" width="10" height="12" fill="#b89a6a"/>
+  <text x="245" y="425" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2328">ホルムズ海峡</text>
+  <text x="380" y="425" text-anchor="middle" font-size="15" fill="#8a96a8">インド洋</text>
+  <rect x="510" y="364" width="10" height="12" fill="#b89a6a"/><rect x="510" y="398" width="10" height="12" fill="#b89a6a"/>
+  <text x="515" y="425" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2328">マラッカ海峡</text>
+  <circle cx="718" cy="387" r="9" fill="#b89a6a"/>
+  <text x="718" y="425" text-anchor="middle" font-size="16" fill="#1f2328">日本</text>
+  <text x="380" y="362" text-anchor="middle" font-size="15" fill="#8a96a8">狭い海峡＝通航の要所</text>
+</g>
+<text x="785" y="444" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

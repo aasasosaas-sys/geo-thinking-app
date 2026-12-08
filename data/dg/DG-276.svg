@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker></defs>
+<rect x="20" y="30" width="760" height="270" fill="#8fc1e3"/>
+<path d="M20,30 L780,30 L780,50 L585,50 L585,140 L20,140 Z" fill="#c9ddb8" stroke="none" stroke-width="1.5"/>
+<path d="M20,140 L585,140 L585,172 L20,170 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1"/>
+<text x="40" y="60" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">陸</text>
+<text x="40" y="162" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">砂浜</text>
+<text x="745" y="80" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold">湾</text>
+<g data-step="1">
+<path d="M129,258 L171,286" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<path d="M151,224 L193,252" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<path d="M173,190 L215,218" fill="none" stroke="#2f6fd0" stroke-width="2.5"/>
+<line x1="70" y1="290" x2="115" y2="222" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="40" y="200" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#2f6fd0" font-weight="bold">波の進む向き</text>
+<path d="M70,168 L106,146 L106,168 L142,146 L142,168 L178,146 L178,168 L214,146 L214,168 L250,146 L250,168" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="250" y1="168" x2="268" y2="168" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="60" y="100" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">砂は斜めに打ち上げられ、</text>
+<text x="60" y="124" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">まっすぐ引き戻される</text>
+<line x1="450" y1="196" x2="570" y2="196" stroke="#e0603a" stroke-width="5" marker-end="url(#ar)"/>
+<text x="560" y="226" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold">沿岸流：砂が海岸沿いに移動</text>
+</g>
+<g data-step="2">
+<path d="M572,146 Q660,148 735,136 Q756,134 752,150 Q744,162 726,158 Q660,166 572,172 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M700,150 L690,112" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="690" y="108" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">砂嘴が伸びる</text>
+<text x="690" y="262" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">湾の入口で流れが</text>
+<text x="690" y="282" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">弱まり砂がたまる</text>
+</g>
+<g data-step="3">
+<path d="M226,170 L296,170 L296,214 Q262,196 226,170 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M304,171 L304,150 Q345,152 400,171 Z" fill="#8fc1e3" stroke="none" stroke-width="1.5"/>
+<rect x="296" y="132" width="8" height="98" fill="#5b6575"/>
+<text x="300" y="124" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">突堤</text>
+<text x="290" y="240" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#8a6a3a" font-weight="bold">上手側：堆積</text>
+<text x="312" y="240" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold">下手側：侵食</text>
+</g>
+<line x1="20" y1="308" x2="780" y2="308" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<g data-step="4">
+<rect x="20" y="318" width="370" height="112" rx="6" fill="#8fc1e3"/>
+<path d="M20,318 L390,318 L390,372 L20,372 Z" fill="#c9ddb8" stroke="none" stroke-width="1.5"/>
+<path d="M80,318 L80,372" fill="none" stroke="#4f8fc9" stroke-width="16"/>
+<path d="M25,368 Q75,390 122,372 Q120,366 104,366 L25,366 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1"/>
+<line x1="30" y1="398" x2="120" y2="398" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<text x="150" y="344" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">河口閉塞</text>
+<text x="150" y="368" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">流れが弱い時期に</text>
+<text x="150" y="388" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">砂州が河口をふさぐ</text>
+</g>
+<g data-step="5">
+<rect x="410" y="318" width="370" height="112" rx="6" fill="#fbfaf6" stroke="#8a96a8"/>
+<path d="M410,410 L470,410 Q505,408 530,388 Q555,370 580,388 Q610,410 650,412 L780,428 L780,430 L410,430 Z" fill="#efe2b8" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M650,412 L780,412 L780,428 Z" fill="#8fc1e3" stroke="none" stroke-width="1.5"/>
+<path d="M555,374 L555,356" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="555" y="350" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">浜堤（砂の微高地）</text>
+<text x="470" y="398" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">低地</text>
+<text x="730" y="404" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#2f6fd0">海</text>
+<text x="420" y="338" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#8a96a8">断面</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

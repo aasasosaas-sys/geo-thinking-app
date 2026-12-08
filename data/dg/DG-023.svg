@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<text x="24" y="34" font-size="20" font-weight="bold">環境 → 家畜 → 食文化</text>
+<text x="776" y="34" font-size="15" fill="#8a96a8" text-anchor="end">環境帯を並べた模式断面</text>
+<!-- zone separators -->
+<line x1="270" y1="52" x2="270" y2="205" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<line x1="525" y1="52" x2="525" y2="205" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<!-- desert -->
+<path d="M24,190 Q60,160 100,182 Q140,150 185,180 Q225,158 270,186 L270,205 L24,205 z" fill="#e8d6a8"/>
+<circle cx="225" cy="85" r="16" fill="#e0603a" opacity="0.8"/>
+<text x="40" y="80" font-size="20" font-weight="bold">砂漠</text>
+<text x="40" y="104" font-size="15" fill="#8a96a8">乾燥・草が少ない</text>
+<!-- steppe -->
+<rect x="270" y="186" width="255" height="19" fill="#d8c7a3"/>
+<g stroke="#86b46f" stroke-width="3" stroke-linecap="round">
+<path d="M290,186 l-4,-14 M296,186 l0,-17 M302,186 l4,-14"/>
+<path d="M340,186 l-4,-12 M346,186 l0,-15 M352,186 l4,-12"/>
+<path d="M392,186 l-4,-14 M398,186 l0,-17 M404,186 l4,-14"/>
+<path d="M444,186 l-4,-12 M450,186 l0,-15 M456,186 l4,-12"/>
+<path d="M494,186 l-4,-14 M500,186 l0,-17 M506,186 l4,-14"/>
+</g>
+<text x="290" y="80" font-size="20" font-weight="bold">ステップ</text>
+<text x="290" y="104" font-size="15" fill="#8a96a8">短い草の草原</text>
+<!-- highland -->
+<path d="M525,205 L525,195 L590,170 L700,72 L776,150 L776,205 z" fill="#b89a6a"/>
+<path d="M680,90 L700,72 L722,94 L710,90 L700,98 L690,90 z" fill="#ffffff"/>
+<text x="540" y="80" font-size="20" font-weight="bold">高山</text>
+<text x="540" y="104" font-size="15" fill="#8a96a8">寒冷・空気が薄い</text>
+<rect x="24" y="205" width="752" height="6" fill="#b89a6a"/>
+
+<!-- step1 desert livestock -->
+<g data-step="1">
+<rect x="34" y="222" width="226" height="56" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="147" y="246" font-size="20" font-weight="bold" text-anchor="middle" fill="#e0603a">ラクダ・ヤギ</text>
+<text x="147" y="268" font-size="15" text-anchor="middle">乾燥・粗い草に強い</text>
+</g>
+<!-- step2 steppe -->
+<g data-step="2">
+<rect x="284" y="222" width="228" height="56" rx="8" fill="#fff" stroke="#86b46f" stroke-width="2"/>
+<text x="398" y="246" font-size="20" font-weight="bold" text-anchor="middle" fill="#4e7d3a">馬・羊</text>
+<text x="398" y="268" font-size="15" text-anchor="middle">馬乳酒＝中央アジア〜モンゴル</text>
+</g>
+<!-- step3 highland -->
+<g data-step="3">
+<rect x="538" y="222" width="230" height="56" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="653" y="246" font-size="20" font-weight="bold" text-anchor="middle" fill="#2f6fd0">ヤク</text>
+<text x="653" y="268" font-size="15" text-anchor="middle">チベット高原・寒さに強い</text>
+</g>
+<!-- step4 crops -->
+<g data-step="4">
+<text x="24" y="308" font-size="18" font-weight="bold">作物は「育つ環境」と「原産地」で整理する</text>
+<rect x="34" y="318" width="226" height="52" rx="8" fill="#eef6e8" stroke="#86b46f"/>
+<text x="147" y="340" font-size="18" font-weight="bold" text-anchor="middle">ココヤシ</text>
+<text x="147" y="361" font-size="15" text-anchor="middle">熱帯の海岸・島</text>
+<rect x="284" y="318" width="228" height="52" rx="8" fill="#eef6e8" stroke="#86b46f"/>
+<text x="398" y="340" font-size="18" font-weight="bold" text-anchor="middle">オリーブ</text>
+<text x="398" y="361" font-size="15" text-anchor="middle">地中海性気候（夏に乾燥）</text>
+<rect x="538" y="318" width="230" height="52" rx="8" fill="#eef6e8" stroke="#86b46f"/>
+<text x="653" y="340" font-size="18" font-weight="bold" text-anchor="middle">ジャガイモ・トウモロコシ</text>
+<text x="653" y="361" font-size="15" text-anchor="middle">アメリカ大陸が原産</text>
+</g>
+<!-- step5 religion -->
+<g data-step="5">
+<rect x="34" y="384" width="734" height="40" rx="8" fill="#fdeee8" stroke="#e0603a"/>
+<text x="50" y="410" font-size="18" font-weight="bold">宗教の食の禁忌</text>
+<text x="200" y="410" font-size="18">イスラーム：豚肉・酒　／　ヒンドゥー教：牛肉</text>
+</g>
+<text x="785" y="443" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

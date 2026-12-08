@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">大噴火は地球を冷やす（日傘効果）／地熱の恵み</text>
+<!-- base: atmosphere -->
+<line x1="24" y1="230" x2="465" y2="230" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="30" y="122" font-size="18" fill="#1f2328">成層圏</text>
+<text x="30" y="256" font-size="18" fill="#1f2328">対流圏</text>
+<rect x="20" y="380" width="450" height="16" fill="#b89a6a"/>
+<polygon points="80,380 135,322 155,322 210,380" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<!-- step1 plume -->
+<g data-step="1">
+<path d="M138,322 C130,280 120,230 108,176 L204,176 C185,230 165,280 152,322 Z" fill="#8a96a8" fill-opacity="0.55"/>
+<line x1="145" y1="300" x2="155" y2="200" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="200" y="300" font-size="18" fill="#1f2328">二酸化硫黄が</text>
+<text x="200" y="324" font-size="18" fill="#1f2328">成層圏まで上昇</text>
+</g>
+<!-- step2 aerosol layer -->
+<g data-step="2">
+<rect x="24" y="140" width="441" height="36" rx="10" fill="#8a96a8" fill-opacity="0.25"/>
+<g fill="#8a96a8"><circle cx="50" cy="152" r="3"/><circle cx="90" cy="164" r="3"/><circle cx="130" cy="150" r="3"/><circle cx="170" cy="166" r="3"/><circle cx="210" cy="152" r="3"/><circle cx="250" cy="164" r="3"/><circle cx="290" cy="150" r="3"/><circle cx="330" cy="166" r="3"/><circle cx="370" cy="152" r="3"/><circle cx="410" cy="164" r="3"/><circle cx="445" cy="152" r="3"/></g>
+<text x="200" y="210" font-size="18" fill="#1f2328">硫酸エアロゾル（1〜数年）</text>
+</g>
+<!-- step3 sunlight -->
+<g data-step="3">
+<circle cx="440" cy="78" r="20" fill="#e0603a"/>
+<line x1="418" y1="88" x2="352" y2="136" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="348" y1="136" x2="290" y2="92" stroke="#e0603a" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="196" y="84" font-size="18" fill="#e0603a">日射を反射</text>
+<line x1="436" y1="102" x2="400" y2="372" stroke="#e0603a" stroke-width="1.5" marker-end="url(#ao)"/>
+<text x="30" y="428" font-size="18" fill="#2f6fd0" font-weight="bold">地表に届く日射が減り、平均気温が下がる</text>
+</g>
+<!-- step4 geothermal -->
+<g data-step="4">
+<line x1="482" y1="60" x2="482" y2="440" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="498" y="74" font-size="18" fill="#1f2328" font-weight="bold">恩恵：地熱発電・温泉</text>
+<rect x="490" y="190" width="290" height="230" fill="#d8c7a3"/>
+<line x1="490" y1="190" x2="780" y2="190" stroke="#b89a6a" stroke-width="2"/>
+<line x1="512" y1="110" x2="512" y2="180" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="534" y1="118" x2="534" y2="180" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="500" y="104" font-size="18" fill="#2f6fd0">雨水</text>
+<path d="M524,200 Q560,250 610,288" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+<ellipse cx="680" cy="300" rx="90" ry="20" fill="#4f8fc9" fill-opacity="0.8"/>
+<text x="497" y="330" font-size="18" fill="#1f2328">熱水・蒸気</text>
+<ellipse cx="700" cy="385" rx="70" ry="26" fill="#e0603a"/>
+<text x="497" y="392" font-size="18" fill="#1f2328">マグマだまり</text>
+<line x1="660" y1="358" x2="660" y2="326" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="740" y1="358" x2="740" y2="326" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="720" y1="190" x2="720" y2="290" stroke="#1f2328" stroke-width="3"/>
+<rect x="702" y="164" width="40" height="26" fill="#8a96a8"/>
+<path d="M712,160 q-6,-10 0,-20 M728,160 q-6,-10 0,-20" fill="none" stroke="#8a96a8" stroke-width="2"/>
+<text x="680" y="130" font-size="18" fill="#1f2328">地熱発電</text>
+<path d="M590,190 q10,10 20,0 z" fill="#4f8fc9"/>
+<line x1="600" y1="196" x2="625" y2="284" stroke="#1f2328" stroke-width="1.5"/>
+<text x="582" y="178" font-size="18" fill="#1f2328">温泉</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

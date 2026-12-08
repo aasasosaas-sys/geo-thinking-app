@@ -29,7 +29,7 @@ const ICON = {
 const ic = (k, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICON[k] || ''}</svg>`;
 const SECTION_COLOR = { learn: '#2fa37d', practice: '#e8743b', maps: '#3b82d6', stats: '#8b5cf6', home: '#2fa37d' };
 // 模式図をサムネイルにする（img のデータURIにすると SVG 内の id がぶつからない）
-const dgThumb = L => `<img class="dthumb" alt="" loading="lazy" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(L.svg)}">`;
+const dgThumb = L => `<img class="dthumb" alt="" loading="lazy" decoding="async" src="data/dg/${L.id}.svg">`;
 const ring = (p, size = 54, col = 'var(--acc)') => { const r = size / 2 - 5, c = 2 * Math.PI * r; return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - Math.min(1, p))}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg>` };
 
 // ---- ナビ（下タブ / サイドバー）----
@@ -87,7 +87,7 @@ home = function () {
     <div class="f-img">${x.pic ? `<img src="img/t/${x.pic.id}.jpg" alt="" loading="lazy">` : ''}</div>
     <div class="f-b"><div class="f-t">${esc(x.g)}</div><div class="f-bar"><i style="width:${Math.max(2, x.rd / x.n * 100)}%"></i></div><div class="f-n">${x.rd} / ${x.n} 枚</div></div></div>`).join('')}</div>
   ${weakTypes().length ? `<div class="sec-h"><h2>苦手な思考の型</h2></div><div>${weakTypes().slice(0, 4).map(w => chipTP(w[0])).join('')}</div>` : ''}
-  <p class="foot">知識 ${D.knowledge.length}・思考の型 ${D.patterns.length}・○× ${oxItems().length}問・模式図 ${DG.length}・図解 ${(D.visual || []).length}（共通テスト・センター 842問の分析から作成）</p>
+  <p class="foot">知識 ${D.knowledge.length}・思考の型 ${D.patterns.length}・模式図 ${DG.length}（共通テスト・センター 842問の分析から作成）</p>
   ${matchMedia('(display-mode: standalone)').matches ? '' : '<p class="foot">iPad/iPhone：Safariの共有ボタン →「ホーム画面に追加」でアプリとして使えます。</p>'}`;
 };
 
@@ -107,3 +107,32 @@ hub = function (k) {
     <div class="ht-b"><div class="ht-ic">${ic((HUB_META[v] || ['card'])[0])}</div><div class="ht-t">${n}</div><div class="ht-s">${d}</div>
     <div class="ht-n">${(HUB_META[v] || [0, () => ''])[1]()}</div></div></div>`).join('')}</div>`;
 };
+
+// ---- 読み込み中の表示と、重いデータを待つルーター ----
+const LIGHT_VIEWS = new Set(['home', 'types', 'diag', 'cards']);
+const _routeUI = route;
+route = function () {
+  const v = (location.hash.slice(1) || 'home').split('/')[0];
+  const sv = () => v === 'tps' ? withTab('learn', () => tpSlides(decodeURIComponent(location.hash.split('/')[1] || ''))) : _routeUI();
+  if (D._ready || LIGHT_VIEWS.has(v)) return sv();
+  $v.innerHTML = '<div class="loading"><div class="spin"></div><div>読み込み中…</div></div>';
+  D._rest.then(() => { if ((location.hash.slice(1) || 'home').split('/')[0] === v) sv() });
+};
+window.removeEventListener('hashchange', _routeUI); window.addEventListener('hashchange', route);
+// ---- プルダウン → タブ（選択肢が少ないものは全部タブにする。元の select は隠して値を同期するので既存の処理はそのまま動く）----
+function selToTabs(sel) {
+  if (sel.dataset.tabs || sel.options.length > 12 || sel.querySelector('optgroup')) return;
+  sel.dataset.tabs = 1;
+  const bar = document.createElement('div'); bar.className = 'segtabs';
+  [...sel.options].forEach(o => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = o.textContent; if (o.selected) b.className = 'on';
+    b.onclick = e => {
+      e.stopPropagation(); sel.value = o.value;
+      sel.dispatchEvent(new Event('change', { bubbles: true })); sel.dispatchEvent(new Event('input', { bubbles: true }));
+      [...bar.children].forEach(x => x.classList.toggle('on', x === b)); b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+    bar.appendChild(b);
+  });
+  sel.style.display = 'none'; sel.after(bar);
+}
+new MutationObserver(() => $v.querySelectorAll('select:not([data-tabs])').forEach(selToTabs)).observe($v, { childList: true, subtree: true });

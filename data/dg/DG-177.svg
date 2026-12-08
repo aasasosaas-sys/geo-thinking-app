@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">外来河川と東西に流れる川：流域の気候を通して読む</text>
+<text x="140" y="60" font-size="15" fill="#8a96a8">上流（水源）</text>
+<text x="700" y="60" font-size="15" fill="#8a96a8" text-anchor="end">下流（河口）</text>
+<line x1="235" y1="55" x2="605" y2="55" stroke="#8a96a8" stroke-width="2" marker-end="url(#ab)"/>
+<!-- step1 Nile -->
+<g data-step="1">
+<text x="75" y="112" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ナイル川</text>
+<text x="75" y="134" font-size="15" fill="#1f2328" text-anchor="middle">南→北へ</text>
+<text x="75" y="156" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">外来河川</text>
+<rect x="140" y="92" width="160" height="50" fill="#86b46f" fill-opacity="0.55"/>
+<rect x="300" y="92" width="360" height="50" fill="#d8c7a3"/>
+<text x="220" y="86" font-size="15" fill="#1f2328" text-anchor="middle">湿潤な高原（水源）</text>
+<text x="480" y="86" font-size="15" fill="#1f2328" text-anchor="middle">乾燥（サハラ砂漠）</text>
+<polygon points="146,107 660,114 660,120 146,127" fill="#4f8fc9"/>
+<g stroke="#e0603a" stroke-width="2.5">
+<line x1="400" y1="110" x2="408" y2="96" marker-end="url(#ao)"/>
+<line x1="470" y1="110" x2="478" y2="96" marker-end="url(#ao)"/>
+<line x1="540" y1="111" x2="548" y2="97" marker-end="url(#ao)"/>
+</g>
+<text x="470" y="166" font-size="18" fill="#e0603a" text-anchor="middle">蒸発・取水で下流ほど水量が減る</text>
+</g>
+<!-- step2 delta -->
+<g data-step="2">
+<rect x="700" y="92" width="80" height="50" fill="#8fc1e3"/>
+<text x="740" y="86" font-size="15" fill="#1f2328" text-anchor="middle">地中海</text>
+<polygon points="660,117 702,96 702,138" fill="#86b46f" stroke="#4c8a3a" stroke-width="1.5"/>
+<g stroke="#4f8fc9" stroke-width="2"><line x1="660" y1="117" x2="702" y2="104"/><line x1="660" y1="117" x2="702" y2="117"/><line x1="660" y1="117" x2="702" y2="130"/></g>
+<text x="690" y="166" font-size="18" font-weight="bold" fill="#4c8a3a" text-anchor="middle">デルタ</text>
+</g>
+<!-- step3 Mekong -->
+<g data-step="3">
+<text x="75" y="252" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">メコン川</text>
+<text x="75" y="274" font-size="15" fill="#1f2328" text-anchor="middle">北→南へ</text>
+<rect x="700" y="306" width="80" height="16" fill="#8fc1e3"/>
+<path d="M140,215 L250,215 C290,220 320,282 400,292 L640,302 L700,306 L700,322 L140,322 Z" fill="#d8c7a3"/>
+<path d="M146,215 L250,215 C290,220 320,282 400,292 L640,302 L700,306" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<text x="146" y="206" font-size="15" fill="#1f2328">チベット高原（標高4000m超）</text>
+<text x="322" y="248" font-size="15" fill="#1f2328">峡谷</text>
+<text x="420" y="281" font-size="15" fill="#1f2328">平野（ラオス〜カンボジア）</text>
+<text x="670" y="296" font-size="15" font-weight="bold" fill="#4c8a3a" text-anchor="middle">デルタ</text>
+<text x="75" y="294" font-size="15" fill="#8a96a8" text-anchor="middle">（縦断面）</text>
+<text x="195" y="262" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">寒冷</text>
+<text x="540" y="318" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">熱帯（雨季と乾季）</text>
+</g>
+<!-- step4 Danube -->
+<g data-step="4">
+<text x="75" y="372" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ドナウ川</text>
+<text x="75" y="394" font-size="15" fill="#1f2328" text-anchor="middle">西→東へ</text>
+<rect x="140" y="352" width="560" height="44" fill="#86b46f" fill-opacity="0.3"/>
+<rect x="700" y="352" width="80" height="44" fill="#8fc1e3"/>
+<text x="740" y="346" font-size="15" fill="#1f2328" text-anchor="middle">黒海</text>
+<polygon points="146,369 700,368 700,380 146,377" fill="#4f8fc9"/>
+<text x="420" y="346" font-size="18" fill="#1f2328" text-anchor="middle">通過する気候帯が少ない</text>
+<text x="420" y="420" font-size="18" fill="#2f6fd0" text-anchor="middle">→ 上流と下流で気候が似ている</text>
+</g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

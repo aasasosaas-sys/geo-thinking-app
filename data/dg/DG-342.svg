@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<pattern id="g" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#d8c7a3"/><circle cx="3" cy="3" r="1.4" fill="#b89a6a"/><circle cx="8" cy="6" r="1.2" fill="#b89a6a"/></pattern>
+<pattern id="sd" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#ecdcae"/><circle cx="2" cy="2" r="0.8" fill="#b89a6a"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">乾燥地域の地形（断面）</text>
+
+<!-- static ground + mountain -->
+<rect x="20" y="315" width="760" height="22" fill="#d8c7a3"/>
+<line x1="20" y1="315" x2="780" y2="315" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M20,315 L20,175 L52,135 L78,165 L104,118 L136,190 L160,262 L176,315 Z" fill="#b89a6a"/>
+<text x="90" y="360" font-size="18" fill="#1f2328" text-anchor="middle">山地</text>
+
+<!-- step1 plateau / mesa / butte -->
+<g data-step="1">
+<path d="M282,315 L298,214 L298,200 L406,200 L406,214 L422,315 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M444,315 L456,214 L456,200 L500,200 L500,214 L512,315 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M530,315 L540,214 L540,200 L554,200 L554,214 L564,315 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<g fill="#8a6a3a"><rect x="298" y="200" width="108" height="14"/><rect x="456" y="200" width="44" height="14"/><rect x="540" y="200" width="14" height="14"/></g>
+<g stroke="#b89a6a" stroke-width="1" stroke-dasharray="5 4"><line x1="292" y1="250" x2="412" y2="250"/><line x1="287" y1="285" x2="417" y2="285"/><line x1="451" y1="250" x2="505" y2="250"/><line x1="448" y1="285" x2="508" y2="285"/></g>
+<text x="352" y="190" font-size="18" fill="#1f2328" text-anchor="middle">台地</text>
+<text x="478" y="190" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">メサ</text>
+<text x="547" y="190" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ビュート</text>
+<line x1="300" y1="152" x2="570" y2="152" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="300" y="142" font-size="15" fill="#e0603a">侵食が進むと小さくなる</text>
+<line x1="290" y1="204" x2="306" y2="207" stroke="#1f2328" stroke-width="1.2"/>
+<text x="286" y="209" font-size="15" fill="#1f2328" text-anchor="end">硬い岩層</text>
+</g>
+
+<!-- step2 wadi -->
+<g data-step="2">
+<path d="M104,128 L160,262 L176,312 L272,312" fill="none" stroke="#4f8fc9" stroke-width="3" stroke-dasharray="6 5"/>
+<ellipse cx="80" cy="82" rx="42" ry="16" fill="#8a96a8"/>
+<ellipse cx="108" cy="74" rx="30" ry="14" fill="#8a96a8"/>
+<g stroke="#4f8fc9" stroke-width="2"><line x1="64" y1="102" x2="58" y2="116"/><line x1="82" y1="102" x2="76" y2="116"/><line x1="100" y1="100" x2="94" y2="114"/><line x1="118" y1="96" x2="112" y2="110"/></g>
+<text x="146" y="80" font-size="15" fill="#1f2328">まれな豪雨で</text>
+<text x="146" y="98" font-size="15" fill="#1f2328">一気に流れる</text>
+<line x1="202" y1="232" x2="232" y2="290" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="186" y1="180" x2="150" y2="228" stroke="#1f2328" stroke-width="1.2"/>
+<text x="166" y="176" font-size="18" font-weight="bold" fill="#1f2328">ワジ（涸れ川）</text>
+</g>
+
+<!-- step3 alluvial fan -->
+<g data-step="3">
+<path d="M150,236 Q185,292 272,315 L168,315 Z" fill="url(#g)" stroke="#b89a6a" stroke-width="1"/>
+<path d="M150,236 Q185,292 268,313" fill="none" stroke="#4f8fc9" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="244" y1="262" x2="208" y2="296" stroke="#1f2328" stroke-width="1.2"/>
+<text x="232" y="256" font-size="18" fill="#1f2328">扇状地</text>
+</g>
+
+<!-- step4 dunes -->
+<g data-step="4">
+<path d="M578,315 Q612,290 640,281 L660,315 Z" fill="url(#sd)" stroke="#b89a6a" stroke-width="1"/>
+<path d="M648,315 Q668,302 684,297 L698,315 Z" fill="url(#sd)" stroke="#b89a6a" stroke-width="1"/>
+<line x1="582" y1="250" x2="680" y2="250" stroke="#8a96a8" stroke-width="4" marker-end="url(#ag)"/>
+<text x="584" y="240" font-size="15" fill="#1f2328">風が砂を運ぶ</text>
+<text x="630" y="274" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">砂丘</text>
+</g>
+
+<!-- step5 salt lake -->
+<g data-step="5">
+<path d="M706,315 Q744,342 780,322 L780,315 Z" fill="#8fc1e3"/>
+<g stroke="#e0603a" stroke-width="2.5"><line x1="728" y1="308" x2="728" y2="280" marker-end="url(#ao)"/><line x1="756" y1="308" x2="756" y2="280" marker-end="url(#ao)"/></g>
+<text x="742" y="270" font-size="15" fill="#e0603a" text-anchor="middle">蒸発</text>
+<text x="742" y="246" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">塩湖</text>
+<text x="780" y="360" font-size="15" fill="#1f2328" text-anchor="end">流出口のない低地</text>
+</g>
+
+<!-- step6 area bar -->
+<g data-step="6">
+<text x="24" y="404" font-size="18" fill="#1f2328">砂漠の地表</text>
+<rect x="130" y="386" width="470" height="24" fill="#b89a6a"/>
+<rect x="600" y="386" width="110" height="24" fill="url(#sd)" stroke="#b89a6a" stroke-width="1"/>
+<text x="365" y="432" font-size="15" fill="#1f2328" text-anchor="middle">岩石砂漠・礫砂漠（大部分）</text>
+<text x="655" y="432" font-size="15" fill="#1f2328" text-anchor="middle">砂砂漠（一部）</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

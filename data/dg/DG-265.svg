@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<linearGradient id="nd" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#d8c7a3"/><stop offset="0.5" stop-color="#c9d98f"/><stop offset="1" stop-color="#2f7a3a"/>
+</linearGradient>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">NDVI（植生指数）のしくみ</text>
+
+<g data-step="1">
+<rect x="370" y="80" width="30" height="26" rx="3" fill="#8a96a8"/>
+<rect x="334" y="87" width="34" height="12" fill="#4f8fc9"/>
+<rect x="402" y="87" width="34" height="12" fill="#4f8fc9"/>
+<text x="385" y="66" font-size="16" fill="#1f2328" text-anchor="middle">人工衛星</text>
+<circle cx="70" cy="95" r="28" fill="#f2c14e"/>
+<text x="70" y="145" font-size="16" fill="#1f2328" text-anchor="middle">太陽</text>
+<ellipse cx="230" cy="290" rx="62" ry="24" fill="#86b46f" stroke="#4e7d5a" stroke-width="2" transform="rotate(-10 230 290)"/>
+<line x1="176" y1="298" x2="284" y2="280" stroke="#4e7d5a" stroke-width="2"/>
+<line x1="96" y1="116" x2="200" y2="262" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<line x1="114" y1="106" x2="222" y2="258" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="138" y="212" font-size="18" fill="#e0603a" text-anchor="end">赤色光</text>
+<text x="168" y="166" font-size="18" fill="#2f6fd0">近赤外光</text>
+<text x="230" y="345" font-size="18" fill="#1f2328" text-anchor="middle">植物の葉</text>
+</g>
+
+<g data-step="2">
+<line x1="252" y1="262" x2="364" y2="122" stroke="#2f6fd0" stroke-width="7" marker-end="url(#ab)"/>
+<line x1="238" y1="262" x2="262" y2="232" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="318" y="210" font-size="18" fill="#2f6fd0">近赤外は強く反射</text>
+<text x="230" y="372" font-size="16" fill="#e0603a" text-anchor="middle">赤は光合成に使われ、ほとんど吸収</text>
+<text x="640" y="68" font-size="18" fill="#1f2328" text-anchor="middle">反射の強さ（くらべる）</text>
+<line x1="510" y1="230" x2="770" y2="230" stroke="#1f2328" stroke-width="2"/>
+<rect x="535" y="212" width="34" height="18" fill="#e0603a"/>
+<rect x="575" y="100" width="34" height="130" fill="#2f6fd0"/>
+<rect x="665" y="170" width="34" height="60" fill="#e0603a"/>
+<rect x="705" y="150" width="34" height="80" fill="#2f6fd0"/>
+<text x="552" y="204" font-size="15" fill="#e0603a" text-anchor="middle">赤</text>
+<text x="592" y="93" font-size="15" fill="#2f6fd0" text-anchor="middle">近赤外</text>
+<text x="682" y="162" font-size="15" fill="#e0603a" text-anchor="middle">赤</text>
+<text x="722" y="142" font-size="15" fill="#2f6fd0" text-anchor="middle">近赤外</text>
+<text x="572" y="254" font-size="18" fill="#1f2328" text-anchor="middle">植物</text>
+<text x="702" y="254" font-size="18" fill="#1f2328" text-anchor="middle">裸地・砂漠</text>
+</g>
+
+<g data-step="3">
+<rect x="500" y="268" width="280" height="84" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="640" y="292" font-size="16" fill="#1f2328" text-anchor="middle">衛星が2つの光の差から計算</text>
+<text x="640" y="317" font-size="16" fill="#1f2328" text-anchor="middle">（近赤外−赤）÷（近赤外＋赤）</text>
+<text x="640" y="342" font-size="16" fill="#e0603a" text-anchor="middle">差が大きい＝植物が多く活発</text>
+</g>
+
+<g data-step="4">
+<text x="24" y="398" font-size="18" fill="#1f2328">NDVI</text>
+<text x="140" y="398" font-size="16" fill="#1f2328" text-anchor="end">低い</text>
+<rect x="150" y="382" width="500" height="22" rx="4" fill="url(#nd)"/>
+<text x="660" y="398" font-size="16" fill="#1f2328">高い</text>
+<text x="150" y="428" font-size="16" fill="#1f2328">砂漠・氷雪・高山・寒冷地</text>
+<text x="650" y="428" font-size="16" fill="#1f2328" text-anchor="end">熱帯雨林など温暖・湿潤な地域</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

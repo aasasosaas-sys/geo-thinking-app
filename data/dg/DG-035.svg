@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">河川舟運は下流ほど有利</text>
+<polygon points="30,110 40,127 50,141 60,155 70,167 80,178 90,188 100,197 110,206 120,214 130,221 140,228 150,234 160,240 170,246 180,251 190,256 200,261 210,265 220,270 230,274 240,277 250,281 260,284 270,288 280,291 290,293 300,296 310,299 320,301 330,304 340,306 350,308 360,311 370,313 380,315 390,316 400,318 410,320 420,322 430,323 440,325 450,326 460,328 470,329 480,330 490,331 500,333 510,334 520,335 530,336 540,337 550,338 560,339 570,340 580,341 590,341 600,342 610,343 620,344 630,344 640,345 640,385 30,385" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="30,106 40,122 50,137 60,150 70,162 80,173 90,182 100,191 110,200 120,207 130,214 140,221 150,227 160,232 170,238 180,243 190,247 200,251 210,255 220,259 230,263 240,266 250,269 260,272 270,275 280,278 290,280 300,282 310,285 320,287 330,289 340,291 350,292 360,294 370,296 380,297 390,299 400,300 410,301 420,302 430,303 440,305 450,305 460,306 470,307 480,308 490,309 500,310 510,310 520,311 530,311 540,312 550,312 560,313 570,313 580,314 590,314 600,314 610,314 620,315 630,315 640,315 640,345 630,344 620,344 610,343 600,342 590,341 580,341 570,340 560,339 550,338 540,337 530,336 520,335 510,334 500,333 490,331 480,330 470,329 460,328 450,326 440,325 430,323 420,322 410,320 400,318 390,316 380,315 370,313 360,311 350,308 340,306 330,304 320,301 310,299 300,296 290,293 280,291 270,288 260,284 250,281 240,277 230,274 220,270 210,265 200,261 190,256 180,251 170,246 160,240 150,234 140,228 130,221 120,214 110,206 100,197 90,188 80,178 70,167 60,155 50,141 40,127 30,110" fill="#4f8fc9"/>
+<polygon points="640,315 790,315 790,385 640,385" fill="#8fc1e3"/>
+<line x1="640" y1="315" x2="790" y2="315" stroke="#4f8fc9" stroke-width="2"/>
+<polygon points="640,345 790,372 790,385 640,385" fill="#b89a6a"/>
+<text x="30" y="92" font-size="18" font-weight="bold" fill="#1f2328">上流</text>
+<text x="430" y="240" font-size="18" font-weight="bold" fill="#1f2328">下流</text>
+<text x="735" y="355" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">海</text>
+<g data-step="1">
+<text x="30" y="420" font-size="18" fill="#1f2328">川幅・水深・流量</text>
+<polygon points="190,412 610,398 610,428 190,416" fill="#4f8fc9"/>
+<text x="620" y="420" font-size="18" font-weight="bold" fill="#2f6fd0">大</text>
+<text x="196" y="440" font-size="15" fill="#8a96a8">小</text>
+<text x="120" y="151" font-size="18" fill="#e0603a">急で浅い</text>
+<text x="420" y="283" font-size="18" text-anchor="middle" fill="#2f6fd0">緩やかで深い</text>
+</g>
+<g data-step="2">
+<rect x="150" y="197" width="12" height="38" fill="#8a96a8"/>
+<text x="156" y="189" font-size="18" text-anchor="middle" fill="#1f2328">ダム</text>
+<rect x="205" y="241" width="6" height="24" fill="#1f2328"/>
+<rect x="249" y="256" width="6" height="26" fill="#1f2328"/>
+<text x="230" y="239" font-size="18" text-anchor="middle" fill="#1f2328">閘門</text>
+<path d="M294,279 L326,279 L320,288 L300,288 Z" fill="#e0603a"/>
+<text x="310" y="269" font-size="15" text-anchor="middle" fill="#1f2328">小型船のみ</text>
+</g>
+<g data-step="3">
+<path d="M515,299 L605,299 L595,321 L522,321 Z" fill="#e0603a"/><rect x="550" y="279" width="30" height="20" fill="#e0603a"/>
+<text x="560" y="273" font-size="18" text-anchor="middle" font-weight="bold" fill="#e0603a">大型船が航行</text>
+</g>
+<g data-step="4">
+<rect x="632" y="307" width="22" height="10" fill="#8a96a8"/><path d="M640,307 V267 H662" fill="none" stroke="#1f2328" stroke-width="3"/>
+<text x="628" y="257" font-size="18" fill="#1f2328">河口の港</text>
+<path d="M690,299 L780,299 L773,327 L697,327 Z" fill="#2f6fd0"/><rect x="740" y="277" width="26" height="22" fill="#2f6fd0"/>
+<text x="735" y="267" font-size="18" text-anchor="middle" fill="#2f6fd0">海洋船</text>
+<path d="M700,230 Q520,140 370,215" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="530" y="160" font-size="18" text-anchor="middle" font-weight="bold" fill="#e0603a">貨物を内陸へ運ぶ</text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<clipPath id="mp"><rect x="24" y="52" width="380" height="380" rx="8"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">大陸東岸の気候と海からの距離</text>
+<g clip-path="url(#mp)">
+<rect x="24" y="52" width="380" height="380" fill="#8fc1e3"/>
+<path d="M24,52 L372,52 L382,92 L356,120 L344,162 L322,204 L312,244 L292,272 L302,322 L294,374 L278,376 L264,324 L232,302 L182,310 L140,322 L108,352 L76,362 L24,352 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+</g>
+<rect x="24" y="52" width="380" height="380" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="340" y="276" font-size="18" fill="#1f2328">大西洋</text>
+<text x="126" y="408" font-size="18" fill="#1f2328">メキシコ湾</text>
+<text x="40" y="80" font-size="15" fill="#1f2328">北アメリカ東部</text>
+
+<g data-step="1">
+<path d="M170,62 C176,120 196,170 220,226" fill="none" stroke="#2f6fd0" stroke-width="9" marker-end="url(#ab)"/>
+<text x="40" y="144" font-size="18" font-weight="bold" fill="#2f6fd0">冬：寒気が南下</text>
+<text x="40" y="168" font-size="15" fill="#1f2328">低温・年較差が大きい</text>
+</g>
+
+<g data-step="2">
+<path d="M190,388 C200,340 214,300 236,252" fill="none" stroke="#e0603a" stroke-width="9" marker-end="url(#ao)"/>
+<path d="M392,352 C350,320 318,300 286,286" fill="none" stroke="#e0603a" stroke-width="9" marker-end="url(#ao)"/>
+<text x="50" y="270" font-size="18" font-weight="bold" fill="#e0603a">夏：湿った空気</text>
+<text x="50" y="294" font-size="15" fill="#1f2328">夏に降水が多い</text>
+</g>
+
+<g data-step="3">
+<line x1="70" y1="216" x2="318" y2="216" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="70" cy="216" r="4" fill="#1f2328"/><circle cx="318" cy="216" r="4" fill="#1f2328"/>
+<text x="270" y="206" font-size="15" fill="#1f2328">断面</text>
+<!-- section -->
+<rect x="430" y="300" width="270" height="70" fill="#d8c7a3"/>
+<rect x="700" y="310" width="76" height="60" fill="#8fc1e3"/>
+<line x1="430" y1="300" x2="700" y2="300" stroke="#b89a6a" stroke-width="2"/>
+<text x="738" y="346" font-size="15" fill="#1f2328" text-anchor="middle">海</text>
+<text x="430" y="72" font-size="15" fill="#8a96a8">断面：内陸から沿岸まで</text>
+<path d="M776,98 L486,108 L486,102 L456,112 L486,122 L486,116 L776,126 Z" fill="#e0603a"/>
+<text x="770" y="150" font-size="15" fill="#e0603a" text-anchor="end">湿った空気</text>
+<g transform="translate(676,186) scale(1.2)" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"><path d="M-30,10 a14,14 0 0 1 6,-24 a18,18 0 0 1 32,-6 a14,14 0 0 1 22,14 a12,12 0 0 1 0,16 z"/></g><g transform="translate(622,196) scale(1.05)" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"><path d="M-30,10 a14,14 0 0 1 6,-24 a18,18 0 0 1 32,-6 a14,14 0 0 1 22,14 a12,12 0 0 1 0,16 z"/></g><line x1="662" y1="204" x2="658" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="674" y1="204" x2="670" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="686" y1="204" x2="682" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="698" y1="204" x2="694" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="606" y1="212" x2="602" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="618" y1="212" x2="614" y2="292" stroke="#4f8fc9" stroke-width="2.5"/><line x1="630" y1="212" x2="626" y2="292" stroke="#4f8fc9" stroke-width="2.5"/>
+<g transform="translate(560,206) scale(0.9)" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"><path d="M-30,10 a14,14 0 0 1 6,-24 a18,18 0 0 1 32,-6 a14,14 0 0 1 22,14 a12,12 0 0 1 0,16 z"/></g><line x1="542" y1="218" x2="538" y2="290" stroke="#4f8fc9" stroke-width="2.5"/><line x1="554" y1="218" x2="550" y2="290" stroke="#4f8fc9" stroke-width="2.5"/>
+<g transform="translate(478,214) scale(0.7)" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"><path d="M-30,10 a14,14 0 0 1 6,-24 a18,18 0 0 1 32,-6 a14,14 0 0 1 22,14 a12,12 0 0 1 0,16 z"/></g>
+</g>
+
+<g data-step="4">
+<text x="672" y="396" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">沿岸：多雨</text>
+<text x="490" y="396" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">内陸：少雨</text>
+<line x1="690" y1="416" x2="450" y2="416" stroke="#8a96a8" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="570" y="440" font-size="15" fill="#1f2328" text-anchor="middle">海から遠くなる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

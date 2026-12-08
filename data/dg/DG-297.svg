@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<g data-step="1">
+<text x="135" y="32" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">① 三圃式（中世）</text>
+<rect x="30" y="56" width="70" height="132" rx="0" fill="#ecd89a" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="65" y="112" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">冬麦</text>
+<text x="65" y="140" font-size="15" fill="#1f2328" text-anchor="middle">秋まき</text>
+<rect x="100" y="56" width="70" height="132" rx="0" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="135" y="112" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">夏麦</text>
+<text x="135" y="140" font-size="15" fill="#1f2328" text-anchor="middle">春まき</text>
+<rect x="170" y="56" width="70" height="132" rx="0" fill="#e9e4d8" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="205" y="112" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">休閑</text>
+<text x="205" y="140" font-size="15" fill="#1f2328" text-anchor="middle">放牧</text>
+<text x="135" y="222" font-size="15" fill="#1f2328" text-anchor="middle">毎年1区画ずつずらす</text>
+<text x="135" y="240" font-size="15" fill="#1f2328" text-anchor="middle">（3年で一巡）</text>
+</g>
+<g data-step="2">
+<text x="400" y="30" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">② ノーフォーク農法</text>
+<rect x="290" y="56" width="110" height="66" rx="0" fill="#ecd89a" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="345" y="96" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">小麦</text>
+<rect x="400" y="56" width="110" height="66" rx="0" fill="#86b46f" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="455" y="86" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">カブ</text>
+<text x="455" y="108" font-size="15" fill="#1f2328" text-anchor="middle">（飼料）</text>
+<rect x="400" y="122" width="110" height="66" rx="0" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="455" y="162" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">大麦</text>
+<rect x="290" y="122" width="110" height="66" rx="0" fill="#b5d59f" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="345" y="152" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">クローバー</text>
+<text x="345" y="174" font-size="15" fill="#1f2328" text-anchor="middle">（牧草）</text>
+<path d="M330,47 L470,47" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M520,80 L520,166" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M470,197 L330,197" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M280,166 L280,80" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="400" y="222" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">4年で一巡・休閑なし</text>
+<text x="400" y="240" font-size="15" fill="#1f2328" text-anchor="middle">小麦→カブ→大麦→クローバー</text>
+</g>
+<g data-step="3">
+<text x="690" y="32" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">③ 家畜が地力をつなぐ</text>
+<rect x="600" y="52" width="180" height="40" rx="8" fill="#eef6e8" stroke="#5d8a47" stroke-width="1.5"/>
+<text x="690" y="79" font-size="18" fill="#1f2328" text-anchor="middle">カブ・牧草</text>
+<line x1="690" y1="94" x2="690" y2="112" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="600" y="114" width="180" height="40" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="690" y="141" font-size="18" fill="#1f2328" text-anchor="middle">牛・豚を飼う</text>
+<line x1="690" y1="156" x2="690" y2="174" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="600" y="176" width="180" height="40" rx="8" fill="#fde3d8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="690" y="203" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">糞が肥料→地力</text>
+<path d="M598,196 C570,196 556,186 534,178" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M534,70 C560,68 575,72 596,72" fill="none" stroke="#5d8a47" stroke-width="3" marker-end="url(#av)"/>
+<text x="690" y="236" font-size="15" fill="#1f2328" text-anchor="middle">クローバーは土に窒素を補う</text>
+<text x="690" y="254" font-size="15" fill="#1f2328" text-anchor="middle">→麦の収量も上がる</text>
+</g>
+<g data-step="4">
+<text x="30" y="268" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">④ ヨーロッパを北から南へ切ると</text>
+<path d="M30,392 L455,392 L500,335 L525,302 L550,332 L605,392 L715,392 L715,430 L30,430 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<rect x="715" y="396" width="55" height="28" fill="#8fc1e3"/>
+<text x="742" y="388" font-size="15" fill="#2f6fd0" text-anchor="middle">地中海</text>
+<rect x="50" y="385" width="34" height="7" fill="#ecd89a"/>
+<rect x="92" y="385" width="34" height="7" fill="#86b46f"/>
+<rect x="134" y="385" width="34" height="7" fill="#ecd89a"/>
+<rect x="176" y="385" width="34" height="7" fill="#86b46f"/>
+<rect x="218" y="385" width="34" height="7" fill="#ecd89a"/>
+<rect x="260" y="385" width="34" height="7" fill="#86b46f"/>
+<rect x="302" y="385" width="34" height="7" fill="#ecd89a"/>
+<rect x="344" y="385" width="34" height="7" fill="#86b46f"/>
+<rect x="386" y="385" width="34" height="7" fill="#ecd89a"/>
+<text x="230" y="336" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">北・西部の平野</text>
+<text x="230" y="360" font-size="18" fill="#1f2328" text-anchor="middle">混合農業・酪農</text>
+<text x="525" y="268" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">アルプス：移牧</text>
+<text x="525" y="290" font-size="15" fill="#1f2328" text-anchor="middle">夏は高地の牧場へ</text>
+<path d="M470,386 Q470,350 506,328" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="452" y="356" font-size="15" fill="#e0603a" text-anchor="middle">夏</text>
+<path d="M546,328 Q578,350 582,386" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="594" y="342" font-size="15" fill="#2f6fd0" text-anchor="middle">冬</text>
+<line x1="625" y1="392" x2="625" y2="382" stroke="#7a5c3a" stroke-width="3"/>
+<circle cx="625" cy="377" r="8" fill="#86b46f"/>
+<line x1="650" y1="392" x2="650" y2="382" stroke="#7a5c3a" stroke-width="3"/>
+<circle cx="650" cy="377" r="8" fill="#86b46f"/>
+<line x1="675" y1="392" x2="675" y2="382" stroke="#7a5c3a" stroke-width="3"/>
+<circle cx="675" cy="377" r="8" fill="#86b46f"/>
+<line x1="700" y1="392" x2="700" y2="382" stroke="#7a5c3a" stroke-width="3"/>
+<circle cx="700" cy="377" r="8" fill="#86b46f"/>
+<text x="692" y="336" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">地中海沿岸</text>
+<text x="692" y="360" font-size="18" fill="#1f2328" text-anchor="middle">樹木作物＋冬作麦</text>
+<text x="40" y="424" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">北</text>
+<text x="700" y="424" font-size="18" fill="#1f2328" text-anchor="end" font-weight="bold">南</text>
+</g>
+<text x="786" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

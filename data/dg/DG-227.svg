@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b778a"/></marker>
+<pattern id="ice" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#9fc0dc" stroke-width="3"/></pattern>
+<clipPath id="cl"><rect x="20" y="84" width="420" height="316"/></clipPath>
+<clipPath id="cr"><rect x="460" y="84" width="315" height="316"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">北大西洋海流と不凍海域／オホーツク海の結氷</text>
+<text x="20" y="72" font-size="18" font-weight="bold" fill="#1f2328">① 北大西洋（冬）</text>
+<text x="460" y="72" font-size="18" font-weight="bold" fill="#1f2328">② オホーツク海（冬）</text>
+<g clip-path="url(#cl)">
+<rect x="20" y="84" width="420" height="316" fill="#8fc1e3"/>
+<path d="M20,400 L16,393 L20,382 L35,365 L35,351 L43,330 L58,319 L58,305 L73,296 L81,291 L93,295 L96,284 L79,270 L100,274 L114,249 L108,246 L112,235 L96,221 L89,207 L79,187 L58,182 L28,172 L20,168 L20,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M100,276 L123,283 L124,276 L114,250 L106,256 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M20,161 L31,161 L73,175 L89,144 L66,119 L39,102 L20,95 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M51,74 L73,81 L104,78 L116,98 L119,119 L131,133 L127,154 L135,175 L158,189 L165,182 L173,161 L184,151 L203,133 L238,119 L242,102 L253,84 L253,74 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M234,151 L242,144 L264,144 L274,153 L268,159 L253,166 L242,162 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M304,260 L331,253 L332,241 L326,235 L320,224 L318,206 L310,199 L306,199 L303,214 L306,224 L314,227 L314,236 L308,236 L308,246 L306,248 L313,250 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M287,248 L303,244 L303,232 L297,222 L287,230 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M289,351 L291,337 L292,312 L295,304 L319,306 L321,288 L316,279 L308,274 L320,269 L331,259 L341,249 L344,239 L358,235 L358,221 L357,210 L366,206 L366,214 L364,228 L379,232 L398,228 L406,221 L408,207 L417,207 L417,194 L440,191 L440,323 L436,323 L425,323 L413,330 L417,344 L412,354 L402,333 L398,316 L378,290 L373,291 L375,302 L396,328 L387,330 L387,344 L375,321 L366,309 L360,300 L349,309 L337,316 L326,339 L318,353 L304,358 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M287,400 L288,389 L300,372 L303,359 L318,364 L337,352 L364,349 L368,365 L364,375 L371,380 L383,384 L402,396 L440,393 L440,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M352,203 L347,196 L345,182 L345,172 L356,165 L364,158 L373,147 L379,137 L387,128 L398,121 L413,115 L425,112 L434,112 L440,119 L440,186 L425,187 L413,190 L406,184 L408,165 L421,154 L423,149 L410,150 L392,172 L391,182 L397,191 L389,210 L387,216 L379,221 L374,220 L373,215 L371,201 L366,194 L362,196 L356,203 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="20" y1="295" x2="440" y2="295" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="20" y1="119" x2="440" y2="119" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="6 4"/>
+</g>
+<rect x="20" y="84" width="420" height="316" fill="none" stroke="#8a96a8"/>
+<text x="436" y="290" font-size="15" fill="#1f2328" text-anchor="end" stroke="#8fc1e3" stroke-width="4" paint-order="stroke">北緯45°</text>
+<text x="26" y="135" font-size="15" fill="#1f2328" stroke="#8fc1e3" stroke-width="4" paint-order="stroke">北緯70°</text>
+<g clip-path="url(#cr)">
+<rect x="460" y="84" width="315" height="316" fill="#8fc1e3"/>
+<g data-step="4"><path d="M532,195 L559,137 L582,127 L658,130 L685,156 L676,206 L649,256 L613,307 L600,335 L590,338 L581,308 L582,256 L582,208 L573,190 L546,190 Z" fill="url(#ice)" stroke="#4f8fc9" stroke-width="1.5"/></g>
+<path d="M460,364 L478,354 L487,360 L510,345 L528,321 L554,278 L561,228 L563,209 L547,196 L528,203 L523,192 L507,189 L521,173 L536,160 L559,133 L582,123 L604,121 L626,123 L654,126 L676,123 L685,120 L698,91 L730,87 L739,106 L712,142 L698,156 L694,185 L698,228 L700,242 L716,215 L730,199 L748,173 L757,164 L752,144 L766,116 L775,113 L775,84 L460,84 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M566,314 L573,307 L582,311 L579,292 L573,268 L579,233 L580,213 L574,195 L570,195 L570,213 L565,235 L569,271 L567,292 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M550,378 L561,374 L559,364 L580,371 L600,357 L597,348 L595,343 L588,343 L568,322 L564,325 L566,343 L562,354 L554,353 L549,363 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M549,400 L550,383 L563,380 L564,393 L568,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="608" cy="343" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="622" cy="325" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="640" cy="311" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="658" cy="292" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="676" cy="278" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="690" cy="261" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<circle cx="696" cy="249" r="3" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="460" y1="328" x2="775" y2="328" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="6 4"/>
+</g>
+<rect x="460" y="84" width="315" height="316" fill="none" stroke="#8a96a8"/>
+<text x="771" y="323" font-size="15" fill="#1f2328" text-anchor="end" stroke="#8fc1e3" stroke-width="4" paint-order="stroke">北緯45°</text>
+<text x="510" y="366" font-size="18" fill="#1f2328" text-anchor="middle">北海道</text>
+<line x1="528" y1="363" x2="554" y2="358" stroke="#1f2328" stroke-width="1.2"/>
+<g data-step="1">
+<path d="M20,393 L31,372 L47,347 L89,326 L154,302 L211,267 L257,232 L295,196 L333,168 L364,140 L398,109" fill="none" stroke="#e0603a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ao)"/>
+<text x="120" y="370" font-size="18" font-weight="bold" fill="#e0603a">暖流：メキシコ湾流</text>
+<text x="120" y="392" font-size="18" font-weight="bold" fill="#e0603a">→北大西洋海流</text>
+</g>
+<g data-step="2">
+<line x1="165" y1="221" x2="242" y2="200" stroke="#6b778a" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="188" y1="253" x2="272" y2="239" stroke="#6b778a" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="272" y1="182" x2="341" y2="177" stroke="#6b778a" stroke-width="3" marker-end="url(#ag)"/>
+<text x="146" y="215" font-size="18" font-weight="bold" fill="#4a5568" text-anchor="end" stroke="#8fc1e3" stroke-width="4" paint-order="stroke">偏西風</text>
+<text x="300" y="300" font-size="15" fill="#1f2328" stroke="#d8c7a3" stroke-width="0"></text>
+</g>
+<g data-step="3">
+<circle cx="337" cy="133" r="22" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="307" y="123" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end" stroke="#8fc1e3" stroke-width="5" paint-order="stroke">ノルウェー沖</text>
+<text x="307" y="145" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end" stroke="#8fc1e3" stroke-width="5" paint-order="stroke">冬も凍らない</text>
+</g>
+<g data-step="4">
+<path d="M487,239 L514,231 L536,222 L555,215" fill="none" stroke="#4f8fc9" stroke-width="3"/>
+<text x="503" y="251" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#d8c7a3" stroke-width="4" paint-order="stroke">アムール川</text>
+<text x="503" y="268" font-size="15" fill="#2f6fd0" text-anchor="middle" stroke="#d8c7a3" stroke-width="4" paint-order="stroke">淡水が流入</text>
+<line x1="514" y1="106" x2="564" y2="149" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="469" y="98" font-size="15" fill="#2f6fd0" stroke="#d8c7a3" stroke-width="4" paint-order="stroke">寒気</text>
+<path d="M595,213 L598,271 L595,311" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="636" y="190" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">結氷</text>
+<text x="770" y="374" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end" stroke="#8fc1e3" stroke-width="5" paint-order="stroke">流氷が</text>
+<text x="770" y="394" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end" stroke="#8fc1e3" stroke-width="5" paint-order="stroke">北海道へ</text>
+</g>
+<g data-step="5"><text x="20" y="424" font-size="15" fill="#1f2328">北緯70°付近でも凍らない海と、北緯45°付近でも凍る海。緯度だけでは決まらない</text></g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

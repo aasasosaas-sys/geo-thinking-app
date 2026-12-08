@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">ヨーロッパのムスリム人口と移民</text>
+<!-- map base -->
+<rect x="14" y="46" width="516" height="392" rx="8" fill="#8fc1e3" opacity="0.35"/>
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2">
+<path d="M29,337 L61,350 L110,312 L146,259 L191,246 L228,288 L254,325 L266,312 L280,302 L252,266 L232,236 L262,262 L292,302 L308,337 L322,318 L344,294 L371,287 L362,250 L425,219 L530,212 L530,50 L330,50 L300,100 L272,119 L218,125 L200,112 L195,87 L182,90 L182,125 L150,144 L128,162 L79,194 L106,225 L104,257 L29,262 Z"/>
+<path d="M65,175 L124,160 L110,137 L83,69 L61,87 L83,125 L65,150 Z"/>
+<path d="M14,438 L14,400 L20,380 L56,352 L137,340 L200,335 L209,387 L245,394 L281,419 L330,410 L389,409 L400,420 L425,387 L434,344 L362,341 L348,312 L344,300 L371,292 L425,275 L513,281 L530,281 L530,438 Z"/>
+</g>
+<text x="330" y="150" font-size="18" fill="#1f2328">ヨーロッパ</text>
+<text x="290" y="378" font-size="15" fill="#4f8fc9">地中海</text>
+
+<!-- step1: North Africa -> France -->
+<g data-step="1">
+<path d="M128,162 L150,150 L178,165 L186,205 L176,228 L191,246 L146,259 L104,257 L106,225 L79,194 L110,188 Z" fill="#e0603a" opacity="0.45" stroke="#e0603a" stroke-width="1.5"/>
+<text x="106" y="222" font-size="18" font-weight="bold" fill="#1f2328">フランス</text>
+<text x="40" y="412" font-size="18" font-weight="bold" fill="#1f2328">北アフリカ</text>
+<path d="M120,392 C126,350 132,300 136,262" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<rect x="548" y="56" width="236" height="64" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="560" y="82" font-size="18" font-weight="bold" fill="#1f2328">北アフリカ → フランス</text>
+<text x="560" y="106" font-size="15" fill="#1f2328">旧植民地から移住</text>
+</g>
+
+<!-- step2: Turkey -> Germany -->
+<g data-step="2">
+<path d="M150,144 L182,125 L218,125 L232,160 L230,198 L186,205 L178,165 Z" fill="#2f6fd0" opacity="0.55" stroke="#2f6fd0" stroke-width="1.5"/>
+<line x1="206" y1="150" x2="234" y2="104" stroke="#1f2328" stroke-width="1.2"/>
+<text x="236" y="98" font-size="18" font-weight="bold" fill="#1f2328">ドイツ</text>
+<text x="420" y="326" font-size="18" font-weight="bold" fill="#1f2328">トルコ</text>
+<path d="M405,306 C340,250 290,200 238,182" fill="none" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<rect x="548" y="130" width="236" height="64" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="560" y="156" font-size="18" font-weight="bold" fill="#1f2328">トルコ → ドイツ</text>
+<text x="560" y="180" font-size="15" fill="#1f2328">労働者として受け入れ</text>
+</g>
+
+<!-- step3: settlement, family reunification -->
+<g data-step="3">
+<g fill="#1f2328"><path d="M128,240 l8,-8 l8,8 v8 h-16 z"/><path d="M148,240 l8,-8 l8,8 v8 h-16 z"/><path d="M198,186 l8,-8 l8,8 v8 h-16 z"/><path d="M218,186 l8,-8 l8,8 v8 h-16 z"/></g>
+<line x1="666" y1="196" x2="666" y2="218" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="548" y="222" width="236" height="64" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="560" y="248" font-size="18" font-weight="bold" fill="#1f2328">定住・家族の呼び寄せ</text>
+<text x="560" y="272" font-size="15" fill="#1f2328">2世・3世が受入国で育つ</text>
+</g>
+
+<!-- step4: religious composition -->
+<g data-step="4">
+<line x1="666" y1="288" x2="666" y2="310" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="548" y="314" width="236" height="104" rx="8" fill="#fdeee8" stroke="#e0603a" stroke-width="2"/>
+<text x="560" y="342" font-size="18" font-weight="bold" fill="#1f2328">受入国の宗教構成が変化</text>
+<text x="560" y="368" font-size="18" fill="#1f2328">仏・独などでムスリムが</text>
+<text x="560" y="394" font-size="18" font-weight="bold" fill="#e0603a">一定の割合を占める</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

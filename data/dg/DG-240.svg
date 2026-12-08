@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<linearGradient id="g1" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#d9ecf8"/><stop offset="1" stop-color="#2c5a8a"/></linearGradient>
+<clipPath id="cp2"><rect x="280" y="90" width="240" height="162" rx="8"/></clipPath>
+<clipPath id="cp3"><rect x="536" y="90" width="240" height="162" rx="8"/></clipPath>
+<clipPath id="cp4"><rect x="24" y="296" width="200" height="132"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">陰影起伏図は「形」から地形をつくった力を読む</text>
+<!-- panel 1 -->
+<g data-step="1">
+<rect x="24" y="56" width="240" height="196" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="36" y="80" font-size="18" font-weight="bold" fill="#1f2328">① 濃淡と陰影</text>
+<rect x="40" y="92" width="208" height="20" fill="url(#g1)"/>
+<text x="40" y="132" font-size="15" fill="#1f2328">浅い</text>
+<text x="248" y="132" font-size="15" fill="#1f2328" text-anchor="end">深い</text>
+<path d="M167,167 A32,32 0 0,0 121,213 Z" fill="#efe6d2"/>
+<path d="M167,167 A32,32 0 0,1 121,213 Z" fill="#7d6644"/>
+<circle cx="144" cy="190" r="32" fill="none" stroke="#1f2328" stroke-width="1"/>
+<text x="40" y="186" font-size="15" fill="#1f2328">明るい面</text>
+<text x="248" y="206" font-size="15" fill="#1f2328" text-anchor="end">陰の面</text>
+<text x="144" y="240" font-size="15" fill="#1f2328" text-anchor="middle">陰影で立体に見える</text>
+</g>
+<!-- panel 2 -->
+<g data-step="2">
+<text x="292" y="80" font-size="18" font-weight="bold" fill="#1f2328">② 海底</text>
+<g clip-path="url(#cp2)">
+<rect x="280" y="90" width="240" height="162" fill="#6fa6d6"/>
+<ellipse cx="326" cy="140" rx="26" ry="20" fill="#d9ecf8"/>
+<path d="M490,90 Q470,150 492,252 L506,252 Q486,150 506,90 Z" fill="#1f3f66"/>
+</g>
+<rect x="280" y="90" width="240" height="162" rx="8" fill="none" stroke="#8a96a8"/>
+<rect x="280" y="56" width="240" height="196" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="326" y="188" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">島・海山</text>
+<text x="326" y="210" font-size="15" fill="#1f2328" text-anchor="middle">明るい塊</text>
+<text x="466" y="126" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">海溝</text>
+<text x="466" y="148" font-size="15" fill="#1f2328" text-anchor="end">細長く暗い溝</text>
+</g>
+<!-- panel 3 volcano -->
+<g data-step="3">
+<rect x="536" y="56" width="240" height="196" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="548" y="80" font-size="18" font-weight="bold" fill="#1f2328">③ 火山</text>
+<circle cx="656" cy="150" r="54" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<g stroke="#7d6644" stroke-width="2.5" stroke-linecap="round">
+<line x1="656" y1="134" x2="656" y2="98"/><line x1="656" y1="166" x2="656" y2="202"/>
+<line x1="640" y1="150" x2="604" y2="150"/><line x1="672" y1="150" x2="708" y2="150"/>
+<line x1="645" y1="139" x2="620" y2="114"/><line x1="667" y1="139" x2="692" y2="114"/>
+<line x1="645" y1="161" x2="620" y2="186"/><line x1="667" y1="161" x2="692" y2="186"/>
+</g>
+<circle cx="656" cy="150" r="10" fill="#7d6644"/>
+<text x="656" y="234" font-size="18" fill="#1f2328" text-anchor="middle">円錐形・火口・放射状の谷</text>
+</g>
+<!-- panel 4 glacier -->
+<g data-step="4">
+<rect x="24" y="262" width="360" height="172" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="36" y="286" font-size="18" font-weight="bold" fill="#1f2328">④ 氷河地形（山岳）</text>
+<g clip-path="url(#cp4)">
+<rect x="24" y="296" width="200" height="132" fill="#b89a6a"/>
+<g fill="none" stroke="#efe6d2" stroke-linecap="round">
+<path d="M60,428 Q90,380 120,350 Q140,330 150,300" stroke-width="22"/>
+<path d="M112,358 Q80,335 52,310" stroke-width="13"/>
+<path d="M135,336 Q170,325 205,312" stroke-width="13"/>
+<path d="M88,392 Q130,395 190,388" stroke-width="13"/>
+</g>
+<g fill="none" stroke="#1f2328" stroke-width="2" stroke-linejoin="miter">
+<path d="M48,350 L70,340 L84,360 L100,372 L66,410"/>
+<path d="M150,354 L172,346 L196,352 L214,346"/>
+<path d="M92,320 L104,304 L118,322 L126,304"/>
+</g>
+</g>
+<text x="236" y="330" font-size="18" fill="#1f2328">広い谷底の谷が</text>
+<text x="236" y="354" font-size="18" fill="#1f2328">枝分かれする</text>
+<text x="236" y="400" font-size="18" fill="#1f2328">谷の間は鋭い稜線</text>
+<line x1="234" y1="394" x2="200" y2="350" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<!-- panel 5 monadnock -->
+<g data-step="5">
+<rect x="416" y="262" width="360" height="172" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="428" y="286" font-size="18" font-weight="bold" fill="#1f2328">⑤ 残丘（安定陸塊）</text>
+<rect x="428" y="298" width="160" height="86" rx="4" fill="#efe6d2"/>
+<path d="M496,328 L512,318 L528,324 L534,340 L522,354 L502,352 L492,340 Z" fill="#7d6644"/>
+<path d="M428,418 L490,418 L500,396 L512,388 L526,392 L534,418 L588,418" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="432" y="408" font-size="15" fill="#8a96a8">断面</text>
+<text x="600" y="330" font-size="18" fill="#1f2328">平らな面の上に</text>
+<text x="600" y="354" font-size="18" fill="#1f2328">ぽつんと孤立した</text>
+<text x="600" y="378" font-size="18" fill="#1f2328">岩山＝残丘</text>
+</g>
+<text x="790" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

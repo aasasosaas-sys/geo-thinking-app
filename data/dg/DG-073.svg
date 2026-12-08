@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<symbol id="fac" viewBox="0 0 80 50"><path d="M0,50 L0,22 L20,10 L20,22 L40,10 L40,22 L60,10 L60,0 L70,0 L70,50 Z" fill="#8a96a8"/><rect x="8" y="32" width="10" height="10" fill="#fbfaf6"/><rect x="30" y="32" width="10" height="10" fill="#fbfaf6"/><rect x="50" y="32" width="10" height="10" fill="#fbfaf6"/></symbol>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">繊維工場は賃金の安い所へ移る</text>
+
+<!-- ground & sea -->
+<rect x="20" y="268" width="455" height="14" fill="#d8c7a3"/>
+<rect x="475" y="268" width="50" height="14" fill="#8fc1e3"/>
+<rect x="525" y="268" width="255" height="14" fill="#d8c7a3"/>
+<text x="248" y="306" font-size="15" fill="#8a96a8" text-anchor="middle">日本</text>
+<text x="652" y="306" font-size="15" fill="#8a96a8" text-anchor="middle">海外</text>
+<line x1="500" y1="56" x2="500" y2="290" stroke="#8a96a8" stroke-dasharray="4 5"/>
+
+<!-- wage label -->
+<text x="400" y="64" font-size="15" fill="#1f2328" text-anchor="end">棒の高さ＝賃金の水準</text>
+
+<!-- step1: city -->
+<g data-step="1">
+<rect x="70" y="80" width="34" height="132" fill="#e0603a"/>
+<text x="87" y="74" font-size="15" fill="#e0603a" text-anchor="middle">高</text>
+<use href="#fac" x="110" y="218" width="80" height="50"/>
+<text x="120" y="98" font-size="18" font-weight="bold" fill="#1f2328">① 都市部</text>
+<text x="120" y="122" font-size="15" fill="#1f2328">大阪・愛知</text>
+<text x="120" y="144" font-size="15" fill="#1f2328">港と大消費地</text>
+<text x="120" y="164" font-size="15" fill="#1f2328">→ 綿紡績が発達</text>
+</g>
+
+<!-- step2: rural -->
+<g data-step="2">
+<rect x="296" y="142" width="34" height="70" fill="#e0a03a"/>
+<text x="313" y="136" font-size="15" fill="#1f2328" text-anchor="middle">中</text>
+<use href="#fac" x="340" y="218" width="80" height="50"/>
+<text x="346" y="160" font-size="18" font-weight="bold" fill="#1f2328">② 農村部</text>
+<path d="M196,244 L330,244" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="208" y="236" font-size="15" fill="#1f2328">1960〜70年代</text>
+</g>
+
+<!-- step3: overseas -->
+<g data-step="3">
+<rect x="560" y="186" width="34" height="26" fill="#2f6fd0"/>
+<text x="577" y="180" font-size="15" fill="#2f6fd0" text-anchor="middle">低</text>
+<use href="#fac" x="610" y="218" width="80" height="50"/>
+<text x="604" y="132" font-size="18" font-weight="bold" fill="#1f2328">③ 海外</text>
+<text x="604" y="156" font-size="15" fill="#1f2328">賃金の安い国</text>
+<path d="M426,244 L600,244" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="432" y="236" font-size="15" fill="#1f2328">1985年以降の円高</text>
+</g>
+
+<!-- step4: imports -->
+<g data-step="4">
+<path d="M650,316 C600,350 420,350 300,326" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="560" y="372" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="middle">④ 安い輸入品が流入</text>
+<text x="40" y="346" font-size="18" fill="#1f2328" font-weight="bold">国内の事業所数が激減</text>
+</g>
+
+<!-- step5: survival -->
+<g data-step="5">
+<rect x="20" y="380" width="460" height="56" rx="8" fill="#fbfaf6" stroke="#86b46f" stroke-width="2.5"/>
+<text x="34" y="404" font-size="18" font-weight="bold" fill="#1f2328">⑤ 産地は素材を変えて生き残る</text>
+<text x="34" y="427" font-size="15" fill="#1f2328">北陸：絹織物 → 化学繊維織物 → 炭素繊維など高機能素材</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

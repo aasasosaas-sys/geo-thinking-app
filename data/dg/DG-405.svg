@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">発電構成の変化の向き（中国・日本・ドイツ）</text>
+<g font-size="18" fill="#1f2328">
+<rect x="24" y="47" width="16" height="16" fill="#8a96a8"/><text x="46" y="62">火力</text>
+<rect x="102" y="47" width="16" height="16" fill="#e0603a"/><text x="124" y="62">原子力</text>
+<rect x="198" y="47" width="16" height="16" fill="#4f8fc9"/><text x="220" y="62">水力</text>
+<rect x="276" y="47" width="16" height="16" fill="#86b46f"/><text x="298" y="62">再エネ（水力以外）</text>
+</g>
+<text x="776" y="62" font-size="15" fill="#8a96a8" text-anchor="end">縦軸は発電量（国ごとに目盛りが違う）</text>
+<g data-step="1">
+<text x="48" y="100" font-size="20" font-weight="bold" fill="#1f2328">中国</text>
+<path d="M48.0,304.4 L91.5,283.4 L135.0,253.7 L178.4,235.2 L221.9,211.3 L248.0,191.3 L248.0,330.0 L221.9,330.0 L178.4,330.0 L135.0,330.0 L91.5,330.0 L48.0,330.0 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M48.0,304.1 L91.5,282.3 L135.0,251.8 L178.4,231.2 L221.9,202.5 L248.0,180.6 L248.0,191.3 L221.9,211.3 L178.4,235.2 L135.0,253.7 L91.5,283.4 L48.0,304.4 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M48.0,299.1 L91.5,273.2 L135.0,235.6 L178.4,206.2 L221.9,172.4 L248.0,152.8 L248.0,180.6 L221.9,202.5 L178.4,231.2 L135.0,251.8 L91.5,282.3 L48.0,304.1 Z" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M48.0,299.1 L91.5,273.2 L135.0,234.6 L178.4,198.3 L221.9,152.9 L248.0,116.5 L248.0,152.8 L221.9,172.4 L178.4,206.2 L135.0,235.6 L91.5,273.2 L48.0,299.1 Z" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/>
+<line x1="48" y1="330" x2="262" y2="330" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="48" y1="330" x2="48" y2="112" stroke="#1f2328" stroke-width="1.5"/>
+<text x="48" y="350" font-size="15" fill="#1f2328">2000年</text>
+<text x="248" y="350" font-size="15" fill="#1f2328" text-anchor="end">2023年</text>
+<text x="148" y="378" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">全体が大きく膨らむ</text>
+<text x="148" y="400" font-size="15" fill="#1f2328" text-anchor="middle">石炭火力中心で再エネも増加</text>
+</g>
+<g data-step="2">
+<text x="300" y="100" font-size="20" font-weight="bold" fill="#1f2328">日本</text>
+<path d="M300.0,213.6 L343.5,198.4 L387.0,196.3 L395.7,186.1 L404.3,160.9 L421.7,166.0 L439.1,176.6 L473.9,193.8 L500.0,207.2 L500.0,330.0 L473.9,330.0 L439.1,330.0 L421.7,330.0 L404.3,330.0 L395.7,330.0 L387.0,330.0 L343.5,330.0 L300.0,330.0 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M300.0,156.4 L343.5,139.9 L387.0,142.0 L395.7,150.1 L404.3,157.0 L421.7,166.0 L439.1,172.8 L473.9,186.5 L500.0,192.9 L500.0,207.2 L473.9,193.8 L439.1,176.6 L421.7,166.0 L404.3,160.9 L395.7,186.1 L387.0,196.3 L343.5,198.4 L300.0,213.6 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M300.0,141.2 L343.5,123.2 L387.0,125.3 L395.7,134.2 L404.3,141.4 L421.7,150.7 L439.1,157.9 L473.9,172.0 L500.0,178.7 L500.0,192.9 L473.9,186.5 L439.1,172.8 L421.7,166.0 L404.3,157.0 L395.7,150.1 L387.0,142.0 L343.5,139.9 L300.0,156.4 Z" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M300.0,139.2 L343.5,121.1 L387.0,121.1 L395.7,130.2 L404.3,135.6 L421.7,139.2 L439.1,142.9 L473.9,148.3 L500.0,152.0 L500.0,178.7 L473.9,172.0 L439.1,157.9 L421.7,150.7 L404.3,141.4 L395.7,134.2 L387.0,125.3 L343.5,123.2 L300.0,141.2 Z" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/>
+<line x1="300" y1="330" x2="514" y2="330" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="300" y1="330" x2="300" y2="112" stroke="#1f2328" stroke-width="1.5"/>
+<text x="300" y="350" font-size="15" fill="#1f2328">2000年</text>
+<text x="500" y="350" font-size="15" fill="#1f2328" text-anchor="end">2023年</text>
+<line x1="395.7" y1="108" x2="395.7" y2="330" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="395.7" y="350" font-size="15" fill="#1f2328" text-anchor="middle">2011年</text>
+<text x="400" y="378" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">原子力が急減→火力で補う</text>
+<text x="400" y="400" font-size="15" fill="#1f2328" text-anchor="middle">その後は再エネ・再稼働が増加</text>
+</g>
+<g data-step="3">
+<text x="552" y="100" font-size="20" font-weight="bold" fill="#1f2328">ドイツ</text>
+<path d="M552.0,209.1 L595.5,202.8 L639.0,206.8 L682.4,213.3 L725.9,249.6 L752.0,258.1 L752.0,330.0 L725.9,330.0 L682.4,330.0 L639.0,330.0 L595.5,330.0 L552.0,330.0 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M552.0,155.2 L595.5,151.1 L639.0,162.4 L682.4,184.1 L725.9,229.5 L752.0,258.1 L752.0,258.1 L725.9,249.6 L682.4,213.3 L639.0,206.8 L595.5,202.8 L552.0,209.1 Z" fill="#e0603a" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M552.0,147.8 L595.5,145.1 L639.0,156.3 L682.4,177.9 L725.9,224.0 L752.0,251.5 L752.0,258.1 L725.9,229.5 L682.4,184.1 L639.0,162.4 L595.5,151.1 L552.0,155.2 Z" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1"/>
+<path d="M552.0,144.1 L595.5,131.2 L639.0,128.0 L682.4,121.6 L725.9,147.3 L752.0,166.5 L752.0,251.5 L725.9,224.0 L682.4,177.9 L639.0,156.3 L595.5,145.1 L552.0,147.8 Z" fill="#86b46f" stroke="#fbfaf6" stroke-width="1"/>
+<line x1="552" y1="330" x2="766" y2="330" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="552" y1="330" x2="552" y2="112" stroke="#1f2328" stroke-width="1.5"/>
+<text x="552" y="350" font-size="15" fill="#1f2328">2000年</text>
+<text x="752" y="350" font-size="15" fill="#1f2328" text-anchor="end">2023年</text>
+<text x="652" y="378" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">原子力が減り2023年にゼロ</text>
+<text x="652" y="400" font-size="15" fill="#1f2328" text-anchor="middle">再エネが拡大し火力は減少</text>
+</g>
+<g data-step="4">
+<rect x="24" y="410" width="680" height="32" rx="8" fill="#2f6fd0" fill-opacity="0.12" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="364" y="432" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">量の大きさより「どの電源が増えた・減ったか」の向きで判別</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

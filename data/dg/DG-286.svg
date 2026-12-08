@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">気候でちがう土：分解の速さが腐植の厚さを決める</text>
+
+<!-- axis -->
+<text x="40" y="62" font-size="16" fill="#2f6fd0">高緯度・低温</text>
+<text x="590" y="62" font-size="16" fill="#e0603a" text-anchor="end">低緯度・高温多湿</text>
+<line x1="150" y1="57" x2="450" y2="57" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="40" y="86" font-size="15" fill="#2f6fd0">分解が遅い</text>
+<text x="590" y="86" font-size="15" fill="#e0603a" text-anchor="end">分解が速い</text>
+<line x1="30" y1="150" x2="600" y2="150" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+
+<!-- step1: tundra + podzol -->
+<g data-step="1">
+<path d="M48,150 Q56,138 64,150 M74,150 Q82,140 90,150 M100,150 Q108,138 116,150 M124,150 Q132,140 138,150" fill="#86b46f" stroke="#86b46f" stroke-width="2"/>
+<rect x="40" y="150" width="100" height="30" fill="#5e4a35"/>
+<rect x="40" y="180" width="100" height="180" fill="#a9b4c2"/>
+<text x="90" y="171" font-size="15" fill="#ffffff" text-anchor="middle">泥炭・腐植</text>
+<text x="90" y="270" font-size="15" fill="#1f2328" text-anchor="middle">永久凍土</text>
+<text x="90" y="386" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ツンドラ土</text>
+<text x="90" y="408" font-size="15" fill="#1f2328" text-anchor="middle">寒帯</text>
+
+<g fill="#5f9448">
+<path d="M205,150 L218,104 L231,150 Z"/><path d="M228,150 L241,98 L254,150 Z"/><path d="M251,150 L264,106 L277,150 Z"/>
+</g>
+<rect x="190" y="150" width="100" height="38" fill="#3b3128"/>
+<rect x="190" y="188" width="100" height="50" fill="#e8e4dc"/>
+<rect x="190" y="238" width="100" height="56" fill="#b07a4a"/>
+<rect x="190" y="294" width="100" height="66" fill="#d8c7a3"/>
+<text x="240" y="174" font-size="15" fill="#ffffff" text-anchor="middle">厚い腐植</text>
+<text x="240" y="211" font-size="15" fill="#1f2328" text-anchor="middle">灰白色の</text>
+<text x="240" y="229" font-size="15" fill="#1f2328" text-anchor="middle">溶脱層</text>
+<text x="240" y="271" font-size="15" fill="#ffffff" text-anchor="middle">集積層</text>
+<text x="240" y="386" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ポドゾル</text>
+<text x="240" y="408" font-size="15" fill="#1f2328" text-anchor="middle">亜寒帯・酸性</text>
+</g>
+
+<!-- step2: grassland black soil -->
+<g data-step="2">
+<g stroke="#86b46f" stroke-width="3" fill="none">
+<path d="M352,150 L348,128 M356,150 L358,124 M360,150 L366,130"/><path d="M382,150 L378,126 M386,150 L388,122 M390,150 L396,128"/><path d="M412,150 L408,128 M416,150 L418,124 M420,150 L426,130"/>
+</g>
+<rect x="340" y="150" width="100" height="120" fill="#3b3128"/>
+<rect x="340" y="270" width="100" height="90" fill="#d8c7a3"/>
+<text x="390" y="206" font-size="15" fill="#ffffff" text-anchor="middle">非常に厚い</text>
+<text x="390" y="225" font-size="15" fill="#ffffff" text-anchor="middle">腐植層</text>
+<text x="390" y="386" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">黒土・栗色土</text>
+<text x="390" y="408" font-size="15" fill="#1f2328" text-anchor="middle">温帯〜乾燥帯の草原</text>
+</g>
+
+<!-- step3: laterite -->
+<g data-step="3">
+<g stroke="#8a6d45" stroke-width="5"><line x1="515" y1="150" x2="515" y2="112"/><line x1="560" y1="150" x2="560" y2="108"/></g>
+<ellipse cx="515" cy="106" rx="24" ry="16" fill="#5f9448"/><ellipse cx="560" cy="102" rx="26" ry="16" fill="#5f9448"/><ellipse cx="538" cy="120" rx="20" ry="12" fill="#86b46f"/>
+<rect x="490" y="150" width="100" height="7" fill="#3b3128"/>
+<rect x="490" y="157" width="100" height="203" fill="#c0563a"/>
+<text x="540" y="200" font-size="15" fill="#ffffff" text-anchor="middle">腐植はうすい</text>
+<text x="540" y="250" font-size="15" fill="#ffffff" text-anchor="middle">鉄・アルミの</text>
+<text x="540" y="269" font-size="15" fill="#ffffff" text-anchor="middle">酸化物が残る</text>
+<text x="540" y="386" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ラトソル</text>
+<text x="540" y="408" font-size="15" fill="#1f2328" text-anchor="middle">熱帯・赤色</text>
+</g>
+
+<!-- step4: carbon storage bars -->
+<g data-step="4">
+<rect x="298" y="132" width="16" height="18" fill="#86b46f"/>
+<rect x="316" y="150" width="16" height="110" fill="#8a6d45"/>
+<rect x="596" y="95" width="16" height="55" fill="#86b46f"/>
+<rect x="614" y="150" width="16" height="55" fill="#8a6d45"/>
+<text x="642" y="116" font-size="18" font-weight="bold" fill="#1f2328">炭素の置き場</text>
+<rect x="642" y="130" width="14" height="14" fill="#86b46f"/><text x="662" y="143" font-size="15" fill="#1f2328">植物体</text>
+<rect x="642" y="152" width="14" height="14" fill="#8a6d45"/><text x="662" y="165" font-size="15" fill="#1f2328">土壌</text>
+<text x="642" y="194" font-size="15" fill="#1f2328">亜寒帯：土壌が大半</text>
+<text x="642" y="216" font-size="15" fill="#1f2328">熱帯雨林：ほぼ半々</text>
+</g>
+
+<!-- step5: intrazonal soils -->
+<g data-step="5">
+<rect x="634" y="250" width="146" height="164" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="707" y="276" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">例外：間帯土壌</text>
+<text x="710" y="297" font-size="15" fill="#1f2328" text-anchor="middle">母岩で決まる</text>
+<text x="710" y="328" font-size="18" fill="#c0563a" text-anchor="middle">テラロッサ</text>
+<text x="710" y="348" font-size="15" fill="#1f2328" text-anchor="middle">石灰岩が母岩</text>
+<text x="710" y="380" font-size="18" fill="#3b3128" text-anchor="middle">レグール</text>
+<text x="710" y="400" font-size="15" fill="#1f2328" text-anchor="middle">玄武岩が母岩</text>
+</g>
+
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

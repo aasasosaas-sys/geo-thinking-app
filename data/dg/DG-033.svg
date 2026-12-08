@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">財の次数・購買圏と店舗立地</text>
+
+<!-- base map (always visible) -->
+<rect x="20" y="58" width="520" height="375" rx="8" fill="#f3eee1" stroke="#d8c7a3"/>
+<!-- residential -->
+<g fill="#e4dcc4" stroke="#b89a6a" stroke-width="1">
+<rect x="45" y="85" width="140" height="90" rx="6"/>
+<rect x="45" y="300" width="150" height="100" rx="6"/>
+<rect x="225" y="340" width="125" height="72" rx="6"/>
+</g>
+<g font-size="15" fill="#8a96a8"><text x="55" y="105">住宅地</text><text x="55" y="320">住宅地</text><text x="235" y="360">住宅地</text></g>
+<!-- CBD -->
+<rect x="185" y="200" width="110" height="70" rx="6" fill="#f6d2c3" stroke="#e0603a"/>
+<text x="240" y="222" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">都心</text>
+<!-- railway -->
+<line x1="20" y1="245" x2="540" y2="245" stroke="#1f2328" stroke-width="6"/>
+<line x1="20" y1="245" x2="540" y2="245" stroke="#ffffff" stroke-width="3" stroke-dasharray="14 14"/>
+<rect x="225" y="238" width="30" height="14" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="240" y="290" text-anchor="middle" font-size="15" fill="#1f2328">駅</text>
+<text x="30" y="236" font-size="15" fill="#1f2328">鉄道</text>
+<!-- arterial road -->
+<line x1="440" y1="58" x2="440" y2="433" stroke="#8a96a8" stroke-width="12"/>
+<text x="455" y="400" font-size="15" fill="#1f2328">郊外の</text>
+<text x="455" y="420" font-size="15" fill="#1f2328">幹線道路</text>
+
+<!-- step1: convenience stores (lowest order) -->
+<g data-step="1">
+<circle cx="150" cy="140" r="26" fill="#86b46f" fill-opacity="0.3" stroke="#3f7a2a" stroke-width="2"/>
+<circle cx="150" cy="140" r="5" fill="#3f7a2a"/>
+<circle cx="125" cy="360" r="26" fill="#86b46f" fill-opacity="0.3" stroke="#3f7a2a" stroke-width="2"/>
+<circle cx="125" cy="360" r="5" fill="#3f7a2a"/>
+<circle cx="300" cy="380" r="26" fill="#86b46f" fill-opacity="0.3" stroke="#3f7a2a" stroke-width="2"/>
+<circle cx="300" cy="380" r="5" fill="#3f7a2a"/>
+<text x="55" y="195" font-size="18" font-weight="bold" fill="#3f7a2a">コンビニ</text>
+<!-- legend row -->
+<circle cx="578" cy="104" r="7" fill="#86b46f" fill-opacity="0.4" stroke="#3f7a2a" stroke-width="2"/>
+<text x="596" y="110" font-size="18" font-weight="bold" fill="#3f7a2a">最寄品</text>
+<text x="596" y="131" font-size="15" fill="#1f2328">日用品・食品／圏 小</text>
+</g>
+
+<!-- step2: department store -->
+<g data-step="2">
+<circle cx="240" cy="235" r="72" fill="#e0603a" fill-opacity="0.08" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="240" y="152" text-anchor="middle" font-size="18" font-weight="bold" fill="#e0603a">百貨店</text>
+<circle cx="578" cy="160" r="12" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="2"/>
+<text x="596" y="166" font-size="18" font-weight="bold" fill="#e0603a">買回り品</text>
+<text x="596" y="187" font-size="15" fill="#1f2328">衣料・高級品／圏 中</text>
+</g>
+
+<!-- step3: roadside GMS / furniture / electronics -->
+<g data-step="3">
+<circle cx="440" cy="185" r="105" fill="#2f6fd0" fill-opacity="0.07" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="10 6"/>
+<rect x="452" y="160" width="40" height="26" fill="#2f6fd0"/>
+<rect x="452" y="200" width="40" height="26" fill="#2f6fd0"/>
+<text x="335" y="315" text-anchor="middle" font-size="18" font-weight="bold" fill="#2f6fd0">家電・家具の大型店</text>
+<text x="335" y="335" text-anchor="middle" font-size="15" fill="#2f6fd0">車で来店・広い駐車場</text>
+<circle cx="578" cy="224" r="18" fill="#2f6fd0" fill-opacity="0.12" stroke="#2f6fd0" stroke-width="2"/>
+<text x="604" y="230" font-size="18" font-weight="bold" fill="#2f6fd0">大型耐久財など</text>
+<text x="604" y="251" font-size="15" fill="#1f2328">家電・家具／圏 大</text>
+<line x1="770" y1="96" x2="770" y2="250" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+</g>
+
+<!-- step4: regional center beyond prefecture border -->
+<g data-step="4">
+<text x="672" y="290" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">高次の都市機能</text>
+<rect x="560" y="300" width="225" height="125" rx="6" fill="#f3eee1" stroke="#d8c7a3"/>
+<line x1="625" y1="300" x2="625" y2="425" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="720" y1="300" x2="720" y2="425" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="672" cy="365" r="56" fill="#e0603a" fill-opacity="0.1" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="8 5"/>
+<circle cx="672" cy="368" r="6" fill="#e0603a"/>
+<text x="672" y="355" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">広島市</text>
+<text x="672" y="392" text-anchor="middle" font-size="15" fill="#1f2328">県外からも</text>
+<text x="568" y="318" font-size="15" fill="#8a96a8">県境</text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

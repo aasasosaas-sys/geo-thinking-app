@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<g id="sun"><circle r="8" fill="#e0603a"/><g stroke="#e0603a" stroke-width="2"><line x1="0" y1="-14" x2="0" y2="-11"/><line x1="0" y1="11" x2="0" y2="14"/><line x1="-14" y1="0" x2="-11" y2="0"/><line x1="11" y1="0" x2="14" y2="0"/><line x1="-10" y1="-10" x2="-8" y2="-8"/><line x1="8" y1="8" x2="10" y2="10"/><line x1="-10" y1="10" x2="-8" y2="8"/><line x1="8" y1="-8" x2="10" y2="-10"/></g></g>
+<g id="moon"><path d="M3,-11 A11,11 0 1 0 3,11 A8,8 0 1 1 3,-11 Z" fill="#2f6fd0"/></g>
+<g id="coast">
+<rect width="370" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1"/>
+<path d="M1,118 L183,118 L183,149 L9,149 Q1,149 1,141 Z" fill="#8fc1e3"/>
+<path d="M180,118 L196,112 L369,112 L369,141 Q369,149 361,149 L180,149 Z" fill="#d8c7a3"/>
+</g>
+<g id="slope">
+<rect width="370" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1"/>
+<path d="M1,132 L50,128 L300,42 L330,38 L369,56 L369,141 Q369,149 361,149 L9,149 Q1,149 1,141 Z" fill="#d8c7a3"/>
+<path d="M300,42 L330,38 L369,56" fill="none" stroke="#86b46f" stroke-width="0"/>
+</g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">海陸風と山谷風：昼と夜で風向きが逆</text>
+
+<!-- step1 day sea breeze -->
+<g data-step="1" transform="translate(20,46)">
+<use href="#coast"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">昼：海から陸へ＝<tspan fill="#e0603a">海風</tspan></text>
+<use href="#sun" x="345" y="22"/>
+<line x1="75" y1="100" x2="292" y2="100" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<line x1="312" y1="94" x2="312" y2="50" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="296" y1="44" x2="78" y2="44" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<line x1="58" y1="50" x2="58" y2="94" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="185" y="90" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">海風</text>
+<text x="28" y="108" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">高</text>
+<text x="344" y="105" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">低</text>
+<text x="92" y="141" font-size="15" fill="#1f2328" text-anchor="middle">海：暖まりにくい</text>
+<text x="278" y="138" font-size="15" fill="#1f2328" text-anchor="middle">陸：早く暖まる</text>
+</g>
+
+<!-- step2 night land breeze -->
+<g data-step="2" transform="translate(20,204)">
+<use href="#coast"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">夜：陸から海へ＝<tspan fill="#2f6fd0">陸風</tspan></text>
+<use href="#moon" x="345" y="22"/>
+<line x1="292" y1="100" x2="75" y2="100" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<line x1="312" y1="50" x2="312" y2="94" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="78" y1="44" x2="296" y2="44" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<line x1="58" y1="94" x2="58" y2="50" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="185" y="90" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">陸風</text>
+<text x="28" y="108" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">低</text>
+<text x="344" y="105" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">高</text>
+<text x="92" y="141" font-size="15" fill="#1f2328" text-anchor="middle">海：冷えにくい</text>
+<text x="278" y="138" font-size="15" fill="#1f2328" text-anchor="middle">陸：早く冷える</text>
+</g>
+
+<!-- step3 nagi timeline -->
+<g data-step="3" transform="translate(20,360)">
+<text x="0" y="18" font-size="18" font-weight="bold" fill="#1f2328">1日の変化：朝なぎ・夕なぎ</text>
+<rect x="0" y="30" width="70" height="30" fill="#2f6fd0" fill-opacity="0.2"/>
+<rect x="70" y="30" width="60" height="30" fill="#e8ecf2"/>
+<rect x="130" y="30" width="110" height="30" fill="#e0603a" fill-opacity="0.2"/>
+<rect x="240" y="30" width="60" height="30" fill="#e8ecf2"/>
+<rect x="300" y="30" width="70" height="30" fill="#2f6fd0" fill-opacity="0.2"/>
+<rect x="0" y="30" width="370" height="30" fill="none" stroke="#8a96a8"/>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="35" y="51">夜 陸風</text><text x="100" y="51">なぎ</text><text x="185" y="51">昼 海風</text><text x="270" y="51">なぎ</text><text x="335" y="51">夜 陸風</text>
+</g>
+</g>
+
+<!-- step4 valley / mountain breeze -->
+<g data-step="4" transform="translate(410,46)">
+<use href="#slope"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">昼：谷から山へ＝<tspan fill="#e0603a">谷風</tspan></text>
+<use href="#sun" x="345" y="22"/>
+<line x1="85" y1="101" x2="255" y2="43" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="130" y="66" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">谷風</text>
+<text x="255" y="125" font-size="15" fill="#1f2328" text-anchor="middle">斜面が早く暖まる</text>
+</g>
+<g data-step="4" transform="translate(410,204)">
+<use href="#slope"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">夜：山から谷へ＝<tspan fill="#2f6fd0">山風</tspan></text>
+<use href="#moon" x="345" y="22"/>
+<line x1="255" y1="43" x2="85" y2="101" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="130" y="66" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">山風</text>
+<text x="255" y="125" font-size="15" fill="#1f2328" text-anchor="middle">冷えた空気が下る</text>
+</g>
+
+<!-- step5 monsoon -->
+<g data-step="5" transform="translate(410,362)">
+<rect width="370" height="66" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="12" y="22" font-size="18" font-weight="bold" fill="#1f2328">同じ原理で、周期が違う</text>
+<text x="12" y="42" font-size="15" fill="#1f2328">海陸風：1日周期（昼は海風・夜は陸風）</text>
+<text x="12" y="60" font-size="15" fill="#1f2328">季節風：1年周期（夏は海から・冬は陸から）</text>
+</g>
+
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a93k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="a93r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<line x1="578" y1="30" x2="578" y2="420" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 5" data-step="4"/>
+
+<!-- step1 加工貿易 -->
+<g data-step="1">
+<text x="30" y="52" font-size="20" font-weight="bold" fill="#e0603a">① 加工貿易</text>
+<rect x="30" y="66" width="130" height="62" rx="8" fill="#d8c7a3"/>
+<text x="95" y="96" font-size="18" text-anchor="middle">原料・部品</text>
+<text x="95" y="118" font-size="15" text-anchor="middle">（外国から）</text>
+<line x1="163" y1="97" x2="214" y2="97" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="188" y="86" font-size="15" text-anchor="middle">輸入</text>
+<rect x="218" y="66" width="182" height="62" rx="8" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+<text x="309" y="94" font-size="18" text-anchor="middle">工場で組み立て</text>
+<text x="309" y="117" font-size="15" text-anchor="middle">輸出加工区・工業団地</text>
+<line x1="403" y1="97" x2="446" y2="97" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="424" y="86" font-size="15" text-anchor="middle">輸出</text>
+<rect x="450" y="66" width="110" height="62" rx="8" fill="#e8d5c9" stroke="#e0603a" stroke-width="2"/>
+<text x="505" y="103" font-size="18" text-anchor="middle">製品</text>
+</g>
+
+<!-- step2 中継貿易 -->
+<g data-step="2">
+<text x="30" y="178" font-size="20" font-weight="bold" fill="#4f8fc9">② 中継貿易</text>
+<rect x="30" y="192" width="130" height="62" rx="8" fill="#d8c7a3"/>
+<text x="95" y="229" font-size="18" text-anchor="middle">周辺国の産品</text>
+<line x1="163" y1="223" x2="214" y2="223" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="188" y="212" font-size="15" text-anchor="middle">輸入</text>
+<rect x="218" y="192" width="182" height="62" rx="8" fill="#8fc1e3"/>
+<text x="309" y="220" font-size="18" text-anchor="middle">港で積み替え</text>
+<text x="309" y="243" font-size="15" text-anchor="middle">シンガポールなど</text>
+<line x1="403" y1="223" x2="446" y2="223" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="424" y="212" font-size="15" text-anchor="middle">輸出</text>
+<rect x="450" y="192" width="110" height="62" rx="8" fill="#fff" stroke="#4f8fc9" stroke-width="2"/>
+<text x="505" y="229" font-size="18" text-anchor="middle">他の国へ</text>
+<text x="295" y="278" font-size="15" text-anchor="middle" fill="#2f6fd0">同じ品が輸入にも輸出にも数えられる → 貿易額が大きくなる</text>
+</g>
+
+<!-- step3 付加価値 -->
+<g data-step="3">
+<text x="30" y="322" font-size="20" font-weight="bold" fill="#86b46f">③ 加工で価値を上げる</text>
+<text x="262" y="322" font-size="15" fill="#8a96a8">（例：コーヒー）</text>
+<rect x="30" y="336" width="130" height="62" rx="8" fill="#d8c7a3"/>
+<text x="95" y="363" font-size="18" text-anchor="middle">生豆</text>
+<text x="95" y="386" font-size="15" text-anchor="middle">生産国・安い</text>
+<line x1="163" y1="367" x2="214" y2="367" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="188" y="356" font-size="15" text-anchor="middle">輸入</text>
+<rect x="218" y="336" width="182" height="62" rx="8" fill="#fff" stroke="#86b46f" stroke-width="2"/>
+<text x="309" y="362" font-size="18" text-anchor="middle">消費国で加工</text>
+<text x="309" y="386" font-size="15" text-anchor="middle">焙煎・ブランド化</text>
+<line x1="403" y1="367" x2="446" y2="367" stroke="#1f2328" stroke-width="3" marker-end="url(#a93k)"/>
+<text x="424" y="356" font-size="15" text-anchor="middle">輸出</text>
+<rect x="450" y="336" width="110" height="62" rx="8" fill="#e8d5c9" stroke="#e0603a" stroke-width="2"/>
+<text x="505" y="363" font-size="18" text-anchor="middle">製品</text>
+<text x="505" y="386" font-size="15" text-anchor="middle" fill="#e0603a">高い</text>
+<path d="M95,412 C250,432 380,432 498,404" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#a93r)"/>
+<text x="300" y="442" font-size="15" text-anchor="middle" fill="#e0603a">価格が大きく上がるのは消費国側</text>
+</g>
+
+<!-- step4 輸出依存度 -->
+<g data-step="4">
+<text x="688" y="52" font-size="20" font-weight="bold" text-anchor="middle">輸出依存度</text>
+<text x="688" y="74" font-size="15" text-anchor="middle" fill="#8a96a8">円の大きさ＝依存度</text>
+<circle cx="688" cy="150" r="58" fill="#e0603a" opacity="0.85"/>
+<text x="688" y="157" font-size="20" font-weight="bold" text-anchor="middle" fill="#fff">高い</text>
+<text x="688" y="232" font-size="18" text-anchor="middle">国内市場が小さい国</text>
+<text x="688" y="254" font-size="15" text-anchor="middle">中継・加工貿易の国</text>
+<circle cx="688" cy="318" r="26" fill="#2f6fd0" opacity="0.85"/>
+<text x="688" y="325" font-size="18" font-weight="bold" text-anchor="middle" fill="#fff">低い</text>
+<text x="688" y="372" font-size="18" text-anchor="middle">国内市場が大きい国</text>
+<text x="688" y="394" font-size="15" text-anchor="middle">日本・アメリカなど</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

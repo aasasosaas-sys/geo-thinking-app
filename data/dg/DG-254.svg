@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">蛇行が進むと首が切れ、三日月湖が残る（平面図）</text>
+<rect x="20" y="56" width="760" height="340" rx="8" fill="#86b46f" fill-opacity="0.3"/>
+<!-- base river -->
+<path id="riv" d="M20,320 C150,320 270,320 320,295 C360,275 250,200 280,140 C310,80 440,80 470,140 C500,200 370,275 410,295 C460,320 640,320 780,320" fill="none" stroke="#4f8fc9" stroke-width="22" stroke-linecap="butt"/>
+<!-- step1 flow -->
+<g data-step="1">
+<line x1="50" y1="290" x2="150" y2="290" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="60" y="278" font-size="18" fill="#1f2328">川の流れ</text>
+<line x1="640" y1="290" x2="740" y2="290" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="40" y="360" font-size="18" fill="#1f2328">氾濫原を大きく蛇行する</text>
+</g>
+<!-- step2 erosion/deposition -->
+<g data-step="2">
+<line x1="494" y1="150" x2="530" y2="150" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="256" y1="150" x2="220" y2="150" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="540" y="146" font-size="18" fill="#e0603a" font-weight="bold">攻撃斜面</text>
+<text x="540" y="170" font-size="18" fill="#e0603a">外側を侵食</text>
+<path d="M440,128 Q462,160 444,196 Q432,160 440,128 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M310,128 Q290,160 306,196 Q318,160 310,128 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<text x="330" y="166" font-size="18" fill="#1f2328" font-weight="bold">滑走斜面</text>
+<text x="330" y="190" font-size="18" fill="#1f2328">内側に堆積</text>
+<text x="40" y="384" font-size="16" fill="#1f2328">→ 曲がりが大きくなり首がせまくなる</text>
+</g>
+<!-- step3 neck cut -->
+<g data-step="3">
+<path d="M316,300 L414,300" fill="none" stroke="#4f8fc9" stroke-width="22"/>
+<line x1="365" y1="346" x2="365" y2="314" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="336" y="372" font-size="18" fill="#e0603a" font-weight="bold">洪水で首が切れる</text>
+</g>
+<!-- step4 oxbow -->
+<g data-step="4">
+<path d="M320,295 C360,275 250,200 280,140 C310,80 440,80 470,140 C500,200 370,275 410,295" fill="none" stroke="#c4d6b3" stroke-width="26"/>
+<path d="M320,295 C360,275 250,200 280,140 C310,80 440,80 470,140 C500,200 370,275 410,295" pathLength="100" stroke-dasharray="0 16 68 16" fill="none" stroke="#8fc1e3" stroke-width="20" stroke-linecap="butt"/>
+<path d="M316,300 L414,300" fill="none" stroke="#4f8fc9" stroke-width="22"/>
+<text x="520" y="96" font-size="20" fill="#1f2328" font-weight="bold">三日月湖</text>
+<line x1="516" y1="92" x2="460" y2="112" stroke="#1f2328" stroke-width="1.5"/>
+<text x="540" y="230" font-size="18" fill="#1f2328">周りの旧河道は低湿</text>
+<line x1="535" y1="226" x2="438" y2="248" stroke="#1f2328" stroke-width="1.5"/>
+<text x="540" y="254" font-size="18" fill="#2f6fd0" font-weight="bold">浸水・液状化しやすい</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

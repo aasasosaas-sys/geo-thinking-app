@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<g id="rice" stroke="#4d7a3a" stroke-width="2"><line x1="0" y1="0" x2="0" y2="9"/><line x1="5" y1="0" x2="5" y2="9"/></g>
+<path id="field" d="M0,0 L4,8 L8,0" fill="none" stroke="#8b7048" stroke-width="2"/>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">就業者割合と地形図から集落の機能を読む</text>
+
+<!-- step1: employment -->
+<g data-step="1">
+<text x="110" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">① 最も多い就業</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"><rect x="24" y="84" width="172" height="62" rx="8"/><rect x="24" y="164" width="172" height="62" rx="8"/><rect x="24" y="244" width="172" height="62" rx="8"/><rect x="24" y="324" width="172" height="62" rx="8"/></g>
+<rect x="24" y="84" width="10" height="62" fill="#86b46f"/><rect x="24" y="164" width="10" height="62" fill="#4f8fc9"/><rect x="24" y="244" width="10" height="62" fill="#e0603a"/><rect x="24" y="324" width="10" height="62" fill="#8a96a8"/>
+<g font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="115" y="122">農業</text><text x="115" y="202">水産業</text><text x="115" y="282">商業</text><text x="115" y="362">工業</text></g>
+</g>
+
+<!-- step2: map clues -->
+<g data-step="2">
+<text x="392" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">② 地形図の手がかり</text>
+<g stroke="#8a96a8" stroke-width="2.5" fill="none"><line x1="202" y1="115" x2="236" y2="115" marker-end="url(#ak)"/><line x1="202" y1="195" x2="236" y2="195" marker-end="url(#ak)"/><line x1="202" y1="275" x2="236" y2="275" marker-end="url(#ak)"/><line x1="202" y1="355" x2="236" y2="355" marker-end="url(#ak)"/></g>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"><rect x="244" y="82" width="98" height="66" rx="4"/><rect x="244" y="162" width="98" height="66" rx="4"/><rect x="244" y="242" width="98" height="66" rx="4"/><rect x="244" y="322" width="98" height="66" rx="4"/></g>
+<!-- 農村 -->
+<use href="#rice" x="254" y="92"/><use href="#rice" x="272" y="92"/><use href="#rice" x="314" y="92"/><use href="#rice" x="330" y="94"/>
+<use href="#rice" x="254" y="132"/><use href="#rice" x="276" y="134"/><use href="#rice" x="310" y="132"/><use href="#rice" x="328" y="134"/>
+<use href="#field" x="254" y="112"/><use href="#field" x="324" y="114"/>
+<g fill="#1f2328"><rect x="286" y="108" width="6" height="5"/><rect x="296" y="112" width="6" height="5"/><rect x="290" y="120" width="6" height="5"/></g>
+<!-- 漁村 -->
+<path d="M304,162 C298,180 306,200 300,228 L342,228 L342,162 Z" fill="#8fc1e3"/>
+<path d="M303,180 L326,180 L326,212 L316,212" fill="none" stroke="#1f2328" stroke-width="3"/>
+<g fill="#1f2328"><rect x="286" y="170" width="6" height="5"/><rect x="290" y="180" width="6" height="5"/><rect x="284" y="192" width="6" height="5"/><rect x="292" y="200" width="6" height="5"/><rect x="286" y="212" width="6" height="5"/><rect x="276" y="184" width="6" height="5"/></g>
+<!-- 市場町 -->
+<line x1="244" y1="282" x2="342" y2="282" stroke="#1f2328" stroke-width="5"/>
+<line x1="244" y1="282" x2="342" y2="282" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="8 8"/>
+<rect x="284" y="277" width="18" height="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<g fill="#1f2328"><rect x="262" y="256" width="20" height="14"/><rect x="286" y="252" width="18" height="18"/><rect x="308" y="258" width="22" height="12"/><rect x="264" y="294" width="16" height="10"/><rect x="284" y="294" width="22" height="10"/><rect x="310" y="294" width="16" height="10"/></g>
+<!-- 工業 -->
+<g fill="#8a96a8" stroke="#1f2328" stroke-width="1"><rect x="252" y="332" width="40" height="26"/><rect x="298" y="338" width="36" height="40"/><rect x="254" y="364" width="34" height="16"/></g>
+<circle cx="316" cy="356" r="7" fill="#ffffff" stroke="#1f2328" stroke-width="4" stroke-dasharray="3 2.5"/>
+<g font-size="18" fill="#1f2328"><text x="352" y="121">水田・耕地が広がる</text><text x="352" y="201">海岸線と港</text><text x="352" y="281">駅・建物が密集</text><text x="352" y="361">工場記号・大きな建物</text></g>
+</g>
+
+<!-- step3: function -->
+<g data-step="3">
+<text x="684" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">③ 集落の機能</text>
+<g stroke="#8a96a8" stroke-width="2.5" fill="none"><line x1="552" y1="115" x2="586" y2="115" marker-end="url(#ak)"/><line x1="552" y1="195" x2="586" y2="195" marker-end="url(#ak)"/><line x1="552" y1="275" x2="586" y2="275" marker-end="url(#ak)"/><line x1="552" y1="355" x2="586" y2="355" marker-end="url(#ak)"/></g>
+<g fill="#ffffff" stroke-width="2"><rect x="594" y="84" width="182" height="62" rx="8" stroke="#86b46f"/><rect x="594" y="164" width="182" height="62" rx="8" stroke="#4f8fc9"/><rect x="594" y="244" width="182" height="62" rx="8" stroke="#e0603a"/><rect x="594" y="324" width="182" height="62" rx="8" stroke="#8a96a8"/></g>
+<g font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="685" y="122">農村</text><text x="685" y="202">漁村</text><text x="685" y="282">市場町・駅前の町</text><text x="685" y="362">工業地帯</text></g>
+</g>
+
+<!-- step4: note -->
+<g data-step="4">
+<text x="24" y="424" font-size="18" fill="#1f2328">立地条件 → 就業構造 → 土地利用・建物の密度 の順につながる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

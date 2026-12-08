@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5a4630"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect x="16" y="16" width="548" height="418" rx="8" fill="#8fc1e3" opacity="0.45"/>
+<!-- land with fjords -->
+<path d="M564,16 L190,16 L200,100 L204,112 L420,116 L422,130 L206,136 L196,200 L202,212 L440,216 L442,230 L206,238 L196,300 L202,312 L410,316 L412,330 L206,338 L200,434 L564,434 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- islands -->
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<ellipse cx="110" cy="84" rx="34" ry="18"/><ellipse cx="80" cy="190" rx="28" ry="16"/><ellipse cx="132" cy="272" rx="30" ry="16"/><ellipse cx="86" cy="376" rx="34" ry="18"/>
+</g>
+<!-- mountains -->
+<g fill="#b89a6a" stroke="#8a6a40" stroke-width="1.5">
+<path d="M466,70 L490,30 L514,70 Z"/><path d="M500,90 L526,48 L552,90 Z"/>
+<path d="M470,190 L496,150 L522,190 Z"/><path d="M506,206 L532,166 L558,206 Z"/>
+<path d="M466,290 L492,250 L518,290 Z"/><path d="M504,306 L530,266 L556,306 Z"/>
+<path d="M470,400 L496,360 L522,400 Z"/><path d="M506,414 L532,374 L558,414 Z"/>
+<path d="M300,180 L320,150 L340,180 Z"/><path d="M320,290 L340,260 L360,290 Z"/><path d="M310,80 L330,50 L350,80 Z"/><path d="M424,282 L450,240 L476,282 Z"/>
+</g>
+
+<!-- step1: labels of barriers -->
+<g data-step="1">
+<text x="30" y="44" font-size="18" font-weight="bold">島</text>
+<path d="M50,46 L88,72" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="250" y="160" font-size="18" font-weight="bold" text-anchor="middle">フィヨルド</text>
+<path d="M272,166 L300,214" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="510" y="245" font-size="18" font-weight="bold" text-anchor="middle">山地</text>
+</g>
+
+<!-- cities -->
+<g data-step="1">
+<circle cx="236" cy="62" r="8" fill="#1f2328"/><text x="252" y="56" font-size="18" font-weight="bold">北の町</text>
+<circle cx="236" cy="396" r="8" fill="#1f2328"/><text x="252" y="420" font-size="18" font-weight="bold">南の町</text>
+</g>
+
+<!-- step2: land route -->
+<g data-step="2">
+<path d="M244,396 C320,390 400,380 426,350 C440,334 440,324 432,300 C446,276 460,250 458,232 C456,214 460,190 446,170 C436,150 440,130 432,108 C410,84 330,76 246,64" fill="none" stroke="#5a4630" stroke-width="4" stroke-dasharray="10 5" marker-end="url(#ak)"/>
+<rect x="580" y="40" width="204" height="110" rx="8" fill="#fbfaf6" stroke="#5a4630" stroke-width="2"/>
+<text x="592" y="66" font-size="19" font-weight="bold" fill="#5a4630">陸路</text>
+<text x="592" y="92" font-size="18">湾の奥まで回り込み</text>
+<text x="592" y="116" font-size="18">山を越える→長い</text>
+<text x="592" y="139" font-size="15">建設費も高くつく</text>
+</g>
+
+<!-- step3: air route -->
+<g data-step="3">
+<path d="M236,384 L236,76" fill="none" stroke="#e0603a" stroke-width="5" stroke-dasharray="14 6" marker-end="url(#ar)"/>
+<rect x="580" y="166" width="204" height="88" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="592" y="192" font-size="19" font-weight="bold" fill="#e0603a">空路</text>
+<text x="592" y="218" font-size="18">障害を飛び越えて</text>
+<text x="592" y="242" font-size="18">直線で短い</text>
+</g>
+
+<!-- step4: dispersed towns, air network -->
+<g data-step="4">
+<g stroke="#e0603a" stroke-width="2" fill="none" stroke-dasharray="5 4">
+<path d="M236,396 L110,84"/><path d="M236,396 L80,190"/><path d="M236,396 L132,272"/><path d="M236,396 L86,376"/><path d="M236,396 L370,174"/><path d="M236,396 L380,274"/>
+</g>
+<g fill="#fbfaf6" stroke="#1f2328" stroke-width="2.5">
+<circle cx="110" cy="84" r="6"/><circle cx="80" cy="190" r="6"/><circle cx="132" cy="272" r="6"/><circle cx="86" cy="376" r="6"/><circle cx="370" cy="174" r="6"/><circle cx="380" cy="274" r="6"/>
+</g>
+<rect x="580" y="270" width="204" height="138" rx="8" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="592" y="296" font-size="18">島や谷ごとに町が</text>
+<text x="592" y="320" font-size="18">分散している</text>
+<text x="592" y="346" font-size="18" font-weight="bold" fill="#e0603a">→国内航空の</text>
+<text x="592" y="370" font-size="18" font-weight="bold" fill="#e0603a">　利用が多い</text>
+<text x="592" y="396" font-size="15">例：ノルウェー</text>
+</g>
+<text x="784" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

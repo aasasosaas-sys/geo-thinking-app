@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="bold" text-anchor="middle">エネルギー自給率：生産と消費をくらべる</text>
+
+<g data-step="1">
+<rect x="150" y="46" width="500" height="44" rx="8" fill="#fff" stroke="#8a96a8"/>
+<text x="400" y="75" font-size="20" text-anchor="middle">自給率 ＝ 国内生産 ÷ 国内供給（≒消費）</text>
+</g>
+
+<g data-step="2">
+<rect x="25" y="102" width="365" height="290" rx="10" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="45" y="132" font-size="21" font-weight="bold" fill="#e0603a">輸出国型</text>
+<text x="140" y="132" font-size="18">自給率 100%超</text>
+<rect x="55" y="150" width="70" height="130" fill="#e0603a"/>
+<rect x="150" y="220" width="70" height="60" fill="#8a96a8"/>
+<line x1="125" y1="220" x2="150" y2="220" stroke="#1f2328" stroke-dasharray="4 3"/>
+<line x1="45" y1="280" x2="230" y2="280" stroke="#1f2328" stroke-width="1.5"/>
+<text x="90" y="302" font-size="18" text-anchor="middle">生産</text>
+<text x="185" y="302" font-size="18" text-anchor="middle">消費</text>
+<line x1="132" y1="172" x2="320" y2="172" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<text x="250" y="200" font-size="18" text-anchor="middle">余りを輸出</text>
+<text x="45" y="335" font-size="16">オーストラリア・ロシア・カナダ</text>
+<text x="45" y="357" font-size="16">ノルウェー・サウジアラビアなど</text>
+</g>
+
+<g data-step="3">
+<rect x="410" y="102" width="365" height="290" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="430" y="132" font-size="21" font-weight="bold" fill="#2f6fd0">輸入国型</text>
+<text x="525" y="132" font-size="18">自給率 100%未満</text>
+<rect x="440" y="250" width="70" height="30" fill="#2f6fd0"/>
+<rect x="535" y="150" width="70" height="130" fill="#8a96a8"/>
+<line x1="510" y1="250" x2="535" y2="250" stroke="#1f2328" stroke-dasharray="4 3"/>
+<line x1="430" y1="280" x2="615" y2="280" stroke="#1f2328" stroke-width="1.5"/>
+<text x="475" y="302" font-size="18" text-anchor="middle">生産</text>
+<text x="570" y="302" font-size="18" text-anchor="middle">消費</text>
+<line x1="760" y1="172" x2="618" y2="172" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="690" y="200" font-size="18" text-anchor="middle">不足を輸入</text>
+<text x="430" y="335" font-size="16">日本・韓国：大部分を輸入</text>
+<text x="430" y="357" font-size="16">ドイツ・イタリアなども輸入</text>
+</g>
+
+<g data-step="4" font-size="18" font-weight="bold">
+<text x="207" y="383" text-anchor="middle" fill="#e0603a">埋蔵量 多い＋人口 少ない</text>
+<text x="592" y="383" text-anchor="middle" fill="#2f6fd0">資源 乏しい＋需要 大きい</text>
+</g>
+
+<g data-step="5">
+<rect x="90" y="405" width="620" height="34" rx="8" fill="#fff" stroke="#e0603a" stroke-dasharray="5 4"/>
+<text x="400" y="428" font-size="17" text-anchor="middle">輸入依存度がマイナス ＝ 消費より生産が多い（輸出超過）</text>
+</g>
+
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

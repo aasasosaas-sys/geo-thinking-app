@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">空き家の中身は「需要」で分かれる</text>
+
+<g data-step="1">
+<rect x="20" y="140" width="130" height="70" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="85" y="170" font-size="18" fill="#1f2328" text-anchor="middle">どんな</text>
+<text x="85" y="194" font-size="18" fill="#1f2328" text-anchor="middle">地域か？</text>
+<path d="M150,175 C175,175 175,90 196,90" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="150" y1="175" x2="196" y2="175" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150,175 C175,175 175,260 196,260" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="64" width="150" height="52" rx="8" fill="#d8c7a3"/>
+<text x="275" y="96" font-size="18" fill="#1f2328" text-anchor="middle">大都市圏</text>
+<rect x="200" y="149" width="150" height="52" rx="8" fill="#86b46f" fill-opacity="0.6"/>
+<text x="275" y="181" font-size="18" fill="#1f2328" text-anchor="middle">観光・保養地</text>
+<rect x="200" y="234" width="150" height="52" rx="8" fill="#8a96a8" fill-opacity="0.45"/>
+<text x="275" y="266" font-size="18" fill="#1f2328" text-anchor="middle">過疎地</text>
+</g>
+
+<g data-step="2">
+<line x1="352" y1="90" x2="386" y2="90" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="96" font-size="18" fill="#1f2328" text-anchor="middle">借り手・買い手が多い</text>
+<line x1="574" y1="90" x2="596" y2="90" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="64" width="180" height="52" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="690" y="96" font-size="18" fill="#1f2328" text-anchor="middle">賃貸用・売却用</text>
+</g>
+<g data-step="3">
+<line x1="352" y1="175" x2="386" y2="175" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="181" font-size="18" fill="#1f2328" text-anchor="middle">週末・季節だけ使う</text>
+<line x1="574" y1="175" x2="596" y2="175" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="149" width="180" height="52" rx="8" fill="#fff" stroke="#86b46f" stroke-width="2.5"/>
+<text x="690" y="181" font-size="18" fill="#1f2328" text-anchor="middle">別荘</text>
+</g>
+<g data-step="4">
+<line x1="352" y1="260" x2="386" y2="260" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="266" font-size="18" fill="#1f2328" text-anchor="middle">使う人がいない</text>
+<line x1="574" y1="260" x2="596" y2="260" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<rect x="600" y="234" width="180" height="52" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="690" y="257" font-size="18" fill="#1f2328" text-anchor="middle">その他の空き家</text>
+<text x="690" y="277" font-size="15" fill="#1f2328" text-anchor="middle">（使い道がない）</text>
+</g>
+<text data-step="2" x="690" y="54" font-size="15" fill="#8a96a8" text-anchor="middle">多い空き家の種類</text>
+
+<g data-step="5">
+<line x1="20" y1="306" x2="780" y2="306" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="24" y="334" font-size="18" font-weight="bold" fill="#1f2328">郊外の駅周辺（ベッドタウン）</text>
+<rect x="20" y="350" width="226" height="56" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="133" y="384" font-size="18" fill="#1f2328" text-anchor="middle">駅前のマンション開発</text>
+<line x1="248" y1="378" x2="282" y2="378" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="287" y="350" width="226" height="56" rx="8" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="400" y="384" font-size="18" fill="#1f2328" text-anchor="middle">子育て世帯が流入</text>
+<line x1="515" y1="378" x2="549" y2="378" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="554" y="350" width="226" height="56" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="667" y="384" font-size="18" fill="#1f2328" text-anchor="middle">保育所が不足しやすい</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

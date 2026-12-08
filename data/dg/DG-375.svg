@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">比例円の図を比べるときの注意</text>
+
+<g data-step="1">
+<rect x="24" y="48" width="364" height="192" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="412" y="48" width="364" height="192" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="72" font-size="18" font-weight="bold" fill="#1f2328">図1</text>
+<text x="424" y="72" font-size="18" font-weight="bold" fill="#1f2328">図2</text>
+<path d="M60,96 C90,74 180,72 228,88 C248,116 244,170 220,194 C170,210 96,206 66,184 C48,152 48,120 60,96 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<path d="M448,96 C478,74 568,72 616,88 C636,116 632,170 608,194 C558,210 484,206 454,184 C436,152 436,120 448,96 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<g fill="#e0603a" fill-opacity="0.8" stroke="#ffffff" stroke-width="1.5">
+<circle cx="110" cy="124" r="22"/><circle cx="178" cy="156" r="14"/><circle cx="116" cy="176" r="10"/><circle cx="196" cy="110" r="8"/>
+<circle cx="500" cy="122" r="22"/><circle cx="572" cy="150" r="16"/><circle cx="590" cy="108" r="9"/>
+</g>
+<text x="262" y="96" font-size="15" fill="#8a96a8">凡例</text>
+<circle cx="285" cy="128" r="22" fill="none" stroke="#e0603a" stroke-width="2"/>
+<text x="312" y="135" font-size="18" fill="#1f2328">＝1000</text>
+<text x="650" y="96" font-size="15" fill="#8a96a8">凡例</text>
+<circle cx="673" cy="128" r="22" fill="none" stroke="#e0603a" stroke-width="2"/>
+<text x="700" y="135" font-size="18" fill="#1f2328">＝100</text>
+<text x="400" y="266" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">同じ大きさの円でも、図1と図2では量が10倍違う</text>
+</g>
+
+<g data-step="2">
+<circle cx="490" cy="176" r="15" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="650" y="178" font-size="15" fill="#1f2328">10未満は</text>
+<text x="650" y="198" font-size="15" fill="#1f2328">表示しない</text>
+<line x1="476" y1="186" x2="460" y2="214" stroke="#1f2328" stroke-width="1.2"/>
+<text x="424" y="230" font-size="18" font-weight="bold" fill="#2f6fd0">円がない＝0とは限らない</text>
+</g>
+
+<g data-step="3">
+<rect x="24" y="280" width="240" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="280" y="280" width="240" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="304" font-size="18" font-weight="bold" fill="#1f2328">集中型</text>
+<text x="292" y="304" font-size="18" font-weight="bold" fill="#1f2328">分散型</text>
+<rect x="44" y="314" width="200" height="84" rx="20" fill="#d8c7a3"/>
+<rect x="300" y="314" width="200" height="84" rx="20" fill="#d8c7a3"/>
+<g fill="#e0603a" fill-opacity="0.8" stroke="#ffffff" stroke-width="1.5">
+<circle cx="100" cy="356" r="30"/><circle cx="178" cy="336" r="5"/><circle cx="206" cy="374" r="5"/>
+<circle cx="330" cy="340" r="9"/><circle cx="372" cy="372" r="9"/><circle cx="414" cy="336" r="9"/><circle cx="452" cy="368" r="9"/><circle cx="476" cy="332" r="8"/><circle cx="340" cy="380" r="8"/>
+</g>
+<text x="144" y="420" font-size="15" fill="#1f2328" text-anchor="middle">大きな円が1つ突出</text>
+<text x="400" y="420" font-size="15" fill="#1f2328" text-anchor="middle">同じくらいの円が多数</text>
+</g>
+
+<g data-step="4">
+<rect x="536" y="280" width="240" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="548" y="304" font-size="18" font-weight="bold" fill="#1f2328">人口比例型</text>
+<rect x="556" y="314" width="200" height="84" rx="20" fill="#d8c7a3"/>
+<g fill="#e0603a" fill-opacity="0.8" stroke="#ffffff" stroke-width="1.5"><circle cx="606" cy="352" r="22"/><circle cx="680" cy="336" r="13"/><circle cx="724" cy="372" r="8"/></g>
+<g fill="#1f2328"><rect x="602" y="348" width="8" height="8"/><rect x="676" y="332" width="8" height="8"/><rect x="720" y="368" width="8" height="8"/></g>
+<rect x="684" y="292" width="9" height="9" fill="#1f2328"/><text x="698" y="302" font-size="15" fill="#1f2328">大都市</text>
+<text x="656" y="420" font-size="15" fill="#1f2328" text-anchor="middle">人口の多い所ほど大きい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

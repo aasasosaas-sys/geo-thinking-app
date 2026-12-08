@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<rect x="12" y="56" width="776" height="382" rx="8" fill="#dcecf7"/>
+<text x="400" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1f2328">輸出入と移出入の区別</text>
+
+<!-- base map -->
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="2">
+<path d="M395,322 C440,305 500,295 540,268 C570,245 585,205 592,160 C596,135 600,118 606,104" fill="none" stroke="#b89a6a" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395,322 C440,305 500,295 540,268 C570,245 585,205 592,160 C596,135 600,118 606,104" fill="none" stroke="#d8c7a3" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M626,92 L660,62 L712,70 L705,106 L668,112 L640,108 Z"/>
+<ellipse cx="458" cy="352" rx="32" ry="12"/>
+<ellipse cx="370" cy="368" rx="20" ry="32"/>
+<path d="M12,330 L150,350 L200,395 L190,438 L12,438 Z"/>
+</g>
+<text x="520" y="150" font-size="18" fill="#1f2328">日本</text>
+<text x="30" y="420" font-size="18" fill="#1f2328">外国</text>
+<path d="M300,60 C280,200 255,320 245,438" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="306" y="84" font-size="18" fill="#1f2328">国境</text>
+<!-- ports -->
+<circle cx="168" cy="372" r="8" fill="#1f2328"/>
+<text x="30" y="394" font-size="15" fill="#1f2328">外国の港</text>
+<circle cx="478" cy="318" r="8" fill="#1f2328"/>
+<text x="436" y="276" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">港A</text>
+<line x1="438" y1="272" x2="472" y2="312" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="609" cy="192" r="8" fill="#1f2328"/>
+<text x="660" y="168" font-size="18" font-weight="bold" fill="#1f2328">港B</text>
+<line x1="616" y1="188" x2="655" y2="170" stroke="#8a96a8" stroke-width="1.5"/>
+
+<!-- step1: import across border -->
+<g data-step="1">
+<path d="M180,368 Q320,335 462,320" fill="none" stroke="#e0603a" stroke-width="7" marker-end="url(#ar)"/>
+<text x="330" y="330" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">輸入</text>
+<rect x="24" y="214" width="216" height="40" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="132" y="240" font-size="18" text-anchor="middle" fill="#1f2328"><tspan font-weight="bold" fill="#e0603a">輸出入</tspan>＝外国との取引</text>
+</g>
+
+<!-- step2: domestic shipment -->
+<g data-step="2">
+<path d="M492,324 Q640,320 630,215" fill="none" stroke="#2f6fd0" stroke-width="7" marker-end="url(#ab)"/>
+<text x="520" y="356" font-size="18" font-weight="bold" fill="#2f6fd0">移出</text>
+<text x="648" y="250" font-size="18" font-weight="bold" fill="#2f6fd0">移入</text>
+<rect x="24" y="262" width="216" height="62" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="132" y="287" font-size="18" text-anchor="middle" fill="#1f2328"><tspan font-weight="bold" fill="#2f6fd0">移出入</tspan>＝国内の</text>
+<text x="132" y="312" font-size="18" text-anchor="middle" fill="#1f2328">他地域との取引</text>
+</g>
+
+<!-- step3: coal example -->
+<g data-step="3">
+<text x="30" y="90" font-size="18" font-weight="bold" fill="#1f2328">例：石炭</text>
+<text x="30" y="118" font-size="18" fill="#e0603a">① 大型船で輸入</text>
+<text x="30" y="146" font-size="18" fill="#1f2328">② 拠点港Aで貯炭</text>
+<text x="30" y="174" font-size="18" fill="#2f6fd0">③ 内航船で各地へ</text>
+<text x="56" y="198" font-size="15" fill="#2f6fd0">＝Aからの移出</text>
+<path d="M486,306 L502,288 L518,306 Z" fill="#4a4f57"/>
+<text x="503" y="272" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">②</text>
+<path d="M556,309 L584,307 L580,318 L560,319 Z" fill="#4a4f57"/>
+<rect x="573" y="300" width="7" height="7" fill="#4a4f57"/>
+<text x="606" y="348" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">③</text>
+<path d="M240,346 L306,336 L298,354 L250,362 Z" fill="#4a4f57"/>
+<rect x="286" y="326" width="12" height="11" fill="#4a4f57" transform="rotate(-8 292 331)"/>
+<text x="282" y="392" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">①</text>
+</g>
+<text x="785" y="442" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

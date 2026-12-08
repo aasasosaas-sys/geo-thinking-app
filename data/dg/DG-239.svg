@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">海嶺：中軸で生まれ、冷えて沈む。拡大速度で断面形が変わる</text>
+<!-- top panel: generic ridge -->
+<rect x="24" y="52" width="752" height="216" fill="#8fc1e3"/>
+<path d="M24,215 Q200,212 300,172 Q370,136 400,122 Q430,136 500,172 Q600,212 776,215 L776,237 Q600,234 500,194 Q430,158 400,144 Q370,158 300,194 Q200,234 24,237 Z" fill="#b89a6a"/>
+<path d="M24,237 Q200,234 300,194 Q370,158 400,144 Q430,158 500,194 Q600,234 776,237 L776,268 L24,268 Z" fill="#f6e6dc"/>
+<text x="36" y="76" font-size="15" fill="#1f2328">海</text>
+<text x="36" y="262" font-size="15" fill="#8a96a8">マントル</text>
+<g data-step="1">
+<path d="M384,268 C388,220 392,180 396,146 L404,146 C408,180 412,220 416,268 Z" fill="#e0603a" fill-opacity="0.85"/>
+<text x="430" y="262" font-size="18" font-weight="bold" fill="#e0603a">マグマが上昇</text>
+<line x1="372" y1="112" x2="268" y2="148" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<line x1="428" y1="112" x2="532" y2="148" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="400" y="80" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">左右対称に広がる</text>
+</g>
+<g data-step="2">
+<line x1="130" y1="150" x2="130" y2="200" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="670" y1="150" x2="670" y2="200" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="56" y="118" font-size="18" fill="#1f2328">離れるほど冷えて重く</text>
+<text x="56" y="140" font-size="18" fill="#1f2328">→ 深くなる</text>
+<text x="744" y="118" font-size="18" fill="#1f2328" text-anchor="end" font-weight="bold">古い地殻ほど深い</text>
+</g>
+<!-- bottom panels -->
+<g data-step="3">
+<text x="210" y="304" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">遅い拡大（大西洋中央海嶺）</text>
+<rect x="30" y="314" width="360" height="106" fill="#8fc1e3"/>
+<path d="M30,410 L120,402 L160,372 L186,330 L198,366 L222,366 L234,330 L260,372 L300,402 L390,410 L390,420 L30,420 Z" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<polyline points="100,334 210,320 210,360" fill="none" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="348" font-size="18" fill="#1f2328">中軸谷</text>
+<text x="290" y="352" font-size="18" fill="#1f2328">急で凸凹</text>
+</g>
+<g data-step="4">
+<text x="590" y="304" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">速い拡大（東太平洋海嶺）</text>
+<rect x="410" y="314" width="360" height="106" fill="#8fc1e3"/>
+<path d="M410,410 C500,400 550,360 590,352 C630,360 680,400 770,410 L770,420 L410,420 Z" fill="#b89a6a" stroke="#1f2328" stroke-width="1.5"/>
+<text x="420" y="342" font-size="18" fill="#1f2328">幅広くなだらか</text>
+<text x="760" y="342" font-size="18" fill="#1f2328" text-anchor="end">中軸谷ほぼなし</text>
+</g>
+<text x="776" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

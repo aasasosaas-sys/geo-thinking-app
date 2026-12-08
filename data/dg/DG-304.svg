@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f8f4a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">野焼きが草原を守る循環（阿蘇・秋吉台など）</text>
+
+<!-- step1: burning -->
+<g data-step="1">
+<rect x="195" y="62" width="190" height="62" rx="10" fill="#fff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="300" y="88" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">春先の野焼き</text>
+<text x="304" y="112" font-size="15" fill="#1f2328" text-anchor="middle">枯れ草を焼き払う</text>
+<path transform="translate(38,0)" d="M170,112 C160,100 168,90 166,78 C176,86 180,96 178,104 C182,98 184,94 183,88 C192,98 190,110 182,116 Z" fill="#e0603a"/>
+</g>
+
+<!-- step2 -->
+<g data-step="2">
+<path d="M390,100 C450,110 475,150 470,198" fill="none" stroke="#5f8f4a" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="375" y="205" width="200" height="62" rx="10" fill="#fff" stroke="#8a96a8" stroke-width="2"/>
+<text x="475" y="231" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">低木・樹木の芽が</text>
+<text x="475" y="255" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">焼けて育たない</text>
+</g>
+
+<!-- step3 -->
+<g data-step="3">
+<path d="M470,272 C470,330 430,365 392,372" fill="none" stroke="#5f8f4a" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="185" y="345" width="210" height="72" rx="10" fill="#fff" stroke="#86b46f" stroke-width="2.5"/>
+<text x="290" y="374" font-size="18" font-weight="bold" fill="#3f6f2a" text-anchor="middle">草原が保たれる</text>
+<text x="290" y="400" font-size="15" fill="#1f2328" text-anchor="middle">草原の植物・昆虫・鳥がすむ</text>
+</g>
+
+<!-- step4 -->
+<g data-step="4">
+<path d="M185,380 C125,370 105,330 108,275" fill="none" stroke="#5f8f4a" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="20" y="205" width="180" height="62" rx="10" fill="#fff" stroke="#b89a6a" stroke-width="2"/>
+<text x="110" y="231" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">採草・放牧で</text>
+<text x="110" y="255" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">草を使い続ける</text>
+<path d="M110,200 C108,150 135,108 188,98" fill="none" stroke="#5f8f4a" stroke-width="3" marker-end="url(#ag)"/>
+<text x="290" y="228" font-size="18" fill="#1f2328" text-anchor="middle">人の手で</text>
+<text x="290" y="254" font-size="18" fill="#1f2328" text-anchor="middle">保たれる</text>
+<text x="290" y="282" font-size="18" font-weight="bold" fill="#3f6f2a" text-anchor="middle">二次的自然</text>
+</g>
+
+<!-- step5: branch -->
+<g data-step="5">
+<path d="M388,80 L598,80" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#ab)"/>
+<text x="492" y="70" font-size="15" fill="#2f6fd0" text-anchor="middle">もし止まると</text>
+<rect x="602" y="52" width="180" height="62" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="692" y="78" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">野焼きが止まる</text>
+<text x="692" y="102" font-size="15" fill="#1f2328" text-anchor="middle">担い手不足・高齢化</text>
+<line x1="692" y1="118" x2="692" y2="196" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="602" y="200" width="180" height="62" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="692" y="226" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">低木が侵入</text>
+<text x="692" y="250" font-size="15" fill="#1f2328" text-anchor="middle">草原がやぶになる</text>
+<line x1="692" y1="266" x2="692" y2="340" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<rect x="602" y="344" width="180" height="62" rx="10" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="692" y="370" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">森林へ遷移</text>
+<text x="692" y="394" font-size="15" fill="#1f2328" text-anchor="middle">草原の生物がすめない</text>
+</g>
+
+<text x="776" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

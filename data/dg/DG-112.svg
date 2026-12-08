@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">人口が増えたのに人口密度が下がる？</text>
+<!-- formula -->
+<text x="500" y="44" font-size="18" fill="#1f2328">人口密度 ＝</text>
+<text x="684" y="30" font-size="18" fill="#e0603a" text-anchor="middle">人口（分子）</text>
+<line x1="630" y1="38" x2="738" y2="38" stroke="#1f2328" stroke-width="1.5"/>
+<text x="684" y="58" font-size="18" fill="#2f6fd0" text-anchor="middle">面積（分母）</text>
+
+<!-- step1: before -->
+<g data-step="1">
+<text x="160" y="94" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">合併前（例）</text>
+<rect x="110" y="110" width="100" height="100" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<g fill="#e0603a">
+<circle cx="130" cy="130" r="7"/>
+<circle cx="160" cy="130" r="7"/>
+<circle cx="190" cy="130" r="7"/>
+<circle cx="130" cy="160" r="7"/>
+<circle cx="160" cy="160" r="7"/>
+<circle cx="190" cy="160" r="7"/>
+<circle cx="130" cy="190" r="7"/>
+<circle cx="160" cy="190" r="7"/>
+<circle cx="190" cy="190" r="7"/>
+<circle cx="145" cy="145" r="7"/>
+</g>
+<text x="160" y="244" font-size="18" fill="#1f2328" text-anchor="middle">1万人 ÷ 10km²</text>
+<text x="160" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">＝ 1000人/km²</text>
+<circle cx="118" cy="291" r="7" fill="#e0603a"/><text x="130" y="296" font-size="15" fill="#1f2328">1つ＝1000人</text>
+</g>
+
+<!-- step2: after merger -->
+<g data-step="2">
+<line x1="250" y1="180" x2="340" y2="180" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="295" y="168" font-size="15" fill="#1f2328" text-anchor="middle">合併</text>
+<text x="479" y="86" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">合併後（例）</text>
+<rect x="400" y="96" width="158" height="158" fill="#d8c7a3" fill-opacity="0.45" stroke="#b89a6a" stroke-width="2"/>
+<rect x="400" y="154" width="100" height="100" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#e0603a">
+<circle cx="420" cy="174" r="7"/>
+<circle cx="450" cy="174" r="7"/>
+<circle cx="480" cy="174" r="7"/>
+<circle cx="420" cy="204" r="7"/>
+<circle cx="450" cy="204" r="7"/>
+<circle cx="480" cy="204" r="7"/>
+<circle cx="420" cy="234" r="7"/>
+<circle cx="450" cy="234" r="7"/>
+<circle cx="480" cy="234" r="7"/>
+<circle cx="435" cy="189" r="7"/>
+<circle cx="420" cy="116" r="7"/>
+<circle cx="490" cy="110" r="7"/>
+<circle cx="540" cy="130" r="7"/>
+<circle cx="535" cy="190" r="7"/>
+<circle cx="540" cy="236" r="7"/>
+</g>
+<line x1="575" y1="118" x2="552" y2="128" stroke="#1f2328" stroke-width="1.2"/>
+<text x="580" y="114" font-size="15" fill="#1f2328">編入した周辺町村</text>
+<line x1="575" y1="206" x2="502" y2="206" stroke="#1f2328" stroke-width="1.2"/>
+<text x="580" y="211" font-size="15" fill="#1f2328">もとの市域</text>
+<text x="479" y="282" font-size="18" fill="#1f2328" text-anchor="middle">1.5万人 ÷ 25km²</text>
+<text x="479" y="308" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">＝ 600人/km²（低下）</text>
+</g>
+
+<!-- step3: rates -->
+<g data-step="3">
+<path d="M60,357 H180 V350 L200,362 L180,374 V367 H60 Z" fill="#e0603a"/>
+<text x="210" y="368" font-size="18" fill="#1f2328">人口の増加 1.5倍</text>
+<path d="M60,397 H280 V388 L310,408 L280,428 V419 H60 Z" fill="#2f6fd0"/>
+<text x="330" y="415" font-size="18" fill="#1f2328">面積の拡大 2.5倍</text>
+<rect x="500" y="352" width="270" height="70" rx="8" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="635" y="380" font-size="18" fill="#1f2328" text-anchor="middle">面積の拡大率 ＞ 人口の増加率</text>
+<text x="635" y="408" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">→ 人口密度は下がる</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

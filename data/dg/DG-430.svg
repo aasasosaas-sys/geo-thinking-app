@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">移民のストックとフロー（浴槽モデル）</text>
+
+<!-- step1: tub, faucet, water, drain -->
+<g data-step="1">
+<path d="M30,92 H158 V112" fill="none" stroke="#8a96a8" stroke-width="12" stroke-linejoin="round"/>
+<text x="30" y="76" font-size="15" fill="#1f2328">送出国から</text>
+<rect x="150" y="114" width="16" height="190" fill="#4f8fc9"/>
+<path d="M73,300 L327,300 L320,370 L80,370 Z" fill="#8fc1e3"/>
+<path d="M60,170 L80,370 H320 L340,170" fill="none" stroke="#8a96a8" stroke-width="5" stroke-linejoin="round"/>
+<path d="M290,372 V398 H352" fill="none" stroke="#4f8fc9" stroke-width="6" marker-end="url(#ad)"/>
+<text x="190" y="100" font-size="18" fill="#1f2328">蛇口＝新規の流入（フロー）</text>
+<line x1="326" y1="334" x2="356" y2="334" stroke="#1f2328" stroke-width="1.2"/>
+<text x="362" y="332" font-size="18" fill="#1f2328">水の量＝移民ストック</text>
+<text x="362" y="352" font-size="15" fill="#1f2328">（いま住んでいる移民の数）</text>
+<text x="372" y="404" font-size="18" fill="#1f2328">排水＝帰国・死亡</text>
+</g>
+
+<!-- step2: long-term accumulation between neighbours -->
+<g data-step="2">
+<path d="M65,220 L335,220 L327,301 L73,301 Z" fill="#8fc1e3"/>
+<line x1="110" y1="290" x2="110" y2="234" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="362" y="222" font-size="18" font-weight="bold" fill="#2f6fd0">隣国どうしは</text>
+<text x="362" y="244" font-size="18" font-weight="bold" fill="#2f6fd0">長年の往来でたまる</text>
+</g>
+
+<!-- step3: faucet narrows -->
+<g data-step="3">
+<rect x="148" y="113" width="20" height="107.5" fill="#fbfaf6"/>
+<rect x="155" y="113" width="6" height="108" fill="#4f8fc9"/>
+<text x="190" y="132" font-size="18" font-weight="bold" fill="#e0603a">送出国の経済発展で細る</text>
+</g>
+
+<!-- step4: drain increases -->
+<g data-step="4">
+<path d="M290,372 V398 H346" fill="none" stroke="#e0603a" stroke-width="12" marker-end="url(#ao)"/>
+<text x="40" y="434" font-size="18" font-weight="bold" fill="#e0603a">定住者の高齢化で死亡・帰国が増える</text>
+</g>
+
+<!-- step5: time graph -->
+<g data-step="5">
+<rect x="584" y="56" width="200" height="364" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="596" y="82" font-size="18" font-weight="bold" fill="#1f2328">時間とともに</text>
+<text x="604" y="108" font-size="15" font-weight="bold" fill="#e0603a">ストック（水の量）</text>
+<path d="M604,116 V196 H772" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<path d="M606,190 C650,150 690,130 770,124" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="604" y="228" font-size="15" font-weight="bold" fill="#2f6fd0">新規の流入（蛇口）</text>
+<path d="M604,236 V316 H772" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<path d="M606,246 C650,250 700,300 770,304" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<text x="772" y="336" font-size="15" fill="#1f2328" text-anchor="end">時間 →</text>
+<text x="596" y="370" font-size="18" fill="#1f2328">ストックは大きいが</text>
+<text x="596" y="396" font-size="18" fill="#1f2328">増え方は小さい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#2f6fd0" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">集計の単位で数字が膨らむ</text>
+<line x1="24" y1="238" x2="776" y2="238" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+
+<!-- top: disaster counts -->
+<text x="24" y="66" font-size="18" font-weight="bold" fill="#1f2328">災害の件数</text>
+<g data-step="1">
+<g stroke="#8b7048" stroke-width="1.5" fill="#d8c7a3">
+<path d="M30,90 L100,84 L104,150 L96,214 L34,206 Z"/>
+<path d="M100,84 L170,88 L166,152 L158,212 L96,214 L104,150 Z"/>
+<path d="M170,88 L238,94 L232,206 L158,212 L166,152 Z"/>
+</g>
+<text x="66" y="200" font-size="18" fill="#1f2328" text-anchor="middle">ア国</text>
+<text x="132" y="200" font-size="18" fill="#1f2328" text-anchor="middle">イ国</text>
+<text x="198" y="200" font-size="18" fill="#1f2328" text-anchor="middle">ウ国</text>
+<path d="M40,150 C90,120 150,130 228,110" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#ao)"/>
+<g fill="none" stroke="#e0603a" stroke-width="2.5"><circle cx="58" cy="140" r="4" fill="#e0603a"/><path d="M58,134 C66,126 76,132 74,142"/><path d="M58,146 C50,154 40,148 42,138"/></g>
+<text x="250" y="96" font-size="15" fill="#e0603a">台風が</text>
+<text x="250" y="116" font-size="15" fill="#e0603a">1つ通過</text>
+</g>
+<g data-step="2">
+<line x1="250" y1="150" x2="300" y2="150" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="310" y="80" width="190" height="140" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="405" y="104" font-size="15" fill="#1f2328" text-anchor="middle">国ごとの統計</text>
+<text x="330" y="138" font-size="18" fill="#1f2328">ア国</text><circle cx="400" cy="132" r="9" fill="#e0603a"/><text x="418" y="138" font-size="18" fill="#1f2328">1件</text>
+<text x="330" y="170" font-size="18" fill="#1f2328">イ国</text><circle cx="400" cy="164" r="9" fill="#e0603a"/><text x="418" y="170" font-size="18" fill="#1f2328">1件</text>
+<text x="330" y="202" font-size="18" fill="#1f2328">ウ国</text><circle cx="400" cy="196" r="9" fill="#e0603a"/><text x="418" y="202" font-size="18" fill="#1f2328">1件</text>
+</g>
+<g data-step="3">
+<line x1="510" y1="150" x2="560" y2="150" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="570" y="56" width="206" height="80" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="582" y="80" font-size="15" fill="#1f2328">小国が多い地域の合計</text>
+<circle cx="600" cy="112" r="10" fill="#e0603a"/><circle cx="626" cy="112" r="10" fill="#e0603a"/><circle cx="652" cy="112" r="10" fill="#e0603a"/>
+<text x="672" y="119" font-size="18" font-weight="bold" fill="#1f2328">3件</text>
+<rect x="570" y="146" width="206" height="80" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="582" y="170" font-size="15" fill="#1f2328">同じ台風が大国1つなら</text>
+<circle cx="600" cy="202" r="10" fill="#e0603a"/>
+<text x="620" y="209" font-size="18" font-weight="bold" fill="#1f2328">1件</text>
+</g>
+
+<!-- bottom: trade -->
+<text x="24" y="270" font-size="18" font-weight="bold" fill="#1f2328">貿易量</text>
+<g data-step="4">
+<g stroke="#8b7048" stroke-width="1.5" fill="#d8c7a3">
+<rect x="40" y="290" width="70" height="52" rx="4"/><rect x="160" y="290" width="70" height="52" rx="4"/>
+<rect x="40" y="370" width="70" height="52" rx="4"/><rect x="160" y="370" width="70" height="52" rx="4"/>
+</g>
+<text x="75" y="322" font-size="18" fill="#1f2328" text-anchor="middle">エ国</text>
+<text x="195" y="322" font-size="18" fill="#1f2328" text-anchor="middle">オ国</text>
+<text x="75" y="402" font-size="18" fill="#1f2328" text-anchor="middle">カ国</text>
+<text x="195" y="402" font-size="18" fill="#1f2328" text-anchor="middle">キ国</text>
+<g stroke="#2f6fd0" stroke-width="2.5">
+<line x1="114" y1="308" x2="156" y2="308" marker-end="url(#ab)"/>
+<line x1="156" y1="326" x2="114" y2="326" marker-end="url(#ab)"/>
+<line x1="75" y1="346" x2="75" y2="366" marker-end="url(#ab)"/>
+<line x1="195" y1="366" x2="195" y2="346" marker-end="url(#ab)"/>
+<line x1="114" y1="396" x2="156" y2="396" marker-end="url(#ab)"/>
+<line x1="112" y1="344" x2="158" y2="368" marker-end="url(#ab)"/>
+</g>
+<text x="250" y="300" font-size="15" fill="#2f6fd0">国どうしの取引</text>
+<text x="250" y="320" font-size="15" fill="#2f6fd0">＝域内貿易</text>
+<line x1="234" y1="400" x2="290" y2="400" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="250" y="384" font-size="15" fill="#e0603a">域外へ</text>
+</g>
+<g data-step="5">
+<line x1="360" y1="356" x2="430" y2="356" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="358" y="384" font-size="15" fill="#1f2328">地域単位で</text>
+<text x="358" y="404" font-size="15" fill="#1f2328">集計すると</text>
+<line x1="440" y1="424" x2="776" y2="424" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="450" y="300" width="70" height="66" fill="url(#h)" stroke="#2f6fd0" stroke-width="1.5"/>
+<rect x="450" y="366" width="70" height="58" fill="#e0603a"/>
+<text x="530" y="340" font-size="15" fill="#2f6fd0">域内貿易</text>
+<text x="530" y="400" font-size="15" fill="#e0603a">域外へ</text>
+<rect x="650" y="366" width="70" height="58" fill="#e0603a"/>
+<text x="606" y="300" font-size="15" fill="#1f2328">同じ規模の</text>
+<text x="606" y="320" font-size="15" fill="#1f2328">大国1つなら</text>
+<text x="606" y="342" font-size="15" fill="#1f2328">国内取引は数えない</text>
+<text x="485" y="292" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">輸出量</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

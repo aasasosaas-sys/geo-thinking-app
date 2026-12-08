@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a96k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+
+<!-- 軸 -->
+<g data-step="1">
+<line x1="80" y1="330" x2="80" y2="62" stroke="#1f2328" stroke-width="2" marker-end="url(#a96k)"/>
+<line x1="80" y1="330" x2="478" y2="330" stroke="#1f2328" stroke-width="2" marker-end="url(#a96k)"/>
+<text x="88" y="52" font-size="15" fill="#2f6fd0">多い</text>
+<text x="80" y="356" font-size="15" text-anchor="middle">近い</text>
+<text x="465" y="356" font-size="15" text-anchor="middle">遠い</text>
+<text x="272" y="356" font-size="18" text-anchor="middle">出発地からの距離</text>
+<path d="M90,80 C170,230 300,300 460,315" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<text x="140" y="105" font-size="20" font-weight="bold" fill="#2f6fd0">客数</text>
+<text x="196" y="105" font-size="15" fill="#2f6fd0">遠いほど減る</text>
+</g>
+
+<g data-step="2">
+<line x1="470" y1="330" x2="470" y2="62" stroke="#e0603a" stroke-width="2" marker-end="url(#a96k)"/>
+<text x="462" y="52" font-size="15" fill="#e0603a" text-anchor="end">長い</text>
+<path d="M90,310 C220,290 350,200 460,90" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="222" y="160" font-size="20" font-weight="bold" fill="#e0603a">滞在日数</text>
+<text x="222" y="182" font-size="15" fill="#e0603a">遠いほど長い</text>
+</g>
+
+<g data-step="3">
+<line x1="116" y1="100" x2="116" y2="330" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="440" y1="90" x2="440" y2="330" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="115" cy="122" r="6" fill="#2f6fd0"/>
+<circle cx="117" cy="305" r="6" fill="#e0603a"/>
+<circle cx="436" cy="312" r="6" fill="#2f6fd0"/>
+<circle cx="443" cy="106" r="6" fill="#e0603a"/>
+<rect x="40" y="374" width="210" height="60" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="145" y="398" font-size="18" font-weight="bold" text-anchor="middle">近い国・地域</text>
+<text x="145" y="422" font-size="15" text-anchor="middle">客が多い・短い滞在</text>
+<rect x="290" y="374" width="210" height="60" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="395" y="398" font-size="18" font-weight="bold" text-anchor="middle">遠い国・地域</text>
+<text x="395" y="422" font-size="15" text-anchor="middle">客が少ない・長い滞在</text>
+</g>
+
+<!-- 観光地側 -->
+<g data-step="4">
+<line x1="520" y1="30" x2="520" y2="420" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="652" y="54" font-size="20" font-weight="bold" text-anchor="middle">観光地の側から見る</text>
+<text x="568" y="113" font-size="18" text-anchor="middle">宿泊率</text>
+<text x="606" y="113" font-size="18" text-anchor="middle">＝</text>
+<text x="700" y="96" font-size="18" text-anchor="middle">宿泊客</text>
+<line x1="626" y1="106" x2="776" y2="106" stroke="#1f2328" stroke-width="2"/>
+<text x="700" y="130" font-size="18" text-anchor="middle">日帰り客＋宿泊客</text>
+<rect x="538" y="160" width="238" height="86" rx="8" fill="#f2dccf"/>
+<text x="657" y="188" font-size="18" font-weight="bold" text-anchor="middle" fill="#b5442a">高い → 滞在型</text>
+<text x="657" y="212" font-size="15" text-anchor="middle">温泉・見どころ・食事</text>
+<text x="657" y="233" font-size="15" text-anchor="middle">遠方からの客が泊まる</text>
+<rect x="538" y="262" width="238" height="86" rx="8" fill="#d3e3f4"/>
+<text x="657" y="290" font-size="18" font-weight="bold" text-anchor="middle" fill="#2f6fd0">低い → 日帰り中心</text>
+<text x="657" y="314" font-size="15" text-anchor="middle">大都市から近い</text>
+<text x="657" y="335" font-size="15" text-anchor="middle">短い時間で回れる</text>
+<text x="657" y="380" font-size="15" text-anchor="middle" fill="#8a96a8">県や全国の平均と比べて判断</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

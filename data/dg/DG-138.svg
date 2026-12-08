@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">港湾都市はどこにでき、どう育つか</text>
+
+<!-- step1: port conditions cross-section -->
+<g data-step="1">
+<text x="24" y="66" font-size="18" font-weight="bold" fill="#1f2328">港ができる条件（断面）</text>
+<rect x="20" y="150" width="250" height="100" fill="#8fc1e3"/>
+<path d="M20,215 L120,220 L240,232 L262,232 L262,140 L390,140 L390,250 L20,250 Z" fill="#d8c7a3"/>
+<!-- breakwater -->
+<path d="M84,218 L90,140 L104,140 L110,219 Z" fill="#8a96a8"/>
+<!-- rough waves outside -->
+<path d="M22,150 L30,140 L38,150 L46,140 L54,150 L62,140 L70,150 L78,140 L84,148" fill="none" stroke="#4f8fc9" stroke-width="3"/>
+<!-- calm inside -->
+<line x1="104" y1="150" x2="262" y2="150" stroke="#4f8fc9" stroke-width="3"/>
+<!-- ship -->
+<path d="M180,140 L250,140 L244,154 L186,154 Z" fill="#1f2328"/>
+<rect x="222" y="126" width="16" height="14" fill="#1f2328"/>
+<!-- depth arrow -->
+<line x1="254" y1="160" x2="254" y2="228" stroke="#1f2328" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="244" y="204" font-size="18" fill="#1f2328" text-anchor="end">水深が深い</text>
+<text x="40" y="120" font-size="15" fill="#1f2328">波が高い</text>
+<text x="180" y="98" font-size="18" fill="#1f2328" text-anchor="middle">防波堤・湾で</text>
+<text x="180" y="120" font-size="18" fill="#1f2328" text-anchor="middle">波がおだやか</text>
+<!-- hinterland link -->
+<line x1="270" y1="140" x2="386" y2="140" stroke="#1f2328" stroke-width="3" stroke-dasharray="10 5"/>
+<line x1="280" y1="128" x2="384" y2="128" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="326" y="98" font-size="18" fill="#1f2328" text-anchor="middle">後背地と</text>
+<text x="326" y="120" font-size="18" fill="#1f2328" text-anchor="middle">結ぶ</text>
+<text x="326" y="172" font-size="15" fill="#1f2328" text-anchor="middle">鉄道・河川</text>
+</g>
+
+<!-- step2: growth chain -->
+<g data-step="2" font-size="18" fill="#1f2328" text-anchor="middle">
+<rect x="20" y="266" width="76" height="38" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="58" y="292">港</text>
+<rect x="118" y="266" width="76" height="38" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="156" y="292">貿易</text>
+<rect x="216" y="266" width="76" height="38" rx="6" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<text x="254" y="292">工業</text>
+<rect x="314" y="266" width="76" height="38" rx="6" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="352" y="292">金融</text>
+<line x1="97" y1="285" x2="116" y2="285" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="195" y1="285" x2="214" y2="285" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="293" y1="285" x2="312" y2="285" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+</g>
+
+<!-- step3: Rotterdam plan view -->
+<g data-step="3">
+<text x="420" y="66" font-size="18" font-weight="bold" fill="#1f2328">例：ロッテルダム（ユーロポート）</text>
+<rect x="410" y="80" width="370" height="224" fill="#d8c7a3"/>
+<rect x="410" y="80" width="66" height="224" fill="#8fc1e3"/>
+<text x="443" y="290" font-size="18" fill="#1f2328" text-anchor="middle">北海</text>
+<path d="M476,190 C540,186 580,200 630,192 C680,184 720,200 780,194" fill="none" stroke="#4f8fc9" stroke-width="12"/>
+<text x="700" y="180" font-size="15" fill="#1f2328" text-anchor="middle">ライン川</text>
+<!-- tanker -->
+<path d="M416,180 L466,180 L460,192 L422,192 Z" fill="#1f2328"/>
+<text x="443" y="168" font-size="15" fill="#1f2328" text-anchor="middle">原油</text>
+<!-- refinery -->
+<circle cx="500" cy="160" r="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="524" cy="160" r="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<circle cx="512" cy="140" r="10" fill="#fff" stroke="#1f2328" stroke-width="2"/>
+<line x1="468" y1="182" x2="490" y2="168" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="490" y="106" font-size="18" fill="#1f2328">石油精製・石油化学</text>
+<line x1="510" y1="126" x2="510" y2="112" stroke="#8a96a8" stroke-width="1.5"/>
+<!-- pipeline -->
+<path d="M536,150 L760,128" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#ao)"/>
+<text x="660" y="160" font-size="18" fill="#e0603a" text-anchor="middle">パイプライン</text>
+<!-- river barge -->
+<path d="M540,210 C590,216 640,222 760,218" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="610" y="252" font-size="18" fill="#2f6fd0" text-anchor="middle">河川水運</text>
+<text x="770" y="292" font-size="18" fill="#1f2328" text-anchor="end">→ 内陸の工業地域へ</text>
+</g>
+
+<!-- step4: river cards -->
+<g data-step="4" fill="#1f2328" text-anchor="middle">
+<rect x="20" y="318" width="182" height="104" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="111" y="344" font-size="18" font-weight="bold" fill="#4f8fc9">ガンジス川</text>
+<text x="111" y="372" font-size="18">ヴァラナシ</text>
+<text x="111" y="402" font-size="16">ヒンドゥー教の聖地</text>
+<rect x="212" y="318" width="182" height="104" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="303" y="344" font-size="18" font-weight="bold" fill="#4f8fc9">長江</text>
+<text x="303" y="372" font-size="18">重慶</text>
+<text x="303" y="402" font-size="16">内陸水運の拠点</text>
+<rect x="404" y="318" width="182" height="104" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="495" y="344" font-size="18" font-weight="bold" fill="#4f8fc9">イラワジ川</text>
+<text x="495" y="372" font-size="18">ヤンゴン</text>
+<text x="495" y="402" font-size="16">デルタの港</text>
+<rect x="596" y="318" width="182" height="104" rx="8" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="687" y="344" font-size="18" font-weight="bold" fill="#4f8fc9">マージー川</text>
+<text x="687" y="372" font-size="18">リヴァプール</text>
+<text x="687" y="402" font-size="16">三角貿易の港</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

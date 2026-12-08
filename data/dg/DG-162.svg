@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<linearGradient id="grad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#e0603a" stop-opacity="0.15"/><stop offset="1" stop-color="#2f6fd0" stop-opacity="0.35"/></linearGradient>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">西岸海洋性気候：偏西風と暖流が年較差を小さくする</text>
+<text x="24" y="66" font-size="15" fill="#1f2328">ヨーロッパの東西断面（西 → 東）</text>
+<!-- Europe base -->
+<rect x="20" y="220" width="150" height="40" fill="#8fc1e3"/>
+<rect x="170" y="220" width="610" height="40" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="230" y="246" font-size="18" fill="#1f2328" text-anchor="middle">西岸</text>
+<text x="680" y="246" font-size="18" fill="#1f2328" text-anchor="middle">東ヨーロッパ</text>
+<!-- step3 gradient behind -->
+<g data-step="3">
+<rect x="170" y="74" width="610" height="146" fill="url(#grad)"/>
+</g>
+<!-- step1 -->
+<g data-step="1">
+<text x="95" y="244" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">暖流</text>
+<path d="M40,206 C60,196 80,212 100,202 C120,192 140,210 160,200" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="24" y="92" font-size="18" font-weight="bold" fill="#1f2328">偏西風</text>
+<line x1="90" y1="86" x2="760" y2="86" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="24" y="188" font-size="15" fill="#1f2328">暖流で温まる</text>
+</g>
+<!-- step2 west coast -->
+<g data-step="2">
+<path d="M186,140 Q182,118 206,116 Q214,98 240,104 Q262,94 276,112 Q300,112 298,132 Q296,144 276,144 L204,144 Q186,144 186,140 Z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<line x1="214" y1="152" x2="208" y2="172" stroke="#4f8fc9" stroke-width="2.5"/>
+<line x1="238" y1="152" x2="232" y2="172" stroke="#4f8fc9" stroke-width="2.5"/>
+<line x1="262" y1="152" x2="256" y2="172" stroke="#4f8fc9" stroke-width="2.5"/>
+<text x="316" y="126" font-size="18" font-weight="bold" fill="#1f2328">冬温和・夏涼しい</text>
+<text x="316" y="150" font-size="18" font-weight="bold" fill="#1f2328">年中ほどよく降水</text>
+</g>
+<!-- step3 continental -->
+<g data-step="3">
+<text x="776" y="126" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">海の影響が薄れる</text>
+<text x="776" y="150" font-size="18" fill="#1f2328" text-anchor="end">冬は大陸の寒気で厳寒</text>
+<text x="776" y="174" font-size="18" fill="#1f2328" text-anchor="end">夏は暑い（大陸性）</text>
+<polygon points="250,281 740,270 740,300 250,289" fill="#e0603a" fill-opacity="0.6"/>
+<text x="24" y="292" font-size="18" font-weight="bold" fill="#1f2328">年較差</text>
+<text x="236" y="292" font-size="18" fill="#1f2328" text-anchor="end">小</text>
+<text x="752" y="292" font-size="18" fill="#1f2328">大</text>
+</g>
+<!-- step4 North America -->
+<g data-step="4">
+<line x1="20" y1="314" x2="780" y2="314" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="24" y="336" font-size="15" fill="#1f2328">北アメリカの東西断面（西 → 東）</text>
+<rect x="20" y="392" width="90" height="24" fill="#8fc1e3"/>
+<path d="M110,416 L110,392 L180,346 L250,392 L690,392 L690,416 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="30" y1="372" x2="100" y2="372" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M116,378 C130,370 150,360 166,350" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="24" y="436" font-size="15" fill="#1f2328">偏西風</text>
+<text x="130" y="436" font-size="15" fill="#2f6fd0">山脈の風上：多雨</text>
+<text x="300" y="384" font-size="18" fill="#e0603a">風下：乾燥</text>
+<text x="470" y="384" font-size="18" fill="#1f2328">内陸：大陸性</text>
+</g>
+<!-- step5 east coast -->
+<g data-step="5">
+<rect x="690" y="392" width="90" height="24" fill="#8fc1e3"/>
+<text x="776" y="356" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">東岸</text>
+<text x="776" y="380" font-size="15" fill="#1f2328" text-anchor="end">冬寒冷・年較差大</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

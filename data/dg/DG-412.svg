@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">距離と交通手段：新幹線の区間で航空が減る</text>
+
+<!-- axes -->
+<line x1="80" y1="380" x2="490" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="80" y1="380" x2="80" y2="64" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="490" y="408" font-size="18" fill="#1f2328" text-anchor="end">都市間の距離（遠い →）</text>
+<text x="0" y="0" font-size="18" fill="#1f2328" text-anchor="middle" transform="translate(56,222) rotate(-90)">航空旅客数（多い →）</text>
+<text x="84" y="404" font-size="15" fill="#8a96a8">近い</text>
+
+<!-- step1: dots -->
+<g data-step="1" fill="#e0603a" fill-opacity="0.8" stroke="#ffffff" stroke-width="1">
+<circle cx="112" cy="370" r="5"/><circle cx="150" cy="356" r="6"/><circle cx="190" cy="326" r="8"/>
+<circle cx="372" cy="228" r="8"/><circle cx="404" cy="262" r="5"/><circle cx="414" cy="190" r="12"/>
+<circle cx="444" cy="158" r="9"/><circle cx="466" cy="118" r="13"/>
+<circle cx="248" cy="350" r="9"/><circle cx="280" cy="342" r="12"/><circle cx="316" cy="354" r="8"/>
+</g>
+<g data-step="1"><text x="370" y="320" font-size="15" fill="#1f2328">円の大きさ＝</text><text x="370" y="340" font-size="15" fill="#1f2328">2都市の規模の積</text></g>
+
+<!-- step2: trend -->
+<g data-step="2">
+<line x1="100" y1="372" x2="470" y2="104" stroke="#8a96a8" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="96" y="96" font-size="18" font-weight="bold" fill="#1f2328">規模が大きく、遠いほど多い</text>
+</g>
+
+<!-- step3: shinkansen band -->
+<g data-step="3">
+<rect x="226" y="112" width="118" height="266" fill="#2f6fd0" fill-opacity="0.12"/>
+<g fill="#2f6fd0" stroke="#ffffff" stroke-width="1"><circle cx="248" cy="350" r="9"/><circle cx="280" cy="342" r="12"/><circle cx="316" cy="354" r="8"/></g>
+<line x1="285" y1="302" x2="285" y2="324" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="285" y="294" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">新幹線と競合</text>
+<text x="285" y="432" font-size="15" fill="#2f6fd0" text-anchor="middle">中距離</text>
+</g>
+
+<!-- step4: EU truck freight -->
+<g data-step="4">
+<rect x="516" y="56" width="268" height="370" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="530" y="84" font-size="18" font-weight="bold" fill="#1f2328">貨物ではどうか</text>
+<text x="530" y="108" font-size="15" fill="#1f2328">EU域内の国境をまたぐ輸送</text>
+<line x1="650" y1="132" x2="650" y2="282" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="650" y="300" font-size="15" fill="#8a96a8" text-anchor="middle">国境（検問なし）</text>
+<rect x="530" y="180" width="62" height="44" rx="4" fill="#d8c7a3" stroke="#b89a6a"/>
+<text x="561" y="250" font-size="18" fill="#1f2328" text-anchor="middle">荷主</text>
+<rect x="708" y="180" width="62" height="44" rx="4" fill="#d8c7a3" stroke="#b89a6a"/>
+<text x="739" y="250" font-size="18" fill="#1f2328" text-anchor="middle">荷受人</text>
+<path d="M596,170 Q650,130 704,170" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<g transform="translate(626,178)">
+<rect x="0" y="4" width="34" height="22" fill="#e0603a"/><path d="M34,10 h10 l6,8 v8 h-16 z" fill="#e0603a"/>
+<circle cx="9" cy="28" r="5" fill="#1f2328"/><circle cx="40" cy="28" r="5" fill="#1f2328"/>
+</g>
+<text x="650" y="338" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">戸口から戸口へ直送</text>
+<text x="650" y="366" font-size="15" fill="#1f2328" text-anchor="middle">積み替えがいらない</text>
+<text x="650" y="402" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">トラックの分担率が最大</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

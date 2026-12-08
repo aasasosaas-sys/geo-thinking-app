@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<g id="fac"><path d="M-12,8 V-4 L-5,-9 V-4 L2,-9 V-4 L8,-9 V-14 H12 V8 Z" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.2"/></g>
+<g id="x"><path d="M-7,-7 L7,7 M7,-7 L-7,7" stroke="#e0603a" stroke-width="3.5" stroke-linecap="round"/></g></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ドイツ統一後の東西格差と人口移動</text>
+<path d="M101,144 L140,130 L151,111 L143,69 L181,74 L210,93 L210,112 L207,140 L228,163 L213,182 L202,214 L183,233 L186,271 L213,280 L240,280 L246,284 L255,313 L296,355 L272,416 L249,407 L199,416 L172,411 L113,411 L131,345 L78,336 L69,289 L66,261 L63,214 L90,200 L95,177 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M210,112 L246,102 L284,83 L308,116 L314,144 L305,168 L320,186 L322,224 L331,247 L311,256 L246,284 L240,280 L213,280 L186,271 L183,233 L202,214 L213,182 L228,163 L207,140 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<g data-step="1"><path d="M210,112 L246,102 L284,83 L308,116 L314,144 L305,168 L320,186 L322,224 L331,247 L311,256 L246,284 L240,280 L213,280 L186,271 L183,233 L202,214 L213,182 L228,163 L207,140 Z" fill="#c5ccd6" stroke="#8a96a8" stroke-width="1.5"/><path d="M210,112 L207,140 L228,163 L213,182 L202,214 L183,233 L186,271 L213,280 L240,280 L246,284" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 4"/><text x="132" y="388" font-size="18" font-weight="bold" fill="#1f2328">旧西ドイツ</text><text x="216" y="128" font-size="18" font-weight="bold" fill="#1f2328">旧東ドイツ</text><circle cx="284" cy="182" r="5" fill="#1f2328"/><line x1="290" y1="182" x2="340" y2="182" stroke="#1f2328" stroke-width="1.2"/><text x="344" y="188" font-size="18" fill="#1f2328">ベルリン</text><text x="200" y="440" font-size="15" fill="#1f2328" text-anchor="middle">1990年に統一</text></g>
+<g data-step="2">
+<use href="#fac" x="266" y="156"/><use href="#x" x="274" y="150"/>
+<use href="#fac" x="302" y="214"/><use href="#x" x="310" y="208"/>
+<use href="#fac" x="280" y="252"/><use href="#x" x="288" y="246"/>
+</g>
+<g data-step="4"><g fill="none" stroke="#e0603a" stroke-width="7" marker-end="url(#ao)"><path d="M232,168 C205,160 175,165 148,184"/><path d="M240,220 C205,214 172,222 140,244"/><path d="M236,268 C205,272 180,285 156,308"/></g></g>
+<g data-step="2"><rect x="440" y="60" width="330" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="456" y="88" font-size="18" font-weight="bold" fill="#1f2328">国営企業が閉鎖</text><text x="456" y="112" font-size="15" fill="#1f2328">市場経済の競争に耐えられない</text></g>
+<g data-step="3"><rect x="440" y="152" width="330" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="456" y="180" font-size="18" font-weight="bold" fill="#1f2328">失業が増える</text><text x="456" y="204" font-size="15" fill="#1f2328">仕事を求める人が増える</text><line x1="605.0" y1="128" x2="605.0" y2="149" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ad)"/></g>
+<g data-step="4"><rect x="440" y="244" width="330" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="456" y="272" font-size="18" font-weight="bold" fill="#e0603a">若い世代が西へ流出</text><text x="456" y="296" font-size="15" fill="#1f2328">賃金の高い旧西ドイツへ</text><line x1="605.0" y1="220" x2="605.0" y2="241" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ad)"/></g>
+<g data-step="5"><rect x="440" y="336" width="330" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="456" y="364" font-size="18" font-weight="bold" fill="#1f2328">旧東ドイツで人口減少</text><text x="456" y="388" font-size="15" fill="#1f2328">高齢化が進む地域が多い</text><line x1="605.0" y1="312" x2="605.0" y2="333" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ad)"/></g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

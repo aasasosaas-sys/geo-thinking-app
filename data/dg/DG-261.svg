@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">避難が遅れる心理：正常性バイアスと同調性バイアス</text>
+
+<!-- step1 -->
+<g data-step="1">
+<rect x="24" y="64" width="164" height="70" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="106" y="106" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">異変に気づく</text>
+<g stroke="#4f8fc9" stroke-width="2">
+<line x1="60" y1="190" x2="54" y2="206"/><line x1="90" y1="190" x2="84" y2="206"/><line x1="120" y1="190" x2="114" y2="206"/><line x1="150" y1="190" x2="144" y2="206"/>
+</g>
+<rect x="70" y="222" width="40" height="90" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<rect x="72" y="250" width="36" height="60" fill="#4f8fc9"/>
+<line x1="130" y1="300" x2="130" y2="236" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="106" y="340" font-size="15" fill="#1f2328" text-anchor="middle">大雨・水位上昇・警報</text>
+</g>
+
+<!-- step2 -->
+<g data-step="2">
+<line x1="190" y1="99" x2="216" y2="99" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="220" y="64" width="164" height="70" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="302" y="94" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">いつもの範囲と</text>
+<text x="302" y="118" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">思い込む</text>
+<text x="302" y="164" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">正常性バイアス</text>
+<ellipse cx="320" cy="222" rx="58" ry="28" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<text x="320" y="228" font-size="18" fill="#1f2328" text-anchor="middle">大丈夫…</text>
+<circle cx="276" cy="258" r="5" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<circle cx="266" cy="272" r="9" fill="#1f2328"/>
+<path d="M266,282 L266,310 M266,290 L254,302 M266,290 L278,302" stroke="#1f2328" stroke-width="3" fill="none"/>
+<text x="302" y="340" font-size="15" fill="#1f2328" text-anchor="middle">危険を小さく見積もる</text>
+</g>
+
+<!-- step3 -->
+<g data-step="3">
+<line x1="386" y1="99" x2="412" y2="99" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="416" y="64" width="164" height="70" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="498" y="94" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">周りが動かず</text>
+<text x="498" y="118" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">自分も合わせる</text>
+<text x="498" y="164" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">同調性バイアス</text>
+<g fill="#8a96a8" stroke="#8a96a8">
+<circle cx="450" cy="242" r="9"/><path d="M450,252 L450,282 M450,260 L438,272 M450,260 L462,272" stroke-width="3" fill="none"/>
+<circle cx="546" cy="242" r="9"/><path d="M546,252 L546,282 M546,260 L534,272 M546,260 L558,272" stroke-width="3" fill="none"/>
+</g>
+<circle cx="498" cy="242" r="9" fill="#1f2328"/>
+<path d="M498,252 L498,282 M498,260 L486,272 M498,260 L510,272" stroke="#1f2328" stroke-width="3" fill="none"/>
+<text x="498" y="210" font-size="15" fill="#1f2328" text-anchor="middle">自分</text>
+<text x="498" y="340" font-size="15" fill="#1f2328" text-anchor="middle">「誰も逃げていない」</text>
+</g>
+
+<!-- step4 -->
+<g data-step="4">
+<line x1="582" y1="99" x2="608" y2="99" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="612" y="64" width="164" height="70" rx="10" fill="#e0603a"/>
+<text x="694" y="106" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">避難が遅れる</text>
+<circle cx="694" cy="240" r="40" fill="#ffffff" stroke="#1f2328" stroke-width="3"/>
+<line x1="694" y1="240" x2="694" y2="212" stroke="#1f2328" stroke-width="3"/>
+<line x1="694" y1="240" x2="716" y2="252" stroke="#1f2328" stroke-width="3"/>
+<text x="694" y="340" font-size="15" fill="#1f2328" text-anchor="middle">逃げ遅れの危険</text>
+</g>
+
+<!-- step5: countermeasure -->
+<g data-step="5">
+<rect x="24" y="362" width="752" height="58" rx="10" fill="#86b46f" fill-opacity="0.18" stroke="#86b46f" stroke-width="2"/>
+<text x="44" y="388" font-size="18" font-weight="bold" fill="#1f2328">断ち切るには</text>
+<text x="44" y="410" font-size="15" fill="#1f2328">避難の基準を事前に決めておく／自分から率先して避難し、周りの同調を「避難」に変える</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="32" font-size="22" font-weight="bold" fill="#1f2328">鉱産資源は「どうやってできたか」で産地が決まる</text>
+
+<!-- Panel 1: laterite -->
+<g data-step="1" transform="translate(16,44)">
+<rect x="0" y="0" width="380" height="170" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">① 熱帯：高温多雨</text>
+<g stroke="#4f8fc9" stroke-width="2.5" stroke-linecap="round">
+<line x1="32" y1="38" x2="26" y2="50"/><line x1="62" y1="38" x2="56" y2="50"/><line x1="92" y1="38" x2="86" y2="50"/><line x1="122" y1="38" x2="116" y2="50"/><line x1="152" y1="38" x2="146" y2="50"/>
+</g>
+<circle cx="345" cy="24" r="12" fill="#e0603a"/>
+<rect x="18" y="58" width="140" height="32" fill="#e0603a" fill-opacity="0.6"/>
+<rect x="18" y="90" width="140" height="34" fill="#d8c7a3"/>
+<text x="88" y="80" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">ラテライト層</text>
+<rect x="18" y="124" width="140" height="38" fill="#b89a6a"/>
+<path d="M18,138 L158,138 M18,150 L158,150" stroke="#1f2328" stroke-opacity="0.25"/>
+<text x="88" y="148" font-size="15" fill="#1f2328" text-anchor="middle">もとの岩石</text>
+<path d="M172,62 L172,150" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="158" y1="72" x2="190" y2="68" stroke="#1f2328" stroke-width="1.2"/>
+<text x="194" y="70" font-size="18" font-weight="bold" fill="#1f2328">アルミが残って濃集</text>
+<text x="194" y="94" font-size="18" font-weight="bold" fill="#e0603a">＝ボーキサイト</text>
+<text x="194" y="130" font-size="15" fill="#1f2328">他の成分は雨で</text>
+<text x="194" y="150" font-size="15" fill="#1f2328">溶け出す（溶脱）</text>
+</g>
+
+<!-- Panel 2: shield -->
+<g data-step="2" transform="translate(404,44)">
+<rect x="0" y="0" width="380" height="170" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">② 安定陸塊（楯状地）</text>
+<text x="18" y="52" font-size="15" fill="#1f2328">長い侵食で平らな大地</text>
+<rect x="18" y="62" width="180" height="100" fill="#b89a6a"/>
+<line x1="18" y1="62" x2="198" y2="62" stroke="#1f2328" stroke-width="2"/>
+<path d="M18,84 C50,74 80,96 110,86 C140,76 170,94 198,84" fill="none" stroke="#1f2328" stroke-opacity="0.3" stroke-width="2"/>
+<path d="M18,104 C50,94 80,116 110,106 C140,96 170,114 198,104" fill="none" stroke="#e0603a" stroke-width="9" stroke-opacity="0.85"/>
+<path d="M18,128 C50,118 80,140 110,130 C140,120 170,138 198,128" fill="none" stroke="#1f2328" stroke-opacity="0.3" stroke-width="2"/>
+<circle cx="60" cy="148" r="5" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/><circle cx="96" cy="152" r="5" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/><circle cx="140" cy="147" r="5" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="198" y1="106" x2="214" y2="98" stroke="#1f2328" stroke-width="1.2"/>
+<text x="218" y="76" font-size="15" fill="#1f2328">先カンブリア時代</text>
+<text x="218" y="104" font-size="18" font-weight="bold" fill="#e0603a">鉄鉱石</text>
+<text x="218" y="126" font-size="15" fill="#1f2328">豪・ブラジル</text>
+<line x1="146" y1="149" x2="214" y2="150" stroke="#1f2328" stroke-width="1.2"/>
+<text x="218" y="156" font-size="18" font-weight="bold" fill="#1f2328">金</text>
+</g>
+
+<!-- Panel 3: subduction / copper -->
+<g data-step="3" transform="translate(16,218)">
+<rect x="0" y="0" width="380" height="170" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">③ 造山帯（環太平洋）</text>
+<rect x="2" y="50" width="128" height="22" fill="#8fc1e3"/>
+<text x="14" y="66" font-size="15" fill="#2f5f86">太平洋</text>
+<path d="M126,72 L170,64 L200,44 L222,38 L246,46 L270,58 L378,60 L378,168 L284,168 Z" fill="#d8c7a3"/>
+<path d="M2,72 L126,72 L284,168 L254,168 L116,88 L2,88 Z" fill="#8a96a8"/>
+<path d="M60,80 L100,80" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="12" y="112" font-size="15" fill="#1f2328">海洋プレートが</text>
+<text x="12" y="132" font-size="15" fill="#1f2328">沈み込む</text>
+<ellipse cx="226" cy="122" rx="20" ry="12" fill="#e0603a" fill-opacity="0.8"/>
+<path d="M224,108 L222,84" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M216,74 l6,-7 l6,7 l-6,7 z M230,78 l5,-6 l5,6 l-5,6 z M206,80 l5,-6 l5,6 l-5,6 z" fill="#1f2328"/>
+<line x1="242" y1="76" x2="270" y2="88" stroke="#1f2328" stroke-width="1.2"/>
+<text x="274" y="94" font-size="18" font-weight="bold" fill="#1f2328">銅鉱床</text>
+<text x="274" y="116" font-size="15" fill="#1f2328">チリ・ペルー</text>
+<line x1="246" y1="126" x2="270" y2="144" stroke="#1f2328" stroke-width="1.2"/>
+<text x="274" y="150" font-size="15" fill="#1f2328">マグマ</text>
+</g>
+
+<!-- Panel 4: salt lake / lithium -->
+<g data-step="4" transform="translate(404,218)">
+<rect x="0" y="0" width="380" height="170" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="12" y="25" font-size="18" font-weight="bold" fill="#1f2328">④ 乾燥地の塩湖</text>
+<circle cx="230" cy="30" r="13" fill="#e0603a"/>
+<path d="M2,168 L2,70 L30,62 L54,100 L60,130 L200,130 L210,100 L236,64 L252,90 L252,168 Z" fill="#d8c7a3"/>
+<ellipse cx="130" cy="131" rx="66" ry="7" fill="#fbfaf6" stroke="#8a96a8"/>
+<ellipse cx="130" cy="131" rx="44" ry="4.5" fill="#8fc1e3"/>
+<g stroke="#4f8fc9" stroke-width="2.5" fill="none">
+<path d="M102,120 C96,110 108,104 102,92" marker-end="url(#ab)"/>
+<path d="M130,120 C124,110 136,104 130,92" marker-end="url(#ab)"/>
+<path d="M158,120 C152,110 164,104 158,92" marker-end="url(#ab)"/>
+</g>
+<text x="130" y="80" font-size="15" fill="#4f8fc9" text-anchor="middle">蒸発</text>
+<text x="262" y="72" font-size="15" fill="#1f2328">かん水を蒸発</text>
+<text x="262" y="100" font-size="18" font-weight="bold" fill="#e0603a">リチウム</text>
+<text x="262" y="124" font-size="15" fill="#1f2328">チリ・</text>
+<text x="262" y="144" font-size="15" fill="#1f2328">アルゼンチン</text>
+</g>
+
+<!-- step5 summary strip -->
+<g data-step="5">
+<text x="24" y="410" font-size="15" fill="#1f2328"><tspan font-weight="bold">成因→分布：</tspan>アフリカのカッパーベルト（銅）・ブッシュフェルト（白金）も成因から位置を考える。</text>
+<text x="24" y="432" font-size="15" fill="#1f2328">寒冷・乾燥・高地でも、鉱床があれば鉱業は成り立つ。</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

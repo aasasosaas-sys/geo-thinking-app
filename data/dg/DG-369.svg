@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">避寒地と避暑地（模式断面）</text>
+
+<!-- base: sea, coast, plain, highland -->
+<rect x="24" y="302" width="158" height="92" fill="#8fc1e3"/>
+<path d="M180,302 L300,305 L470,308 C520,300 560,200 610,160 L776,152 L776,394 L180,394 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="62" y="336" font-size="18" fill="#1f2328">太平洋</text>
+<text x="704" y="188" font-size="18" fill="#1f2328" text-anchor="middle">高原</text>
+<g fill="#8a96a8"><rect x="368" y="282" width="12" height="24"/><rect x="383" y="274" width="12" height="32"/><rect x="398" y="286" width="12" height="20"/></g>
+<text x="390" y="264" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">東京</text>
+
+<!-- step1: railways -->
+<g data-step="1">
+<g fill="none" stroke-linecap="round">
+<path d="M360,296 L262,293" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+<path d="M420,298 L468,298 C514,290 552,194 602,154 L636,149" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+</g>
+<text x="282" y="282" font-size="18" fill="#1f2328">鉄道</text>
+<text x="430" y="284" font-size="18" fill="#1f2328">鉄道</text>
+</g>
+
+<!-- step2: warm coast -->
+<g data-step="2">
+<g fill="none" stroke="#e0603a" stroke-width="2.5"><path d="M40,348 q12,-8 24,0 t24,0 t24,0 t24,0 t24,0"/><path d="M40,366 q12,-8 24,0 t24,0 t24,0 t24,0 t24,0"/></g>
+<text x="102" y="392" font-size="15" fill="#1f2328" text-anchor="middle">暖かい海</text>
+<circle cx="200" cy="302" r="6" fill="#e0603a"/>
+<line x1="198" y1="294" x2="150" y2="216" stroke="#1f2328" stroke-width="1.2"/>
+<text x="40" y="130" font-size="24" font-weight="bold" fill="#e0603a">避寒地</text>
+<text x="40" y="160" font-size="18" fill="#1f2328">大磯・熱海・静岡</text>
+<text x="40" y="186" font-size="18" fill="#1f2328">海に面し冬も温暖</text>
+</g>
+
+<!-- step3: cool highland -->
+<g data-step="3">
+<line x1="482" y1="250" x2="548" y2="178" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="250" y="164" font-size="18" font-weight="bold" fill="#2f6fd0">標高が高いほど気温が低い</text>
+<text x="250" y="188" font-size="15" fill="#1f2328">（100mで約0.65℃下がる）</text>
+<circle cx="662" cy="155" r="6" fill="#2f6fd0"/>
+<text x="600" y="56" font-size="24" font-weight="bold" fill="#2f6fd0">避暑地</text>
+<text x="600" y="82" font-size="18" fill="#1f2328">軽井沢・日光</text>
+<text x="600" y="106" font-size="18" fill="#1f2328">夏も涼しい</text>
+</g>
+
+<!-- step4: villas -->
+<g data-step="4">
+<g fill="#e0603a"><path d="M208,300 l8,-8 l8,8 v8 h-16 z"/><path d="M228,300 l8,-8 l8,8 v8 h-16 z"/></g>
+<text x="256" y="336" font-size="18" fill="#1f2328">別荘地</text>
+<line x1="254" y1="322" x2="238" y2="310" stroke="#1f2328" stroke-width="1.2"/>
+<g fill="#e0603a"><path d="M682,146 l8,-8 l8,8 v8 h-16 z"/><path d="M702,145 l8,-8 l8,8 v8 h-16 z"/></g>
+<text x="702" y="132" font-size="18" fill="#1f2328" text-anchor="middle">別荘地</text>
+<text x="400" y="428" font-size="18" fill="#1f2328" text-anchor="middle">明治以降、鉄道の開通で東京の富裕層の別荘地に</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

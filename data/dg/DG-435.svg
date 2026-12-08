@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<clipPath id="fr"><rect x="24" y="52" width="368" height="380" rx="6"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">スーダンの石油と南スーダンの分離</text>
+<g clip-path="url(#fr)">
+<rect x="24" y="52" width="368" height="380" fill="#efeadf"/>
+<path d="M308.2,56.3 L334.1,78.5 L341.5,97.0 L339.7,122.9 L347.1,139.6 L365.6,152.5 L374.9,174.7 L391.5,196.9 L391.5,111.8 L376.7,89.6 L365.6,56.3 Z" fill="#8fc1e3"/>
+<path d="M114.0,78.5 L334.1,78.5 L341.5,97.0 L339.7,122.9 L347.1,139.6 L365.6,152.5 L336.0,171.0 L326.8,220.9 L319.4,250.6 L300.9,269.1 L286.0,289.4 L282.4,307.9 L265.7,291.2 L263.9,259.8 L250.9,263.5 L243.5,282.0 L230.6,298.6 L206.5,304.2 L186.1,307.9 L162.1,309.8 L141.8,304.2 L126.9,293.1 L106.6,319.0 L99.2,324.6 L84.4,298.6 L69.6,283.9 L58.5,252.4 L69.6,224.7 L75.1,198.8 L93.6,195.1 L95.5,124.8 L114.0,115.5 Z" fill="#d8c7a3" stroke="#d8c7a3" stroke-width="1.5"/>
+<path d="M282.4,307.9 L265.7,291.2 L263.9,259.8 L250.9,263.5 L243.5,282.0 L230.6,298.6 L206.5,304.2 L186.1,307.9 L162.1,309.8 L141.8,304.2 L126.9,293.1 L106.6,319.0 L99.2,324.6 L110.3,356.0 L139.9,374.5 L158.4,391.1 L176.9,404.1 L197.2,400.4 L221.3,418.9 L243.5,417.1 L271.2,415.2 L280.5,405.9 L304.5,393.0 L291.6,380.1 L280.5,363.4 L262.0,341.2 L265.7,330.1 L282.4,326.4 Z" fill="#d8c7a3" stroke="#d8c7a3" stroke-width="1.5"/>
+<path d="M114.0,78.5 L334.1,78.5 L341.5,97.0 L339.7,122.9 L347.1,139.6 L365.6,152.5 L336.0,171.0 L326.8,220.9 L319.4,250.6 L300.9,269.1 L286.0,289.4 Z " fill="none"/>
+<path d="M237.9,420.8 L236.1,395.8 L234.2,365.2 L217.6,326.4 L215.8,311.6 L237.0,308.8 L249.0,272.8 L254.6,235.8 L252.8,196.9" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M299.0,282.0 L287.9,267.2 L273.1,235.8 L252.8,196.9" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M252.8,196.9 L262.0,171.0 L280.5,158.1 L267.5,141.4 L236.1,145.1 L215.8,126.6 L215.8,100.7 L230.6,78.5 L236.1,56.3" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+</g>
+<rect x="24" y="52" width="368" height="380" rx="6" fill="none" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="169.5" y="143.2" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">スーダン</text>
+<text x="376.7" y="141.4" font-size="15" fill="#2f6fd0" text-anchor="middle" stroke="#8fc1e3" stroke-width="3" paint-order="stroke">紅海</text>
+<circle cx="252.8" cy="196.9" r="5" fill="#1f2328"/>
+<text x="242.8" y="186.9" font-size="15" fill="#1f2328" stroke="#d8c7a3" stroke-width="4" paint-order="stroke" text-anchor="end">ハルツーム</text>
+
+<!-- step1 oil fields in south -->
+<g data-step="1">
+<g fill="#1f2328"><path d="M202.8,306.3 C208.8,313.3 208.8,320.3 202.8,320.3 C196.8,320.3 196.8,313.3 202.8,306.3 Z"/><path d="M213.9,321.1 C219.9,328.1 219.9,335.1 213.9,335.1 C207.9,335.1 207.9,328.1 213.9,321.1 Z"/><path d="M250.9,284.1 C256.9,291.1 256.9,298.1 250.9,298.1 C244.9,298.1 244.9,291.1 250.9,284.1 Z"/><path d="M258.3,293.4 C264.3,300.4 264.3,307.4 258.3,307.4 C252.3,307.4 252.3,300.4 258.3,293.4 Z"/><path d="M228.7,310.0 C234.7,317.0 234.7,324.0 228.7,324.0 C222.7,324.0 222.7,317.0 228.7,310.0 Z"/><path d="M195.4,285.9 C201.4,292.9 201.4,299.9 195.4,299.9 C189.4,299.9 189.4,292.9 195.4,285.9 Z"/><path d="M176.9,280.4 C182.9,287.4 182.9,294.4 176.9,294.4 C170.9,294.4 170.9,287.4 176.9,280.4 Z"/></g>
+<line x1="148" y1="262" x2="170" y2="282" stroke="#1f2328" stroke-width="1.2"/>
+<text x="143.6" y="263.5" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">油田</text>
+<ellipse cx="223.1" cy="309.8" rx="62" ry="30" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="6 4"/>
+<g transform="translate(410,60)">
+<path d="M12,4 C18,11 18,18 12,18 C6,18 6,11 12,4 Z" fill="#1f2328"/>
+<text x="30" y="18" font-size="18" fill="#1f2328">油田は南部に多い</text>
+</g>
+</g>
+
+<!-- step2 pipelines to Port Sudan -->
+<g data-step="2">
+<g fill="none" stroke="#1f2328" stroke-width="3" stroke-dasharray="8 4" marker-end="url(#ak)"><path d="M202.8,315.3 L195.4,294.9 L210.2,241.3 L249.0,204.3 L280.5,159.9 L334.1,124.8"/><path d="M250.9,293.1 L260.1,252.4 L276.8,196.9 L306.4,148.8 L334.1,126.6"/></g>
+<circle cx="339.7" cy="122.9" r="6" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="333" y="110" font-size="15" font-weight="bold" stroke="#fbfaf6" stroke-width="4" paint-order="stroke" fill="#1f2328" text-anchor="end">ポートスーダン</text>
+<g transform="translate(410,92)">
+<line x1="2" y1="12" x2="24" y2="12" stroke="#1f2328" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="30" y="18" font-size="18" fill="#1f2328">パイプライン→紅海の港</text>
+</g>
+<rect x="408" y="130" width="378" height="66" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="422" y="156" font-size="18" font-weight="bold" fill="#e0603a">1999年ごろ</text>
+<text x="422" y="182" font-size="18" fill="#1f2328">石油の輸出が本格化</text>
+</g>
+
+<!-- step3 independence 2011 -->
+<g data-step="3">
+<path d="M282.4,307.9 L265.7,291.2 L263.9,259.8 L250.9,263.5 L243.5,282.0 L230.6,298.6 L206.5,304.2 L186.1,307.9 L162.1,309.8 L141.8,304.2 L126.9,293.1 L106.6,319.0 L99.2,324.6 L110.3,356.0 L139.9,374.5 L158.4,391.1 L176.9,404.1 L197.2,400.4 L221.3,418.9 L243.5,417.1 L271.2,415.2 L280.5,405.9 L304.5,393.0 L291.6,380.1 L280.5,363.4 L262.0,341.2 L265.7,330.1 L282.4,326.4 Z" fill="#86b46f" fill-opacity="0.45"/>
+<path d="M282.4,307.9 L265.7,291.2 L263.9,259.8 L250.9,263.5 L243.5,282.0 L230.6,298.6 L206.5,304.2 L186.1,307.9 L162.1,309.8 L141.8,304.2 L126.9,293.1 L106.6,319.0 L99.2,324.6" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<g fill="#1f2328"><path d="M202.8,306.3 C208.8,313.3 208.8,320.3 202.8,320.3 C196.8,320.3 196.8,313.3 202.8,306.3 Z"/><path d="M213.9,321.1 C219.9,328.1 219.9,335.1 213.9,335.1 C207.9,335.1 207.9,328.1 213.9,321.1 Z"/><path d="M250.9,284.1 C256.9,291.1 256.9,298.1 250.9,298.1 C244.9,298.1 244.9,291.1 250.9,284.1 Z"/><path d="M258.3,293.4 C264.3,300.4 264.3,307.4 258.3,307.4 C252.3,307.4 252.3,300.4 258.3,293.4 Z"/><path d="M228.7,310.0 C234.7,317.0 234.7,324.0 228.7,324.0 C222.7,324.0 222.7,317.0 228.7,310.0 Z"/><path d="M195.4,285.9 C201.4,292.9 201.4,299.9 195.4,299.9 C189.4,299.9 189.4,292.9 195.4,285.9 Z"/><path d="M176.9,280.4 C182.9,287.4 182.9,294.4 176.9,294.4 C170.9,294.4 170.9,287.4 176.9,280.4 Z"/></g>
+<text x="162.1" y="363.4" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">南スーダン</text>
+<circle cx="236.1" cy="395.8" r="5" fill="#1f2328"/>
+<text x="246.1" y="400.8" font-size="15" fill="#1f2328" stroke="#c4d4a6" stroke-width="4" paint-order="stroke">ジュバ</text>
+<line x1="424" y1="196" x2="424" y2="212" stroke="#8a96a8" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="408" y="214" width="378" height="92" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="422" y="240" font-size="18" font-weight="bold" fill="#e0603a">2011年</text>
+<text x="490" y="240" font-size="18" fill="#1f2328">南スーダンが独立</text>
+<text x="422" y="266" font-size="18" fill="#1f2328">油田の多くが南スーダン側に</text>
+<text x="422" y="290" font-size="15" fill="#1f2328">内陸国なので、輸出はスーダン経由</text>
+</g>
+
+<!-- step4 aftermath -->
+<g data-step="4">
+<line x1="424" y1="306" x2="424" y2="322" stroke="#8a96a8" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="408" y="324" width="378" height="92" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="422" y="350" font-size="18" font-weight="bold" fill="#2f6fd0">その後</text>
+<text x="422" y="376" font-size="18" fill="#1f2328">スーダン：石油収入が大きく減る</text>
+<text x="422" y="402" font-size="18" fill="#1f2328">両国とも政情不安が続く</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

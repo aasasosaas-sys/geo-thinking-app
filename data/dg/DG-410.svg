@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4d8a3a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">訪日外国人の行き先：大都市から地方へ</text>
+
+<!-- base map of Japan (schematic) -->
+<rect x="24" y="50" width="540" height="380" rx="8" fill="#8fc1e3"/>
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<path d="M462,70 L530,62 L552,96 L528,128 L496,120 L470,104 Z"/>
+<path d="M468,134 L488,146 L478,200 L446,252 L410,280 L346,300 L276,312 L214,320 L200,306 L262,292 L330,278 L392,256 L428,218 L452,170 Z"/>
+<ellipse cx="282" cy="338" rx="30" ry="10"/>
+<ellipse cx="190" cy="352" rx="20" ry="30"/>
+<ellipse cx="96" cy="410" rx="10" ry="6"/>
+</g>
+
+<!-- step1: big cities -->
+<g data-step="1">
+<path d="M40,150 Q240,120 404,262" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<path d="M40,190 Q180,200 296,286" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="44" y="132" font-size="18" font-weight="bold" fill="#e0603a">初めての訪日</text>
+<circle cx="416" cy="272" r="15" fill="#e0603a" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="304" cy="294" r="11" fill="#e0603a" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="426" y1="284" x2="440" y2="314" stroke="#1f2328" stroke-width="1.2"/>
+<text x="414" y="334" font-size="18" font-weight="bold" fill="#1f2328">東京（宿泊最多）</text>
+<line x1="306" y1="306" x2="330" y2="372" stroke="#1f2328" stroke-width="1.2"/>
+<text x="300" y="392" font-size="18" font-weight="bold" fill="#1f2328">大阪（次に多い）</text>
+</g>
+
+<!-- step2: spread to regions -->
+<g data-step="2">
+<g fill="none" stroke="#4d8a3a" stroke-width="3" marker-end="url(#agr)">
+<path d="M424,258 Q470,160 500,108"/>
+<path d="M410,262 Q420,200 446,196"/>
+<path d="M296,286 Q240,250 214,300"/>
+<path d="M300,304 Q260,430 112,410"/>
+</g>
+<g fill="#86b46f" stroke="#1f2328" stroke-width="1"><circle cx="504" cy="98" r="7"/><circle cx="452" cy="192" r="6"/><circle cx="212" cy="308" r="6"/><circle cx="100" cy="408" r="6"/></g>
+<text x="384" y="86" font-size="18" fill="#1f2328">自然・雪</text>
+<text x="492" y="206" font-size="18" fill="#1f2328">温泉</text>
+<text x="104" y="268" font-size="18" fill="#1f2328">農山漁村</text>
+<line x1="170" y1="274" x2="208" y2="302" stroke="#1f2328" stroke-width="1.2"/>
+<text x="60" y="392" font-size="18" fill="#1f2328">海・島</text>
+<rect x="36" y="62" width="272" height="44" rx="6" fill="#ffffff" stroke="#4d8a3a" stroke-width="1.5"/>
+<text x="48" y="82" font-size="15" fill="#1f2328">リピーターは地方へ</text>
+<text x="48" y="100" font-size="15" fill="#1f2328">LCC・地方空港・情報発信が後押し</text>
+</g>
+
+<!-- step3: origin -->
+<g data-step="3">
+<rect x="580" y="50" width="204" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="592" y="76" font-size="18" font-weight="bold" fill="#1f2328">どこから来るか</text>
+<text x="592" y="104" font-size="15" fill="#1f2328">全国</text>
+<rect x="592" y="112" width="144" height="26" fill="#e0603a"/>
+<rect x="736" y="112" width="36" height="26" fill="#d0d6de"/>
+<text x="600" y="131" font-size="15" font-weight="bold" fill="#ffffff">アジア 約8割</text>
+<text x="592" y="170" font-size="15" fill="#1f2328">地方の伝統文化の</text>
+<text x="592" y="190" font-size="15" fill="#1f2328">観光地では</text>
+<text x="592" y="222" font-size="18" font-weight="bold" fill="#2f6fd0">欧米豪の割合が高い</text>
+</g>
+
+<!-- step4: China shopping -->
+<g data-step="4">
+<rect x="580" y="258" width="204" height="168" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="592" y="284" font-size="18" font-weight="bold" fill="#1f2328">中国からの訪日客</text>
+<text x="592" y="314" font-size="15" fill="#1f2328">所得の増加</text>
+<text x="592" y="334" font-size="15" fill="#1f2328">→ 海外旅行が増える</text>
+<text x="592" y="366" font-size="18" font-weight="bold" fill="#e0603a">1人当たりの</text>
+<text x="592" y="390" font-size="18" font-weight="bold" fill="#e0603a">買い物代が大きい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

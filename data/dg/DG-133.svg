@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7787"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">局地風：山を越える前と後で空気が変わる</text>
+<g data-step="1">
+<text x="137" y="70" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">やませ</text>
+<text x="137" y="92" font-size="15" fill="#1f2328" text-anchor="middle">夏・東北の太平洋側</text>
+<rect x="122" y="208" width="140" height="52" fill="#8a96a8" fill-opacity="0.35"/>
+<rect x="12" y="264" width="40" height="22" fill="#8fc1e3"/>
+<path d="M52,286 L52,264 L82,250 L107,160 L132,245 L187,264 L187,286 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="187" y="264" width="75" height="22" fill="#8fc1e3"/>
+<text x="107" y="152" font-size="15" fill="#1f2328" text-anchor="middle">奥羽山脈</text>
+<text x="224" y="282" font-size="15" fill="#1f2328" text-anchor="middle">太平洋</text>
+<text x="32" y="282" font-size="15" fill="#1f2328" text-anchor="middle" opacity="0">.</text>
+<line x1="260" y1="222" x2="144" y2="222" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<line x1="260" y1="244" x2="144" y2="244" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="192" y="198" font-size="15" fill="#2f6fd0" text-anchor="middle">冷たく湿った風</text>
+<text x="137" y="314" font-size="18" fill="#1f2328" text-anchor="middle">霧・低い雲で日照不足</text>
+<text x="137" y="338" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">→ 低温で冷害</text>
+</g>
+<line x1="268" y1="56" x2="268" y2="350" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<line x1="532" y1="56" x2="532" y2="350" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<g data-step="2">
+<text x="401" y="70" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">フェーン</text>
+<text x="401" y="92" font-size="15" fill="#1f2328" text-anchor="middle">山を越えた乾いた高温の風</text>
+<path d="M276,286 L276,270 L401,130 L526,270 L526,286 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M280,258 L389,122" stroke="#2f6fd0" stroke-width="4" fill="none" marker-end="url(#ab)"/>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"><ellipse cx="367" cy="148" rx="22.0" ry="11.0"/><ellipse cx="383.0" cy="141.0" rx="14.0" ry="10.0"/></g>
+<line x1="351" y1="164" x2="347" y2="176" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="363" y1="164" x2="359" y2="176" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="375" y1="164" x2="371" y2="176" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="387" y1="164" x2="383" y2="176" stroke="#4f8fc9" stroke-width="2"/>
+<text x="280" y="166" font-size="15" fill="#2f6fd0">湿った風</text>
+<text x="280" y="312" font-size="15" fill="#2f6fd0">登る：雨を降らせ</text>
+<text x="280" y="332" font-size="15" fill="#2f6fd0">約0.5℃/100mで冷える</text>
+</g>
+<g data-step="3">
+<path d="M413,122 L522,258" stroke="#e0603a" stroke-width="4" fill="none" marker-end="url(#ao)"/>
+<text x="526" y="196" font-size="15" fill="#e0603a" text-anchor="end">乾いて</text>
+<text x="526" y="214" font-size="15" fill="#e0603a" text-anchor="end">高温</text>
+<text x="526" y="356" font-size="15" fill="#e0603a" text-anchor="end">下る：約1℃/100mで暖まる</text>
+<text x="401" y="382" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">風下は風上より高温に</text>
+</g>
+<g data-step="4">
+<text x="662" y="70" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">からっ風</text>
+<text x="662" y="92" font-size="15" fill="#1f2328" text-anchor="middle">冬・関東（北西季節風）</text>
+<rect x="540" y="264" width="60" height="22" fill="#8fc1e3"/>
+<path d="M600,286 L600,264 L670,150 L710,250 L786,264 L786,286 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<text x="570" y="282" font-size="15" fill="#1f2328" text-anchor="middle">日本海</text>
+<text x="752" y="282" font-size="15" fill="#1f2328" text-anchor="middle">関東</text>
+<path d="M542,240 L600,240 L658,142" stroke="#2f6fd0" stroke-width="4" fill="none" marker-end="url(#ab)"/>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"><ellipse cx="618" cy="174" rx="22.0" ry="11.0"/><ellipse cx="634.0" cy="167.0" rx="14.0" ry="10.0"/></g>
+<circle cx="610" cy="200" r="3.5" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<circle cx="621" cy="209" r="3.5" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<circle cx="632" cy="200" r="3.5" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<circle cx="643" cy="209" r="3.5" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<path d="M682,142 L720,230 L784,240" stroke="#6b7787" stroke-width="4" fill="none" marker-end="url(#ag)"/>
+<text x="542" y="312" font-size="15" fill="#2f6fd0">日本海側：大雪</text>
+<text x="786" y="336" font-size="15" fill="#6b7787" text-anchor="end">関東：乾いた冷たい風</text>
+<text x="786" y="356" font-size="15" fill="#6b7787" text-anchor="end">→ 乾燥・晴天</text>
+</g>
+<text x="24" y="440" font-size="15" fill="#1f2328">矢印の色：<tspan fill="#2f6fd0">青＝湿った</tspan>　<tspan fill="#e0603a">橙＝乾いて高温</tspan>　<tspan fill="#6b7787">灰＝乾いて冷たい</tspan>　（左＝西、右＝東）</text>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

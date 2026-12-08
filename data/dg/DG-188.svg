@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="south"><rect x="20" y="136" width="760" height="126"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">堤防決壊と浸水の広がり</text>
+
+<!-- plan base -->
+<rect x="20" y="52" width="760" height="210" fill="#d8c7a3"/>
+
+<!-- step3 zones (behind) -->
+<g data-step="3" clip-path="url(#south)">
+<ellipse cx="330" cy="132" rx="330" ry="130" fill="#8fc1e3" fill-opacity="0.45"/>
+<ellipse cx="330" cy="132" rx="220" ry="90" fill="#8fc1e3"/>
+<ellipse cx="330" cy="132" rx="120" ry="50" fill="#4f8fc9"/>
+</g>
+
+<!-- step1 river, levees, kasumi, retarding basin -->
+<g data-step="1">
+<path d="M20,100 C200,90 300,124 460,112 L560,112" fill="none" stroke="#b89a6a" stroke-width="42"/>
+<rect x="560" y="91" width="220" height="10" fill="#b89a6a"/>
+<rect x="560" y="123" width="60" height="10" fill="#b89a6a"/>
+<path d="M20,100 C200,90 300,124 460,112 L780,112" fill="none" stroke="#8fc1e3" stroke-width="22"/>
+<path d="M566,172 L640,130 L672,130" fill="none" stroke="#b89a6a" stroke-width="9"/>
+<path d="M672,128 L672,214 L770,214 L770,128" fill="none" stroke="#b89a6a" stroke-width="9"/>
+<line x1="672" y1="128" x2="770" y2="128" stroke="#b89a6a" stroke-width="5" stroke-dasharray="8 5"/>
+<text x="720" y="118" font-size="18" font-weight="bold" fill="#2f6fd0">川</text>
+<line x1="120" y1="122" x2="128" y2="150" stroke="#1f2328" stroke-width="1.2"/>
+<text x="100" y="170" font-size="18" fill="#1f2328">堤防</text>
+<line x1="586" y1="160" x2="570" y2="196" stroke="#1f2328" stroke-width="1.2"/>
+<text x="530" y="214" font-size="18" fill="#1f2328">霞堤</text>
+<path d="M650,124 Q620,132 602,150" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="721" y="178" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">遊水地</text>
+<text x="660" y="80" font-size="15" fill="#1f2328">→ 下流</text>
+</g>
+
+<!-- step2 breach -->
+<g data-step="2">
+<g stroke="#e0603a" stroke-width="5"><line x1="318" y1="116" x2="342" y2="140"/><line x1="342" y1="116" x2="318" y2="140"/></g>
+<text x="350" y="76" font-size="18" font-weight="bold" fill="#e0603a">決壊</text>
+<line x1="356" y1="82" x2="338" y2="112" stroke="#e0603a" stroke-width="1.5"/>
+<g stroke="#2f6fd0" stroke-width="3" fill="none">
+<path d="M322,144 Q280,180 220,208" marker-end="url(#ab)"/>
+<path d="M330,146 L330,222" marker-end="url(#ab)"/>
+<path d="M338,144 Q380,180 440,208" marker-end="url(#ab)"/>
+</g>
+<text x="330" y="250" font-size="15" fill="#1f2328" text-anchor="middle">低い所へ広がる</text>
+</g>
+
+<!-- step3 labels -->
+<g data-step="3">
+<text x="257" y="156" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">深く・早く</text>
+<text x="160" y="238" font-size="15" fill="#1f2328" text-anchor="middle">浅く・遅く</text>
+</g>
+
+<!-- step4 retarding basin use -->
+<g data-step="4">
+<rect x="677" y="133" width="89" height="76" fill="#86b46f"/>
+<text x="721" y="178" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">遊水地</text>
+<text x="721" y="236" font-size="15" fill="#1f2328" text-anchor="middle">農地・緑地のまま</text>
+<text x="721" y="254" font-size="15" fill="#1f2328" text-anchor="middle">宅地化を抑える</text>
+</g>
+
+<!-- step5 cross-section land use -->
+<g data-step="5">
+<text x="400" y="280" font-size="15" fill="#8a96a8" text-anchor="middle">断面（盆地を横切る）</text>
+<path d="M20,420 L20,300 L60,292 L100,318 L110,334 L160,334 L166,358 L184,358 L190,334 L240,334 L252,374 L360,374 L366,366 L372,374 L380,392 L420,392 L428,374 L434,366 L440,374 L548,374 L560,334 L660,334 L670,318 L720,292 L780,300 L780,420 Z" fill="#b89a6a"/>
+<path d="M376,380 L424,380 L420,392 L380,392 Z" fill="#4f8fc9"/>
+<g fill="#86b46f">
+<rect x="168" y="352" width="14" height="6"/>
+<rect x="262" y="368" width="88" height="6"/><rect x="448" y="368" width="92" height="6"/>
+<circle cx="125" cy="326" r="8"/><circle cx="215" cy="326" r="8"/><circle cx="585" cy="326" r="8"/><circle cx="640" cy="326" r="8"/>
+</g>
+<text x="135" y="296" font-size="15" fill="#1f2328">台地：畑・林</text>
+<line x1="176" y1="352" x2="176" y2="402" stroke="#1f2328" stroke-width="1"/>
+<text x="176" y="416" font-size="15" fill="#ffffff" text-anchor="middle">谷津：水田</text>
+<text x="306" y="362" font-size="15" fill="#1f2328" text-anchor="middle">低地：水田</text>
+<text x="494" y="362" font-size="15" fill="#1f2328" text-anchor="middle">低地：水田</text>
+<text x="618" y="296" font-size="15" fill="#1f2328" text-anchor="middle">台地：畑・林</text>
+<text x="40" y="410" font-size="15" fill="#ffffff">山地</text>
+<text x="760" y="410" font-size="15" fill="#ffffff" text-anchor="end">山地</text>
+</g>
+
+<!-- step6 basin water gathering -->
+<g data-step="6">
+<g stroke="#2f6fd0" stroke-width="3" fill="none">
+<path d="M76,300 Q220,318 362,356" marker-end="url(#ab)"/>
+<path d="M724,300 Q580,318 438,356" marker-end="url(#ab)"/>
+</g>
+<text x="400" y="306" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">両側の山から水が集まる</text>
+<text x="400" y="326" font-size="15" fill="#1f2328" text-anchor="middle">盆地（例：北上盆地）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

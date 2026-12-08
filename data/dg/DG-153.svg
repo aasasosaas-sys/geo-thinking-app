@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">乾燥地はなぜできる？ 5つの成因</text>
+<!-- card 1: subtropical high -->
+<g data-step="1">
+<rect x="20" y="52" width="144" height="290" rx="8" fill="#e0603a" fill-opacity="0.06"/>
+<rect x="24" y="168" width="136" height="20" fill="#d8c7a3"/>
+<g stroke="#e0603a" stroke-width="4" fill="none" marker-end="url(#ao)"><path d="M54,86 V152"/><path d="M92,86 V152"/><path d="M130,86 V152"/></g><text x="92" y="74" font-size="15" fill="#1f2328" text-anchor="middle">下降気流</text>
+<text x="92" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">①亜熱帯高圧帯</text>
+<text x="92" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：サハラ</text>
+</g>
+<!-- card 2: cold current -->
+<g data-step="2">
+<rect x="172" y="52" width="144" height="290" rx="8" fill="#2f6fd0" fill-opacity="0.06"/>
+<rect x="174" y="158" width="68" height="30" fill="#8fc1e3"/>
+<rect x="242" y="168" width="72" height="20" fill="#d8c7a3"/>
+<text x="208" y="150" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">寒流</text>
+<text x="236" y="92" font-size="15" fill="#2f6fd0" text-anchor="middle">冷やされた空気</text>
+<path d="M180,104 H290" stroke="#2f6fd0" stroke-width="3.5" fill="none" marker-end="url(#ab)"/>
+<ellipse cx="270" cy="148" rx="30" ry="10" fill="#8a96a8" fill-opacity="0.45"/>
+<text x="270" y="132" font-size="15" fill="#1f2328" text-anchor="middle">霧</text>
+<text x="244" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">②寒流沿岸</text>
+<text x="244" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：ナミブ砂漠</text>
+</g>
+<!-- card 3: rain shadow -->
+<g data-step="3">
+<rect x="324" y="52" width="144" height="290" rx="8" fill="#86b46f" fill-opacity="0.08"/>
+<path d="M328,188 L396,112 L464,188 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M334,158 L382,100" stroke="#2f6fd0" stroke-width="3.5" fill="none" marker-end="url(#ab)"/>
+<path d="M410,100 L458,158" stroke="#e0603a" stroke-width="3.5" fill="none" marker-end="url(#ao)"/>
+<text x="338" y="100" font-size="15" fill="#2f6fd0" text-anchor="middle">雨</text>
+<text x="396" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">③山脈の風下</text>
+<text x="396" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：パタゴニア</text>
+</g>
+<!-- card 4: interior -->
+<g data-step="4">
+<rect x="476" y="52" width="144" height="290" rx="8" fill="#b89a6a" fill-opacity="0.10"/>
+<rect x="478" y="158" width="22" height="30" fill="#8fc1e3"/>
+<rect x="500" y="168" width="118" height="20" fill="#d8c7a3"/>
+<path d="M506,148 H610" stroke="#8a96a8" stroke-width="2.5" fill="none" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<text x="558" y="134" font-size="15" fill="#1f2328" text-anchor="middle">海から遠い</text>
+<text x="548" y="84" font-size="15" fill="#2f6fd0" text-anchor="middle">湿った空気</text>
+<path d="M484,98 C520,92 540,104 570,100" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="6 5" fill="none" marker-end="url(#ab)"/>
+<text x="548" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">④内陸</text>
+<text x="548" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：ゴビ砂漠</text>
+<!-- card 5: highland -->
+<rect x="628" y="52" width="144" height="290" rx="8" fill="#8a96a8" fill-opacity="0.10"/>
+<path d="M630,188 L650,188 L672,104 L728,104 L750,188 L770,188 L770,190 L630,190 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="700" y="92" font-size="15" fill="#1f2328" text-anchor="middle">標高が高い</text>
+<text x="700" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">⑤高地</text>
+<text x="700" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：チベット高原</text>
+</g>
+<!-- step5: characteristics -->
+<g data-step="5" font-size="17" font-weight="bold" text-anchor="middle">
+<line x1="28" y1="258" x2="772" y2="258" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="92" y="288" fill="#e0603a">高温</text><text x="92" y="316" fill="#1f2328">日較差が大きい</text>
+<text x="244" y="288" fill="#2f6fd0">気温は低め</text><text x="244" y="316" fill="#1f2328">年較差が小さい</text>
+<text x="396" y="288" fill="#2f6fd0">風上側は多雨</text><text x="396" y="316" fill="#1f2328">風下だけ乾燥</text>
+<text x="548" y="288" fill="#2f6fd0">冬は寒冷</text><text x="548" y="316" fill="#1f2328">年較差が大きい</text>
+<text x="700" y="288" fill="#2f6fd0">標高が高く低温</text><text x="700" y="316" fill="#1f2328">日射は強い</text>
+<text x="400" y="384" font-size="18" fill="#1f2328">実際は成因が重なることが多い（例：アタカマ砂漠は①＋②＋③）</text>
+</g>
+<text x="790" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

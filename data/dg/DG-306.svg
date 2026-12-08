@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">資源量を「水槽の水位」に見立てる</text>
+
+<!-- left tank -->
+<g data-step="1">
+<text x="150" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">規制なし</text>
+<polygon points="142,80 158,80 158,150 168,150 150,172 132,150 142,150" fill="#4f8fc9"/>
+<text x="176" y="112" font-size="15" fill="#1f2328">再生産</text>
+<text x="176" y="132" font-size="15" fill="#1f2328">（産卵・成長）</text>
+<rect x="70" y="190" width="160" height="200" fill="#8fc1e3"/>
+<path d="M70,160 L70,390 L230,390 L230,160" fill="none" stroke="#1f2328" stroke-width="3"/>
+<text x="150" y="300" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">資源量</text>
+<polygon points="230,362 268,362 268,352 290,370 268,388 268,378 230,378" fill="#e0603a"/>
+<text x="250" y="408" font-size="15" fill="#1f2328">漁獲</text>
+</g>
+
+<!-- step2: overfishing -->
+<g data-step="2">
+<rect x="226" y="346" width="100" height="48" fill="#fbfaf6"/>
+<path d="M230,390 L230,346" stroke="#1f2328" stroke-width="3"/>
+<polygon points="230,353 300,353 300,341 330,370 300,399 300,387 230,387" fill="#e0603a"/>
+<text x="246" y="330" font-size="18" font-weight="bold" fill="#e0603a">獲りすぎ</text>
+<rect x="72" y="190" width="156" height="130" fill="#fbfaf6"/>
+<line x1="70" y1="190" x2="230" y2="190" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M205,198 L205,312" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="84" y="236" font-size="15" fill="#1f2328">水位が下がる</text>
+<text x="84" y="258" font-size="15" fill="#1f2328">＝親魚が減る</text>
+<text x="150" y="364" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">資源量</text>
+<rect x="128" y="78" width="44" height="96" fill="#fbfaf6"/>
+<polygon points="147.5,80 152.5,80 152.5,158 159,158 150,172 141,158 147.5,158" fill="#4f8fc9"/>
+<text x="24" y="436" font-size="15" fill="#e0603a">→ 再生産も細り、資源が減り続ける</text>
+</g>
+
+<!-- right tank -->
+<g data-step="3">
+<text x="510" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">資源管理型漁業</text>
+<polygon points="502,80 518,80 518,150 528,150 510,172 492,150 502,150" fill="#4f8fc9"/>
+<text x="536" y="112" font-size="15" fill="#1f2328">再生産</text>
+<rect x="430" y="190" width="160" height="200" fill="#8fc1e3"/>
+<path d="M430,160 L430,390 L590,390 L590,160" fill="none" stroke="#1f2328" stroke-width="3"/>
+<text x="510" y="300" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">資源量</text>
+<rect x="590" y="362" width="30" height="16" fill="#e0603a"/>
+<polygon points="652,362 678,362 678,352 700,370 678,388 678,378 652,378" fill="#e0603a"/>
+<circle cx="636" cy="370" r="15" fill="#fff" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="636" y1="355" x2="636" y2="336" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="622" y1="336" x2="650" y2="336" stroke="#2f6fd0" stroke-width="4"/>
+<text x="660" y="408" font-size="15" fill="#1f2328">漁獲</text>
+<rect x="612" y="150" width="174" height="166" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="699" y="176" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">出口をしぼる</text>
+<text x="624" y="206" font-size="15" fill="#1f2328">・網目規制</text>
+<text x="624" y="228" font-size="15" fill="#1f2328">　（小さい魚を逃がす）</text>
+<text x="624" y="256" font-size="15" fill="#1f2328">・禁漁期・禁漁区</text>
+<text x="624" y="284" font-size="15" fill="#1f2328">・漁獲量の上限</text>
+<text x="624" y="306" font-size="15" fill="#8a96a8">  親魚・稚魚を残す</text>
+</g>
+
+<!-- step4: stable -->
+<g data-step="4">
+<line x1="430" y1="190" x2="590" y2="190" stroke="#2f6fd0" stroke-width="3"/>
+<text x="510" y="236" font-size="15" fill="#1f2328" text-anchor="middle">親魚が残り</text>
+<text x="510" y="258" font-size="15" fill="#1f2328" text-anchor="middle">水位を保つ</text>
+<text x="380" y="436" font-size="15" fill="#2f6fd0">→ 入る量 ≒ 出る量で、長く安定して獲れる</text>
+</g>
+
+<text x="776" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

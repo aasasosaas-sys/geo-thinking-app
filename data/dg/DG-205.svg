@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="abig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="m"><rect x="20" y="56" width="520" height="370" rx="8"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">防風林と河畔林：林の「形」で見分ける</text>
+<g clip-path="url(#m)">
+<rect x="20" y="56" width="520" height="370" fill="#efe6c4"/>
+<line x1="20" y1="56" x2="20" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="66" y1="56" x2="66" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="112" y1="56" x2="112" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="158" y1="56" x2="158" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="204" y1="56" x2="204" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="250" y1="56" x2="250" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="296" y1="56" x2="296" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="342" y1="56" x2="342" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="388" y1="56" x2="388" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="434" y1="56" x2="434" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="480" y1="56" x2="480" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="526" y1="56" x2="526" y2="426" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="56" x2="540" y2="56" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="102" x2="540" y2="102" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="148" x2="540" y2="148" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="194" x2="540" y2="194" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="240" x2="540" y2="240" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="286" x2="540" y2="286" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="332" x2="540" y2="332" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="378" x2="540" y2="378" stroke="#d8c7a3" stroke-width="1.5"/>
+<line x1="20" y1="424" x2="540" y2="424" stroke="#d8c7a3" stroke-width="1.5"/>
+<g data-step="3"><path d="M20,340 C70,300 110,300 140,340 C170,380 210,390 240,350 C270,310 300,300 330,340 C360,380 400,390 430,350 C460,310 500,300 540,330" fill="none" stroke="#5f8a48" stroke-width="40" stroke-linecap="round"/>
+<path d="M20,340 C70,300 110,300 140,340 C170,380 210,390 240,350 C270,310 300,300 330,340 C360,380 400,390 430,350 C460,310 500,300 540,330" fill="none" stroke="#86b46f" stroke-width="30" stroke-dasharray="2 10" stroke-linecap="round"/></g>
+<path d="M20,340 C70,300 110,300 140,340 C170,380 210,390 240,350 C270,310 300,300 330,340 C360,380 400,390 430,350 C460,310 500,300 540,330" fill="none" stroke="#4f8fc9" stroke-width="8"/>
+</g>
+<rect x="104" y="384" width="34" height="26" rx="5" fill="#fbfaf6" stroke="#4f8fc9"/><text x="121" y="403" font-size="18" fill="#1f2328" text-anchor="middle">川</text><line x1="121" y1="384" x2="121" y2="322" stroke="#1f2328" stroke-width="1.5"/>
+<text x="196" y="300" font-size="15" fill="#1f2328">畑・水田</text>
+<g data-step="1">
+<path d="M30,100 L140,100" stroke="#2f6fd0" stroke-width="7" marker-end="url(#abig)"/>
+<path d="M30,170 L140,170" stroke="#2f6fd0" stroke-width="7" marker-end="url(#abig)"/>
+<path d="M30,240 L140,240" stroke="#2f6fd0" stroke-width="7" marker-end="url(#abig)"/>
+<rect x="28" y="62" width="112" height="26" rx="5" fill="#fbfaf6" stroke="#2f6fd0"/><text x="84" y="81" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">卓越風</text>
+</g>
+<g data-step="2">
+<rect x="160" y="70" width="18" height="206" fill="#5f8a48"/>
+<line x1="169" y1="74" x2="169" y2="272" stroke="#86b46f" stroke-width="12" stroke-dasharray="2 9" stroke-linecap="round"/>
+<rect x="310" y="70" width="18" height="206" fill="#5f8a48"/>
+<line x1="319" y1="74" x2="319" y2="272" stroke="#86b46f" stroke-width="12" stroke-dasharray="2 9" stroke-linecap="round"/>
+<rect x="460" y="70" width="18" height="206" fill="#5f8a48"/>
+<line x1="469" y1="74" x2="469" y2="272" stroke="#86b46f" stroke-width="12" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M190,100 L226,100" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M190,170 L226,170" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M190,240 L226,240" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M340,100 L376,100" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M340,170 L376,170" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M340,240 L376,240" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M490,100 L526,100" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M490,170 L526,170" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<path d="M490,240 L526,240" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ab)"/>
+<rect x="196" y="116" width="98" height="26" rx="5" fill="#fbfaf6" stroke="#1f2328"/><text x="245" y="135" font-size="18" fill="#1f2328" text-anchor="middle">防風林</text>
+<line x1="196" y1="129" x2="179" y2="129" stroke="#1f2328" stroke-width="1.5"/>
+<text x="240" y="208" font-size="15" fill="#1f2328" text-anchor="middle">風が弱まる</text>
+</g>
+<g data-step="3">
+<rect x="250" y="384" width="98" height="26" rx="5" fill="#fbfaf6" stroke="#1f2328"/><text x="299" y="403" font-size="18" fill="#1f2328" text-anchor="middle">河畔林</text>
+<line x1="299" y1="384" x2="299" y2="366" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<g data-step="2">
+<rect x="556" y="60" width="226" height="110" rx="8" fill="#fbfaf6" stroke="#5f8a48" stroke-width="2"/>
+<line x1="572" y1="80" x2="572" y2="150" stroke="#5f8a48" stroke-width="10"/>
+<text x="590" y="88" font-size="18" font-weight="bold" fill="#1f2328">防風林</text>
+<text x="590" y="114" font-size="15" fill="#1f2328">直線状の林帯</text>
+<text x="590" y="136" font-size="15" fill="#1f2328">風向に直交して並ぶ</text>
+<text x="590" y="158" font-size="15" fill="#1f2328">（平行・ほぼ等間隔）</text>
+</g>
+<g data-step="3">
+<rect x="556" y="182" width="226" height="88" rx="8" fill="#fbfaf6" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M572,198 C562,214 582,226 572,240 C562,252 580,258 572,262" fill="none" stroke="#5f8a48" stroke-width="10"/>
+<text x="590" y="210" font-size="18" font-weight="bold" fill="#1f2328">河畔林</text>
+<text x="590" y="236" font-size="15" fill="#1f2328">曲線状の林</text>
+<text x="590" y="258" font-size="15" fill="#1f2328">川の蛇行に沿う</text>
+</g>
+<g data-step="4">
+<rect x="556" y="284" width="226" height="134" rx="8" fill="#fdf1ec" stroke="#e0603a" stroke-width="2"/>
+<text x="570" y="310" font-size="18" font-weight="bold" fill="#e0603a">地形図での見分け方</text>
+<text x="570" y="336" font-size="15" fill="#1f2328">樹林の記号が並ぶ「形」</text>
+<text x="570" y="360" font-size="15" fill="#1f2328">直線で川と無関係→防風林</text>
+<text x="570" y="384" font-size="15" fill="#1f2328">曲線で川に沿う→河畔林</text>
+<text x="570" y="408" font-size="15" fill="#1f2328">風向・川の位置と照合</text>
+</g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

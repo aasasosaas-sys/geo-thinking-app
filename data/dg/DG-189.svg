@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ダムの役割：水を貯めて、放流量を調整する</text>
+<!-- valley profile (longitudinal) -->
+<path d="M20,96 L60,100 L290,262 L560,262 L560,300 L20,300 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="40" y="290" font-size="15" fill="#8a96a8">上流</text>
+<text x="545" y="290" font-size="15" fill="#8a96a8" text-anchor="end">下流</text>
+<!-- dam body -->
+<path d="M300,262 L300,124 L322,124 L380,262 Z" fill="#b8bcc4" stroke="#6b7280" stroke-width="2"/>
+<!-- step1: reservoir -->
+<g data-step="1">
+<path d="M135,152 L300,152 L300,262 L290,262 Z" fill="#8fc1e3"/>
+<line x1="135" y1="152" x2="300" y2="152" stroke="#4f8fc9" stroke-width="3"/>
+<path d="M30,80 C60,84 90,110 118,140" fill="none" stroke="#4f8fc9" stroke-width="5" marker-end="url(#aw)"/>
+<text x="26" y="72" font-size="18" fill="#1f2328">上流から川の水が流れ込む</text>
+<text x="222" y="214" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ダム湖に貯める</text>
+<text x="311" y="114" font-size="18" fill="#1f2328" text-anchor="middle">ダム</text>
+</g>
+<!-- step2: release -->
+<g data-step="2">
+<path d="M380,254 L560,254 L560,262 L380,262 Z" fill="#4f8fc9"/>
+<path d="M300,236 C330,236 370,246 420,246" fill="none" stroke="#4f8fc9" stroke-width="5" marker-end="url(#aw)"/>
+<text x="400" y="130" font-size="18" fill="#1f2328">ゲートで</text>
+<text x="400" y="154" font-size="18" font-weight="bold" fill="#e0603a">放流量を調整</text>
+<line x1="430" y1="162" x2="402" y2="226" stroke="#1f2328" stroke-width="1.5"/>
+<text x="470" y="244" font-size="15" fill="#1f2328">下流へ</text>
+</g>
+<!-- step3: uses -->
+<g data-step="3">
+<rect x="386" y="226" width="34" height="22" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M403,231 l-5,8 h5 l-3,7 l9,-10 h-5 l3,-5 z" fill="#e0603a"/>
+<line x1="560" y1="258" x2="580" y2="258" stroke="#4f8fc9" stroke-width="3"/>
+<path d="M580,258 L580,84 L592,84" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<path d="M580,150 L592,150" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<path d="M580,216 L592,216" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<rect x="596" y="62" width="188" height="46" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="690" y="92" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">水力発電</text>
+<rect x="596" y="128" width="188" height="46" rx="8" fill="#fff" stroke="#86b46f" stroke-width="2"/>
+<text x="690" y="158" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">農業用水（かんがい）</text>
+<rect x="596" y="194" width="188" height="46" rx="8" fill="#fff" stroke="#4f8fc9" stroke-width="2"/>
+<text x="690" y="224" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">上水道・工業用水</text>
+<line x1="420" y1="237" x2="592" y2="96" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="5 4"/>
+</g>
+<!-- step4: flood control -->
+<g data-step="4">
+<path d="M100,128 L300,128" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="196" y="120" font-size="15" fill="#2f6fd0" text-anchor="middle">大雨時の水位</text>
+<path d="M268,170 L268,134" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="24" y="318" width="446" height="96" rx="10" fill="#2f6fd0" fill-opacity="0.08" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="40" y="346" font-size="18" font-weight="bold" fill="#2f6fd0">洪水調節（治水）</text>
+<text x="40" y="374" font-size="18" fill="#1f2328">大雨のときは一時的に貯めて放流を減らす</text>
+<text x="40" y="400" font-size="18" fill="#1f2328">→ 下流の水位上昇をおさえ、洪水を防ぐ</text>
+</g>
+<!-- step5: summary -->
+<g data-step="5">
+<rect x="486" y="318" width="298" height="96" rx="10" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="502" y="346" font-size="18" font-weight="bold" fill="#1f2328">多目的ダム＝発電だけではない</text>
+<text x="502" y="374" font-size="18" fill="#1f2328"><tspan fill="#e0603a" font-weight="bold">発電</tspan>・<tspan fill="#4f8fc9" font-weight="bold">利水</tspan>（農業・上水・工業）</text>
+<text x="502" y="400" font-size="18" fill="#1f2328"><tspan fill="#2f6fd0" font-weight="bold">治水</tspan>（洪水調節）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

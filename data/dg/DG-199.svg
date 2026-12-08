@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<g id="fac"><circle r="11" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/><circle r="4" fill="#1f2328"/><path d="M0,-15 V-11 M0,11 V15 M-15,0 H-11 M11,0 H15 M-10.6,-10.6 L-7.8,-7.8 M10.6,10.6 L7.8,7.8 M10.6,-10.6 L7.8,-7.8 M-10.6,10.6 L-7.8,7.8" stroke="#1f2328" stroke-width="3"/></g>
+<g id="house"><path d="M-7,0 L0,-7 L7,0 V7 H-7 Z" fill="#f2c9b8" stroke="#1f2328" stroke-width="1"/></g>
+<clipPath id="cl"><rect x="20" y="56" width="372" height="368" rx="8"/></clipPath>
+<clipPath id="cr"><rect x="408" y="56" width="372" height="368" rx="8"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">工業団地と造船所：何に近い場所を選ぶか</text>
+
+<!-- LEFT base -->
+<g clip-path="url(#cl)">
+<rect x="20" y="56" width="372" height="368" fill="#d8c7a3"/>
+<path d="M20,56 H392 V140 C340,120 300,150 250,130 C200,112 150,150 100,128 C70,116 40,130 20,126 Z" fill="#86b46f"/>
+<text x="206" y="112" font-size="18" fill="#1f2328" text-anchor="middle">丘陵・森林</text>
+</g>
+<!-- LEFT step1 -->
+<g data-step="1">
+<rect x="20" y="56" width="372" height="30" rx="8" fill="#1f2328" fill-opacity="0"/>
+<rect x="110" y="168" width="200" height="132" fill="#ece4d4" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<use href="#fac" x="150" y="200"/><use href="#fac" x="210" y="200"/><use href="#fac" x="270" y="200"/>
+<use href="#fac" x="150" y="262"/><use href="#fac" x="210" y="262"/><use href="#fac" x="270" y="262"/>
+<rect x="118" y="146" width="88" height="26" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="162" y="165" font-size="18" fill="#1f2328" text-anchor="middle">工業団地</text>
+<text x="210" y="237" font-size="15" fill="#1f2328" text-anchor="middle">広く平らな造成地</text>
+<path d="M20,372 H392" stroke="#e0603a" stroke-width="9"/>
+<path d="M210,300 V350" stroke="#8a96a8" stroke-width="6"/>
+<ellipse cx="210" cy="360" rx="22" ry="12" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="240" y="352" font-size="18" fill="#1f2328">IC</text>
+<text x="30" y="402" font-size="18" fill="#e0603a" font-weight="bold">高速道路</text>
+</g>
+<!-- LEFT step2 -->
+<g data-step="2">
+<use href="#house" x="44" y="190"/><use href="#house" x="64" y="190"/><use href="#house" x="84" y="190"/>
+<use href="#house" x="44" y="212"/><use href="#house" x="64" y="212"/><use href="#house" x="84" y="212"/>
+<use href="#house" x="44" y="234"/><use href="#house" x="64" y="234"/><use href="#house" x="84" y="234"/>
+<use href="#house" x="44" y="256"/><use href="#house" x="64" y="256"/>
+<use href="#house" x="336" y="190"/><use href="#house" x="356" y="190"/><use href="#house" x="336" y="212"/><use href="#house" x="356" y="212"/><use href="#house" x="336" y="234"/><use href="#house" x="356" y="234"/>
+<rect x="44" y="300" width="50" height="30" fill="#f6dc8c" stroke="#1f2328" stroke-width="1.5"/>
+<text x="68" y="292" font-size="15" fill="#1f2328" text-anchor="middle">商業施設</text>
+<text x="70" y="160" font-size="18" fill="#1f2328" text-anchor="middle">住宅地</text>
+<text x="346" y="160" font-size="18" fill="#1f2328" text-anchor="middle">住宅地</text>
+</g>
+
+<!-- RIGHT base -->
+<rect x="408" y="56" width="372" height="368" rx="8" fill="#ece8dc"/>
+<g clip-path="url(#cr)" data-step="3">
+<rect x="408" y="56" width="372" height="368" fill="#d8c7a3"/>
+<path d="M408,380 C470,372 520,392 560,384 L640,384 C680,392 730,372 780,380 V424 H408 Z" fill="#8fc1e3"/>
+<path d="M562,400 C562,370 520,350 494,318 C462,276 478,200 560,180 C650,160 740,210 732,286 C726,336 668,360 640,380 L638,400 Z" fill="#8fc1e3"/>
+<ellipse cx="610" cy="282" rx="86" ry="54" fill="#4f8fc9" fill-opacity="0.6"/>
+</g>
+<g data-step="3">
+<path d="M420,412 q10,-8 20,0 q10,8 20,0 M720,412 q10,-8 20,0 q10,8 20,0" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<text x="470" y="414" font-size="15" fill="#1f2328">外海の波</text>
+<text x="610" y="289" font-size="18" fill="#fbfaf6" font-weight="bold" text-anchor="middle">水深が深い</text>
+<rect x="488" y="210" width="80" height="26" rx="6" fill="#fbfaf6" stroke="#1f2328"/>
+<text x="528" y="229" font-size="18" fill="#1f2328" text-anchor="middle">波静か</text>
+<text x="652" y="408" font-size="15" fill="#1f2328">狭い湾口</text>
+<!-- shipyard on north shore -->
+<rect x="590" y="112" width="34" height="76" fill="#8fc1e3" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M600,122 V170 L607,180 L614,170 V122 Z" fill="#8a96a8" stroke="#1f2328"/>
+<rect x="632" y="108" width="56" height="58" fill="#cfd4dc" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M582,104 H632 M586,104 V178 M628,104 V178" fill="none" stroke="#e0603a" stroke-width="4"/>
+<line x1="582" y1="120" x2="552" y2="132" stroke="#1f2328" stroke-width="1.5"/>
+<text x="548" y="138" font-size="15" fill="#1f2328" text-anchor="end">クレーン</text>
+<text x="548" y="112" font-size="18" fill="#1f2328" font-weight="bold" text-anchor="end">造船所</text>
+<line x1="590" y1="160" x2="552" y2="160" stroke="#1f2328" stroke-width="1.5"/>
+<text x="548" y="166" font-size="15" fill="#1f2328" text-anchor="end">ドック</text>
+</g>
+<g data-step="4">
+<rect x="712" y="104" width="50" height="24" fill="#cfd4dc" stroke="#1f2328"/>
+<rect x="712" y="140" width="50" height="24" fill="#cfd4dc" stroke="#1f2328"/>
+<text x="770" y="96" font-size="15" fill="#1f2328" text-anchor="end">関連企業</text>
+<path d="M710,116 L692,126 M710,152 L692,144" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="737" y="184" font-size="15" fill="#1f2328" text-anchor="middle">鉄鋼・</text>
+<text x="737" y="202" font-size="15" fill="#1f2328" text-anchor="middle">部品</text>
+<path d="M630,196 C700,250 690,340 606,394" fill="none" stroke="#1f2328" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="744" y="312" font-size="15" fill="#1f2328" text-anchor="middle">船は</text>
+<text x="744" y="330" font-size="15" fill="#1f2328" text-anchor="middle">海運業へ</text>
+</g>
+
+<!-- panel headers -->
+<g data-step="1"><rect x="28" y="62" width="150" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/><text x="103" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">内陸の工業団地</text></g>
+<g data-step="3"><rect x="416" y="62" width="150" height="28" rx="6" fill="#fbfaf6" stroke="#1f2328"/><text x="491" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">入り江の造船所</text></g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

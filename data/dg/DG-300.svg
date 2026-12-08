@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<rect x="70" y="70" width="130" height="310" fill="#eef3fa"/>
+<rect x="330" y="70" width="130" height="310" fill="#fbeee8"/>
+<text x="135" y="92" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">低所得</text>
+<text x="265" y="92" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">中所得</text>
+<text x="395" y="92" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">高所得</text>
+<line x1="70" y1="380" x2="472" y2="380" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="70" y1="380" x2="70" y2="48" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="265" y="410" font-size="18" fill="#1f2328" text-anchor="middle">1人あたり所得 →</text>
+<text x="62" y="38" font-size="15" fill="#1f2328" text-anchor="start">1人あたりの量・割合（模式）</text>
+<g data-step="1">
+<path d="M70,150 C190,135 300,200 460,262" fill="none" stroke="#b89a6a" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M70,118 C150,140 230,330 460,356" fill="none" stroke="#2f6fd0" stroke-width="4.5" stroke-linecap="round"/>
+<text x="470" y="258" font-size="18" fill="#7a5c3a" text-anchor="start" font-weight="bold">穀物の</text>
+<text x="470" y="280" font-size="18" fill="#7a5c3a" text-anchor="start" font-weight="bold">直接消費</text>
+<text x="470" y="352" font-size="18" fill="#2f6fd0" text-anchor="start" font-weight="bold">栄養不足</text>
+</g>
+<g data-step="2">
+<path d="M70,350 C210,345 290,150 460,104" fill="none" stroke="#e0603a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="470" y="104" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">肉・油脂</text>
+<rect x="600" y="70" width="185" height="78" rx="8" fill="#fff6dc" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="692" y="98" font-size="18" fill="#1f2328" text-anchor="middle">飼料用の穀物が</text>
+<text x="692" y="122" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">増える</text>
+<text x="692" y="141" font-size="15" fill="#1f2328" text-anchor="middle">（間接消費）</text>
+</g>
+<g data-step="3">
+<path d="M70,366 C290,362 370,250 460,176" fill="none" stroke="#e0603a" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="9 6"/>
+<text x="470" y="182" font-size="18" fill="#e0603a" text-anchor="start" font-weight="bold">肥満</text>
+<rect x="600" y="165" width="185" height="98" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="692" y="192" font-size="18" fill="#1f2328" text-anchor="middle">高カロリー食</text>
+<text x="692" y="216" font-size="18" fill="#1f2328" text-anchor="middle">車社会で運動不足</text>
+<text x="692" y="240" font-size="15" fill="#1f2328" text-anchor="middle">例：サウジアラビア</text>
+<text x="692" y="257" font-size="15" fill="#1f2328" text-anchor="middle">（石油収入で高所得）</text>
+</g>
+<g data-step="4">
+<rect x="600" y="282" width="185" height="110" rx="8" fill="#fde3d8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="692" y="308" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">二重負荷</text>
+<text x="692" y="332" font-size="18" fill="#1f2328" text-anchor="middle">低所得国の都市で</text>
+<text x="692" y="356" font-size="18" fill="#1f2328" text-anchor="middle">栄養不足と肥満が</text>
+<text x="692" y="380" font-size="18" fill="#1f2328" text-anchor="middle">同時に起こる</text>
+<path d="M598,330 C480,330 260,300 155,285" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="4 4" marker-end="url(#ao)"/>
+</g>
+<text x="786" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

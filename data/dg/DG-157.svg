@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">サンゴ礁の低平な島と海面上昇の危険</text>
+<!-- base sea -->
+<rect x="12" y="280" width="776" height="130" fill="#8fc1e3"/>
+<!-- step2 raised sea behind land -->
+<g data-step="2">
+<rect x="12" y="255" width="776" height="25" fill="#4f8fc9" fill-opacity="0.45"/>
+</g>
+<!-- land -->
+<path d="M80,410 L140,300 L150,288 L225,286 L250,250 L272,230 L295,244 L325,266 L505,266 L530,254 L550,250 L572,258 L600,282 L630,320 L788,320 L788,410 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<line x1="12" y1="280" x2="788" y2="280" stroke="#4f8fc9" stroke-width="2"/>
+<text x="24" y="400" font-size="18" font-weight="bold" fill="#1f2328">外洋</text>
+<text x="700" y="306" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">礁湖</text>
+<text x="784" y="274" font-size="15" fill="#4f8fc9" text-anchor="end">現在の海面</text>
+<text x="785" y="436" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+<!-- step1 -->
+<g data-step="1">
+<text x="140" y="150" font-size="18" fill="#1f2328">礫の堤（外洋側・やや高い）</text>
+<line x1="230" y1="158" x2="268" y2="226" stroke="#1f2328" stroke-width="1.5"/>
+<text x="520" y="190" font-size="18" fill="#1f2328">砂の高まり（礁湖側）</text>
+<line x1="580" y1="198" x2="553" y2="246" stroke="#1f2328" stroke-width="1.5"/>
+<text x="24" y="90" font-size="20" font-weight="bold" fill="#1f2328">島の大部分は標高 数m以下</text>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<line x1="12" y1="255" x2="788" y2="255" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="8 5"/>
+<polygon points="310,255 325,266 505,266 528,255" fill="#4f8fc9" fill-opacity="0.6"/>
+<text x="784" y="248" font-size="15" fill="#2f6fd0" text-anchor="end">上昇した海面</text>
+<text x="418" y="244" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">内陸の低地が浸水</text>
+<line x1="60" y1="276" x2="60" y2="260" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+</g>
+<!-- step3 storm surge -->
+<g data-step="3">
+<path d="M30,222 Q60,206 90,222 T150,222 T210,222" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M200,212 C240,190 290,196 330,240" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="24" y="196" font-size="18" font-weight="bold" fill="#e0603a">高潮・高波</text>
+<text x="340" y="212" font-size="18" font-weight="bold" fill="#e0603a">堤を越えて被害拡大</text>
+</g>
+<!-- step4 freshwater lens -->
+<g data-step="4">
+<path d="M320,284 Q420,276 520,284 Q470,330 420,332 Q370,330 320,284 Z" fill="#ffffff" fill-opacity="0.75" stroke="#4f8fc9" stroke-width="2"/>
+<text x="420" y="306" font-size="15" fill="#2f6fd0" text-anchor="middle">淡水の地下水</text>
+<line x1="230" y1="352" x2="330" y2="312" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="640" y1="360" x2="515" y2="314" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="420" y="378" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">塩水が入り込み、飲み水・畑に塩害</text>
+</g>
+<!-- step5 coral bleaching -->
+<g data-step="5">
+<circle cx="124" cy="322" r="7" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="113" cy="342" r="7" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="102" cy="362" r="7" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="30" y="334" font-size="15" fill="#1f2328">白化</text>
+<text x="30" y="354" font-size="15" fill="#1f2328">サンゴ</text>
+<rect x="470" y="58" width="312" height="62" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="484" y="83" font-size="18" font-weight="bold" fill="#1f2328">海水温上昇でサンゴが白化</text>
+<text x="484" y="108" font-size="18" fill="#1f2328">→ 観光・漁業も衰える</text>
+</g>
+</svg>

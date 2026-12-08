@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="bold" text-anchor="middle">ハブ・アンド・スポーク：路線をハブに集める</text>
+
+<g data-step="1">
+<g stroke="#8a96a8" stroke-width="2"><line x1="200.0" y1="77.0" x2="276.2" y2="121.0"/><line x1="200.0" y1="77.0" x2="276.2" y2="209.0"/><line x1="200.0" y1="77.0" x2="200.0" y2="253.0"/><line x1="200.0" y1="77.0" x2="123.8" y2="209.0"/><line x1="200.0" y1="77.0" x2="123.8" y2="121.0"/><line x1="276.2" y1="121.0" x2="276.2" y2="209.0"/><line x1="276.2" y1="121.0" x2="200.0" y2="253.0"/><line x1="276.2" y1="121.0" x2="123.8" y2="209.0"/><line x1="276.2" y1="121.0" x2="123.8" y2="121.0"/><line x1="276.2" y1="209.0" x2="200.0" y2="253.0"/><line x1="276.2" y1="209.0" x2="123.8" y2="209.0"/><line x1="276.2" y1="209.0" x2="123.8" y2="121.0"/><line x1="200.0" y1="253.0" x2="123.8" y2="209.0"/><line x1="200.0" y1="253.0" x2="123.8" y2="121.0"/><line x1="123.8" y1="209.0" x2="123.8" y2="121.0"/></g>
+<g fill="#2f6fd0"><circle cx="200.0" cy="77.0" r="11"/><circle cx="276.2" cy="121.0" r="11"/><circle cx="276.2" cy="209.0" r="11"/><circle cx="200.0" cy="253.0" r="11"/><circle cx="123.8" cy="209.0" r="11"/><circle cx="123.8" cy="121.0" r="11"/></g>
+<text x="200" y="285" font-size="19" text-anchor="middle">直行便だけ → <tspan font-weight="bold">15路線</tspan></text>
+</g>
+
+<g data-step="2">
+<line x1="400" y1="62" x2="400" y2="270" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<g stroke="#e0603a" stroke-width="3"><line x1="600" y1="165" x2="600.0" y2="77.0"/><line x1="600" y1="165" x2="676.2" y2="121.0"/><line x1="600" y1="165" x2="676.2" y2="209.0"/><line x1="600" y1="165" x2="600.0" y2="253.0"/><line x1="600" y1="165" x2="523.8" y2="209.0"/><line x1="600" y1="165" x2="523.8" y2="121.0"/></g>
+<g fill="#2f6fd0"><circle cx="600.0" cy="77.0" r="11"/><circle cx="676.2" cy="121.0" r="11"/><circle cx="676.2" cy="209.0" r="11"/><circle cx="600.0" cy="253.0" r="11"/><circle cx="523.8" cy="209.0" r="11"/><circle cx="523.8" cy="121.0" r="11"/></g>
+<circle cx="600" cy="165" r="26" fill="#e0603a"/>
+<text x="600" y="172" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">ハブ</text>
+<text x="600" y="285" font-size="19" text-anchor="middle">ハブ経由 → <tspan font-weight="bold">6路線</tspan>（乗り継ぐ）</text>
+</g>
+
+<g data-step="3">
+<rect x="20" y="298" width="370" height="126" rx="10" fill="#fff" stroke="#e0603a"/>
+<text x="205" y="380" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">好循環</text>
+<text x="205" y="330" font-size="18" text-anchor="middle">乗継客が集まる</text>
+<text x="315" y="415" font-size="18" text-anchor="middle">便数が増える</text>
+<text x="95" y="415" font-size="18" text-anchor="middle">さらに便利に</text>
+<path d="M280,330 Q320,340 320,392" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="252" y1="410" x2="163" y2="410" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M90,392 Q90,340 128,330" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+</g>
+
+<g data-step="4">
+<rect x="410" y="298" width="370" height="126" rx="10" fill="#fff" stroke="#2f6fd0"/>
+<text x="425" y="322" font-size="18" font-weight="bold" fill="#2f6fd0">貨物ハブの1日</text>
+<text x="425" y="347" font-size="18"><tspan font-weight="bold">夜</tspan>　各地から貨物を集める</text>
+<text x="425" y="371" font-size="18"><tspan font-weight="bold">深夜</tspan>　ハブで行き先別に仕分け</text>
+<text x="425" y="395" font-size="18"><tspan font-weight="bold">翌朝</tspan>　各地へ配送</text>
+<text x="425" y="416" font-size="15" fill="#5a6474">例：ライプツィヒ・リエージュ（旅客より貨物）</text>
+</g>
+
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

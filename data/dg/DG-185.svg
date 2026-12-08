@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<pattern id="sand" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#d8c7a3"/><circle cx="2" cy="2" r="1" fill="#b89a6a"/><circle cx="6" cy="6" r="1" fill="#b89a6a"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">海岸地形の見分け方</text>
+<text x="300" y="36" font-size="15" fill="#8a96a8">上：上から見た図　下：断面</text>
+
+<!-- ① リアス -->
+<g data-step="1">
+<text x="20" y="66" font-size="18" font-weight="bold" fill="#1f2328">① リアス海岸</text>
+<rect x="20" y="76" width="182" height="150" fill="#d8c7a3"/>
+<path d="M20,150 L44,146 L54,92 L70,150 L92,146 L106,86 L124,150 L142,146 L154,100 L172,150 L202,152" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M20,122 L46,118 L56,80 L72,122 L94,118 L108,78 L126,122 L144,118 L156,82 L174,122 L202,124" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M20,226 L20,180 L40,176 L54,116 L66,178 L90,172 L106,108 L120,176 L140,170 L154,124 L168,178 L202,182 L202,226 Z" fill="#8fc1e3"/>
+<text x="111" y="214" font-size="15" fill="#1f2328" text-anchor="middle">入り江と岬が連続</text>
+<rect x="20" y="300" width="182" height="50" fill="#8fc1e3"/>
+<path d="M20,350 L20,268 L44,252 L70,326 L96,250 L122,334 L148,256 L172,318 L202,262 L202,350 Z" fill="#b89a6a"/>
+<line x1="20" y1="300" x2="202" y2="300" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="111" y="370" font-size="15" fill="#1f2328" text-anchor="middle">山地の谷が沈水</text>
+</g>
+
+<!-- ② 砂浜 -->
+<g data-step="2">
+<text x="212" y="66" font-size="18" font-weight="bold" fill="#1f2328">② 砂浜海岸</text>
+<rect x="212" y="76" width="182" height="150" fill="#d8c7a3"/>
+<path d="M212,150 Q303,166 394,150 L394,170 Q303,186 212,170 Z" fill="url(#sand)"/>
+<path d="M212,170 Q303,186 394,170 L394,226 L212,226 Z" fill="#8fc1e3"/>
+<path d="M246,76 C250,100 236,120 244,174" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<path d="M250,186 Q300,206 372,196" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="350" y="220" font-size="15" fill="#1f2328" text-anchor="middle">沿岸流</text>
+<text x="256" y="104" font-size="15" fill="#1f2328">河川</text>
+<text x="300" y="142" font-size="15" fill="#1f2328">砂浜</text>
+<rect x="212" y="300" width="182" height="50" fill="#8fc1e3"/>
+<path d="M212,350 L212,286 L270,290 L394,334 L394,350 Z" fill="url(#sand)"/>
+<line x1="212" y1="300" x2="394" y2="300" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="303" y="370" font-size="15" fill="#1f2328" text-anchor="middle">土砂が沿岸流で堆積</text>
+</g>
+
+<!-- ③ 海食崖 -->
+<g data-step="3">
+<text x="404" y="66" font-size="18" font-weight="bold" fill="#1f2328">③ 海食崖</text>
+<rect x="404" y="76" width="182" height="150" fill="#d8c7a3"/>
+<g stroke="#b89a6a" stroke-width="1.5" fill="none">
+<path d="M404,146 Q495,138 586,146"/><path d="M404,154 Q495,146 586,154"/><path d="M404,162 Q495,154 586,162"/><path d="M404,170 Q495,162 586,170"/>
+</g>
+<path d="M404,176 Q495,168 586,176 L586,226 L404,226 Z" fill="#8fc1e3"/>
+<g stroke="#e0603a" stroke-width="3">
+<line x1="450" y1="214" x2="450" y2="186" marker-end="url(#ao)"/>
+<line x1="495" y1="214" x2="495" y2="182" marker-end="url(#ao)"/>
+<line x1="540" y1="214" x2="540" y2="186" marker-end="url(#ao)"/>
+</g>
+<text x="420" y="106" font-size="15" fill="#1f2328">台地</text>
+<line x1="560" y1="152" x2="568" y2="116" stroke="#1f2328" stroke-width="1"/>
+<text x="586" y="110" font-size="15" fill="#1f2328" text-anchor="end">等高線が密</text>
+<rect x="404" y="300" width="182" height="50" fill="#8fc1e3"/>
+<path d="M404,350 L404,256 L480,256 L480,290 L470,297 L480,304 L560,308 L586,312 L586,350 Z" fill="#b89a6a"/>
+<line x1="404" y1="300" x2="586" y2="300" stroke="#4f8fc9" stroke-width="1.5"/>
+<line x1="540" y1="292" x2="490" y2="292" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="495" y="370" font-size="15" fill="#1f2328" text-anchor="middle">波が台地の縁を削る</text>
+</g>
+
+<!-- ④ 鬼の洗濯板 -->
+<g data-step="4">
+<text x="596" y="66" font-size="18" font-weight="bold" fill="#1f2328">④ 鬼の洗濯板</text>
+<rect x="596" y="76" width="182" height="150" fill="#86b46f"/>
+<path d="M596,130 L778,130 L778,226 L596,226 Z" fill="#8fc1e3"/>
+<path d="M596,130 L778,130 L778,196 L596,196 Z" fill="#b89a6a"/>
+<g fill="#d8c7a3">
+<rect x="604" y="132" width="9" height="62" transform="rotate(-12 608 163)"/>
+<rect x="628" y="132" width="9" height="62" transform="rotate(-12 632 163)"/>
+<rect x="652" y="132" width="9" height="62" transform="rotate(-12 656 163)"/>
+<rect x="676" y="132" width="9" height="62" transform="rotate(-12 680 163)"/>
+<rect x="700" y="132" width="9" height="62" transform="rotate(-12 704 163)"/>
+<rect x="724" y="132" width="9" height="62" transform="rotate(-12 728 163)"/>
+<rect x="748" y="132" width="9" height="62" transform="rotate(-12 752 163)"/>
+</g>
+<text x="608" y="104" font-size="15" fill="#1f2328">陸</text>
+<text x="687" y="218" font-size="15" fill="#1f2328" text-anchor="middle">波食棚（隆起した）</text>
+<rect x="596" y="300" width="182" height="50" fill="#8fc1e3"/>
+<path d="M596,350 L596,286 L612,286 L612,296 L628,296 L628,284 L644,284 L644,296 L660,296 L660,284 L676,284 L676,296 L692,296 L692,284 L708,284 L708,296 L724,296 L724,284 L740,284 L740,296 L756,296 L756,284 L778,284 L778,350 Z" fill="#b89a6a"/>
+<g fill="#d8c7a3">
+<rect x="596" y="286" width="16" height="64"/><rect x="628" y="284" width="16" height="66"/><rect x="660" y="284" width="16" height="66"/><rect x="692" y="284" width="16" height="66"/><rect x="724" y="284" width="16" height="66"/><rect x="756" y="284" width="22" height="66"/>
+</g>
+<line x1="596" y1="300" x2="778" y2="300" stroke="#4f8fc9" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="636" y1="282" x2="626" y2="250" stroke="#1f2328" stroke-width="1"/>
+<text x="610" y="246" font-size="15" fill="#1f2328">砂岩（硬）</text>
+<line x1="684" y1="292" x2="706" y2="256" stroke="#1f2328" stroke-width="1"/>
+<text x="700" y="252" font-size="15" fill="#1f2328">泥岩（軟）</text>
+<text x="687" y="370" font-size="15" fill="#1f2328" text-anchor="middle">軟らかい泥岩が削られる</text>
+</g>
+
+<!-- ⑤ 地形図での見分け方 -->
+<g data-step="5">
+<rect x="16" y="380" width="766" height="50" rx="8" fill="#2f6fd0" fill-opacity="0.08" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="111" y="402" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">出入りが多い</text>
+<text x="111" y="422" font-size="15" fill="#1f2328" text-anchor="middle">岬と入り江が交互</text>
+<text x="303" y="402" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">汀線がなめらか</text>
+<text x="303" y="422" font-size="15" fill="#1f2328" text-anchor="middle">海ぞいが低平</text>
+<text x="495" y="402" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">等高線が密</text>
+<text x="495" y="422" font-size="15" fill="#1f2328" text-anchor="middle">海岸に急崖</text>
+<text x="687" y="402" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">岩の筋が平行</text>
+<text x="687" y="422" font-size="15" fill="#1f2328" text-anchor="middle">硬軟の差で凹凸</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

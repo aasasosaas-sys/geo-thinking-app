@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<clipPath id="c1"><circle cx="72" cy="108" r="38"/></clipPath>
+<clipPath id="c2"><circle cx="215" cy="108" r="38"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">液状化：水を含んだ緩い砂が、揺れで液体のようになる</text>
+<!-- base section -->
+<rect x="20" y="230" width="390" height="110" fill="#d8c7a3"/>
+<rect x="20" y="340" width="390" height="60" fill="#b89a6a"/>
+<line x1="20" y1="230" x2="410" y2="230" stroke="#b89a6a" stroke-width="2"/>
+<text x="250" y="324" font-size="18" fill="#1f2328">緩い砂層</text>
+<text x="30" y="380" font-size="18" fill="#1f2328">固い地層</text>
+<!-- step1 groundwater -->
+<g data-step="1">
+<rect x="20" y="250" width="390" height="90" fill="#8fc1e3" fill-opacity="0.45"/>
+<line x1="20" y1="250" x2="410" y2="250" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="250" y="276" font-size="18" fill="#2f6fd0">地下水位が高い</text>
+</g>
+<!-- step2 insets -->
+<g data-step="2">
+<circle cx="72" cy="108" r="38" fill="#8fc1e3"/>
+<g clip-path="url(#c1)" fill="#d8c7a3" stroke="#b89a6a">
+<circle cx="50" cy="86" r="11"/><circle cx="72" cy="86" r="11"/><circle cx="94" cy="86" r="11"/>
+<circle cx="61" cy="106" r="11"/><circle cx="83" cy="106" r="11"/><circle cx="39" cy="106" r="11"/><circle cx="105" cy="106" r="11"/>
+<circle cx="50" cy="126" r="11"/><circle cx="72" cy="126" r="11"/><circle cx="94" cy="126" r="11"/>
+</g>
+<circle cx="72" cy="108" r="38" fill="none" stroke="#1f2328" stroke-width="2"/>
+<circle cx="215" cy="108" r="38" fill="#8fc1e3"/>
+<g clip-path="url(#c2)" fill="#d8c7a3" stroke="#b89a6a">
+<circle cx="190" cy="84" r="9"/><circle cx="230" cy="80" r="9"/><circle cx="205" cy="108" r="9"/><circle cx="240" cy="112" r="9"/><circle cx="188" cy="128" r="9"/><circle cx="222" cy="136" r="9"/>
+</g>
+<line x1="214" y1="138" x2="214" y2="90" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<circle cx="215" cy="108" r="38" fill="none" stroke="#1f2328" stroke-width="2"/>
+<line x1="116" y1="108" x2="170" y2="108" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="143" y="98" font-size="15" fill="#1f2328" text-anchor="middle">揺れ</text>
+<text x="72" y="170" font-size="16" fill="#1f2328" text-anchor="middle">揺れる前</text>
+<text x="215" y="170" font-size="16" fill="#1f2328" text-anchor="middle">揺れの最中</text>
+<text x="262" y="96" font-size="16" fill="#2f6fd0">水圧が上がり</text>
+<text x="262" y="118" font-size="16" fill="#2f6fd0">粒がばらばらに</text>
+
+</g>
+<!-- step3 damage -->
+<g data-step="3">
+<line x1="100" y1="300" x2="100" y2="232" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<polygon points="84,230 100,214 116,230" fill="#b89a6a"/>
+<text x="76" y="204" font-size="18" fill="#e0603a">噴砂</text>
+<rect x="168" y="208" width="22" height="70" fill="#8a96a8"/>
+<line x1="200" y1="246" x2="200" y2="210" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="150" y="200" font-size="18" fill="#e0603a">マンホール浮上</text>
+<g transform="rotate(10 330 252)"><rect x="300" y="182" width="60" height="70" fill="#8a96a8"/></g>
+<text x="300" y="158" font-size="18" fill="#e0603a">建物が傾く</text>
+</g>
+<!-- step4 comparison -->
+<g data-step="4">
+<line x1="425" y1="64" x2="425" y2="420" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="442" y="84" font-size="20" font-weight="bold" fill="#1f2328">地盤による揺れの違い</text>
+<text x="560" y="110" font-size="15" fill="#8a96a8">揺れの大きさ（模式）</text>
+<text x="442" y="146" font-size="18" fill="#1f2328">台地・山地</text>
+<rect x="560" y="130" width="50" height="20" rx="3" fill="#2f6fd0"/>
+<text x="620" y="146" font-size="15" fill="#2f6fd0">揺れにくい</text>
+<text x="442" y="206" font-size="18" fill="#1f2328">沖積低地</text>
+<rect x="560" y="190" width="160" height="20" rx="3" fill="#e0603a"/>
+<text x="560" y="232" font-size="15" fill="#1f2328">軟弱な地盤で揺れが増幅</text>
+<text x="442" y="276" font-size="18" fill="#1f2328">旧河道</text>
+<rect x="560" y="260" width="170" height="20" rx="3" fill="#e0603a"/>
+<text x="560" y="302" font-size="15" fill="#e0603a" font-weight="bold">液状化しやすい</text>
+<text x="442" y="346" font-size="18" fill="#1f2328">埋立地</text>
+<rect x="560" y="330" width="170" height="20" rx="3" fill="#e0603a"/>
+<text x="560" y="372" font-size="15" fill="#e0603a" font-weight="bold">液状化しやすい</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">食はどこから来たか：開発輸入とトレーサビリティ</text>
+
+<!-- step1: 開発輸入 outward -->
+<g data-step="1">
+<text x="24" y="72" font-size="18" font-weight="bold" fill="#1f2328">開発輸入</text>
+<rect x="30" y="100" width="150" height="92" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="105" y="140" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">日本企業</text>
+<text x="105" y="166" font-size="15" fill="#1f2328" text-anchor="middle">商社・食品会社</text>
+<rect x="340" y="62" width="430" height="148" rx="10" fill="#eef4e8" stroke="#86b46f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="356" y="86" font-size="15" fill="#1f2328">海外の産地（人件費・土地が安い）</text>
+<rect x="370" y="104" width="150" height="84" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="445" y="140" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">生産</text>
+<text x="445" y="166" font-size="15" fill="#1f2328" text-anchor="middle">畑・養殖場など</text>
+<rect x="596" y="104" width="150" height="84" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="671" y="140" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">加工</text>
+<text x="671" y="166" font-size="15" fill="#1f2328" text-anchor="middle">冷凍・調理など</text>
+<line x1="522" y1="146" x2="592" y2="146" stroke="#8a96a8" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="182" y1="128" x2="366" y2="128" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="260" y="116" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">種子・技術指導</text>
+<text x="260" y="152" font-size="15" fill="#2f6fd0" text-anchor="middle">日本向けの規格</text>
+</g>
+
+<!-- step2: return to Japan -->
+<g data-step="2">
+<path d="M671,190 L671,232 L105,232 L105,196" fill="none" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<text x="400" y="256" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">日本へ輸入</text>
+</g>
+
+<!-- step3: traceability chain -->
+<g data-step="3">
+<line x1="24" y1="272" x2="776" y2="272" stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="24" y="300" font-size="18" font-weight="bold" fill="#1f2328">牛肉のトレーサビリティ</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.8">
+<rect x="40" y="314" width="150" height="62" rx="8"/><rect x="230" y="314" width="150" height="62" rx="8"/>
+<rect x="420" y="314" width="150" height="62" rx="8"/><rect x="610" y="314" width="150" height="62" rx="8"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="115" y="341">出生・飼養</text><text x="305" y="352">と畜</text><text x="495" y="352">加工</text><text x="685" y="341">小売店</text>
+</g>
+<text x="115" y="365" font-size="15" fill="#e0603a" text-anchor="middle">耳標に番号</text>
+<text x="685" y="365" font-size="15" fill="#e0603a" text-anchor="middle">表示に番号</text>
+<g stroke="#8a96a8" stroke-width="2.5"><line x1="192" y1="345" x2="226" y2="345" marker-end="url(#ag)"/><line x1="382" y1="345" x2="416" y2="345" marker-end="url(#ag)"/><line x1="572" y1="345" x2="606" y2="345" marker-end="url(#ag)"/></g>
+</g>
+
+<!-- step4: trace back -->
+<g data-step="4">
+<line x1="720" y1="394" x2="80" y2="394" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+<text x="400" y="424" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">個体識別番号で生産履歴をさかのぼれる</text>
+</g>
+
+<!-- step5: why -->
+<g data-step="5">
+<rect x="282" y="282" width="80" height="26" rx="6" fill="#e0603a"/>
+<text x="322" y="301" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">BSE</text>
+<line x1="368" y1="295" x2="398" y2="295" stroke="#1f2328" stroke-width="2" marker-end="url(#ag)"/>
+<text x="404" y="301" font-size="18" fill="#1f2328">食の安全への要請</text>
+<line x1="556" y1="295" x2="586" y2="295" stroke="#1f2328" stroke-width="2" marker-end="url(#ag)"/>
+<text x="592" y="301" font-size="18" font-weight="bold" fill="#1f2328">制度化</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

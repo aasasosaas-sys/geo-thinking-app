@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<g><circle cx="26" cy="428" r="6" fill="#8a96a8" opacity="0.55"/><text x="38" y="433" font-size="15" fill="#5b6472">人口</text>
+<circle cx="94" cy="428" r="6" fill="#e0603a" opacity="0.85"/><text x="106" y="433" font-size="15" fill="#5b6472">事業所</text></g>
+<g transform="translate(27,50) scale(0.88)"><g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<path d="M158,42 L182,20 L200,32 L224,26 L230,48 L210,62 L196,82 L180,70 L166,66 Z"/>
+<path d="M176,92 L190,96 L192,124 L184,150 L176,166 L160,174 L140,182 L120,186 L104,192 L84,196 L62,204 L44,206 L48,196 L66,188 L90,180 L112,172 L132,166 L150,156 L160,140 L166,116 Z"/>
+<path d="M84,212 L114,206 L124,214 L118,226 L90,226 Z"/>
+<path d="M28,206 L48,212 L58,226 L52,248 L36,256 L26,240 L22,220 Z"/>
+</g><circle cx="166" cy="166" r="13" fill="#8a96a8" opacity="0.55"/><circle cx="108" cy="190" r="9" fill="#8a96a8" opacity="0.55"/><circle cx="136" cy="180" r="7" fill="#8a96a8" opacity="0.55"/><circle cx="36" cy="214" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="48" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="182" cy="128" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="70" cy="198" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="150" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="96" cy="194" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="170" cy="100" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="60" cy="232" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="120" cy="220" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="200" cy="60" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="176" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="46" cy="240" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="108" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="88" cy="186" r="4" fill="#8a96a8" opacity="0.55"/></g>
+<text x="140" y="40" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">人口比例型</text>
+<g data-step="1"><g transform="translate(27,50) scale(0.88)"><circle cx="166" cy="166" r="7.8" fill="#e0603a" opacity="0.85"/><circle cx="108" cy="190" r="5.4" fill="#e0603a" opacity="0.85"/><circle cx="136" cy="180" r="4.2" fill="#e0603a" opacity="0.85"/><circle cx="36" cy="214" r="3.6" fill="#e0603a" opacity="0.85"/><circle cx="186" cy="48" r="3.6" fill="#e0603a" opacity="0.85"/><circle cx="182" cy="128" r="3" fill="#e0603a" opacity="0.85"/><circle cx="70" cy="198" r="3" fill="#e0603a" opacity="0.85"/><circle cx="150" cy="150" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="96" cy="194" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="170" cy="100" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="60" cy="232" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="120" cy="220" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="200" cy="60" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="150" cy="176" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="46" cy="240" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="186" cy="108" r="2.4" fill="#e0603a" opacity="0.85"/><circle cx="88" cy="186" r="2.4" fill="#e0603a" opacity="0.85"/></g><text x="140" y="312" font-size="18" fill="#1f2328" text-anchor="middle">医療・介護・小売・飲食</text><text x="140" y="334" font-size="15" fill="#5b6472" text-anchor="middle">人口と同じ分布</text></g>
+<g transform="translate(294,50) scale(0.88)"><g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<path d="M158,42 L182,20 L200,32 L224,26 L230,48 L210,62 L196,82 L180,70 L166,66 Z"/>
+<path d="M176,92 L190,96 L192,124 L184,150 L176,166 L160,174 L140,182 L120,186 L104,192 L84,196 L62,204 L44,206 L48,196 L66,188 L90,180 L112,172 L132,166 L150,156 L160,140 L166,116 Z"/>
+<path d="M84,212 L114,206 L124,214 L118,226 L90,226 Z"/>
+<path d="M28,206 L48,212 L58,226 L52,248 L36,256 L26,240 L22,220 Z"/>
+</g><circle cx="166" cy="166" r="13" fill="#8a96a8" opacity="0.55"/><circle cx="108" cy="190" r="9" fill="#8a96a8" opacity="0.55"/><circle cx="136" cy="180" r="7" fill="#8a96a8" opacity="0.55"/><circle cx="36" cy="214" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="48" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="182" cy="128" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="70" cy="198" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="150" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="96" cy="194" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="170" cy="100" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="60" cy="232" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="120" cy="220" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="200" cy="60" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="176" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="46" cy="240" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="108" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="88" cy="186" r="4" fill="#8a96a8" opacity="0.55"/></g>
+<text x="407" y="40" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">大都市集中型</text>
+<g data-step="2"><g transform="translate(294,50) scale(0.88)"><circle cx="166" cy="166" r="22" fill="#e0603a" opacity="0.85"/><circle cx="108" cy="190" r="8" fill="#e0603a" opacity="0.85"/><circle cx="136" cy="180" r="4" fill="#e0603a" opacity="0.85"/><circle cx="36" cy="214" r="4" fill="#e0603a" opacity="0.85"/><line x1="166" y1="166" x2="206" y2="200" stroke="#1f2328" stroke-width="1.2"/><text x="209" y="206" font-size="20" fill="#1f2328" text-anchor="start">東京</text></g><text x="407" y="312" font-size="18" fill="#1f2328" text-anchor="middle">情報通信・金融・本社</text><text x="407" y="334" font-size="15" fill="#5b6472" text-anchor="middle">東京に極端に集中</text></g>
+<g transform="translate(561,50) scale(0.88)"><g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<path d="M158,42 L182,20 L200,32 L224,26 L230,48 L210,62 L196,82 L180,70 L166,66 Z"/>
+<path d="M176,92 L190,96 L192,124 L184,150 L176,166 L160,174 L140,182 L120,186 L104,192 L84,196 L62,204 L44,206 L48,196 L66,188 L90,180 L112,172 L132,166 L150,156 L160,140 L166,116 Z"/>
+<path d="M84,212 L114,206 L124,214 L118,226 L90,226 Z"/>
+<path d="M28,206 L48,212 L58,226 L52,248 L36,256 L26,240 L22,220 Z"/>
+</g><circle cx="166" cy="166" r="13" fill="#8a96a8" opacity="0.55"/><circle cx="108" cy="190" r="9" fill="#8a96a8" opacity="0.55"/><circle cx="136" cy="180" r="7" fill="#8a96a8" opacity="0.55"/><circle cx="36" cy="214" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="48" r="6" fill="#8a96a8" opacity="0.55"/><circle cx="182" cy="128" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="70" cy="198" r="5" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="150" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="96" cy="194" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="170" cy="100" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="60" cy="232" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="120" cy="220" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="200" cy="60" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="150" cy="176" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="46" cy="240" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="186" cy="108" r="4" fill="#8a96a8" opacity="0.55"/><circle cx="88" cy="186" r="4" fill="#8a96a8" opacity="0.55"/></g>
+<text x="674" y="40" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">特定地域型</text>
+<g data-step="3"><g transform="translate(561,50) scale(0.88)"><circle cx="114" cy="184" r="9" fill="#e0603a" opacity="0.85"/><circle cx="172" cy="50" r="7" fill="#e0603a" opacity="0.85"/><circle cx="176" cy="158" r="6" fill="#e0603a" opacity="0.85"/><circle cx="50" cy="222" r="6" fill="#e0603a" opacity="0.85"/><circle cx="126" cy="160" r="5" fill="#e0603a" opacity="0.85"/><line x1="114" y1="184" x2="140" y2="244" stroke="#1f2328" stroke-width="1.2"/><text x="143" y="250" font-size="20" fill="#1f2328" text-anchor="start">京都</text><line x1="172" y1="50" x2="140" y2="26" stroke="#1f2328" stroke-width="1.2"/><text x="137" y="32" font-size="20" fill="#1f2328" text-anchor="end">スキー場</text><line x1="176" y1="158" x2="150" y2="118" stroke="#1f2328" stroke-width="1.2"/><text x="147" y="124" font-size="20" fill="#1f2328" text-anchor="end">研究都市</text></g><text x="674" y="312" font-size="18" fill="#1f2328" text-anchor="middle">観光・研究開発など</text><text x="674" y="334" font-size="15" fill="#5b6472" text-anchor="middle">資源・条件のある所に集まる</text></g>
+<g data-step="4">
+<g transform="translate(294,50) scale(0.88)">
+<path d="M166,136 A30,30 0 1 1 136,166" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+</g>
+<text x="407" y="370" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">企業・情報・人材が集まり、さらに集まる</text>
+</g>
+<g data-step="5">
+<g transform="translate(294,50) scale(0.88)" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="6 4">
+<path d="M160,150 Q190,95 186,58" marker-end="url(#ab)"/>
+<path d="M150,170 Q100,150 80,186" marker-end="url(#ab)"/>
+<path d="M150,176 Q90,230 42,218" marker-end="url(#ab)"/>
+</g>
+<g transform="translate(294,50) scale(0.88)" font-size="20" fill="#2f6fd0">
+<text x="150" y="50" text-anchor="end">札幌</text><text x="40" y="176">松江</text><text x="18" y="220" text-anchor="end">福岡</text>
+</g>
+<text x="407" y="398" font-size="15" fill="#2f6fd0" text-anchor="middle">通信技術で地方にも拠点（ソフトウェア業など）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

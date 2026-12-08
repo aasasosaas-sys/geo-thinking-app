@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">強い断定は反例1つで崩れる</text>
+<!-- choice sentence -->
+<rect x="24" y="50" width="752" height="52" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="44" y="84" font-size="20" fill="#1f2328">選択肢：「<tspan>いずれの</tspan>国でも、人口は<tspan>一貫して</tspan>増加している。」</text>
+
+<!-- step1: underline strong words -->
+<g data-step="1">
+<line x1="138" y1="91" x2="218" y2="91" stroke="#e0603a" stroke-width="3.5"/>
+<line x1="352" y1="91" x2="432" y2="91" stroke="#e0603a" stroke-width="3.5"/>
+<text x="776" y="140" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">断定語：いずれの・すべて・必ず・一貫して</text>
+</g>
+
+<!-- step2: claim scope circle -->
+<g data-step="2">
+<text x="220" y="146" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">主張の範囲＝すべての国</text>
+<circle cx="220" cy="264" r="104" fill="#e7f1f9" stroke="#2f6fd0" stroke-width="2.5"/>
+<g fill="#2f6fd0">
+<circle cx="170" cy="210" r="8"/><circle cx="222" cy="196" r="8"/><circle cx="270" cy="222" r="8"/>
+<circle cx="150" cy="262" r="8"/><circle cx="204" cy="250" r="8"/><circle cx="256" cy="268" r="8"/>
+<circle cx="176" cy="312" r="8"/><circle cx="226" cy="320" r="8"/><circle cx="296" cy="270" r="8"/>
+</g>
+<circle cx="32" cy="168" r="7" fill="#2f6fd0"/><text x="44" y="173" font-size="15" fill="#1f2328">条件に合う国</text>
+</g>
+
+<!-- step3: one counterexample -->
+<g data-step="3">
+<circle cx="276" cy="306" r="13" fill="#fbfaf6" stroke="#e0603a" stroke-width="3"/>
+<path d="M269,299 L283,313 M283,299 L269,313" stroke="#e0603a" stroke-width="3.5"/>
+<line x1="286" y1="316" x2="310" y2="374" stroke="#1f2328" stroke-width="1.2"/>
+<text x="220" y="396" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">反例が1つあれば選択肢は誤り</text>
+<text x="220" y="420" font-size="15" fill="#1f2328" text-anchor="middle">ほかが全部合っていても×</text>
+</g>
+
+<!-- step4: graph example -->
+<g data-step="4">
+<rect x="440" y="160" width="336" height="268" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="608" y="190" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">グラフで「一貫して増加」？</text>
+<line x1="470" y1="370" x2="752" y2="370" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="470" y1="370" x2="470" y2="206" stroke="#8a96a8" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="748" y="392" font-size="15" fill="#8a96a8" text-anchor="end">年</text>
+<polyline points="486,352 532,326 578,298 624,318 670,262 730,222" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<g fill="#2f6fd0"><circle cx="486" cy="352" r="4"/><circle cx="532" cy="326" r="4"/><circle cx="578" cy="298" r="4"/><circle cx="670" cy="262" r="4"/><circle cx="730" cy="222" r="4"/></g>
+<circle cx="601" cy="308" r="20" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="614" y1="324" x2="640" y2="350" stroke="#1f2328" stroke-width="1.2"/>
+<text x="644" y="358" font-size="18" font-weight="bold" fill="#e0603a">1回の減少</text>
+<text x="608" y="416" font-size="15" fill="#1f2328" text-anchor="middle">全体は増えていても「一貫して」は×</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

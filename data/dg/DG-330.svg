@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="au"><path d="M70,192 L65,236 L80,291 L80,329 L110,335 L170,321 L220,297 L250,302 L280,332 L310,341 L330,368 L370,373 L395,379 L430,362 L440,324 L460,280 L465,258 L460,225 L430,192 L390,159 L385,115 L365,104 L355,67 L345,93 L345,137 L330,142 L300,126 L285,115 L296,84 L250,73 L230,93 L220,115 L200,104 L180,115 L150,137 L140,164 L100,177 Z"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">オーストラリアの牧畜：降水量の「同心円」で読む</text>
+<!-- continent base -->
+<path d="M70,192 L65,236 L80,291 L80,329 L110,335 L170,321 L220,297 L250,302 L280,332 L310,341 L330,368 L370,373 L395,379 L430,362 L440,324 L460,280 L465,258 L460,225 L430,192 L390,159 L385,115 L365,104 L355,67 L345,93 L345,137 L330,142 L300,126 L285,115 L296,84 L250,73 L230,93 L220,115 L200,104 L180,115 L150,137 L140,164 L100,177 Z" fill="#86b46f" fill-opacity="0.55"/>
+<ellipse cx="395" cy="410" rx="14" ry="12" fill="#86b46f" fill-opacity="0.55" stroke="#1f2328" stroke-width="1.5"/>
+<!-- step1 rainfall rings -->
+<g data-step="1" clip-path="url(#au)">
+<ellipse cx="215" cy="230" rx="205" ry="128" fill="#d8c7a3"/>
+<ellipse cx="215" cy="230" rx="150" ry="95" fill="#c9b07f"/>
+<ellipse cx="215" cy="230" rx="95" ry="62" fill="#b89a6a"/>
+</g>
+<path d="M70,192 L65,236 L80,291 L80,329 L110,335 L170,321 L220,297 L250,302 L280,332 L310,341 L330,368 L370,373 L395,379 L430,362 L440,324 L460,280 L465,258 L460,225 L430,192 L390,159 L385,115 L365,104 L355,67 L345,93 L345,137 L330,142 L300,126 L285,115 L296,84 L250,73 L230,93 L220,115 L200,104 L180,115 L150,137 L140,164 L100,177 Z" fill="none" stroke="#1f2328" stroke-width="2"/>
+<g data-step="1">
+<rect x="490" y="62" width="22" height="16" fill="#b89a6a"/><text x="520" y="77" font-size="15" fill="#1f2328">降水量 少ない（砂漠）</text>
+<rect x="490" y="86" width="22" height="16" fill="#c9b07f"/><text x="520" y="101" font-size="15" fill="#1f2328">やや少ない（ステップ）</text>
+<rect x="490" y="110" width="22" height="16" fill="#d8c7a3"/><text x="520" y="125" font-size="15" fill="#1f2328">やや多い</text>
+<rect x="490" y="134" width="22" height="16" fill="#86b46f" fill-opacity="0.55"/><text x="520" y="149" font-size="15" fill="#1f2328">多い（沿岸部）</text>
+</g>
+<!-- step2 desert center -->
+<g data-step="2">
+<text x="215" y="228" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">非農業地域</text>
+<text x="215" y="252" font-size="15" fill="#1f2328" text-anchor="middle">（砂漠・乾燥）</text>
+</g>
+<!-- step3 cattle north -->
+<g data-step="3">
+<text x="290" y="130" font-size="22" font-weight="bold" fill="#e0603a" text-anchor="middle" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">牛</text>
+<text x="200" y="146" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#fbfaf6" stroke-width="3" paint-order="stroke">北部の熱帯</text>
+<text x="420" y="225" font-size="22" font-weight="bold" fill="#e0603a" text-anchor="middle" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">牛</text>
+</g>
+<!-- step4 sheep SE / SW -->
+<g data-step="4">
+<text x="345" y="318" font-size="22" font-weight="bold" fill="#2f6fd0" text-anchor="middle" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">羊</text>
+<text x="350" y="342" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#fbfaf6" stroke-width="3" paint-order="stroke">南東部</text>
+<text x="115" y="300" font-size="22" font-weight="bold" fill="#2f6fd0" text-anchor="middle" stroke="#fbfaf6" stroke-width="4" paint-order="stroke">羊</text>
+<text x="118" y="322" font-size="15" fill="#1f2328" text-anchor="middle" stroke="#fbfaf6" stroke-width="3" paint-order="stroke">南西部</text>
+</g>
+<!-- step5 refrigerated ships -->
+<g data-step="5">
+<rect x="510" y="190" width="260" height="196" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="640" y="220" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">冷凍船の登場</text>
+<text x="640" y="241" font-size="15" fill="#1f2328" text-anchor="middle">（19世紀後半）</text>
+<path d="M640,250 L640,272" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="640" y="296" font-size="18" fill="#1f2328" text-anchor="middle">肉を遠いヨーロッパへ</text>
+<text x="640" y="318" font-size="18" fill="#1f2328" text-anchor="middle">運べるようになる</text>
+<path d="M640,326 L640,348" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="640" y="372" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">輸出向け牧畜が発展</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

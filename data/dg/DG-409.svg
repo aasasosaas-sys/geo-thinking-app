@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">日本産リンゴがアジアへ輸出されるしくみ</text>
+
+<!-- base map -->
+<rect x="300" y="56" width="480" height="374" rx="8" fill="#8fc1e3"/>
+<path d="M308,56 L540,56 L520,120 L492,190 L474,260 L462,312 L420,345 L384,384 L364,430 L308,430 Q300,430 300,422 L300,64 Q300,56 308,56 Z" fill="#d8c7a3"/>
+<path d="M745,66 L762,82 L728,140 L692,186 L652,212 L640,200 L680,164 L716,118 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<ellipse cx="628" cy="222" rx="11" ry="15" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<ellipse cx="578" cy="330" rx="11" ry="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="690" y="230" font-size="18" font-weight="bold" fill="#1f2328">日本</text>
+<text x="350" y="110" font-size="18" fill="#1f2328">中国</text>
+
+<!-- step1: domestic -->
+<g data-step="1">
+<rect x="24" y="60" width="256" height="160" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="152" y="90" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">日本国内</text>
+<text x="152" y="124" font-size="18" fill="#1f2328" text-anchor="middle">人口減少・高齢化</text>
+<line x1="152" y1="134" x2="152" y2="166" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="152" y="192" font-size="18" fill="#2f6fd0" font-weight="bold" text-anchor="middle">国内の需要が縮小</text>
+<circle cx="742" cy="86" r="7" fill="#e0603a"/>
+<text x="728" y="74" font-size="15" fill="#1f2328" text-anchor="end">主産地（青森など）</text>
+</g>
+
+<!-- step2: demand in Asia -->
+<g data-step="2">
+<rect x="24" y="240" width="256" height="170" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="152" y="270" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">アジア</text>
+<text x="152" y="304" font-size="18" fill="#1f2328" text-anchor="middle">経済成長で富裕層が増加</text>
+<line x1="152" y1="314" x2="152" y2="346" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="152" y="372" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="middle">高品質・贈答用の</text>
+<text x="152" y="396" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="middle">リンゴを求める</text>
+</g>
+
+<!-- step3: Taiwan -->
+<g data-step="3">
+<path d="M628,240 Q612,276 590,298" fill="none" stroke="#e0603a" stroke-width="11" marker-end="url(#ar)"/>
+<text x="600" y="352" font-size="18" font-weight="bold" fill="#1f2328">台湾</text>
+<text x="600" y="374" font-size="15" fill="#1f2328">最大の輸出先</text>
+</g>
+
+<!-- step4: Hong Kong, SE Asia -->
+<g data-step="4">
+<path d="M614,228 Q540,240 476,302" fill="none" stroke="#e0603a" stroke-width="6" marker-end="url(#as)"/>
+<circle cx="464" cy="312" r="5" fill="#1f2328"/>
+<text x="450" y="298" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">ホンコン</text>
+<text x="446" y="320" font-size="15" fill="#1f2328" text-anchor="end">急増</text>
+<path d="M640,236 Q680,400 490,404" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#as)"/>
+<text x="425" y="414" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">東南アジア</text>
+<text x="772" y="420" font-size="15" fill="#1f2328" text-anchor="end">矢印の太さ＝量の目安</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

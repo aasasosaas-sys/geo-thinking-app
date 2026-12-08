@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">資源条件と電源構成</text>
+<g font-size="18" fill="#1f2328">
+<rect x="24" y="47" width="16" height="16" fill="#4f8fc9"/><text x="46" y="62">水力</text>
+<rect x="100" y="47" width="16" height="16" fill="#e0603a"/><text x="122" y="62">原子力</text>
+<rect x="194" y="47" width="16" height="16" fill="#8a96a8"/><text x="216" y="62">火力</text>
+<rect x="270" y="47" width="16" height="16" fill="#b89a6a"/><text x="292" y="62">地熱</text>
+<rect x="346" y="47" width="16" height="16" fill="#86b46f"/><text x="368" y="62">バイオマス</text>
+<rect x="476" y="47" width="16" height="16" fill="#8fc1e3"/><text x="498" y="62">風力・太陽光</text>
+</g>
+<text x="420" y="88" font-size="15" fill="#8a96a8" text-anchor="middle">発電量の内訳（模式）</text>
+<g data-step="1">
+<path d="M28,144 L52,104 L76,144 Z" fill="#b89a6a"/><path d="M52,110 C58,126 70,136 98,144" fill="none" stroke="#4f8fc9" stroke-width="4"/><rect x="74" y="130" width="6" height="14" fill="#1f2328"/>
+<text x="108" y="120" font-size="18" font-weight="bold" fill="#1f2328">スウェーデン</text>
+<text x="108" y="140" font-size="15" fill="#1f2328">山地の河川</text>
+<rect x="264.0" y="110" width="118.9" height="28" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="382.9" y="110" width="87.0" height="28" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="469.9" y="110" width="5.8" height="28" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="475.7" y="110" width="23.2" height="28" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="498.9" y="110" width="55.1" height="28" fill="#8fc1e3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="570" y="130" font-size="18" fill="#1f2328">水力＋原子力が中心</text>
+</g>
+<g data-step="2">
+<g fill="#86b46f"><circle cx="34" cy="178" r="9"/><circle cx="52" cy="178" r="9"/></g><g stroke="#8b7048" stroke-width="2"><line x1="34" y1="187" x2="34" y2="202"/><line x1="52" y1="187" x2="52" y2="202"/></g><path d="M70,202 L70,190 A14,14 0 0 1 98,190 L98,202 Z" fill="#e0603a"/>
+<text x="108" y="178" font-size="18" font-weight="bold" fill="#1f2328">フィンランド</text>
+<text x="108" y="198" font-size="15" fill="#1f2328">平坦で森林が多い</text>
+<rect x="264.0" y="168" width="52.2" height="28" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="316.2" y="168" width="104.4" height="28" fill="#e0603a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="420.6" y="168" width="40.6" height="28" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="461.2" y="168" width="49.3" height="28" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="510.5" y="168" width="43.5" height="28" fill="#8fc1e3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="570" y="178" font-size="18" fill="#1f2328">原子力の比重が高い</text>
+<text x="570" y="198" font-size="15" fill="#1f2328">水力・バイオマス・風力も</text>
+</g>
+<g data-step="3">
+<path d="M28,260 L46,220 L64,260 Z" fill="#b89a6a"/><path d="M46,226 C50,242 60,252 70,260" fill="none" stroke="#4f8fc9" stroke-width="4"/><rect x="80" y="246" width="10" height="22" fill="#8a96a8"/><path d="M85,236 q6,-6 0,-12" fill="none" stroke="#8a96a8" stroke-width="2"/>
+<text x="108" y="246" font-size="18" font-weight="bold" fill="#1f2328">中南米の多くの国</text>
+<rect x="264.0" y="226" width="136.3" height="28" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="400.3" y="226" width="127.6" height="28" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="527.9" y="226" width="11.6" height="28" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="539.5" y="226" width="14.5" height="28" fill="#8fc1e3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="570" y="236" font-size="18" fill="#1f2328">水力と火力が中心</text>
+<text x="570" y="256" font-size="15" fill="#1f2328">水力以外の再エネは少ない</text>
+</g>
+<g data-step="4">
+<path d="M30,318 L54,278 L66,278 L90,318 Z" fill="#b89a6a"/><path d="M54,278 L66,278 L63,286 L57,286 Z" fill="#e0603a"/><path d="M60,278 q-5,-4 0,-8" fill="none" stroke="#8a96a8" stroke-width="2.5"/>
+<text x="108" y="294" font-size="18" font-weight="bold" fill="#1f2328">中米の火山国</text>
+<text x="108" y="314" font-size="15" fill="#1f2328">変動帯で地熱が豊富</text>
+<rect x="264.0" y="284" width="145.0" height="28" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="409.0" y="284" width="29.0" height="28" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="438.0" y="284" width="69.6" height="28" fill="#b89a6a" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="507.6" y="284" width="8.7" height="28" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="516.3" y="284" width="37.7" height="28" fill="#8fc1e3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="570" y="304" font-size="18" fill="#1f2328">地熱が多い（例外）</text>
+</g>
+<g data-step="5">
+<path d="M26,376 L36,362 L48,362 L58,376 Z" fill="#1f2328"/><path d="M62,376 L80,336 L98,376 Z" fill="#b89a6a"/><path d="M80,342 C84,358 90,368 96,376" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<text x="108" y="352" font-size="18" font-weight="bold" fill="#1f2328">ベトナム</text>
+<text x="108" y="372" font-size="15" fill="#1f2328">北部の炭田・河川</text>
+<rect x="264.0" y="342" width="87.0" height="28" fill="#4f8fc9" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="351.0" y="342" width="174.0" height="28" fill="#8a96a8" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="525.0" y="342" width="29.0" height="28" fill="#8fc1e3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="570" y="352" font-size="18" fill="#1f2328">石炭火力＋水力</text>
+<text x="570" y="372" font-size="15" fill="#1f2328">需要が急増し純輸入国に</text>
+</g>
+<g data-step="6">
+<rect x="24" y="392" width="690" height="38" rx="8" fill="#2f6fd0" fill-opacity="0.12" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="369" y="417" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">資源条件を土台に、政策や需要の伸びも重なって電源構成が決まる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

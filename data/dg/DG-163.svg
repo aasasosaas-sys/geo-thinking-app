@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">隔海度と年較差：水と陸の温まり方の違い</text>
+<g data-step="1">
+<circle cx="130" cy="72" r="14" fill="#e0603a"/>
+<line x1="120" y1="88" x2="74" y2="112" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<line x1="140" y1="88" x2="194" y2="112" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="36" y="118" width="74" height="40" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<rect x="156" y="118" width="74" height="40" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/>
+<text x="73" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">陸</text>
+<text x="193" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">水</text>
+<line x1="36" y1="290" x2="250" y2="290" stroke="#1f2328" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="36" y1="290" x2="36" y2="196" stroke="#1f2328" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="42" y="210" font-size="15" fill="#1f2328">気温</text>
+<text x="246" y="310" font-size="15" fill="#1f2328" text-anchor="end">日射 あり → なし</text>
+<path d="M40,276 C70,276 80,212 110,210 C140,208 150,276 180,276 L240,276" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<path d="M40,270 C90,268 120,250 150,248 C190,246 210,258 240,262" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<text x="118" y="204" font-size="15" fill="#e0603a">陸：急に変化</text>
+<text x="160" y="240" font-size="15" fill="#2f6fd0">水：ゆっくり</text>
+</g>
+<g data-step="3">
+<line x1="36" y1="414" x2="250" y2="414" stroke="#1f2328" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="36" y1="414" x2="36" y2="336" stroke="#1f2328" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M44,404 C110,400 170,380 236,346" fill="none" stroke="#1f2328" stroke-width="3"/>
+<text x="44" y="346" font-size="15" fill="#1f2328">年較差</text>
+<text x="246" y="436" font-size="15" fill="#1f2328" text-anchor="end">緯度 低 → 高</text>
+</g>
+<line x1="320" y1="340" x2="774" y2="340" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="320" y1="340" x2="320" y2="70" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="328" y="78" font-size="15" fill="#1f2328">気温</text>
+<text x="330" y="360" font-size="15" fill="#1f2328" text-anchor="middle">1月</text>
+<text x="565" y="360" font-size="15" fill="#1f2328" text-anchor="middle">7月</text>
+<text x="760" y="360" font-size="15" fill="#1f2328" text-anchor="middle">12月</text>
+<g data-step="2">
+<polyline points="330.0,249.1 339.8,250.3 349.5,251.3 359.3,251.8 369.1,252.0 378.9,251.8 388.6,251.3 398.4,250.3 408.2,249.1 418.0,247.5 427.7,245.6 437.5,243.4 447.3,241.0 457.0,238.4 466.8,235.7 476.6,232.9 486.4,230.0 496.1,227.1 505.9,224.3 515.7,221.6 525.5,219.0 535.2,216.6 545.0,214.4 554.8,212.5 564.5,210.9 574.3,209.7 584.1,208.7 593.9,208.2 603.6,208.0 613.4,208.2 623.2,208.7 633.0,209.7 642.7,210.9 652.5,212.5 662.3,214.4 672.0,216.6 681.8,219.0 691.6,221.6 701.4,224.3 711.1,227.1 720.9,230.0 730.7,232.9 740.5,235.7 750.2,238.4 760.0,241.0" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<text x="380" y="78" font-size="18" font-weight="bold" fill="#2f6fd0">― 沿岸</text>
+<polyline points="330.0,279.4 339.8,280.0 349.5,279.7 359.3,278.6 369.1,276.7 378.9,273.9 388.6,270.5 398.4,266.3 408.2,261.5 418.0,256.1 427.7,250.3 437.5,244.2 447.3,237.8 457.0,231.3 466.8,224.8 476.6,218.3 486.4,212.1 496.1,206.1 505.9,200.6 515.7,195.6 525.5,191.1 535.2,187.4 545.0,184.3 554.8,182.1 564.5,180.6 574.3,180.0 584.1,180.3 593.9,181.4 603.6,183.3 613.4,186.1 623.2,189.5 633.0,193.7 642.7,198.5 652.5,203.9 662.3,209.7 672.0,215.8 681.8,222.2 691.6,228.7 701.4,235.2 711.1,241.7 720.9,247.9 730.7,253.9 740.5,259.4 750.2,264.4 760.0,268.9" fill="none" stroke="#8a96a8" stroke-width="3"/>
+<text x="460" y="78" font-size="18" font-weight="bold" fill="#8a96a8">― 中間</text>
+<polyline points="330.0,325.0 339.8,324.2 349.5,321.8 359.3,317.8 369.1,312.3 378.9,305.4 388.6,297.2 398.4,287.8 408.2,277.5 418.0,266.4 427.7,254.6 437.5,242.4 447.3,230.0 457.0,217.6 466.8,205.4 476.6,193.6 486.4,182.5 496.1,172.2 505.9,162.8 515.7,154.6 525.5,147.7 535.2,142.2 545.0,138.2 554.8,135.8 564.5,135.0 574.3,135.8 584.1,138.2 593.9,142.2 603.6,147.7 613.4,154.6 623.2,162.8 633.0,172.2 642.7,182.5 652.5,193.6 662.3,205.4 672.0,217.6 681.8,230.0 691.6,242.4 701.4,254.6 711.1,266.4 720.9,277.5 730.7,287.8 740.5,297.2 750.2,305.4 760.0,312.3" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="540" y="78" font-size="18" font-weight="bold" fill="#e0603a">― 内陸</text>
+<line x1="760" y1="135.0" x2="760" y2="325.0" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)" marker-start="url(#ao)"/>
+<text x="776" y="120" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">年較差 大</text>
+</g>
+<g data-step="4">
+<circle cx="564.5" cy="135.0" r="7" fill="#e0603a"/>
+<text x="336" y="110" font-size="18" font-weight="bold" fill="#1f2328">夏の最高気温は乾燥した内陸</text>
+<text x="336" y="132" font-size="15" fill="#1f2328">蒸発で熱が使われず、</text>
+<text x="336" y="150" font-size="15" fill="#1f2328">海による冷却もない</text>
+</g>
+<g data-step="5">
+<rect x="320" y="376" width="420" height="34" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="332" y="400" font-size="18" fill="#1f2328">例：東シベリア（年較差 世界最大級）・旭川</text>
+</g>
+<text x="785" y="436" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

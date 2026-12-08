@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">アフリカ縦断面で見る降水と植生の並び</text>
+<rect x="80" y="300" width="640" height="8" rx="0" fill="#b89a6a" stroke="none" stroke-width="0"/>
+<line x1="80" y1="362" x2="80" y2="372" stroke="#1f2328" stroke-width="2"/>
+<text x="80" y="392" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">北緯30°</text>
+<line x1="400" y1="362" x2="400" y2="372" stroke="#1f2328" stroke-width="2"/>
+<text x="400" y="392" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">赤道</text>
+<line x1="720" y1="362" x2="720" y2="372" stroke="#1f2328" stroke-width="2"/>
+<text x="720" y="392" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">南緯30°</text>
+<line x1="80" y1="367" x2="720" y2="367" stroke="#1f2328" stroke-width="1.5"/>
+<text x="50" y="310" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">北</text>
+<text x="750" y="310" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">南</text>
+<text x="720" y="228" font-size="15" fill="#2f6fd0" text-anchor="end" font-weight="bold">年降水量</text>
+<g data-step="1">
+<rect x="340" y="62" width="120" height="40" rx="8" fill="#e8f2fa" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="400" y="88" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">収束帯</text>
+<line x1="400" y1="140" x2="400" y2="108" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<text x="412" y="134" font-size="15" fill="#2f6fd0" text-anchor="start">上昇気流</text>
+<path d="M80,236 C200,236 230,232 280,205 C330,170 360,150 400,150 C440,150 470,170 520,205 C570,232 600,236 720,236" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="60" y1="240" x2="740" y2="240" stroke="#8a96a8" stroke-width="1.2"/>
+</g>
+<g data-step="2">
+<line x1="360.5833333333333" y1="300" x2="360.5833333333333" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="360.6" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="377.75" y1="300" x2="377.75" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="377.8" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="394.9166666666667" y1="300" x2="394.9166666666667" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="394.9" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="412.0833333333333" y1="300" x2="412.0833333333333" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="412.1" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="429.25" y1="300" x2="429.25" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="429.2" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="446.4166666666667" y1="300" x2="446.4166666666667" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="446.4" cy="262.8" r="12" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<text x="400.0" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">熱帯雨林</text>
+<text x="400.0" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">Af</text>
+</g>
+<g data-step="3">
+<line x1="338" y1="82" x2="268" y2="82" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="292" y="106" font-size="15" fill="#e0603a" text-anchor="middle" font-weight="bold">7月ごろ北へ</text>
+<line x1="462" y1="82" x2="532" y2="82" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="508" y="106" font-size="15" fill="#2f6fd0" text-anchor="middle" font-weight="bold">1月ごろ南へ</text>
+<line x1="287.5" y1="300" x2="287.5" y2="282" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="287.5" cy="276.6" r="9" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="322.5" y1="300" x2="322.5" y2="282" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="322.5" cy="276.6" r="9" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<path d="M263.1,300 L266.1,288 L269.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M271.4,300 L274.4,288 L277.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M279.8,300 L282.8,288 L285.8,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M288.1,300 L291.1,288 L294.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M296.4,300 L299.4,288 L302.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M304.6,300 L307.6,288 L310.6,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M312.9,300 L315.9,288 L318.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M321.2,300 L324.2,288 L327.2,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M329.6,300 L332.6,288 L335.6,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M337.9,300 L340.9,288 L343.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<text x="303.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">サバナ</text>
+<text x="303.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">Aw</text>
+<line x1="477.5" y1="300" x2="477.5" y2="282" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="477.5" cy="276.6" r="9" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<line x1="512.5" y1="300" x2="512.5" y2="282" stroke="#8b5a2b" stroke-width="3"/>
+<circle cx="512.5" cy="276.6" r="9" fill="#86b46f" stroke="#5e8f4c" stroke-width="1"/>
+<path d="M456.1,300 L459.1,288 L462.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M464.4,300 L467.4,288 L470.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M472.8,300 L475.8,288 L478.8,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M481.1,300 L484.1,288 L487.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M489.4,300 L492.4,288 L495.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M497.6,300 L500.6,288 L503.6,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M505.9,300 L508.9,288 L511.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M514.2,300 L517.2,288 L520.2,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M522.5,300 L525.5,288 L528.5,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M530.9,300 L533.9,288 L536.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<text x="496.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">サバナ</text>
+<text x="496.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">Aw</text>
+</g>
+<g data-step="4">
+<rect x="48" y="62" width="124" height="40" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="110" y="88" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">亜熱帯高圧帯</text>
+<line x1="110" y1="108" x2="110" y2="140" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="628" y="62" width="124" height="40" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="690" y="88" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">亜熱帯高圧帯</text>
+<line x1="690" y1="108" x2="690" y2="140" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="160" y="132" font-size="15" fill="#e0603a" text-anchor="start">下降気流</text>
+<text x="640" y="132" font-size="15" fill="#e0603a" text-anchor="end">下降気流</text>
+<path d="M186.3,300 L189.3,294 L192.3,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M194.8,300 L197.8,294 L200.8,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M203.4,300 L206.4,294 L209.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M211.9,300 L214.9,294 L217.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M220.5,300 L223.5,294 L226.5,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M229.1,300 L232.1,294 L235.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M237.6,300 L240.6,294 L243.6,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M246.2,300 L249.2,294 L252.2,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M254.7,300 L257.7,294 L260.7,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M539.3,300 L542.3,294 L545.3,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M547.8,300 L550.8,294 L553.8,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M556.4,300 L559.4,294 L562.4,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M564.9,300 L567.9,294 L570.9,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M573.5,300 L576.5,294 L579.5,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M582.1,300 L585.1,294 L588.1,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M590.6,300 L593.6,294 L596.6,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M599.2,300 L602.2,294 L605.2,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M607.7,300 L610.7,294 L613.7,300 Z" fill="#86b46f" stroke="none" stroke-width="2"/>
+<path d="M84.0,300 Q100.8,284 117.7,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<path d="M117.7,300 Q134.5,284 151.3,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<path d="M151.3,300 Q168.2,284 185.0,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<path d="M615.0,300 Q631.8,284 648.7,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<path d="M648.7,300 Q665.5,284 682.3,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<path d="M682.3,300 Q699.2,284 716.0,300 Z" fill="#e8d6a8" stroke="#b89a6a" stroke-width="1"/>
+<text x="132.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">砂漠</text>
+<text x="132.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">BW</text>
+<text x="223.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ステップ</text>
+<text x="223.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">BS</text>
+<text x="576.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ステップ</text>
+<text x="576.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">BS</text>
+<text x="667.5" y="330" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">砂漠</text>
+<text x="667.5" y="350" font-size="15" fill="#8a96a8" text-anchor="middle">BW</text>
+</g>
+<g data-step="5">
+<rect x="150" y="172" width="170" height="46" rx="8" fill="#ffffff" stroke="#8b5a2b" stroke-width="1.5"/>
+<text x="235" y="192" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">サヘル</text>
+<text x="235" y="211" font-size="15" fill="#8b5a2b" text-anchor="middle">モロコシ・ミレット</text>
+<line x1="232" y1="218" x2="228" y2="288" stroke="#8b5a2b" stroke-width="2"/>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

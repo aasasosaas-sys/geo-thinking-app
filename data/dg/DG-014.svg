@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="58" y="309" font-size="15" fill="#1f2328" text-anchor="end">0〜9歳</text>
+<text x="58" y="278" font-size="15" fill="#1f2328" text-anchor="end">10代</text>
+<text x="58" y="247" font-size="15" fill="#1f2328" text-anchor="end">20代</text>
+<text x="58" y="216" font-size="15" fill="#1f2328" text-anchor="end">30代</text>
+<text x="58" y="185" font-size="15" fill="#1f2328" text-anchor="end">40代</text>
+<text x="58" y="154" font-size="15" fill="#1f2328" text-anchor="end">50代</text>
+<text x="58" y="123" font-size="15" fill="#1f2328" text-anchor="end">60代</text>
+<text x="58" y="92" font-size="15" fill="#1f2328" text-anchor="end">70歳〜</text>
+<!-- step1 入居直後 -->
+<g data-step="1">
+  <text x="165" y="32" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">郊外：入居直後</text>
+  <text x="165" y="54" font-size="15" fill="#8a96a8" text-anchor="middle">1980年代ごろ</text>
+  <line x1="165" y1="68" x2="165" y2="320" stroke="#8a96a8" stroke-width="1"/>
+  <rect x="95" y="289" width="140" height="27" rx="3" fill="#2f6fd0"/>
+  <rect x="115" y="258" width="100" height="27" rx="3" fill="#2f6fd0"/>
+  <rect x="147" y="227" width="36" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="83" y="196" width="164" height="27" rx="3" fill="#e0603a"/>
+  <rect x="110" y="165" width="110" height="27" rx="3" fill="#e0603a"/>
+  <rect x="147" y="134" width="36" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="155" y="103" width="20" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="157" y="72" width="16" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="40" y="343" width="16" height="16" fill="#e0603a"/>
+  <text x="62" y="358" font-size="18" fill="#1f2328">親世代（30〜40代）</text>
+  <rect x="40" y="373" width="16" height="16" fill="#2f6fd0"/>
+  <text x="62" y="388" font-size="18" fill="#1f2328">子ども世代</text>
+  <text x="40" y="418" font-size="15" fill="#1f2328">同じ時期に一斉に入居</text>
+</g>
+<!-- step2 約30年後 -->
+<g data-step="2">
+  <path d="M 252 200 Q 290 150 322 108" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <text x="292" y="200" font-size="15" fill="#e0603a">約30年</text>
+  <text x="425" y="32" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">同じ郊外：約30年後</text>
+  <text x="425" y="54" font-size="15" fill="#8a96a8" text-anchor="middle">2010年代ごろ</text>
+  <line x1="425" y1="68" x2="425" y2="320" stroke="#8a96a8" stroke-width="1"/>
+  <rect x="413" y="289" width="24" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="413" y="258" width="24" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="407" y="227" width="36" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="395" y="196" width="60" height="27" rx="3" fill="#2f6fd0" opacity="0.6"/>
+  <rect x="403" y="165" width="44" height="27" rx="3" fill="#2f6fd0" opacity="0.6"/>
+  <rect x="407" y="134" width="36" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="343" y="103" width="164" height="27" rx="3" fill="#e0603a"/>
+  <rect x="363" y="72" width="124" height="27" rx="3" fill="#e0603a"/>
+  <line x1="462" y1="186" x2="505" y2="186" stroke="#2f6fd0" stroke-width="3" marker-end="url(#mb)"/>
+  <text x="510" y="192" font-size="15" fill="#2f6fd0">転出</text>
+</g>
+<!-- step3 課題 -->
+<g data-step="3">
+  <text x="425" y="358" font-size="18" fill="#1f2328" text-anchor="middle">空き家の増加</text>
+  <text x="425" y="384" font-size="18" fill="#1f2328" text-anchor="middle">通院・買い物が不便</text>
+  <text x="425" y="410" font-size="18" fill="#1f2328" text-anchor="middle">地域活動の担い手不足</text>
+  <rect x="325" y="336" width="200" height="84" rx="8" fill="none" stroke="#e0603a" stroke-width="2"/>
+</g>
+<!-- step4 都心との対比 -->
+<g data-step="4">
+  <line x1="565" y1="20" x2="565" y2="430" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="680" y="32" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">都心（対比）</text>
+  <text x="680" y="54" font-size="15" fill="#8a96a8" text-anchor="middle">高層マンション供給後</text>
+  <line x1="680" y1="68" x2="680" y2="320" stroke="#8a96a8" stroke-width="1"/>
+  <rect x="635" y="289" width="90" height="27" rx="3" fill="#2f6fd0"/>
+  <rect x="658" y="258" width="44" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="595" y="227" width="170" height="27" rx="3" fill="#8a96a8"/>
+  <rect x="600" y="196" width="160" height="27" rx="3" fill="#8a96a8"/>
+  <rect x="630" y="165" width="100" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="650" y="134" width="60" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="655" y="103" width="50" height="27" rx="3" fill="#d8c7a3"/>
+  <rect x="655" y="72" width="50" height="27" rx="3" fill="#d8c7a3"/>
+  <text x="680" y="358" font-size="18" fill="#1f2328" text-anchor="middle">子育て世帯が流入</text>
+  <text x="680" y="384" font-size="18" fill="#2f6fd0" text-anchor="middle">年少人口が増加に転じる</text>
+  <text x="680" y="410" font-size="15" fill="#1f2328" text-anchor="middle">灰色：20〜30代の単身層</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

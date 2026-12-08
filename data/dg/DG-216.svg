@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">乾燥地の水はどこから来るか（模式地図）</text>
+<!-- base -->
+<rect x="20" y="45" width="140" height="375" fill="#b89a6a"/>
+<g fill="#d8c7a3" stroke="#8a6f45" stroke-width="1.5">
+  <path d="M40,230 l20,-34 l20,34 z"/><path d="M95,210 l22,-38 l22,38 z"/><path d="M60,300 l20,-34 l20,34 z"/><path d="M105,280 l20,-34 l20,34 z"/>
+</g>
+<rect x="160" y="45" width="545" height="375" fill="#ecdfbf"/>
+<rect x="705" y="45" width="75" height="375" fill="#8fc1e3"/>
+<text x="90" y="72" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">湿潤な山地</text>
+<text x="742" y="240" font-size="18" fill="#1f2328" text-anchor="middle">海</text>
+<text x="560" y="412" font-size="18" fill="#8a6f45" text-anchor="middle">砂漠（降水が少ない）</text>
+<!-- step1 mountain precipitation -->
+<g data-step="1">
+  <g fill="#ffffff" stroke="#8a96a8" stroke-width="1.5">
+    <ellipse cx="72" cy="110" rx="34" ry="15"/><ellipse cx="108" cy="104" rx="34" ry="17"/>
+  </g>
+  <g stroke="#4f8fc9" stroke-width="2.5"><line x1="62" y1="130" x2="56" y2="148"/><line x1="86" y1="130" x2="80" y2="148"/><line x1="110" y1="128" x2="104" y2="146"/><line x1="132" y1="126" x2="126" y2="144"/></g>
+  <text x="90" y="360" font-size="18" fill="#ffffff" text-anchor="middle">雪・雨が</text>
+  <text x="90" y="384" font-size="18" fill="#ffffff" text-anchor="middle">多い</text>
+</g>
+<!-- step2 rivers -->
+<g data-step="2">
+  <path d="M300,132 C 360,155 420,108 500,128 S 640,150 705,138" stroke="#86b46f" stroke-width="22" fill="none" opacity="0.6"/>
+  <path d="M140,128 C 220,100 260,150 330,138 C 380,130 420,108 500,128 S 640,150 712,138" stroke="#4f8fc9" stroke-width="6" fill="none" marker-end="url(#ab)"/>
+  <line x1="300" y1="58" x2="300" y2="180" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="292" y="200" font-size="15" fill="#1f2328" text-anchor="end">上流国</text>
+  <text x="308" y="200" font-size="15" fill="#1f2328">下流国</text>
+  <rect x="226" y="110" width="9" height="34" fill="#1f2328"/>
+  <text x="230" y="98" font-size="15" fill="#1f2328" text-anchor="middle">ダム</text>
+  <text x="500" y="88" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">外来河川：湿潤地から砂漠を貫き海へ</text>
+  <text x="560" y="178" font-size="15" fill="#3f6e2c" text-anchor="middle">川沿いだけ灌漑農業</text>
+  <path d="M140,340 C 220,320 300,365 368,348" stroke="#4f8fc9" stroke-width="5" fill="none" marker-end="url(#ab)"/>
+  <ellipse cx="425" cy="350" rx="55" ry="26" fill="#eef4f8" stroke="#8fc1e3" stroke-width="3"/>
+  <text x="250" y="378" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">内陸河川</text>
+  <text x="250" y="400" font-size="15" fill="#1f2328" text-anchor="middle">海に出ず内陸の低地へ</text>
+</g>
+<!-- step3 groundwater: qanat, oasis, wadi -->
+<g data-step="3">
+  <path d="M162,262 L290,262" stroke="#8a6f45" stroke-width="4" stroke-dasharray="4 6" fill="none" marker-end="url(#ab)"/>
+  <text x="168" y="250" font-size="15" fill="#1f2328">地下水路（カナート）</text>
+  <circle cx="315" cy="262" r="20" fill="#86b46f"/>
+  <circle cx="315" cy="262" r="7" fill="#4f8fc9"/>
+  <text x="315" y="304" font-size="18" fill="#3f6e2c" text-anchor="middle" font-weight="bold">オアシス</text>
+  <path d="M420,232 C 460,252 510,222 550,246 S 590,250 610,240" stroke="#4f8fc9" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+  <text x="515" y="218" font-size="15" fill="#1f2328" text-anchor="middle">ワジ：ふだんは涸れ川</text>
+  <text x="515" y="276" font-size="15" fill="#1f2328" text-anchor="middle">大雨のときだけ洪水</text>
+</g>
+<!-- step4 salt lake -->
+<g data-step="4">
+  <g stroke="#e0603a" stroke-width="3" fill="none">
+    <path d="M405,336 q-6,-10 0,-20 q6,-10 0,-20" marker-end="url(#ar)"/>
+    <path d="M440,336 q-6,-10 0,-20 q6,-10 0,-20" marker-end="url(#ar)"/>
+  </g>
+  <text x="490" y="340" font-size="18" fill="#1f2328" font-weight="bold">塩湖</text>
+  <text x="490" y="362" font-size="15" fill="#1f2328">蒸発 ＞ 流入</text>
+  <text x="490" y="384" font-size="15" fill="#1f2328">死海は海面下約400m</text>
+</g>
+<!-- step5 desalination -->
+<g data-step="5">
+  <rect x="632" y="252" width="56" height="40" fill="#8a96a8"/>
+  <rect x="640" y="234" width="10" height="20" fill="#8a96a8"/>
+  <path d="M645,232 q-8,-12 0,-22 q8,10 0,22 z" fill="#e0603a"/>
+  <path d="M722,272 L694,272" stroke="#4f8fc9" stroke-width="4" marker-end="url(#ab)"/>
+  <path d="M628,282 L598,282" stroke="#4f8fc9" stroke-width="4" marker-end="url(#ab)"/>
+  <text x="608" y="304" font-size="15" fill="#1f2328" text-anchor="middle">真水</text>
+  <text x="660" y="318" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">淡水化</text>
+  <text x="660" y="340" font-size="15" fill="#1f2328" text-anchor="middle">燃料で熱・電力</text>
+</g>
+<text x="772" y="436" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect x="16" y="16" width="520" height="418" rx="8" fill="#8fc1e3" opacity="0.45"/>
+<!-- Hokkaido -->
+<path d="M420,40 L470,28 L522,58 L506,98 L462,104 L440,96 L424,104 L416,76 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Honshu -->
+<path d="M404,120 L396,160 L388,200 L360,232 L320,250 L270,276 L210,298 L150,318 L120,334 L118,344 L132,354 L182,350 L230,342 L270,348 L300,346 L340,350 L380,330 L418,300 L440,260 L446,210 L440,160 L426,124 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Shikoku -->
+<path d="M180,384 L232,376 L282,382 L292,400 L242,414 L188,410 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Kyushu -->
+<path d="M66,366 L112,364 L128,392 L116,430 L82,432 L60,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="200" y="148" font-size="20" fill="#2f6fd0">日本海</text>
+<text x="484" y="330" font-size="18" fill="#2f6fd0" text-anchor="middle">太平洋</text>
+<text x="470" y="72" font-size="15" text-anchor="middle">蝦夷地</text>
+
+<!-- step1: route -->
+<g data-step="1">
+<path d="M410,98 C396,150 390,214 340,236 C270,268 150,292 108,324 L124,356 C180,360 240,354 296,346" fill="none" stroke="#8a96a8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/>
+<circle cx="118" cy="350" r="6" fill="#1f2328"/>
+<text x="20" y="340" font-size="18">下関</text>
+<path d="M58,336 L110,348" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="298" cy="344" r="7" fill="#1f2328"/>
+<text x="298" y="330" font-size="20" font-weight="bold" text-anchor="middle">大坂</text>
+<text x="190" y="430" font-size="15">瀬戸内海</text>
+<path d="M222,410 L222,368" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="40" y="52" font-size="19" font-weight="bold">西廻り航路</text>
+<text x="40" y="74" font-size="15">（河村瑞賢が整備）</text>
+</g>
+
+<!-- step2: southbound goods -->
+<g data-step="2">
+<path d="M410,98 C396,150 390,214 340,236 C270,268 150,292 108,324 L124,356 C180,360 240,354 286,348" fill="none" stroke="#e0603a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="214" y="28" width="184" height="60" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+<text x="226" y="52" font-size="18" fill="#e0603a" font-weight="bold">北で積む（南へ）</text>
+<text x="226" y="76" font-size="18">昆布・海産物・米</text>
+</g>
+
+<!-- step3: northbound + trading at ports -->
+<g data-step="3">
+<path d="M292,352 C240,368 170,370 134,366 C104,360 92,330 96,306 C150,276 250,252 318,220 C360,200 370,150 386,96" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-linecap="round" marker-end="url(#ab)"/>
+<g fill="#fbfaf6" stroke="#1f2328" stroke-width="2"><circle cx="394" cy="172" r="6"/><circle cx="330" cy="246" r="6"/><circle cx="240" cy="287" r="6"/><circle cx="160" cy="315" r="6"/></g>
+<text x="30" y="196" font-size="18">寄港地ごとに</text>
+<text x="30" y="220" font-size="18">売り買い（買積み）</text>
+<rect x="340" y="362" width="184" height="60" rx="8" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2"/>
+<text x="352" y="386" font-size="18" fill="#2f6fd0" font-weight="bold">南で積む（北へ）</text>
+<text x="352" y="410" font-size="18">塩・砂糖・綿</text>
+</g>
+
+<!-- step4: why ships -->
+<g data-step="4">
+<text x="660" y="52" font-size="19" font-weight="bold" text-anchor="middle">なぜ船で運ぶ？</text>
+<text x="560" y="92" font-size="18">陸路（馬）</text>
+<rect x="680" y="76" width="22" height="18" fill="#b89a6a" stroke="#1f2328"/>
+<text x="712" y="92" font-size="15">少し</text>
+<text x="560" y="140" font-size="18">船 1 隻</text>
+<g fill="#b89a6a" stroke="#1f2328">
+<rect x="604" y="160" width="22" height="18"/><rect x="628" y="160" width="22" height="18"/><rect x="652" y="160" width="22" height="18"/><rect x="676" y="160" width="22" height="18"/><rect x="700" y="160" width="22" height="18"/>
+<rect x="604" y="180" width="22" height="18"/><rect x="628" y="180" width="22" height="18"/><rect x="652" y="180" width="22" height="18"/><rect x="676" y="180" width="22" height="18"/><rect x="700" y="180" width="22" height="18"/>
+<rect x="616" y="140" width="22" height="18"/><rect x="640" y="140" width="22" height="18"/><rect x="664" y="140" width="22" height="18"/><rect x="688" y="140" width="22" height="18"/>
+</g>
+<path d="M580,200 L760,200 L738,232 L602,232 Z" fill="#8a6a40" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M570,236 Q665,226 770,236" fill="none" stroke="#4f8fc9" stroke-width="3"/>
+<text x="740" y="152" font-size="15">大量</text>
+<path d="M664,250 L664,282" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="560" y="292" width="216" height="122" rx="8" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<text x="574" y="320" font-size="18">1 つあたりの運賃が</text>
+<text x="574" y="344" font-size="18" fill="#e0603a" font-weight="bold">安くなる</text>
+<text x="574" y="374" font-size="18">→ 重く、かさばる</text>
+<text x="574" y="398" font-size="18">　米・昆布・塩に向く</text>
+</g>
+<text x="784" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">米の需要と生産のずれ</text>
+<!-- axes -->
+<line x1="80" y1="390" x2="80" y2="66" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="80" y1="390" x2="590" y2="390" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="66" y="80" font-size="18" fill="#1f2328" text-anchor="end">量</text>
+<text x="590" y="420" font-size="18" fill="#1f2328" text-anchor="end">時間（年）</text>
+
+<!-- step1 demand -->
+<g data-step="1">
+<path d="M90,110 C220,124 400,236 570,300" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<text x="596" y="312" font-size="18" font-weight="bold" fill="#2f6fd0">需要（消費量）</text>
+<text x="150" y="250" font-size="18" fill="#2f6fd0">食生活の変化で減っていく</text>
+</g>
+
+<!-- step2 gap if production unchanged -->
+<g data-step="2">
+<path d="M90,110 L570,110 L570,300 C400,236 220,124 90,110 Z" fill="#e0603a" fill-opacity="0.18"/>
+<line x1="90" y1="110" x2="570" y2="110" stroke="#e0603a" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="596" y="105" font-size="15" fill="#e0603a">生産を減らさない</text>
+<text x="596" y="125" font-size="15" fill="#e0603a">場合</text>
+<text x="420" y="178" font-size="22" font-weight="bold" fill="#e0603a">米余り</text>
+</g>
+
+<!-- step3 production adjustment -->
+<g data-step="3">
+<path d="M90,110 C220,122 400,226 570,276" fill="none" stroke="#e0603a" stroke-width="4"/>
+<g stroke="#1f2328" stroke-width="2.5"><line x1="270" y1="116" x2="270" y2="146" marker-end="url(#ak)"/><line x1="360" y1="116" x2="360" y2="176" marker-end="url(#ak)"/></g>
+<text x="240" y="96" font-size="18" font-weight="bold" fill="#1f2328">生産調整（減反）</text>
+<text x="596" y="270" font-size="18" font-weight="bold" fill="#e0603a">生産量</text>
+</g>
+
+<!-- step4 new paddy -->
+<g data-step="4">
+<line x1="480" y1="248" x2="566" y2="196" stroke="#e0603a" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ao)"/>
+<rect x="590" y="160" width="190" height="70" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="602" y="186" font-size="18" fill="#1f2328">新しく水田を造成</text>
+<text x="602" y="214" font-size="18" font-weight="bold" fill="#e0603a">→ 差がまた開く</text>
+<g stroke="#e0603a" stroke-width="5" stroke-linecap="round"><line x1="510" y1="180" x2="540" y2="210"/><line x1="510" y1="210" x2="540" y2="180"/></g>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

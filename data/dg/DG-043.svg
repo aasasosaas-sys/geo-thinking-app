@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">距離によって有利な交通手段が入れかわる</text>
+
+<!-- step 4 bands (drawn first so they sit behind) -->
+<g data-step="4">
+  <rect x="90" y="70" width="100" height="310" fill="#e0603a" opacity="0.13"/>
+  <rect x="190" y="70" width="291" height="310" fill="#b89a6a" opacity="0.18"/>
+  <rect x="481" y="70" width="279" height="310" fill="#2f6fd0" opacity="0.12"/>
+  <text x="140" y="405" text-anchor="middle" font-size="18" font-weight="bold" fill="#e0603a">近距離</text>
+  <text x="140" y="428" text-anchor="middle" font-size="15" fill="#1f2328">自動車・バス</text>
+  <text x="335" y="405" text-anchor="middle" font-size="18" font-weight="bold" fill="#8a6a3a">中距離</text>
+  <text x="335" y="428" text-anchor="middle" font-size="15" fill="#1f2328">鉄道（新幹線）</text>
+  <text x="620" y="405" text-anchor="middle" font-size="18" font-weight="bold" fill="#2f6fd0">遠距離</text>
+  <text x="620" y="428" text-anchor="middle" font-size="15" fill="#1f2328">航空</text>
+</g>
+
+<!-- axes -->
+<line x1="90" y1="380" x2="770" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="90" y1="380" x2="90" y2="58" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="100" y="64" font-size="18" fill="#1f2328">総費用（運賃＋かかる時間）</text>
+<text x="765" y="370" text-anchor="end" font-size="18" fill="#1f2328">距離</text>
+<text x="80" y="385" text-anchor="end" font-size="15" fill="#8a96a8">0</text>
+
+<!-- step 1 car -->
+<g data-step="1">
+  <line x1="90" y1="365" x2="390" y2="95" stroke="#e0603a" stroke-width="4"/>
+  <text x="398" y="100" font-size="19" font-weight="bold" fill="#e0603a">自動車</text>
+  <text x="386" y="128" font-size="16" fill="#e0603a">距離が延びると</text>
+  <text x="386" y="148" font-size="16" fill="#e0603a">どんどん増える</text>
+</g>
+
+<!-- step 2 rail -->
+<g data-step="2">
+  <line x1="90" y1="310" x2="740" y2="82.5" stroke="#8a6a3a" stroke-width="4"/>
+  <text x="746" y="90" font-size="19" font-weight="bold" fill="#8a6a3a">鉄道</text>
+  <circle cx="190" cy="275" r="7" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+  <line x1="190" y1="283" x2="190" y2="380" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="200" y="305" font-size="15" fill="#1f2328">分岐点</text>
+</g>
+
+<!-- step 3 air -->
+<g data-step="3">
+  <line x1="90" y1="220" x2="740" y2="142" stroke="#2f6fd0" stroke-width="4"/>
+  <text x="746" y="150" font-size="19" font-weight="bold" fill="#2f6fd0">航空</text>
+  <text x="100" y="168" font-size="16" fill="#2f6fd0">最初から高い</text><text x="100" y="189" font-size="15" fill="#2f6fd0">（空港へ・手続き）</text>
+  <circle cx="481" cy="173" r="7" fill="#fff" stroke="#1f2328" stroke-width="2.5"/>
+  <line x1="481" y1="181" x2="481" y2="380" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="491" y="203" font-size="15" fill="#1f2328">分岐点</text>
+</g>
+<text x="785" y="444" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

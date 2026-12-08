@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<path id="usp" d="M33,67 L39,90 L37,136 L35,153 L52,181 L68,215 L98,238 L119,236 L150,251 L174,251 L189,245 L206,269 L219,275 L233,267 L249,292 L270,309 L267,288 L291,271 L298,268 L322,273 L338,274 L334,262 L348,260 L371,268 L383,264 L394,281 L395,297 L408,317 L416,310 L412,282 L405,257 L424,230 L456,209 L449,189 L452,175 L469,160 L469,151 L488,143 L503,139 L498,129 L501,117 L529,106 L522,81 L510,78 L495,101 L463,103 L449,112 L425,122 L426,127 L391,136 L396,125 L395,100 L377,88 L345,68 L334,71 L286,60 L47,60 Z"/>
+<clipPath id="usc"><use href="#usp"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">アメリカの州別パターンを重ねて読む</text>
+<g data-step="1">
+<text x="24" y="70" font-size="18" font-weight="bold" fill="#1f2328">① 政党の地盤</text>
+<rect x="174" y="57" width="14" height="14" fill="#2f6fd0" opacity="0.6"/><text x="192" y="70" font-size="15" fill="#1f2328">民主党</text>
+<rect x="251" y="57" width="14" height="14" fill="#e0603a" opacity="0.6"/><text x="269" y="70" font-size="15" fill="#1f2328">共和党</text>
+<rect x="328" y="57" width="14" height="14" fill="#efe6d2" stroke="#b89a6a"/><text x="345" y="70" font-size="15" fill="#1f2328">接戦など</text>
+<g transform="translate(6.8,50.8) scale(0.52)">
+<use href="#usp" fill="#efe6d2"/>
+<g clip-path="url(#usc)"><path d="M20,55 L105,55 L98,130 L92,200 L112,260 L20,260 Z" fill="#2f6fd0" opacity="0.6"/><path d="M432,55 L540,55 L540,205 L470,205 L452,170 L432,140 Z" fill="#2f6fd0" opacity="0.6"/><path d="M105,55 L330,55 L330,175 L470,205 L540,205 L540,330 L100,330 L112,260 L92,200 L98,130 Z" fill="#e0603a" opacity="0.6"/></g>
+<use href="#usp" fill="none" stroke="#b89a6a" stroke-width="3.5"/>
+</g>
+<text x="24" y="236" font-size="15" fill="#1f2328">沿岸＝民主党、南部・内陸＝共和党の傾向</text>
+</g>
+<g data-step="2">
+<text x="414" y="70" font-size="18" font-weight="bold" fill="#1f2328">② 移民の割合</text>
+<rect x="564" y="57" width="14" height="14" fill="#e0603a" opacity="0.7"/><text x="582" y="70" font-size="15" fill="#1f2328">高い</text>
+<g transform="translate(396.8,50.8) scale(0.52)">
+<use href="#usp" fill="#efe6d2"/>
+<g clip-path="url(#usc)"><ellipse cx="66" cy="190" rx="38" ry="58" fill="#e0603a" opacity="0.7"/><ellipse cx="258" cy="268" rx="48" ry="36" fill="#e0603a" opacity="0.7"/><ellipse cx="404" cy="288" rx="22" ry="32" fill="#e0603a" opacity="0.7"/><ellipse cx="478" cy="122" rx="30" ry="22" fill="#e0603a" opacity="0.7"/><ellipse cx="372" cy="138" rx="16" ry="16" fill="#e0603a" opacity="0.7"/></g>
+<use href="#usp" fill="none" stroke="#b89a6a" stroke-width="3.5"/>
+</g>
+<text x="414" y="236" font-size="15" fill="#1f2328">沿岸・南西部の大都市を含む州</text>
+</g>
+<g data-step="3">
+<text x="24" y="270" font-size="18" font-weight="bold" fill="#1f2328">③ 貧困率</text>
+<rect x="174" y="257" width="14" height="14" fill="#b89a6a" opacity="0.9"/><text x="192" y="270" font-size="15" fill="#1f2328">高い</text>
+<g transform="translate(6.8,250.8) scale(0.52)">
+<use href="#usp" fill="#efe6d2"/>
+<g clip-path="url(#usc)"><path d="M110,205 L230,200 L330,215 L470,200 L470,330 L110,330 Z" fill="#b89a6a" opacity="0.9"/></g>
+<use href="#usp" fill="none" stroke="#b89a6a" stroke-width="3.5"/>
+</g>
+<text x="24" y="434" font-size="15" fill="#1f2328">南部・南西部に多い</text>
+</g>
+<g data-step="4">
+<text x="414" y="270" font-size="18" font-weight="bold" fill="#1f2328">④ 持ち家率</text>
+<rect x="564" y="257" width="14" height="14" fill="#86b46f" opacity="0.85"/><text x="582" y="270" font-size="15" fill="#1f2328">高い</text>
+<rect x="626" y="257" width="14" height="14" fill="#8a96a8" opacity="0.8"/><text x="644" y="270" font-size="15" fill="#1f2328">低い</text>
+<g transform="translate(396.8,250.8) scale(0.52)">
+<use href="#usp" fill="#efe6d2"/>
+<g clip-path="url(#usc)"><path d="M100,55 L425,55 L425,140 L440,200 L380,240 L210,230 L110,230 L98,150 Z" fill="#86b46f" opacity="0.85"/><ellipse cx="62" cy="195" rx="36" ry="54" fill="#8a96a8" opacity="0.8"/><ellipse cx="482" cy="122" rx="30" ry="22" fill="#8a96a8" opacity="0.8"/></g>
+<use href="#usp" fill="none" stroke="#b89a6a" stroke-width="3.5"/>
+</g>
+<text x="414" y="434" font-size="15" fill="#1f2328">内陸・農村州で高く大都市州で低い</text>
+</g>
+<g data-step="5">
+<g transform="translate(6.8,50.8) scale(0.52)" fill="none" stroke="#1f2328" stroke-width="3.5" stroke-dasharray="10 7"><ellipse cx="76" cy="192" rx="46" ry="72"/><ellipse cx="480" cy="122" rx="44" ry="34"/></g><g transform="translate(396.8,50.8) scale(0.52)" fill="none" stroke="#1f2328" stroke-width="3.5" stroke-dasharray="10 7"><ellipse cx="76" cy="192" rx="46" ry="72"/><ellipse cx="480" cy="122" rx="44" ry="34"/></g><g transform="translate(6.8,250.8) scale(0.52)" fill="none" stroke="#1f2328" stroke-width="3.5" stroke-dasharray="10 7"><ellipse cx="76" cy="192" rx="46" ry="72"/><ellipse cx="480" cy="122" rx="44" ry="34"/></g><g transform="translate(396.8,250.8) scale(0.52)" fill="none" stroke="#1f2328" stroke-width="3.5" stroke-dasharray="10 7"><ellipse cx="76" cy="192" rx="46" ry="72"/><ellipse cx="480" cy="122" rx="44" ry="34"/></g>
+<text x="776" y="34" font-size="15" fill="#1f2328" text-anchor="end">点線＝大都市州（西海岸・北東部）</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

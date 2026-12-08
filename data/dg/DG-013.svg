@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<!-- 階層ピラミッド -->
+<polygon points="63,310 357,310 400,420 20,420" fill="#efe6d2" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="103,210 317,210 357,310 63,310" fill="#e6d8b8" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="138,120 282,120 317,210 103,210" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="170,40 250,40 282,120 138,120" fill="#f6cbbb" stroke="#e0603a" stroke-width="2"/>
+<text x="210" y="88" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">東京圏</text>
+<text x="210" y="162" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地方中枢都市</text>
+<text x="210" y="186" font-size="15" fill="#1f2328" text-anchor="middle">札幌・仙台・広島・福岡</text>
+<text x="210" y="267" font-size="18" fill="#1f2328" text-anchor="middle">県庁所在地</text>
+<text x="210" y="372" font-size="18" fill="#1f2328" text-anchor="middle">周辺の町村</text>
+<!-- step1 上位都市へ -->
+<g data-step="1">
+  <path d="M 392 374 Q 440 318 337 270" fill="none" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+  <path d="M 348 258 Q 392 205 298 168" fill="none" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+  <path d="M 306 150 Q 348 100 264 80" fill="none" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+  <text x="290" y="30" font-size="15" fill="#e0603a">20歳代前半の進学・就職</text>
+</g>
+<!-- step2 ストロー効果 -->
+<g data-step="2">
+  <polygon points="138,120 282,120 317,210 103,210" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+  <path d="M 70 290 Q 40 215 112 199" fill="none" stroke="#2f6fd0" stroke-width="6" marker-end="url(#mb)"/>
+  <path d="M 130 138 Q 110 85 160 66" fill="none" stroke="#2f6fd0" stroke-width="6" marker-end="url(#mb)"/>
+  <text x="20" y="34" font-size="18" font-weight="bold" fill="#2f6fd0">ストロー効果</text>
+  <text x="20" y="100" font-size="15" fill="#2f6fd0">送り出す</text>
+  <text x="20" y="168" font-size="15" fill="#2f6fd0">吸い込む</text>
+</g>
+<!-- step3 重力モデル -->
+<g data-step="3">
+  <text x="630" y="40" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">重力モデル</text>
+  <circle cx="525" cy="110" r="34" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <text x="525" y="116" font-size="15" fill="#1f2328" text-anchor="middle">大都市</text>
+  <circle cx="738" cy="110" r="14" fill="#efe6d2" stroke="#b89a6a" stroke-width="2"/>
+  <text x="738" y="80" font-size="15" fill="#1f2328" text-anchor="middle">小都市</text>
+  <line x1="720" y1="110" x2="564" y2="110" stroke="#e0603a" stroke-width="5" marker-end="url(#mo)"/>
+  <text x="642" y="98" font-size="15" fill="#1f2328" text-anchor="middle">人の移動</text>
+  <line x1="525" y1="155" x2="738" y2="155" stroke="#8a96a8" stroke-width="1.5"/>
+  <line x1="525" y1="148" x2="525" y2="162" stroke="#8a96a8" stroke-width="1.5"/>
+  <line x1="738" y1="148" x2="738" y2="162" stroke="#8a96a8" stroke-width="1.5"/>
+  <text x="632" y="175" font-size="15" fill="#8a96a8" text-anchor="middle">距離</text>
+  <text x="632" y="205" font-size="15" fill="#1f2328" text-anchor="middle">人口が大きいほど多く、遠いほど少ない</text>
+</g>
+<line x1="470" y1="222" x2="790" y2="222" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4" data-step="4"/>
+<!-- step4 東西の違い -->
+<g data-step="4">
+  <text x="635" y="252" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地域による違い</text>
+  <circle cx="565" cy="320" r="30" fill="#f1e9d6" stroke="#e0603a" stroke-width="2"/>
+  <text x="565" y="326" font-size="15" fill="#1f2328" text-anchor="middle">大阪圏</text>
+  <circle cx="705" cy="320" r="34" fill="#f6cbbb" stroke="#e0603a" stroke-width="2"/>
+  <text x="705" y="326" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">東京圏</text>
+  <line x1="565" y1="395" x2="565" y2="358" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+  <line x1="705" y1="395" x2="705" y2="362" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+  <line x1="590" y1="398" x2="676" y2="352" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#mg)"/>
+  <text x="565" y="418" font-size="18" fill="#1f2328" text-anchor="middle">西日本・四国</text>
+  <text x="705" y="418" font-size="18" fill="#1f2328" text-anchor="middle">東日本</text>
+  <text x="635" y="278" font-size="15" fill="#8a96a8" text-anchor="middle">東京圏へはどこからも流入が多い</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

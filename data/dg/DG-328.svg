@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">作物は「気温 × 降水量」のどこで育つか</text>
+<!-- axes -->
+<line x1="80" y1="390" x2="740" y2="390" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="80" y1="390" x2="80" y2="58" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="740" y="418" font-size="18" fill="#1f2328" text-anchor="end">気温が高い →</text>
+<text x="96" y="418" font-size="15" fill="#1f2328">低い（冷涼）</text>
+<text x="70" y="78" font-size="18" fill="#1f2328" text-anchor="end">降水</text>
+<text x="70" y="100" font-size="18" fill="#1f2328" text-anchor="end">多い</text>
+<text x="70" y="376" font-size="18" fill="#1f2328" text-anchor="end">少ない</text>
+<!-- step1 tropical rainforest -->
+<g data-step="1">
+<rect x="520" y="62" width="200" height="118" rx="14" fill="#86b46f" fill-opacity="0.30"/>
+<text x="620" y="88" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">熱帯（高温多雨）</text>
+<text x="620" y="118" font-size="18" fill="#1f2328" text-anchor="middle">カカオ・ココヤシ</text>
+<text x="620" y="160" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">サトウキビ</text>
+</g>
+<!-- step2 mediterranean -->
+<g data-step="2">
+<rect x="300" y="236" width="196" height="100" rx="14" fill="#e0603a" fill-opacity="0.15"/>
+<text x="398" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地中海性気候</text>
+<text x="398" y="284" font-size="15" fill="#1f2328" text-anchor="middle">夏は乾燥・冬は温暖で雨</text>
+<text x="398" y="314" font-size="18" fill="#1f2328" text-anchor="middle">オリーブ・ブドウ</text>
+<text x="398" y="334" font-size="15" fill="#1f2328" text-anchor="middle">コルクガシ</text>
+</g>
+<!-- step3 cool -->
+<g data-step="3">
+<rect x="96" y="150" width="190" height="110" rx="14" fill="#2f6fd0" fill-opacity="0.14"/>
+<text x="191" y="176" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">冷涼・やせ地</text>
+<text x="191" y="210" font-size="18" fill="#1f2328" text-anchor="middle">ライ麦・ソバ</text>
+<text x="191" y="244" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">テンサイ</text>
+</g>
+<!-- step4 semi-arid / arid -->
+<g data-step="4">
+<rect x="540" y="214" width="180" height="70" rx="14" fill="#d8c7a3" fill-opacity="0.55"/>
+<text x="630" y="240" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">半乾燥〜サバナ</text>
+<text x="630" y="268" font-size="18" fill="#1f2328" text-anchor="middle">綿花</text>
+<rect x="540" y="300" width="180" height="76" rx="14" fill="#b89a6a" fill-opacity="0.45"/>
+<text x="630" y="328" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">乾燥（オアシス）</text>
+<text x="630" y="358" font-size="18" fill="#1f2328" text-anchor="middle">ナツメヤシ</text>
+</g>
+<!-- step5 sugar pair -->
+<g data-step="5">
+<path d="M240,236 C330,170 440,150 562,156" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="8 6" marker-start="url(#ao)" marker-end="url(#ao)"/>
+<text x="350" y="146" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">どちらも砂糖の原料</text>
+<text x="350" y="124" font-size="15" fill="#1f2328" text-anchor="middle">暑い所はサトウキビ、寒い所はテンサイ</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

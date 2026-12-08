@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">災害の誘因と素因：きっかけ × その場所の地形</text>
+<!-- step1: heavy rain chain -->
+<g data-step="1">
+<rect x="110" y="56" width="180" height="44" rx="8" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="2"/>
+<text x="200" y="85" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">誘因：豪雨</text>
+<line x1="200" y1="102" x2="200" y2="136" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="60" y="140" width="280" height="40" rx="8" fill="#8fc1e3" fill-opacity="0.35"/>
+<text x="200" y="167" font-size="18" fill="#1f2328" text-anchor="middle">土の中の水・川の水が増える</text>
+<line x1="200" y1="182" x2="200" y2="214" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+</g>
+<!-- step2: mountain section -->
+<g data-step="2">
+<rect x="318" y="350" width="40" height="14" fill="#4f8fc9"/>
+<path d="M30,412 L30,392 L180,232 L230,240 L300,345 L318,362 L358,362 L372,350 L390,350 L390,412 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="294,336 390,336 390,350 372,350 358,350 318,350 300,345" fill="#4f8fc9" fill-opacity="0.55"/>
+<path d="M112,290 L70,336 L52,358 L72,360 L100,330 L122,300 Z" fill="#b89a6a"/>
+<line x1="128" y1="262" x2="62" y2="334" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="92" y="246" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">斜面崩壊</text>
+<text x="92" y="226" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">土石流</text>
+<line x1="338" y1="334" x2="338" y2="300" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="338" y="290" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">洪水</text>
+<text x="210" y="436" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">素因：急な斜面・谷沿いの低地</text>
+</g>
+<!-- step3: typhoon chain -->
+<g data-step="3">
+<rect x="510" y="56" width="180" height="44" rx="8" fill="#e0603a" fill-opacity="0.15" stroke="#e0603a" stroke-width="2"/>
+<text x="600" y="85" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">誘因：台風</text>
+<line x1="600" y1="102" x2="600" y2="136" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="420" y="140" width="360" height="64" rx="8" fill="#8fc1e3" fill-opacity="0.35"/>
+<text x="600" y="166" font-size="18" fill="#1f2328" text-anchor="middle">気圧が下がる → 海面が吸い上げられる</text>
+<text x="600" y="193" font-size="18" fill="#1f2328" text-anchor="middle">強風 → 海水が岸へ吹き寄せられる</text>
+<line x1="600" y1="206" x2="600" y2="236" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+</g>
+<!-- step4: coast section -->
+<g data-step="4">
+<rect x="420" y="320" width="280" height="42" fill="#4f8fc9" fill-opacity="0.45"/>
+<rect x="420" y="362" width="200" height="50" fill="#8fc1e3"/>
+<path d="M420,412 L420,398 L600,366 L620,352 L780,346 L780,412 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<line x1="420" y1="362" x2="620" y2="362" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="426" y="386" font-size="15" fill="#1f2328">ふだんの海面</text>
+<line x1="440" y1="282" x2="560" y2="282" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<text x="500" y="272" font-size="15" fill="#1f2328" text-anchor="middle">強風</text>
+<line x1="590" y1="358" x2="590" y2="326" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="680" y="300" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">高潮</text>
+<text x="745" y="316" font-size="15" fill="#1f2328" text-anchor="middle">浸水</text>
+<line x1="735" y1="322" x2="690" y2="338" stroke="#1f2328" stroke-width="1.5"/>
+<text x="600" y="436" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">素因：海抜の低い海岸・湾の奥</text>
+</g>
+<!-- step5 -->
+<g data-step="5">
+<line x1="506" y1="86" x2="296" y2="86" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<text x="400" y="76" font-size="15" fill="#e0603a" text-anchor="middle">大雨ももたらす</text>
+</g>
+<text x="780" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

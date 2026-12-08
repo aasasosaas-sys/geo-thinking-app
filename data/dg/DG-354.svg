@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">農業の分類（ホイットルセー）</text>
+<g data-step="1">
+<line x1="62" y1="408" x2="62" y2="84" stroke="#1f2328" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="36" y="108" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">集</text>
+<text x="36" y="129" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">約</text>
+<text x="36" y="150" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">的</text>
+<text x="36" y="346" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">粗</text>
+<text x="36" y="367" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">放</text>
+<text x="36" y="388" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">的</text>
+<line x1="80" y1="414" x2="780" y2="414" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="84" y="438" font-size="18" fill="#1f2328" text-anchor="start">市場との結び付き　弱い（自給）→ 強い（販売・企業経営・輸出）</text>
+<line x1="282" y1="56" x2="282" y2="404" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="560" y1="56" x2="560" y2="404" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="178" y="72" font-size="18" fill="#86b46f" text-anchor="middle" font-weight="bold">自給的農業</text>
+<text x="421" y="72" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">商業的農業</text>
+<text x="670" y="72" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">企業的農業</text>
+</g>
+<g data-step="2">
+<rect x="84" y="88" width="190" height="48" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="179.0" y="109" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">アジア式稲作</text>
+<text x="179.0" y="129" font-size="15" fill="#1f2328" text-anchor="middle">降水の多いアジア</text>
+<rect x="84" y="152" width="190" height="48" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="179.0" y="173" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">アジア式畑作</text>
+<text x="179.0" y="193" font-size="15" fill="#1f2328" text-anchor="middle">降水の少ないアジア</text>
+<rect x="84" y="240" width="190" height="48" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="179.0" y="261" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">オアシス農業</text>
+<text x="179.0" y="281" font-size="15" fill="#1f2328" text-anchor="middle">乾燥地の湧水・外来河川</text>
+<rect x="72" y="346" width="98" height="48" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="121.0" y="367" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">焼畑農業</text>
+<text x="121.0" y="387" font-size="15" fill="#1f2328" text-anchor="middle">熱帯</text>
+<rect x="174" y="346" width="104" height="48" rx="8" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="226.0" y="367" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">遊牧</text>
+<text x="226.0" y="387" font-size="15" fill="#1f2328" text-anchor="middle">乾燥・寒冷地</text>
+</g>
+<g data-step="3">
+<rect x="288" y="350" width="122" height="48" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="349.0" y="371" font-size="18" fill="#8a96a8" text-anchor="middle" font-weight="bold">三圃式農業</text>
+<text x="349.0" y="391" font-size="15" fill="#1f2328" text-anchor="middle">中世ヨーロッパ</text>
+<rect x="290" y="240" width="140" height="48" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="360.0" y="261" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">混合農業</text>
+<text x="360.0" y="281" font-size="15" fill="#1f2328" text-anchor="middle">穀物・飼料＋家畜</text>
+<line x1="348" y1="348" x2="348" y2="292" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="412" y="296" width="142" height="48" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="483.0" y="317" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">地中海式農業</text>
+<text x="483.0" y="337" font-size="15" fill="#1f2328" text-anchor="middle">樹木作物＋冬小麦</text>
+</g>
+<g data-step="4">
+<rect x="290" y="92" width="140" height="48" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="360.0" y="113" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">園芸農業</text>
+<text x="360.0" y="133" font-size="15" fill="#1f2328" text-anchor="middle">大都市近郊など</text>
+<rect x="404" y="166" width="152" height="48" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="480.0" y="187" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">酪農</text>
+<text x="480.0" y="207" font-size="15" fill="#1f2328" text-anchor="middle">冷涼地・大都市近郊</text>
+<line x1="330" y1="238" x2="330" y2="144" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<line x1="410" y1="238" x2="436" y2="218" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+</g>
+<g data-step="5">
+<rect x="572" y="176" width="196" height="48" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="670.0" y="197" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">プランテーション</text>
+<text x="670.0" y="217" font-size="15" fill="#1f2328" text-anchor="middle">熱帯の輸出用作物</text>
+<rect x="572" y="270" width="196" height="48" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="670.0" y="291" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">企業的穀物農業</text>
+<text x="670.0" y="311" font-size="15" fill="#1f2328" text-anchor="middle">新大陸の小麦など</text>
+<rect x="572" y="346" width="196" height="48" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="670.0" y="367" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">企業的牧畜</text>
+<text x="670.0" y="387" font-size="15" fill="#1f2328" text-anchor="middle">パンパ・豪州など</text>
+<text x="670" y="110" font-size="15" fill="#2f6fd0" text-anchor="middle">新大陸・熱帯に多い</text>
+<text x="670" y="132" font-size="15" fill="#2f6fd0" text-anchor="middle">大規模・輸出向け</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<!-- left city -->
+<g data-step="1">
+<text x="200" y="48" font-size="20" font-weight="bold" text-anchor="middle">環状道路なし</text>
+<g stroke="#b89a6a" stroke-width="9" stroke-linecap="round">
+<path d="M200,245 L340,245"/>
+<path d="M200,245 L270,366"/>
+<path d="M200,245 L130,366"/>
+<path d="M200,245 L60,245"/>
+<path d="M200,245 L130,124"/>
+<path d="M200,245 L270,124"/>
+</g>
+<circle cx="200" cy="245" r="34" fill="#e0603a" fill-opacity="0.2" stroke="#e0603a" stroke-width="2"/>
+<text x="296" y="104" font-size="15" fill="#8a96a8">放射状の道路</text>
+<path d="M300,110 L262,138" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="72" y="306" font-size="18" font-weight="bold">都心</text>
+<path d="M110,298 L176,266" stroke="#8a96a8" stroke-width="1.2"/>
+</g>
+
+<g data-step="2">
+<path d="M40,228 L356,228" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<path d="M118,112 L276,382" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+<g fill="#e0603a"><rect x="170" y="236" width="12" height="7" rx="2"/><rect x="184" y="236" width="12" height="7" rx="2"/><rect x="198" y="236" width="12" height="7" rx="2"/><rect x="212" y="236" width="12" height="7" rx="2"/><rect x="226" y="236" width="12" height="7" rx="2"/><rect x="176" y="250" width="12" height="7" rx="2"/><rect x="192" y="250" width="12" height="7" rx="2"/><rect x="208" y="250" width="12" height="7" rx="2"/><rect x="222" y="250" width="12" height="7" rx="2"/><rect x="186" y="264" width="12" height="7" rx="2"/><rect x="202" y="222" width="12" height="7" rx="2"/><rect x="160" y="250" width="12" height="7" rx="2"/></g>
+<text x="244" y="290" font-size="20" font-weight="bold" fill="#e0603a">渋滞</text>
+<text x="200" y="412" font-size="18" text-anchor="middle">通り抜けるだけの車も</text>
+<text x="200" y="436" font-size="18" text-anchor="middle">都心に入ってくる</text>
+</g>
+
+<g data-step="3">
+<path d="M400,30 L400,420" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="600" y="48" font-size="20" font-weight="bold" text-anchor="middle">環状道路あり</text>
+<g stroke="#b89a6a" stroke-width="9" stroke-linecap="round">
+<path d="M600,245 L740,245"/>
+<path d="M600,245 L670,366"/>
+<path d="M600,245 L530,366"/>
+<path d="M600,245 L460,245"/>
+<path d="M600,245 L530,124"/>
+<path d="M600,245 L670,124"/>
+</g>
+<circle cx="600" cy="245" r="95" fill="none" stroke="#2f6fd0" stroke-width="10"/>
+<circle cx="600" cy="245" r="34" fill="#86b46f" fill-opacity="0.25" stroke="#86b46f" stroke-width="2"/>
+<g fill="#e0603a"><rect x="586" y="236" width="12" height="7" rx="2"/><rect x="604" y="250" width="12" height="7" rx="2"/></g>
+<path d="M448,232 L492,232 A110,110 0 0 1 708,232 L748,232" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<path d="M448,258 L492,258 A110,110 0 0 0 708,258 L748,258" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#ab)"/>
+<text x="600" y="412" font-size="18" text-anchor="middle">通過交通は環状道路へ迂回</text>
+<text x="600" y="436" font-size="15" text-anchor="middle">経路が複数→事故時も別ルート</text>
+</g>
+
+<g data-step="4">
+<g fill="#fbfaf6" stroke="#1f2328" stroke-width="2.5"><circle cx="695" cy="245" r="7"/><circle cx="648" cy="327" r="7"/><circle cx="552" cy="327" r="7"/><circle cx="505" cy="245" r="7"/><circle cx="552" cy="163" r="7"/><circle cx="648" cy="163" r="7"/></g>
+<g fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5">
+<path d="M688,338 L688,322 L702,312 L716,322 L716,338 Z"/><path d="M720,338 L720,322 L734,312 L748,322 L748,338 Z"/>
+<path d="M456,152 L456,136 L470,126 L484,136 L484,152 Z"/><path d="M488,152 L488,136 L502,126 L516,136 L516,152 Z"/>
+</g>
+<text x="694" y="362" font-size="18">物流施設</text>
+<text x="440" y="118" font-size="18">物流施設</text>
+<text x="610" y="84" font-size="15" text-anchor="middle">○＝インターチェンジ</text>
+<path d="M640,90 L647,154" stroke="#8a96a8" stroke-width="1.2"/>
+</g>
+<text x="784" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

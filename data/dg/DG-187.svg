@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<path id="shA" d="M50,200 L56,184 C100,178 150,176 200,180 C240,182 270,164 300,168 C320,172 330,178 340,180 L350,200 Z"/>
+<path id="shB" d="M450,200 L462,182 L500,170 L530,146 L560,90 L580,118 L600,62 L622,104 L645,80 L670,132 L700,138 L740,134 L756,172 L770,200 Z"/>
+<clipPath id="k0"><rect x="0" y="174" width="800" height="30"/></clipPath>
+<clipPath id="k1"><rect x="0" y="148" width="800" height="26"/></clipPath>
+<clipPath id="k2"><rect x="0" y="96" width="800" height="52"/></clipPath>
+<clipPath id="k3"><rect x="0" y="40" width="800" height="56"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">高度別面積割合で見る平原の国・山脈の国</text>
+
+<!-- axis (always) -->
+<line x1="160" y1="226" x2="160" y2="350" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="760" y1="226" x2="760" y2="350" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="160" y="366" font-size="15" fill="#1f2328" text-anchor="middle">0</text>
+<text x="760" y="366" font-size="15" fill="#1f2328" text-anchor="middle">100%</text>
+<text x="460" y="366" font-size="15" fill="#1f2328" text-anchor="middle">国土面積に占める割合</text>
+<!-- legend -->
+<g font-size="15" fill="#1f2328">
+<rect x="160" y="378" width="18" height="14" fill="#86b46f"/><text x="184" y="391">500m未満</text>
+<rect x="290" y="378" width="18" height="14" fill="#d8c7a3"/><text x="314" y="391">500〜1000m</text>
+<rect x="440" y="378" width="18" height="14" fill="#b89a6a"/><text x="464" y="391">1000〜2000m</text>
+<rect x="600" y="378" width="18" height="14" fill="#e0603a"/><text x="624" y="391">2000m以上</text>
+</g>
+
+<!-- step1 bar A -->
+<g data-step="1">
+<text x="150" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">安定陸塊の国</text>
+<rect x="160" y="238" width="450" height="40" fill="#86b46f"/>
+<rect x="610" y="238" width="120" height="40" fill="#d8c7a3"/>
+<rect x="730" y="238" width="30" height="40" fill="#b89a6a"/>
+<text x="385" y="264" font-size="18" fill="#1f2328" text-anchor="middle">500m未満が大半</text>
+</g>
+
+<!-- step2 bar B -->
+<g data-step="2">
+<text x="150" y="324" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">変動帯の国</text>
+<rect x="160" y="300" width="210" height="40" fill="#86b46f"/>
+<rect x="370" y="300" width="150" height="40" fill="#d8c7a3"/>
+<rect x="520" y="300" width="132" height="40" fill="#b89a6a"/>
+<rect x="652" y="300" width="108" height="40" fill="#e0603a"/>
+<rect x="652" y="300" width="108" height="40" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="706" y="326" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">2000m以上</text>
+</g>
+
+<!-- step3 sections -->
+<g data-step="3">
+<g clip-path="url(#k0)" fill="#86b46f"><use href="#shA"/><use href="#shB"/></g>
+<g clip-path="url(#k1)" fill="#d8c7a3"><use href="#shA"/><use href="#shB"/></g>
+<g clip-path="url(#k2)" fill="#b89a6a"><use href="#shA"/><use href="#shB"/></g>
+<g clip-path="url(#k3)" fill="#e0603a"><use href="#shA"/><use href="#shB"/></g>
+<line x1="40" y1="96" x2="780" y2="96" stroke="#8a96a8" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="40" y1="174" x2="780" y2="174" stroke="#8a96a8" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="400" y="92" font-size="15" fill="#8a96a8" text-anchor="middle">約2000m</text>
+<text x="400" y="170" font-size="15" fill="#8a96a8" text-anchor="middle">約500m</text>
+<line x1="40" y1="200" x2="780" y2="200" stroke="#4f8fc9" stroke-width="2"/>
+<text x="56" y="62" font-size="18" font-weight="bold" fill="#1f2328">安定陸塊</text>
+<text x="56" y="82" font-size="15" fill="#1f2328">長く侵食され、低く平ら</text>
+<text x="450" y="62" font-size="18" font-weight="bold" fill="#1f2328">変動帯</text>
+<text x="450" y="82" font-size="15" fill="#1f2328">隆起して山脈・高原</text>
+<text x="785" y="216" font-size="15" fill="#2f6fd0" text-anchor="end">海面</text>
+</g>
+
+<!-- step4 rule -->
+<g data-step="4">
+<rect x="24" y="402" width="660" height="38" rx="8" fill="#2f6fd0" fill-opacity="0.08" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="38" y="427" font-size="18" fill="#1f2328">500m未満が大半 → 平原の国 ／ 2000m以上あり → 山脈の国</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<!-- panel 1 axes -->
+<text x="24" y="38" font-size="19" font-weight="bold">トンキロ＝重さ×距離</text>
+<path d="M60,370 L60,72" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M60,370 L262,370" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="68" y="72" font-size="15">貨物量（トン）</text>
+<text x="262" y="394" font-size="15" text-anchor="end">距離（km）</text>
+
+<g data-step="1">
+<rect x="60" y="120" width="50" height="250" fill="#e0603a" fill-opacity="0.35" stroke="#e0603a" stroke-width="2.5"/>
+<text x="118" y="140" font-size="18" fill="#e0603a" font-weight="bold">近い・大量</text>
+<text x="118" y="162" font-size="15">面積＝トンキロ</text>
+</g>
+<g data-step="2">
+<rect x="60" y="308" width="200" height="62" fill="#2f6fd0" fill-opacity="0.3" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="120" y="296" font-size="18" fill="#2f6fd0" font-weight="bold">遠い・少量</text>
+<text x="24" y="420" font-size="18">面積が同じ→同じトンキロ</text>
+</g>
+
+<!-- panel 2 -->
+<g data-step="3">
+<path d="M282,20 L282,430" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="296" y="38" font-size="19" font-weight="bold">貨物の性質で選ぶ</text>
+<path d="M320,370 L320,72" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<path d="M320,370 L520,370" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="328" y="72" font-size="15">重さあたりの価値</text>
+<text x="520" y="394" font-size="15" text-anchor="end">重さ・量</text>
+<ellipse cx="380" cy="140" rx="48" ry="34" fill="#e0603a" fill-opacity="0.25" stroke="#e0603a" stroke-width="2.5"/>
+<text x="380" y="147" font-size="20" font-weight="bold" text-anchor="middle" fill="#e0603a">航空</text>
+<text x="338" y="200" font-size="15">軽くて高価</text>
+<text x="338" y="220" font-size="15">医薬品・精密機器</text>
+<ellipse cx="470" cy="320" rx="48" ry="34" fill="#2f6fd0" fill-opacity="0.25" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="470" y="327" font-size="20" font-weight="bold" text-anchor="middle" fill="#2f6fd0">海運</text>
+<text x="404" y="256" font-size="15">重くて安い</text>
+<text x="404" y="276" font-size="15">原油・鉱石・穀物</text>
+<text x="296" y="414" font-size="15">重量で見ると海運が大半</text>
+<text x="296" y="434" font-size="15">金額だと航空の割合が大きくなる</text>
+</g>
+
+<!-- panel 3 -->
+<g data-step="4">
+<path d="M536,20 L536,430" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="550" y="38" font-size="19" font-weight="bold">国土で主役が変わる</text>
+<rect x="550" y="70" width="58" height="30" rx="6" fill="#b89a6a"/>
+<text x="579" y="92" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">鉄道</text>
+<text x="620" y="92" font-size="18">ロシア・</text>
+<text x="620" y="116" font-size="18">オーストラリア</text>
+<text x="620" y="137" font-size="15">広い国土で長距離</text>
+<rect x="550" y="160" width="58" height="30" rx="6" fill="#4f8fc9"/>
+<text x="579" y="182" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">水運</text>
+<text x="620" y="182" font-size="18">中国</text>
+<text x="620" y="203" font-size="15">大河川を内陸まで利用</text>
+<rect x="550" y="226" width="58" height="30" rx="6" fill="#8a96a8"/>
+<text x="579" y="248" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">道路</text>
+<text x="620" y="248" font-size="18">ブラジル</text>
+<rect x="550" y="282" width="58" height="30" rx="6" fill="#8a96a8"/>
+<text x="579" y="304" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">道路</text>
+<rect x="550" y="316" width="58" height="30" rx="6" fill="#b89a6a"/>
+<text x="579" y="338" font-size="18" fill="#ffffff" font-weight="bold" text-anchor="middle">鉄道</text>
+<text x="620" y="304" font-size="18">陸続きの国</text>
+<text x="620" y="325" font-size="15">国境を越えて</text>
+<text x="620" y="343" font-size="15">トラック・列車</text>
+<text x="550" y="390" font-size="15">国土の広さ・河川・</text>
+<text x="550" y="410" font-size="15">隣国との位置で変わる</text>
+</g>
+<text x="784" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

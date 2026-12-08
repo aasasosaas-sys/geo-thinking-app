@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f8f49"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" font-weight="bold">一人っ子政策が作る人口構造と将来の高齢化</text>
+<text x="20" y="358" font-size="15" fill="#8a96a8">0歳</text>
+<text x="20" y="150" font-size="15" fill="#8a96a8">90歳〜</text>
+<g><rect x="176" y="338.5" width="44" height="21" fill="#d8c7a3"/><rect x="220" y="338.5" width="44" height="21" fill="#d8c7a3"/>
+<rect x="178" y="316.5" width="42" height="21" fill="#d8c7a3"/><rect x="220" y="316.5" width="42" height="21" fill="#d8c7a3"/>
+<rect x="174" y="294.5" width="46" height="21" fill="#d8c7a3"/><rect x="220" y="294.5" width="46" height="21" fill="#d8c7a3"/>
+<rect x="168" y="272.5" width="52" height="21" fill="#d8c7a3"/><rect x="220" y="272.5" width="52" height="21" fill="#d8c7a3"/>
+<rect x="150" y="250.5" width="70" height="21" fill="#d8c7a3"/><rect x="220" y="250.5" width="70" height="21" fill="#d8c7a3"/>
+<rect x="146" y="228.5" width="74" height="21" fill="#d8c7a3"/><rect x="220" y="228.5" width="74" height="21" fill="#d8c7a3"/>
+<rect x="148" y="206.5" width="72" height="21" fill="#d8c7a3"/><rect x="220" y="206.5" width="72" height="21" fill="#d8c7a3"/>
+<rect x="170" y="184.5" width="50" height="21" fill="#d8c7a3"/><rect x="220" y="184.5" width="50" height="21" fill="#d8c7a3"/>
+<rect x="194" y="162.5" width="26" height="21" fill="#d8c7a3"/><rect x="220" y="162.5" width="26" height="21" fill="#d8c7a3"/>
+<rect x="212" y="140.5" width="8" height="21" fill="#d8c7a3"/><rect x="220" y="140.5" width="8" height="21" fill="#d8c7a3"/>
+<line x1="220" y1="140" x2="220" y2="360" stroke="#fbfaf6" stroke-width="2"/>
+<text x="220" y="386" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">中国</text>
+</g>
+<g data-step="1"><rect x="176" y="338.5" width="88" height="21" fill="#8fb3e8"/><rect x="178" y="316.5" width="84" height="21" fill="#8fb3e8"/><rect x="174" y="294.5" width="92" height="21" fill="#8fb3e8"/><rect x="168" y="272.5" width="104" height="21" fill="#8fb3e8"/><line x1="220" y1="272" x2="220" y2="360" stroke="#fbfaf6" stroke-width="1.5"/><text x="330" y="312" font-size="18" fill="#2f6fd0" font-weight="bold">1979年 一人っ子政策</text>
+<text x="330" y="336" font-size="16" fill="#1f2328">→ 生まれる子どもが減り、</text>
+<text x="330" y="356" font-size="16" fill="#1f2328">　 若い世代が薄くなる</text>
+<line x1="326" y1="318" x2="276" y2="318" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/></g>
+<g data-step="2"><path d="M300,282 C330,262 330,212 300,192" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#ab)"/><text x="340" y="244" font-size="17" fill="#1f2328">この薄い世代が年をとり</text>
+<text x="340" y="266" font-size="17" fill="#1f2328">やがて働く世代の中心に</text>
+</g>
+<g data-step="3"><text x="340" y="184" font-size="18" fill="#e0603a" font-weight="bold">生産年齢人口が減る</text>
+<text x="340" y="208" font-size="16" fill="#e0603a">高齢者を支える人が少ない</text>
+<text x="186" y="178" font-size="18" fill="#e0603a" text-anchor="end" font-weight="bold">急速な高齢化</text>
+</g>
+<g data-step="4"><rect x="330" y="76" width="300" height="62" rx="8" fill="#ffffff" stroke="#8a96a8"/><text x="342" y="100" font-size="16" fill="#1f2328">2015年 廃止 → 2016年 二人っ子</text>
+<text x="342" y="126" font-size="16" fill="#2f6fd0" font-weight="bold">→ 2021年 三人っ子：出産奨励へ</text>
+</g>
+<g data-step="5"><rect x="534" y="338.5" width="86" height="21" fill="#86b46f"/><rect x="620" y="338.5" width="86" height="21" fill="#86b46f"/>
+<rect x="530" y="316.5" width="90" height="21" fill="#86b46f"/><rect x="620" y="316.5" width="90" height="21" fill="#86b46f"/>
+<rect x="530" y="294.5" width="90" height="21" fill="#86b46f"/><rect x="620" y="294.5" width="90" height="21" fill="#86b46f"/>
+<rect x="538" y="272.5" width="82" height="21" fill="#d8c7a3"/><rect x="620" y="272.5" width="82" height="21" fill="#d8c7a3"/>
+<rect x="550" y="250.5" width="70" height="21" fill="#d8c7a3"/><rect x="620" y="250.5" width="70" height="21" fill="#d8c7a3"/>
+<rect x="562" y="228.5" width="58" height="21" fill="#d8c7a3"/><rect x="620" y="228.5" width="58" height="21" fill="#d8c7a3"/>
+<rect x="576" y="206.5" width="44" height="21" fill="#d8c7a3"/><rect x="620" y="206.5" width="44" height="21" fill="#d8c7a3"/>
+<rect x="590" y="184.5" width="30" height="21" fill="#d8c7a3"/><rect x="620" y="184.5" width="30" height="21" fill="#d8c7a3"/>
+<rect x="604" y="162.5" width="16" height="21" fill="#d8c7a3"/><rect x="620" y="162.5" width="16" height="21" fill="#d8c7a3"/>
+<rect x="614" y="140.5" width="6" height="21" fill="#d8c7a3"/><rect x="620" y="140.5" width="6" height="21" fill="#d8c7a3"/>
+<line x1="620" y1="140" x2="620" y2="360" stroke="#fbfaf6" stroke-width="2"/>
+<text x="620" y="386" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">インド</text>
+<text x="620" y="410" font-size="16" fill="#5f8f49" text-anchor="middle" font-weight="bold">若い世代が厚い</text>
+<text x="620" y="430" font-size="15" fill="#1f2328" text-anchor="middle">農村・北部の州は出生率が高い</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

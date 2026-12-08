@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4c7a3a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">木材・パルプ・古紙の流れ</text>
+<text x="300" y="34" font-size="15" fill="#8a96a8">配置は世界地図の大まかな位置</text>
+
+<!-- base region boxes -->
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.5">
+<rect x="40" y="80" width="170" height="56" rx="8"/>
+<rect x="260" y="80" width="110" height="56" rx="8"/>
+<rect x="250" y="180" width="110" height="50" rx="8"/>
+<rect x="440" y="70" width="210" height="70" rx="8"/>
+<rect x="470" y="226" width="130" height="56" rx="8"/>
+<rect x="660" y="150" width="100" height="50" rx="8"/>
+<rect x="110" y="320" width="140" height="56" rx="8"/>
+<rect x="560" y="340" width="160" height="56" rx="8"/>
+</g>
+<g font-size="20" fill="#1f2328" text-anchor="middle">
+<text x="125" y="115">米・カナダ</text>
+<text x="315" y="115">北欧</text>
+<text x="305" y="212">ドイツ</text>
+<text x="545" y="100">ロシア</text>
+<text x="535" y="261">中国</text>
+<text x="710" y="182">日本</text>
+<text x="180" y="355">ブラジル</text>
+<text x="640" y="375">インドネシア</text>
+</g>
+
+<!-- step1: Russia taiga -> China -->
+<g data-step="1">
+<rect x="440" y="70" width="210" height="70" rx="8" fill="#d9ead0" stroke="#86b46f" stroke-width="2"/>
+<text x="545" y="100" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ロシア</text>
+<text x="545" y="126" font-size="15" fill="#1f2328" text-anchor="middle">タイガ（針葉樹林）</text>
+<g fill="#4c7a3a"><path d="M454,132 l8,-22 l8,22 z"/><path d="M624,132 l8,-22 l8,22 z"/></g>
+<line x1="545" y1="142" x2="540" y2="222" stroke="#4c7a3a" stroke-width="4" marker-end="url(#ag)"/>
+<text x="556" y="186" font-size="18" font-weight="bold" fill="#4c7a3a">製材など</text>
+<text x="530" y="176" font-size="15" fill="#1f2328" text-anchor="end">針葉樹の丸太輸出は</text>
+<text x="530" y="196" font-size="15" fill="#1f2328" text-anchor="end">2022年から原則禁止</text>
+</g>
+
+<!-- step2: China largest importer -->
+<g data-step="2">
+<rect x="470" y="226" width="130" height="56" rx="8" fill="#f3c7b6" stroke="#e0603a" stroke-width="2.5"/>
+<text x="535" y="261" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">中国</text>
+<text x="535" y="306" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">世界最大の木材輸入国</text>
+<text x="535" y="328" font-size="15" fill="#1f2328" text-anchor="middle">天然林保護政策＋需要増</text>
+</g>
+
+<!-- step3: pulp producers -->
+<g data-step="3">
+<g fill="#b89a6a">
+<rect x="40" y="144" width="62" height="26" rx="5"/>
+<rect x="260" y="144" width="62" height="26" rx="5"/>
+<rect x="660" y="82" width="62" height="26" rx="5"/>
+<rect x="110" y="384" width="62" height="26" rx="5"/>
+<rect x="560" y="404" width="62" height="26" rx="5"/>
+</g>
+<g font-size="15" font-weight="bold" fill="#fbfaf6" text-anchor="middle">
+<text x="71" y="162">パルプ</text>
+<text x="291" y="162">パルプ</text>
+<text x="691" y="100">パルプ</text>
+<text x="141" y="402">パルプ</text>
+<text x="591" y="422">パルプ</text>
+</g>
+<line x1="186" y1="410" x2="186" y2="386" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="196" y="404" font-size="18" font-weight="bold" fill="#e0603a">急増</text>
+<line x1="636" y1="430" x2="636" y2="406" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="646" y="424" font-size="18" font-weight="bold" fill="#e0603a">急増</text>
+</g>
+
+<!-- step4: recycled paper Japan / Germany -->
+<g data-step="4">
+<g fill="none" stroke="#2f6fd0" stroke-width="3">
+<path d="M228.97,188.03 A24,24 0 1 0 235.6,209.5" marker-end="url(#ak)"/>
+<path d="M726.97,223.03 A24,24 0 1 0 733.6,244.5" marker-end="url(#ak)"/>
+</g>
+<text x="212" y="210" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">古紙</text>
+<text x="710" y="245" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">古紙</text>
+<text x="150" y="264" font-size="18" font-weight="bold" fill="#2f6fd0">古紙の利用率が高い</text>
+<text x="150" y="286" font-size="15" fill="#1f2328">紙の需要が大きい・環境意識が高い</text>
+<text x="710" y="292" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">古紙の利用率</text>
+<text x="710" y="314" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">が高い</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

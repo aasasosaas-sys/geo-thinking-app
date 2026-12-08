@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">食事のたんぱく源と、その変化</text>
+
+<!-- step1: three plates -->
+<g data-step="1">
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="2">
+<ellipse cx="140" cy="150" rx="104" ry="56"/>
+<ellipse cx="400" cy="150" rx="104" ry="56"/>
+<ellipse cx="660" cy="150" rx="104" ry="56"/>
+</g>
+<g fill="none" stroke="#d8c7a3" stroke-width="1.5">
+<ellipse cx="140" cy="150" rx="82" ry="42"/>
+<ellipse cx="400" cy="150" rx="82" ry="42"/>
+<ellipse cx="660" cy="150" rx="82" ry="42"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="140" y="80">欧米型</text>
+<text x="400" y="80">日本型</text>
+<text x="660" y="80">東南アジア型</text>
+</g>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="140" y="144">肉</text>
+<text x="140" y="170">乳製品</text>
+<text x="400" y="144">米・魚</text>
+<text x="400" y="170">大豆</text>
+<text x="660" y="144">米・魚介</text>
+<text x="660" y="170">豚肉など</text>
+</g>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="140" y="228">動物性の食品が多い</text>
+<text x="400" y="228">魚と大豆でたんぱく質</text>
+<text x="660" y="228">乳製品は少ない</text>
+</g>
+</g>
+
+<!-- step2: change with income -->
+<g data-step="2">
+<line x1="760" y1="256" x2="40" y2="256" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="400" y="290" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">所得上昇・都市化：米中心 → 肉・油脂・乳製品が増える</text>
+<text x="400" y="316" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">（食の欧米化）</text>
+</g>
+
+<!-- step3: chains -->
+<g data-step="3">
+<rect x="24" y="330" width="440" height="96" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="40" y="360" font-size="18" font-weight="bold" fill="#1f2328">多国籍企業のチェーン店が進出</text>
+<line x1="48" y1="374" x2="48" y2="400" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="66" y="396" font-size="18" fill="#1f2328">各地の食事が似てくる（画一化）</text>
+<text x="66" y="418" font-size="15" fill="#1f2328">ハンバーガー・フライドチキンなど</text>
+</g>
+
+<!-- step4: India chicken -->
+<g data-step="4">
+<rect x="484" y="330" width="292" height="96" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="498" y="356" font-size="18" font-weight="bold" fill="#1f2328">インドの鶏肉生産</text>
+<g fill="#e0603a">
+<rect x="500" y="408" width="12" height="8"/><rect x="518" y="404" width="12" height="12"/><rect x="536" y="396" width="12" height="20"/><rect x="554" y="384" width="12" height="32"/><rect x="572" y="368" width="12" height="48"/>
+</g>
+<line x1="496" y1="416" x2="590" y2="416" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="606" y="380" font-size="15" fill="#1f2328">1990年代以降</text>
+<text x="606" y="402" font-size="18" font-weight="bold" fill="#e0603a">急増</text>
+<text x="606" y="420" font-size="15" fill="#1f2328">所得向上・都市化</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

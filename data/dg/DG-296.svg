@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<g data-step="1">
+<rect x="20" y="15" width="370" height="200" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="34" y="41" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">① 外来河川</text>
+<text x="376" y="41" font-size="15" fill="#8a96a8" text-anchor="end">ナイル川・インダス川など</text>
+<rect x="30" y="55" width="350" height="150" rx="4" fill="#efe2c2"/>
+<path d="M30,55 L120,55 Q140,130 120,205 L30,205 Z" fill="#86b46f"/>
+<ellipse cx="75" cy="77" rx="44" ry="15" fill="#c9d2de"/>
+<ellipse cx="59" cy="67" rx="22" ry="14" fill="#c9d2de"/>
+<ellipse cx="91" cy="65" rx="20" ry="13" fill="#c9d2de"/>
+<line x1="50" y1="95" x2="45" y2="111" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="62" y1="95" x2="57" y2="111" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="74" y1="95" x2="69" y2="111" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="86" y1="95" x2="81" y2="111" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="98" y1="95" x2="93" y2="111" stroke="#4f8fc9" stroke-width="2"/>
+<text x="75" y="140" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">湿潤な</text>
+<text x="75" y="162" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">山地</text>
+<text x="75" y="190" font-size="15" fill="#1f2328" text-anchor="middle">水源</text>
+<path d="M120,145 C180,125 220,165 270,143 S340,135 372,143" fill="none" stroke="#4f8fc9" stroke-width="7" marker-end="url(#aw)"/>
+<line x1="190" y1="143" x2="190" y2="103" stroke="#4f8fc9" stroke-width="2.5"/>
+<rect x="168" y="89" width="44" height="14" fill="#86b46f"/>
+<line x1="220" y1="143" x2="220" y2="183" stroke="#4f8fc9" stroke-width="2.5"/>
+<rect x="198" y="183" width="44" height="14" fill="#86b46f"/>
+<line x1="310" y1="143" x2="310" y2="103" stroke="#4f8fc9" stroke-width="2.5"/>
+<rect x="288" y="89" width="44" height="14" fill="#86b46f"/>
+<text x="375" y="195" font-size="18" fill="#1f2328" text-anchor="end">乾燥地を貫く</text>
+<text x="220" y="75" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">運河で畑へ</text>
+</g>
+<g data-step="2">
+<rect x="410" y="15" width="370" height="200" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="424" y="41" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">② 天水田</text>
+<text x="766" y="41" font-size="15" fill="#8a96a8" text-anchor="end">東南・南アジア</text>
+<ellipse cx="520" cy="77" rx="44" ry="15" fill="#c9d2de"/>
+<ellipse cx="504" cy="67" rx="22" ry="14" fill="#c9d2de"/>
+<ellipse cx="536" cy="65" rx="20" ry="13" fill="#c9d2de"/>
+<ellipse cx="620" cy="73" rx="44" ry="15" fill="#c9d2de"/>
+<ellipse cx="604" cy="63" rx="22" ry="14" fill="#c9d2de"/>
+<ellipse cx="636" cy="61" rx="20" ry="13" fill="#c9d2de"/>
+<line x1="490" y1="95" x2="485" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="503" y1="95" x2="498" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="516" y1="95" x2="511" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="529" y1="95" x2="524" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="542" y1="95" x2="537" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="555" y1="95" x2="550" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="568" y1="95" x2="563" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="581" y1="95" x2="576" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="594" y1="95" x2="589" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="607" y1="95" x2="602" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="620" y1="95" x2="615" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="633" y1="95" x2="628" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="646" y1="95" x2="641" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="659" y1="95" x2="654" y2="133" stroke="#4f8fc9" stroke-width="2"/>
+<text x="710" y="85" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">雨季の雨</text>
+<text x="710" y="107" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">だけが頼り</text>
+<rect x="420" y="165" width="350" height="40" fill="#b89a6a"/>
+<rect x="430" y="157" width="100" height="8" fill="#8fc1e3"/>
+<rect x="530" y="151" width="12" height="14" fill="#b89a6a"/>
+<line x1="440" y1="159" x2="440" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="456" y1="159" x2="456" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="472" y1="159" x2="472" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="488" y1="159" x2="488" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="504" y1="159" x2="504" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="520" y1="159" x2="520" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<rect x="542" y="157" width="100" height="8" fill="#8fc1e3"/>
+<rect x="642" y="151" width="12" height="14" fill="#b89a6a"/>
+<line x1="552" y1="159" x2="552" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="568" y1="159" x2="568" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="584" y1="159" x2="584" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="600" y1="159" x2="600" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="616" y1="159" x2="616" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="632" y1="159" x2="632" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<rect x="654" y="157" width="100" height="8" fill="#8fc1e3"/>
+<rect x="754" y="151" width="12" height="14" fill="#b89a6a"/>
+<line x1="664" y1="159" x2="664" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="680" y1="159" x2="680" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="696" y1="159" x2="696" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="712" y1="159" x2="712" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="728" y1="159" x2="728" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<line x1="744" y1="159" x2="744" y2="141" stroke="#5d8a47" stroke-width="3"/>
+<rect x="420" y="151" width="10" height="14" fill="#b89a6a"/>
+<text x="595" y="197" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">雨しだいで収量が変わる</text>
+</g>
+<g data-step="3">
+<rect x="20" y="235" width="370" height="192" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="34" y="261" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">③ 水田が集まる場所</text>
+<text x="376" y="261" font-size="15" fill="#8a96a8" text-anchor="end">水が引けて平らな所</text>
+<path d="M30,297 L54,297 L54,315 L78,315 L78,333 L102,333 L102,351 L126,351 L126,369 L150,369 L150,387 L220,387 L220,387 L290,387 L380,305 L380,425 L30,425 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<rect x="32" y="292" width="20" height="5" fill="#8fc1e3"/>
+<rect x="56" y="310" width="20" height="5" fill="#8fc1e3"/>
+<rect x="80" y="328" width="20" height="5" fill="#8fc1e3"/>
+<rect x="104" y="346" width="20" height="5" fill="#8fc1e3"/>
+<rect x="128" y="364" width="20" height="5" fill="#8fc1e3"/>
+<rect x="160" y="382" width="55" height="5" fill="#8fc1e3"/>
+<rect x="232" y="382" width="50" height="5" fill="#8fc1e3"/>
+<path d="M216,387 Q224,399 231,387" fill="#4f8fc9"/>
+<text x="180" y="301" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">棚田（斜面）</text>
+<line x1="126" y1="297" x2="92" y2="311" stroke="#1f2328" stroke-width="1.5"/>
+<text x="252" y="347" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">谷底の水田</text>
+<text x="252" y="367" font-size="15" fill="#1f2328" text-anchor="middle">川沿いの低地も</text>
+<line x1="256" y1="372" x2="258" y2="381" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<g data-step="4">
+<rect x="410" y="235" width="370" height="192" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="424" y="261" font-size="18" fill="#1f2328" text-anchor="start" font-weight="bold">④ 台地の畑に用水</text>
+<text x="766" y="261" font-size="15" fill="#8a96a8" text-anchor="end">例：渥美半島</text>
+<path d="M420,400 L530,400 L560,355 L770,355 L770,425 L420,425 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M450,400 Q470,410 490,400" fill="#4f8fc9"/>
+<text x="475" y="390" font-size="15" fill="#1f2328" text-anchor="middle">川</text>
+<text x="665" y="387" font-size="15" fill="#1f2328" text-anchor="middle">台地（水が得にくい）</text>
+<path d="M430,293 L530,293 Q560,293 580,343 L650,343" fill="none" stroke="#4f8fc9" stroke-width="5" marker-end="url(#aw)"/>
+<text x="432" y="285" font-size="15" fill="#2f6fd0" text-anchor="start">遠くの川・ダムから用水路</text>
+<circle cx="670" cy="349" r="6" fill="#86b46f"/>
+<circle cx="686" cy="349" r="6" fill="#86b46f"/>
+<circle cx="702" cy="349" r="6" fill="#86b46f"/>
+<circle cx="718" cy="349" r="6" fill="#86b46f"/>
+<circle cx="734" cy="349" r="6" fill="#86b46f"/>
+<circle cx="750" cy="349" r="6" fill="#86b46f"/>
+<text x="710" y="299" font-size="15" fill="#8a96a8" text-anchor="middle">乾燥に強い作物</text>
+<line x1="710" y1="305" x2="710" y2="319" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="710" y="337" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">野菜・花きへ</text>
+</g>
+<text x="786" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">津波は低地をさかのぼる：どこへ逃げ、どこに住むか</text>
+<!-- base -->
+<polygon points="20,260 200,260 200,262 20,345" fill="#8fc1e3"/>
+<polygon points="20,345 200,262 460,262 540,160 780,160 780,400 20,400" fill="#d8c7a3"/>
+<polygon points="540,160 780,160 780,175 552,175" fill="#86b46f"/>
+<line x1="20" y1="260" x2="200" y2="260" stroke="#4f8fc9" stroke-width="2"/>
+<text x="40" y="300" font-size="18" fill="#1f2328">海</text>
+<text x="290" y="330" font-size="18" fill="#1f2328">低平な低地（川沿い）</text>
+<text x="600" y="250" font-size="18" fill="#1f2328">台地・高台</text>
+<!-- step1 -->
+<g data-step="1">
+<path d="M30,260 Q45,252 60,260 Z" fill="#4f8fc9"/>
+<path d="M108,260 Q134,224 160,260 Z" fill="#4f8fc9"/>
+<line x1="62" y1="240" x2="102" y2="240" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="30" y="170" font-size="18" fill="#1f2328">沖では低い波</text>
+<text x="30" y="194" font-size="18" fill="#e0603a">浅瀬で高くなる</text>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<polygon points="200,226 488,226 460,262 200,262" fill="#4f8fc9" fill-opacity="0.55"/>
+<line x1="215" y1="246" x2="445" y2="246" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="210" y="212" font-size="18" fill="#2f6fd0">低地に遡上</text>
+</g>
+<!-- step3 -->
+<g data-step="3">
+<line x1="332" y1="262" x2="332" y2="190" stroke="#8a96a8" stroke-width="4"/>
+<line x1="358" y1="262" x2="358" y2="190" stroke="#8a96a8" stroke-width="4"/>
+<rect x="322" y="180" width="46" height="10" fill="#8a96a8"/>
+<line x1="382" y1="214" x2="382" y2="184" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="300" y="168" font-size="18" fill="#e0603a">避難タワー（垂直避難）</text>
+<path d="M400,256 L466,256 L546,168 L585,168" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#ao)"/>
+<text x="560" y="205" font-size="18" fill="#e0603a">高台へ（水平避難）</text>
+</g>
+<!-- step4 -->
+<g data-step="4">
+<path d="M168,256 L196,256 L190,264 L174,264 Z" fill="#1f2328"/>
+
+<rect x="690" y="146" width="20" height="14" fill="#8a96a8"/>
+<rect x="718" y="146" width="20" height="14" fill="#8a96a8"/>
+<rect x="746" y="146" width="20" height="14" fill="#8a96a8"/>
+<line x1="190" y1="100" x2="190" y2="244" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="728" y1="100" x2="728" y2="140" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="196" y1="100" x2="722" y2="100" stroke="#1f2328" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="459" y="88" font-size="18" fill="#1f2328" text-anchor="middle">高台移転：住まいと漁港が離れる</text>
+<text x="198" y="128" font-size="18" fill="#1f2328">漁港</text>
+<text x="612" y="130" font-size="18" fill="#1f2328">高台の住宅地</text>
+</g>
+<!-- step5 -->
+<g data-step="5">
+<rect x="198" y="222" width="10" height="40" fill="#1f2328"/>
+<text x="150" y="380" font-size="18" fill="#1f2328">河口の水門</text>
+<line x1="200" y1="362" x2="203" y2="266" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M486,226 L486,212 Q491,205 496,212 L496,224 Z" fill="#8a96a8"/>
+<text x="470" y="380" font-size="18" fill="#1f2328">石碑（過去の到達点）</text>
+<line x1="500" y1="362" x2="491" y2="232" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

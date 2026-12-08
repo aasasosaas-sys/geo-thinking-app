@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="t1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="t2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">卸売市場への入荷と産地の距離</text>
+<g data-step="1">
+<circle cx="215" cy="252" r="165" fill="none" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="215" cy="252" r="95" fill="none" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="215" cy="252" r="42" fill="#1f2328"/><text x="215" y="248" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">消費地</text><text x="215" y="270" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">の市場</text>
+</g>
+<g data-step="2">
+<line x1="279.3" y1="175.4" x2="248.4" y2="212.2" stroke="#e0603a" stroke-width="10" marker-end="url(#t1)"/>
+<circle cx="279.3" cy="175.4" r="13" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="116.5" y1="234.6" x2="163.8" y2="243.0" stroke="#e0603a" stroke-width="10" marker-end="url(#t1)"/>
+<circle cx="116.5" cy="234.6" r="13" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="249.2" y1="346.0" x2="232.8" y2="300.9" stroke="#e0603a" stroke-width="10" marker-end="url(#t1)"/>
+<circle cx="249.2" cy="346.0" r="13" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="380.4" y1="222.8" x2="266.2" y2="243.0" stroke="#8a96a8" stroke-width="3" marker-end="url(#t2)"/>
+<circle cx="380.4" cy="222.8" r="9" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="157.5" y1="94.1" x2="197.2" y2="203.1" stroke="#8a96a8" stroke-width="3" marker-end="url(#t2)"/>
+<circle cx="157.5" cy="94.1" r="9" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="107.0" y1="380.7" x2="181.6" y2="291.8" stroke="#8a96a8" stroke-width="3" marker-end="url(#t2)"/>
+<circle cx="107.0" cy="380.7" r="9" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="360.5" y1="336.0" x2="260.0" y2="278.0" stroke="#8a96a8" stroke-width="3" marker-end="url(#t2)"/>
+<circle cx="360.5" cy="336.0" r="9" fill="#86b46f" stroke="#fbfaf6" stroke-width="2"/>
+</g>
+<g data-step="2"><line x1="24" y1="432" x2="52" y2="432" stroke="#e0603a" stroke-width="10"/><text x="60" y="438" font-size="18" fill="#e0603a" font-weight="bold">近い産地：多い</text><line x1="214" y1="432" x2="242" y2="432" stroke="#8a96a8" stroke-width="3"/><text x="250" y="438" font-size="18" fill="#1f2328">遠い産地：少ない</text></g>
+<g data-step="3">
+<rect x="430" y="56" width="356" height="276" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="608" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">入荷の産地別割合（模式）</text>
+<path d="M520,215 L520.0,153.0 A62,62 0 1 1 477.6,260.2 Z" fill="#86b46f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M520,215 L477.6,260.2 A62,62 0 0 1 458.1,211.1 Z" fill="#c9cfd8" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M520,215 L458.1,211.1 A62,62 0 0 1 472.2,175.5 Z" fill="#b3bbc7" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M520,215 L472.2,175.5 A62,62 0 0 1 497.2,157.4 Z" fill="#d8dde4" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M520,215 L497.2,157.4 A62,62 0 0 1 520.0,153.0 Z" fill="#a4adbb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L700.0,153.0 A62,62 0 0 1 752.3,181.8 Z" fill="#86b46f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L752.3,181.8 A62,62 0 0 1 760.1,230.4 Z" fill="#c9cfd8" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L760.1,230.4 A62,62 0 0 1 736.4,265.2 Z" fill="#b3bbc7" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L736.4,265.2 A62,62 0 0 1 700.0,277.0 Z" fill="#d8dde4" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L700.0,277.0 A62,62 0 0 1 666.8,267.3 Z" fill="#a4adbb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L666.8,267.3 A62,62 0 0 1 645.7,244.9 Z" fill="#bfc6d0" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L645.7,244.9 A62,62 0 0 1 638.0,215.0 Z" fill="#c9cfd8" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L638.0,215.0 A62,62 0 0 1 643.9,188.6 Z" fill="#b3bbc7" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L643.9,188.6 A62,62 0 0 1 657.6,169.8 Z" fill="#d8dde4" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L657.6,169.8 A62,62 0 0 1 677.2,157.4 Z" fill="#a4adbb" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M700,215 L677.2,157.4 A62,62 0 0 1 700.0,153.0 Z" fill="#bfc6d0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="520" y="138" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地方の市場</text>
+<text x="700" y="138" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">巨大市場</text>
+<text x="520" y="306" font-size="15" fill="#1f2328" text-anchor="middle">近隣の県が大部分</text>
+<text x="700" y="306" font-size="15" fill="#1f2328" text-anchor="middle">全国の多くの産地</text>
+<text x="700" y="324" font-size="15" fill="#1f2328" text-anchor="middle">1県の割合は小さい</text>
+<rect x="528" y="97" width="14" height="14" fill="#86b46f"/><text x="548" y="110" font-size="15" fill="#1f2328">割合が最大の県</text>
+</g>
+<g data-step="4"><rect x="430" y="346" width="356" height="76" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.2"/>
+<text x="444" y="374" font-size="18" fill="#1f2328">遠くても大産地や季節の産地は</text><text x="444" y="400" font-size="18" fill="#1f2328">入荷が多くなることがある</text></g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

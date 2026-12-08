@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">酸性雨が国境を越えるしくみ</text>
+<text x="30" y="72" font-size="20" fill="#5b6472" text-anchor="start" font-weight="bold">西</text>
+<text x="770" y="72" font-size="20" fill="#5b6472" text-anchor="end" font-weight="bold">東</text>
+<rect x="20" y="310" width="760" height="40" rx="0" fill="#d8c7a3" stroke="none" stroke-width="0"/>
+<line x1="20" y1="310" x2="780" y2="310" stroke="#b89a6a" stroke-width="2"/>
+<line x1="400" y1="200" x2="400" y2="360" stroke="#8a96a8" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="400" y="192" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="bold">国境</text>
+<text x="200" y="382" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">排出国（風上）</text>
+<text x="540" y="382" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">被害国（風下）</text>
+<g data-step="1">
+<rect x="70" y="255" width="120" height="55" rx="4" fill="#c9ced6" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="150" y="190" width="22" height="65" rx="2" fill="#c9ced6" stroke="#8a96a8" stroke-width="1.5"/>
+<rect x="95" y="210" width="18" height="45" rx="2" fill="#c9ced6" stroke="#8a96a8" stroke-width="1.5"/>
+<circle cx="165" cy="175" r="12" fill="#8a96a8" fill-opacity="0.55"/>
+<circle cx="180" cy="160" r="15" fill="#8a96a8" fill-opacity="0.55"/>
+<circle cx="200" cy="145" r="18" fill="#8a96a8" fill-opacity="0.55"/>
+<circle cx="106" cy="196" r="9" fill="#8a96a8" fill-opacity="0.55"/>
+<circle cx="114" cy="182" r="11" fill="#8a96a8" fill-opacity="0.55"/>
+<text x="130" y="288" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="bold">石炭火力・工場</text>
+<text x="225" y="218" font-size="18" fill="#5b6472" text-anchor="start" font-weight="bold">SO2・NOx</text>
+<text x="225" y="240" font-size="18" fill="#5b6472" text-anchor="start" font-weight="bold">を排出</text>
+</g>
+<g data-step="2">
+<path d="M215,135 C280,110 350,108 445,118" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="320" y="96" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">偏西風で国境をこえて運ばれる</text>
+</g>
+<g data-step="3">
+<line x1="485" y1="182" x2="477" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="503" y1="182" x2="495" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="521" y1="182" x2="513" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="539" y1="182" x2="531" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="557" y1="182" x2="549" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="575" y1="182" x2="567" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="593" y1="182" x2="585" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="611" y1="182" x2="603" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="629" y1="182" x2="621" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="647" y1="182" x2="639" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="665" y1="182" x2="657" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="683" y1="182" x2="675" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<line x1="701" y1="182" x2="693" y2="300" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="10 8"/>
+<path d="M470,175 Q455,150 485,140 Q495,112 535,120 Q560,98 600,112 Q640,100 662,124 Q705,122 705,152 Q718,178 690,182 L490,182 Q462,186 470,175 Z" fill="#e6edf5" stroke="#8a96a8" stroke-width="2"/>
+<text x="588" y="150" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">雲の中で酸に変わり</text>
+<text x="588" y="172" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">酸性雨・雪で降る</text>
+</g>
+<g data-step="4">
+<line x1="440" y1="310" x2="440" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<path d="M440,248 L426,280 L454,280 Z" fill="#b8a05a" stroke="#8b5a2b" stroke-width="1"/>
+<line x1="475" y1="310" x2="475" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<path d="M475,248 L461,280 L489,280 Z" fill="#b8a05a" stroke="#8b5a2b" stroke-width="1"/>
+<line x1="510" y1="310" x2="510" y2="270" stroke="#8b5a2b" stroke-width="3"/>
+<path d="M510,248 L496,280 L524,280 Z" fill="#b8a05a" stroke="#8b5a2b" stroke-width="1"/>
+<path d="M590,310 Q645,328 700,310 Z" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5"/>
+<line x1="660" y1="322" x2="690" y2="352" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="475" y="336" font-size="18" fill="#8b5a2b" text-anchor="middle" font-weight="bold">森林が枯れる</text>
+<text x="700" y="372" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">湖沼が酸性化</text>
+</g>
+<g data-step="5">
+<rect x="80" y="396" width="640" height="40" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="400" y="422" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">排出国≠被害国 → 国際協力（1979年 長距離越境大気汚染条約）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

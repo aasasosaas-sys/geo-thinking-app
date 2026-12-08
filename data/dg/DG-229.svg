@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ロシアの自然帯と大地形</text>
+<text x="30" y="62" font-size="18" font-weight="bold" fill="#1f2328">自然帯（南北の断面）</text>
+<text x="270" y="62" font-size="18" fill="#1f2328">北</text>
+<line x1="295" y1="56" x2="420" y2="56" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="430" y="62" font-size="18" fill="#1f2328">南</text>
+<rect x="30" y="185" width="60" height="27" fill="#8fc1e3"/>
+<text x="60" y="176" font-size="15" fill="#1f2328" text-anchor="middle">北極海</text>
+<rect x="90" y="200" width="670" height="12" fill="#d8c7a3" stroke="#b89a6a"/>
+<!-- step1 tundra -->
+<g data-step="1">
+  <rect x="90" y="80" width="110" height="120" fill="#8a96a8" opacity="0.18"/>
+  <text x="145" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ツンドラ</text>
+  <text x="145" y="130" font-size="15" fill="#1f2328" text-anchor="middle">コケ・低木</text>
+  <g fill="#86b46f"><ellipse cx="105" cy="198" rx="8" ry="4"/><ellipse cx="125" cy="198" rx="6" ry="3"/><ellipse cx="145" cy="197" rx="9" ry="5"/><ellipse cx="166" cy="198" rx="7" ry="4"/><ellipse cx="186" cy="197" rx="8" ry="5"/></g>
+</g>
+<!-- step2 taiga -->
+<g data-step="2">
+  <rect x="200" y="80" width="290" height="120" fill="#86b46f" opacity="0.32"/>
+  <text x="345" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">タイガ（針葉樹林）</text>
+  <text x="345" y="130" font-size="16" font-weight="bold" fill="#e0603a" text-anchor="middle">面積が最大</text>
+  <g fill="#4f7d3a">
+    <path d="M215,200 L227,158 L239,200 z"/><path d="M245,200 L257,155 L269,200 z"/><path d="M275,200 L287,158 L299,200 z"/><path d="M305,200 L317,154 L329,200 z"/><path d="M335,200 L347,157 L359,200 z"/><path d="M365,200 L377,154 L389,200 z"/><path d="M395,200 L407,158 L419,200 z"/><path d="M425,200 L437,155 L449,200 z"/><path d="M455,200 L467,158 L479,200 z"/>
+  </g>
+</g>
+<!-- step3 mixed + steppe -->
+<g data-step="3">
+  <rect x="490" y="80" width="120" height="120" fill="#86b46f" opacity="0.16"/>
+  <text x="550" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">混合林</text>
+  <text x="550" y="130" font-size="15" fill="#1f2328" text-anchor="middle">広葉樹が混じる</text>
+  <path d="M500,200 L511,162 L522,200 z" fill="#4f7d3a"/>
+  <rect x="539" y="182" width="4" height="18" fill="#8a6a3a"/><circle cx="541" cy="174" r="12" fill="#86b46f"/>
+  <path d="M560,200 L571,162 L582,200 z" fill="#4f7d3a"/>
+  <rect x="595" y="182" width="4" height="18" fill="#8a6a3a"/><circle cx="597" cy="174" r="11" fill="#86b46f"/>
+  <rect x="610" y="80" width="150" height="120" fill="#d8c7a3" opacity="0.55"/>
+  <text x="685" y="108" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ステップ</text>
+  <text x="685" y="130" font-size="15" fill="#1f2328" text-anchor="middle">短草草原・黒土</text>
+  <g stroke="#86b46f" stroke-width="2"><path d="M625,200 l-4,-10 M625,200 l0,-12 M625,200 l4,-10"/><path d="M655,200 l-4,-10 M655,200 l0,-12 M655,200 l4,-10"/><path d="M685,200 l-4,-10 M685,200 l0,-12 M685,200 l4,-10"/><path d="M715,200 l-4,-10 M715,200 l0,-12 M715,200 l4,-10"/><path d="M745,200 l-4,-10 M745,200 l0,-12 M745,200 l4,-10"/></g>
+</g>
+<!-- step5 far east coast -->
+<g data-step="5">
+  <rect x="90" y="222" width="230" height="20" fill="#8a96a8" opacity="0.3" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="205" y="238" font-size="15" fill="#1f2328" text-anchor="middle">ツンドラ・低木</text>
+  <line x1="200" y1="248" x2="312" y2="248" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+  <text x="330" y="240" font-size="16" fill="#2f6fd0">極東の沿岸は夏が涼しく、同じ緯度でも森林が育ちにくい</text>
+</g>
+<!-- step4 landforms -->
+<g data-step="4">
+  <text x="30" y="290" font-size="18" font-weight="bold" fill="#1f2328">大地形（東西の断面）</text>
+  <text x="270" y="290" font-size="18" fill="#1f2328">西</text>
+  <line x1="295" y1="284" x2="420" y2="284" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+  <text x="430" y="290" font-size="18" fill="#1f2328">東</text>
+  <path d="M40,410 L60,400 L95,362 L130,395 L320,397 L330,406 L342,397 L365,350 L520,345 L535,370 L545,404 L556,380 L580,335 L610,318 L635,340 L660,312 L690,335 L715,322 L745,360 L760,410 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="331" cy="403" r="4" fill="#4f8fc9"/><circle cx="545" cy="401" r="4" fill="#4f8fc9"/>
+  <text x="95" y="350" font-size="15" fill="#1f2328" text-anchor="middle">ウラル山脈</text>
+  <text x="225" y="385" font-size="18" fill="#1f2328" text-anchor="middle">西シベリア低地</text>
+  <text x="442" y="335" font-size="18" fill="#1f2328" text-anchor="middle">中央シベリア高原</text>
+  <text x="665" y="300" font-size="18" fill="#1f2328" text-anchor="middle">東シベリア山地</text>
+  <text x="331" y="430" font-size="15" fill="#4f8fc9" text-anchor="middle">エニセイ川</text>
+  <text x="545" y="430" font-size="15" fill="#4f8fc9" text-anchor="middle">レナ川</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

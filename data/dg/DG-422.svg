@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<clipPath id="map"><rect x="14" y="46" width="546" height="380" rx="8"/></clipPath>
+<pattern id="mix" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#e0603a"/><rect width="4" height="8" fill="#2f6fd0"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">西アジアの宗教・国家・紛争</text>
+<!-- base map -->
+<g clip-path="url(#map)">
+<rect x="14" y="46" width="546" height="380" fill="#d8c7a3"/>
+<g fill="#cfe3f1" stroke="#b89a6a" stroke-width="1.2">
+<path d="M55,40 L55,90 L60,105 L66,111 L89,112 L135,98 L169,114 L210,106 L222,80 L240,40 Z"/>
+<path d="M0,120 L26,118 L31,130 L43,154 L54,181 L83,184 L146,181 L145,210 L141,226 L135,242 L129,266 L126,271 L106,272 L78,268 L0,264 Z"/>
+<path d="M290,40 L296,90 L296,130 L294,154 L296,170 L319,175 L353,178 L355,150 L347,130 L330,100 L319,66 L331,40 Z"/>
+<path d="M106,286 L112,290 L126,312 L150,440 L194,440 L142,306 L136,296 L131,308 L118,288 Z"/>
+<path d="M284,290 L307,290 L319,309 L353,338 L380,346 L395,355 L440,367 L500,372 L570,376 L570,440 L410,440 L405,392 L392,375 L380,380 L353,383 L324,370 L307,346 L284,306 Z"/>
+</g>
+<path d="M100,212 L114,202 L134,198 L124,210 L108,218 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+</g>
+<rect x="14" y="46" width="546" height="380" rx="8" fill="none" stroke="#8a96a8" stroke-width="1"/>
+<text x="92" y="80" font-size="15" fill="#4f8fc9">黒海</text>
+<text x="40" y="206" font-size="15" fill="#4f8fc9">地中海</text>
+<text x="300" y="120" font-size="15" fill="#4f8fc9">カスピ海</text>
+
+<!-- step1: Israel & Jerusalem -->
+<g data-step="1">
+<path d="M126,271 L129,266 L135,242 L141,241 L142,250 L140,264 L138,290 L135,298 L130,290 Z" fill="#e0603a" stroke="#e0603a" stroke-width="1"/>
+<path d="M140,252 l2.4,5 5.4,0.6 -4,3.7 1.1,5.3 -4.9,-2.7 -4.9,2.7 1.1,-5.3 -4,-3.7 5.4,-0.6 z" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="128" y1="280" x2="100" y2="304" stroke="#1f2328" stroke-width="1.2"/>
+<text x="20" y="322" font-size="18" font-weight="bold" fill="#1f2328">イスラエル</text>
+<text x="152" y="272" font-size="18" font-weight="bold" fill="#1f2328">エルサレム</text>
+<circle cx="584" cy="66" r="8" fill="#e0603a"/>
+<text x="598" y="72" font-size="18" font-weight="bold" fill="#1f2328">イスラエル建国</text>
+<text x="584" y="96" font-size="15" fill="#1f2328">1948年。アラブ側と対立</text>
+<text x="584" y="116" font-size="15" fill="#1f2328">エルサレムは3宗教の聖地</text>
+<text x="584" y="136" font-size="15" fill="#1f2328">旧市街の帰属が争点</text>
+</g>
+
+<!-- step2: Lebanon -->
+<g data-step="2">
+<path d="M145,210 L153,213 L149,228 L142,240 L135,242 L141,226 Z" fill="url(#mix)" stroke="#1f2328" stroke-width="1"/>
+<line x1="152" y1="220" x2="168" y2="214" stroke="#1f2328" stroke-width="1.2"/>
+<text x="170" y="220" font-size="18" font-weight="bold" fill="#1f2328">レバノン</text>
+<rect x="577" y="156" width="15" height="15" fill="url(#mix)"/>
+<text x="598" y="170" font-size="18" font-weight="bold" fill="#1f2328">レバノン</text>
+<text x="584" y="194" font-size="15" fill="#1f2328">キリスト教（マロン派など）</text>
+<text x="584" y="214" font-size="15" fill="#1f2328">とスンナ派・シーア派</text>
+<text x="584" y="234" font-size="15" fill="#1f2328">→宗派別に権力を分担</text>
+</g>
+
+<!-- step3: Turkey -->
+<g data-step="3">
+<path d="M31,118 L66,111 L89,112 L135,98 L169,114 L210,106 L232,112 L250,140 L248,175 L215,176 L170,182 L146,181 L83,184 L54,181 L43,154 L31,130 Z" fill="#a9c3ee" stroke="#2f6fd0" stroke-width="2"/>
+<text x="120" y="152" font-size="18" font-weight="bold" fill="#1f2328">トルコ</text>
+<circle cx="584" cy="264" r="8" fill="#2f6fd0"/>
+<text x="598" y="270" font-size="18" font-weight="bold" fill="#1f2328">トルコ</text>
+<text x="584" y="294" font-size="15" fill="#1f2328">1923年の建国以来</text>
+<text x="584" y="314" font-size="15" fill="#1f2328">政教分離（世俗主義）が原則</text>
+</g>
+
+<!-- step4: conflicts -->
+<g data-step="4">
+<g fill="#ffffff" stroke="#e0603a" stroke-width="3"><circle cx="118" cy="208" r="9"/><circle cx="276" cy="300" r="9"/><circle cx="492" cy="218" r="9"/></g>
+<path d="M440,155 L475,160 L495,150 L520,155 L545,170 L540,190 L525,200 L515,230 L500,260 L470,282 L440,278 L437,240 L442,205 L437,175 Z" fill="none" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="242" font-size="18" font-weight="bold" fill="#e0603a">キプロス紛争</text>
+<text x="20" y="260" font-size="15" fill="#1f2328">1974年〜</text>
+<line x1="270" y1="308" x2="250" y2="330" stroke="#1f2328" stroke-width="1.2"/>
+<text x="180" y="348" font-size="18" font-weight="bold" fill="#e0603a">湾岸戦争</text>
+<text x="180" y="368" font-size="15" fill="#1f2328">1990〜91年</text>
+<line x1="488" y1="227" x2="470" y2="292" stroke="#1f2328" stroke-width="1.2"/>
+<text x="392" y="312" font-size="18" font-weight="bold" fill="#e0603a">アフガニスタン戦争</text>
+<text x="392" y="332" font-size="15" fill="#1f2328">2001年</text>
+<line x1="576" y1="332" x2="784" y2="332" stroke="#8a96a8" stroke-width="1"/>
+<text x="584" y="360" font-size="18" font-weight="bold" fill="#e0603a">紛争の舞台</text>
+<text x="584" y="384" font-size="15" fill="#1f2328">場所と年代をセットで</text>
+<text x="584" y="404" font-size="15" fill="#1f2328">覚える</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

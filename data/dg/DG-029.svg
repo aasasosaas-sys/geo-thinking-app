@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<text x="24" y="34" font-size="20" font-weight="bold">福祉の水準と国民の負担：国ごとの型</text>
+<!-- axes -->
+<line x1="90" y1="380" x2="512" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="90" y1="380" x2="90" y2="58" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<text x="300" y="414" font-size="18" text-anchor="middle">国民の負担（税・社会保険料）</text>
+<text x="96" y="400" font-size="15" fill="#8a96a8">低い</text>
+<text x="512" y="400" font-size="15" fill="#8a96a8" text-anchor="end">高い</text>
+<text x="56" y="220" font-size="18" text-anchor="middle" transform="rotate(-90 56 220)">福祉の水準</text>
+<text x="80" y="374" font-size="15" fill="#8a96a8" text-anchor="end">低</text>
+<text x="80" y="76" font-size="15" fill="#8a96a8" text-anchor="end">高</text>
+<!-- step1 Nordic -->
+<g data-step="1">
+<circle cx="480" cy="104" r="12" fill="#e0603a"/>
+<text x="462" y="100" font-size="18" font-weight="bold" text-anchor="end">北欧型（デンマークなど）</text>
+<text x="462" y="124" font-size="15" text-anchor="end">高福祉・高負担・税が中心</text>
+</g>
+<!-- step2 continental + Japan -->
+<g data-step="2">
+<circle cx="474" cy="184" r="12" fill="#b89a6a"/>
+<text x="456" y="182" font-size="18" font-weight="bold" text-anchor="end">大陸型（フランス・ドイツなど）</text>
+<text x="456" y="204" font-size="15" text-anchor="end">高負担・社会保険が中心</text>
+<circle cx="278" cy="250" r="12" fill="#2f6fd0"/>
+<text x="298" y="248" font-size="18" font-weight="bold">日本</text>
+<text x="298" y="270" font-size="15">中福祉・社会保険が中心</text>
+</g>
+<!-- step3 USA -->
+<g data-step="3">
+<circle cx="168" cy="332" r="12" fill="#8a96a8"/>
+<text x="188" y="330" font-size="18" font-weight="bold">アメリカ</text>
+<text x="188" y="352" font-size="15">低福祉・低負担の「小さな政府」</text>
+</g>
+<!-- step4 medical -->
+<g data-step="4">
+<text x="544" y="76" font-size="18" font-weight="bold">医療費はだれが払う？</text>
+<rect x="540" y="90" width="236" height="104" rx="8" fill="#eef4f9" stroke="#2f6fd0" stroke-width="2"/>
+<text x="556" y="118" font-size="18" font-weight="bold" fill="#2f6fd0">日本：国民皆保険</text>
+<text x="556" y="146" font-size="15">全員が公的医療保険に加入</text>
+<text x="556" y="174" font-size="15">→ 家計の医療費の割合は低め</text>
+<rect x="540" y="210" width="236" height="104" rx="8" fill="#fdeee8" stroke="#e0603a" stroke-width="2"/>
+<text x="556" y="238" font-size="18" font-weight="bold" fill="#c04a26">アメリカ：民間保険中心</text>
+<text x="556" y="266" font-size="15">公的保険は高齢者・低所得者向け</text>
+<text x="556" y="294" font-size="15">→ 家計の医療費の割合は高め</text>
+<text x="544" y="346" font-size="15" fill="#8a96a8">財源のちがい（税・社会保険・</text>
+<text x="544" y="368" font-size="15" fill="#8a96a8">自己負担）が統計に表れる</text>
+</g>
+<text x="785" y="443" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker><marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4f2a"/></marker></defs>
+<g data-step="1"><rect x="25" y="40" width="225" height="66" rx="10" fill="#eef0f3" stroke="#8a96a8" stroke-width="2"/>
+<text x="137" y="68" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >①市場価格が下がる</text>
+<text x="137" y="93" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >（安い輸入品・豊作）</text></g>
+<g data-step="2"><line x1="254" y1="73" x2="284" y2="73" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="288" y="40" width="225" height="66" rx="10" fill="#e3ecfa" stroke="#2f6fd0" stroke-width="2"/>
+<text x="400" y="68" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >②EUが価格を支える</text>
+<text x="400" y="93" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >買い支え・補助金</text></g>
+<g data-step="3"><line x1="517" y1="73" x2="547" y2="73" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="551" y="40" width="225" height="66" rx="10" fill="#e7f1df" stroke="#3f7a35" stroke-width="2"/>
+<text x="663" y="68" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >③農家は生産を続ける</text>
+<text x="663" y="93" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >域内の農業を維持</text></g>
+<g data-step="4"><line x1="663" y1="110" x2="663" y2="164" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="551" y="168" width="225" height="66" rx="10" fill="#fbe7df" stroke="#e0603a" stroke-width="2"/>
+<text x="663" y="196" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >④生産過剰になる</text>
+<text x="663" y="221" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >供給 ＞ 需要</text>
+<text x="551" y="268" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >供給</text>
+<rect x="600" y="253" width="170" height="20" fill="#e0603a"/>
+<text x="551" y="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >需要</text>
+<rect x="600" y="285" width="110" height="20" fill="#8a96a8"/>
+<line x1="712" y1="295" x2="766" y2="295" stroke="#e0603a" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="740" y="324" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#e0603a" font-weight="bold" >余る分</text></g>
+<g data-step="5"><line x1="547" y1="201" x2="517" y2="201" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="288" y="168" width="225" height="66" rx="10" fill="#fbe7df" stroke="#e0603a" stroke-width="2"/>
+<text x="400" y="196" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >⑤財政負担が増える</text>
+<text x="400" y="221" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" >在庫・輸出補助の費用</text>
+<line x1="284" y1="201" x2="254" y2="201" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+<rect x="25" y="168" width="225" height="66" rx="10" fill="#fbfaf6" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="137" y="196" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >その後の改革</text>
+<text x="137" y="221" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >価格支持→直接支払いへ</text></g>
+<g data-step="6"><rect x="25" y="340" width="500" height="88" rx="10" fill="#f3efe4" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="40" y="368" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >例：フランス</text>
+<text x="40" y="394" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >広い平野・肥えた土壌 ＋ CAPの支え</text>
+<text x="40" y="418" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" >→ 耕地率が高く、小麦の単収も高い</text></g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

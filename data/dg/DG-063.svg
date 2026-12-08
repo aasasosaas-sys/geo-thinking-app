@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+  <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+  <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<!-- step1: mathematical border -->
+<g data-step="1">
+  <rect x="30" y="40" width="170" height="160" rx="8" fill="#8fc1e3"/>
+  <path d="M45,60 L185,55 L188,185 L42,190 Z" fill="#d8c7a3"/>
+  <path d="M115,57 L185,55 L188,185 L115,187 Z" fill="#b89a6a" opacity="0.55"/>
+  <line x1="115" y1="45" x2="115" y2="195" stroke="#e0603a" stroke-width="4"/>
+  <text x="115" y="226" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">数理的国境</text>
+  <text x="115" y="248" font-size="15" fill="#1f2328" text-anchor="middle">経緯線に沿う直線</text>
+</g>
+<!-- step2: natural border -->
+<g data-step="2">
+  <rect x="215" y="40" width="170" height="160" rx="8" fill="#8fc1e3"/>
+  <path d="M228,60 L372,55 L375,185 L226,190 Z" fill="#d8c7a3"/>
+  <path d="M300,57 L372,55 L375,185 L300,187 C290,165 318,150 300,130 C285,112 312,95 296,75 Z" fill="#b89a6a" opacity="0.55"/>
+  <!-- mountains along northern part -->
+  <path d="M286,80 l13,-22 l13,22 z M285,104 l13,-22 l13,22 z M287,128 l13,-22 l13,22 z" fill="#8a96a8"/>
+  <!-- river southern part -->
+  <path d="M300,130 C318,150 290,165 300,187" fill="none" stroke="#4f8fc9" stroke-width="6"/>
+  <path d="M296,57 C312,95 285,112 300,130 C318,150 290,165 300,187" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="322" y="98" font-size="15" fill="#1f2328">山脈</text>
+  <text x="316" y="172" font-size="15" fill="#1f2328">河川</text>
+  <text x="300" y="226" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">自然的国境</text>
+  <text x="300" y="248" font-size="15" fill="#1f2328" text-anchor="middle">山脈・河川に沿い屈曲</text>
+</g>
+<line x1="400" y1="40" x2="400" y2="250" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<!-- step3: open border -->
+<g data-step="3">
+  <rect x="415" y="40" width="80" height="120" rx="6" fill="#d8c7a3"/>
+  <rect x="505" y="40" width="80" height="120" rx="6" fill="#d8c7a3"/>
+  <line x1="500" y1="40" x2="500" y2="160" stroke="#8a96a8" stroke-width="3" stroke-dasharray="6 5"/>
+  <line x1="440" y1="80" x2="560" y2="80" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ahb)" marker-start="url(#ahb)"/>
+  <line x1="440" y1="120" x2="560" y2="120" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ahb)" marker-start="url(#ahb)"/>
+  <text x="500" y="186" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">開放的な国境</text>
+  <text x="500" y="208" font-size="15" fill="#1f2328" text-anchor="middle">友好的・格差が小さい</text>
+  <text x="500" y="228" font-size="15" fill="#1f2328" text-anchor="middle">自由に行き来</text>
+</g>
+<!-- step4: wall border -->
+<g data-step="4">
+  <rect x="605" y="40" width="70" height="120" rx="6" fill="#d8c7a3"/>
+  <rect x="705" y="40" width="70" height="120" rx="6" fill="#d8c7a3"/>
+  <rect x="684" y="36" width="12" height="128" fill="#1f2328"/>
+  <line x1="620" y1="100" x2="676" y2="100" stroke="#e0603a" stroke-width="3" marker-end="url(#ahr)"/>
+  <line x1="667" y1="88" x2="683" y2="112" stroke="#e0603a" stroke-width="3"/>
+  <line x1="683" y1="88" x2="667" y2="112" stroke="#e0603a" stroke-width="3"/>
+  <text x="690" y="186" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">壁・フェンス</text>
+  <text x="690" y="208" font-size="15" fill="#1f2328" text-anchor="middle">格差が大きい</text>
+  <text x="690" y="228" font-size="15" fill="#1f2328" text-anchor="middle">対立がある</text>
+</g>
+<!-- step5: wall types -->
+<g data-step="5">
+  <text x="400" y="290" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">壁は「何をめぐる対立か」で分けて考える</text>
+  <rect x="40" y="310" width="230" height="100" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+  <text x="155" y="347" font-size="20" fill="#e0603a" text-anchor="middle" font-weight="bold">宗派の対立</text>
+  <text x="155" y="380" font-size="18" fill="#1f2328" text-anchor="middle">ベルファスト</text>
+  <rect x="285" y="310" width="230" height="100" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+  <text x="400" y="347" font-size="20" fill="#e0603a" text-anchor="middle" font-weight="bold">難民の流入</text>
+  <text x="400" y="380" font-size="18" fill="#1f2328" text-anchor="middle">ハンガリー</text>
+  <rect x="530" y="310" width="230" height="100" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+  <text x="645" y="347" font-size="20" fill="#e0603a" text-anchor="middle" font-weight="bold">領有の対立</text>
+  <text x="645" y="380" font-size="18" fill="#1f2328" text-anchor="middle">ヨルダン川西岸</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker></defs>
+<ellipse cx="400" cy="235" rx="300" ry="140" fill="none" stroke="#8a96a8" stroke-width="2"/>
+<line x1="181" y1="331" x2="193" y2="337" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="605" y1="337" x2="618" y2="331" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="619" y1="139" x2="607" y2="133" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<line x1="195" y1="133" x2="182" y2="139" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<circle cx="400" cy="235" r="44" fill="#f4b740" stroke="#e0603a" stroke-width="2"/><text x="400" y="242" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold" >太陽</text>
+<g data-step="1">
+<line x1="350" y1="235" x2="142" y2="235" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="100" cy="235" r="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/><path d="M100 199 A36 36 0 0 0 100 271 Z" fill="#1f2328" opacity="0.45"/><line x1="67.0" y1="220.7" x2="133.0" y2="249.3" stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="80.1" y1="280.9" x2="120.7" y2="187.3" stroke="#1f2328" stroke-width="2.5"/><text x="134" y="186" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+<line x1="100" y1="175" x2="100" y2="199" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="94" y="173" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#5b6575" >23.4°</text>
+<text x="100" y="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold" >6月 夏至</text>
+<text x="100" y="326" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold" >北半球：夏</text>
+<text x="100" y="346" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >昼が長い</text>
+<text x="100" y="372" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold" >南半球：冬</text>
+</g>
+<g data-step="2">
+<line x1="450" y1="235" x2="658" y2="235" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="700" cy="235" r="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/><path d="M700 199 A36 36 0 0 1 700 271 Z" fill="#1f2328" opacity="0.45"/><line x1="667.0" y1="220.7" x2="733.0" y2="249.3" stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="680.1" y1="280.9" x2="720.7" y2="187.3" stroke="#1f2328" stroke-width="2.5"/><text x="734" y="186" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+<text x="700" y="300" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold" >12月 冬至</text>
+<text x="700" y="326" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold" >北半球：冬</text>
+<text x="700" y="346" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328" >昼が短い</text>
+<text x="700" y="372" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#e0603a" font-weight="bold" >南半球：夏</text>
+</g>
+<g data-step="3">
+<circle cx="400" cy="95" r="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/><line x1="367.0" y1="80.7" x2="433.0" y2="109.3" stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="380.1" y1="140.9" x2="420.7" y2="47.3" stroke="#1f2328" stroke-width="2.5"/><text x="434" y="46" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+<circle cx="400" cy="375" r="36" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="2"/><line x1="367.0" y1="360.7" x2="433.0" y2="389.3" stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="380.1" y1="420.9" x2="420.7" y2="327.3" stroke="#1f2328" stroke-width="2.5"/><text x="434" y="326" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" fill="#1f2328" text-anchor="middle">北</text>
+<text x="340" y="89" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#1f2328" font-weight="bold" >3月 春分</text>
+<text x="340" y="111" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#1f2328" >昼と夜がほぼ同じ</text>
+<text x="460" y="369" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold" >9月 秋分</text>
+<text x="460" y="391" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >昼と夜がほぼ同じ</text>
+</g>
+<g data-step="4">
+<polyline points="691,171 683,163 675,156 667,149 657,142 647,136 636,129 625,123 613,118 600,112 587,107 573,102 559,98 544,94 529,91 514,87 498,85 482,82" fill="none" stroke="#e0603a" stroke-width="4" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="560" y="52" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold" >冬至のあと</text>
+<text x="560" y="76" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" >北半球の昼はしだいに長くなる</text>
+</g><text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8" >模式図</text>
+</svg>

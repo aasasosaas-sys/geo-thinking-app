@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<pattern id="pas" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#cfe3b2"/><path d="M2,8 L3,4 M5,8 L5,3 M8,8 L7,4" stroke="#86b46f" stroke-width="1.2"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">土地利用の構成比を読む</text>
+<g data-step="1">
+<rect x="170" y="54" width="22" height="18" fill="#d8c7a3"/><text x="198" y="70" font-size="18" fill="#1f2328">耕地</text>
+<rect x="280" y="54" width="22" height="18" fill="url(#pas)"/><text x="308" y="70" font-size="18" fill="#1f2328">牧草地</text>
+<rect x="408" y="54" width="22" height="18" fill="#86b46f"/><text x="436" y="70" font-size="18" fill="#1f2328">森林</text>
+<rect x="518" y="54" width="22" height="18" fill="#e4e1d8" stroke="#8a96a8" stroke-width="1"/><text x="546" y="70" font-size="18" fill="#1f2328">その他</text>
+<text x="700" y="88" font-size="15" fill="#8a96a8" text-anchor="end">国土＝100%</text>
+</g>
+<g data-step="2">
+<text x="160" y="123" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">イギリス</text>
+<rect x="170.0" y="96" width="132.5" height="40" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="236.2" y="123" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">耕地</text>
+<rect x="302.5" y="96" width="243.8" height="40" fill="url(#pas)" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="424.4" y="123" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">牧草地が広い</text>
+<rect x="546.3" y="96" width="68.9" height="40" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="580.8" y="123" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">少ない</text>
+<rect x="615.2" y="96" width="84.8" height="40" fill="#e4e1d8" stroke="#fbfaf6" stroke-width="1.5"/>
+</g>
+<g data-step="3">
+<text x="160" y="207" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">ニュージーランド</text>
+<rect x="170.0" y="180" width="10.6" height="40" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="180.6" y="180" width="212.0" height="40" fill="url(#pas)" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="286.6" y="207" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">約4割</text>
+<rect x="392.6" y="180" width="159.0" height="40" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="472.1" y="207" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">約3割</text>
+<rect x="551.6" y="180" width="148.4" height="40" fill="#e4e1d8" stroke="#fbfaf6" stroke-width="1.5"/>
+<line x1="175" y1="180" x2="186" y2="166" stroke="#1f2328" stroke-width="1.2"/>
+<text x="190" y="168" font-size="15" fill="#1f2328">耕地は2%</text>
+</g>
+<g data-step="4">
+<text x="160" y="293" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">フィリピン</text>
+<rect x="170.0" y="266" width="159.0" height="40" fill="#d8c7a3" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="249.5" y="293" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">約3割</text>
+<rect x="329.0" y="266" width="10.6" height="40" fill="url(#pas)" stroke="#fbfaf6" stroke-width="1.5"/>
+<rect x="339.6" y="266" width="148.4" height="40" fill="#86b46f" stroke="#fbfaf6" stroke-width="1.5"/>
+<text x="413.8" y="293" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">約25〜30%</text>
+<rect x="488.0" y="266" width="212.0" height="40" fill="#e4e1d8" stroke="#fbfaf6" stroke-width="1.5"/>
+</g>
+<g data-step="5">
+<path d="M170,224 L170,230 L382,230 L382,224" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="276" y="252" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">ここまでが「農地」</text>
+<rect x="40" y="326" width="660" height="98" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="58" y="354" font-size="18" font-weight="bold" fill="#1f2328">注記を読む：農地＝耕地＋牧草地（＋樹園地）</text>
+<text x="58" y="380" font-size="15" fill="#1f2328">→ 牧畜の盛んな国は、耕地が少なくても農地の割合が高く出る</text>
+<text x="58" y="406" font-size="15" fill="#1f2328">→ 肥料の統計は購入した肥料のみ。家畜のふんなどの自給肥料は含まない</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

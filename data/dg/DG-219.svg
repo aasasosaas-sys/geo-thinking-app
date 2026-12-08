@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="490" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ペルーを西から東へ切った断面</text>
+<!-- base -->
+<rect x="20" y="300" width="152" height="110" fill="#8fc1e3"/>
+<path d="M170,300 L260,295 C 300,280 360,140 400,128 L 500,124 C 540,130 590,250 640,300 L780,308 L780,410 L170,410 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="96" y="432" font-size="15" fill="#1f2328" text-anchor="middle">西（太平洋）</text>
+<text x="620" y="432" font-size="15" fill="#1f2328" text-anchor="middle">東（アマゾン低地）</text>
+<text x="450" y="230" font-size="18" fill="#1f2328" text-anchor="middle">アンデス山脈</text>
+<!-- step1 cold current, stable air -->
+<g data-step="1">
+  <rect x="20" y="300" width="152" height="34" fill="#2f6fd0" opacity="0.75"/>
+  <text x="96" y="364" font-size="15" fill="#1f2328" text-anchor="middle">寒流（ペルー海流）</text>
+  <text x="96" y="386" font-size="15" fill="#1f2328" text-anchor="middle">南から北へ流れる</text>
+  <path d="M60,282 L60,300" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+  <path d="M110,282 L110,300" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+  <text x="30" y="226" font-size="15" fill="#2f6fd0">下層の空気が冷える</text>
+  <path d="M150,270 L150,236" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+  <path d="M140,256 L160,240 M140,240 L160,256" stroke="#e0603a" stroke-width="3"/>
+  <text x="30" y="250" font-size="15" fill="#1f2328">大気が安定し</text>
+  <text x="30" y="272" font-size="15" fill="#1f2328">雨雲ができない</text>
+</g>
+<!-- step2 coastal desert and fog -->
+<g data-step="2">
+  <rect x="120" y="282" width="180" height="16" rx="8" fill="#8a96a8" opacity="0.55"/>
+  <text x="248" y="270" font-size="18" fill="#1f2328">霧</text>
+  <text x="215" y="350" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="middle">海岸砂漠</text>
+</g>
+<!-- step3 high grassland -->
+<g data-step="3">
+  <path d="M400,128 L500,124" stroke="#86b46f" stroke-width="6"/>
+  <text x="450" y="94" font-size="18" fill="#1f2328" text-anchor="middle">高山草原（寒冷）</text>
+  <line x1="450" y1="100" x2="450" y2="120" stroke="#8a96a8" stroke-width="1.5"/>
+</g>
+<!-- step4 east slope rainforest -->
+<g data-step="4">
+  <path d="M770,262 L660,262 C 620,262 590,220 570,176" stroke="#4f8fc9" stroke-width="5" fill="none" marker-end="url(#aw)"/>
+  <text x="775" y="290" font-size="15" fill="#2f6fd0" text-anchor="end">湿った東風</text>
+  <g fill="#8a96a8" opacity="0.8"><ellipse cx="590" cy="148" rx="50" ry="20"/><ellipse cx="630" cy="140" rx="40" ry="18"/></g>
+  <g stroke="#4f8fc9" stroke-width="2.5"><line x1="575" y1="172" x2="569" y2="190"/><line x1="600" y1="172" x2="594" y2="190"/><line x1="625" y1="164" x2="619" y2="182"/><line x1="650" y1="160" x2="644" y2="178"/></g>
+  <text x="650" y="108" font-size="15" fill="#1f2328" text-anchor="middle">斜面で上昇→多雨</text>
+  <path d="M540,140 C 570,210 600,270 640,300 L780,308" stroke="#86b46f" stroke-width="10" fill="none"/>
+  <text x="710" y="350" font-size="18" fill="#3f6e2c" font-weight="bold" text-anchor="middle">熱帯林</text>
+</g>
+<!-- step5 inset map -->
+<g data-step="5">
+  <rect x="20" y="44" width="250" height="150" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+  <path d="M95,62 L150,60 L190,90 L178,120 L150,150 L128,184 L118,184 L112,140 L96,100 L88,80 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+  <path d="M84,160 L80,90" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+  <path d="M208,108 L184,166" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+  <text x="262" y="68" font-size="15" fill="#1f2328" text-anchor="end">南アメリカ</text>
+  <text x="30" y="182" font-size="15" fill="#2f6fd0">西岸：寒流</text>
+  <text x="262" y="182" font-size="15" fill="#e0603a" text-anchor="end">東岸：暖流</text>
+</g>
+<text x="780" y="432" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

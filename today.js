@@ -43,12 +43,12 @@ const _slNextHook = () => markDone('card');
 // ---- 下タブ ----
 const HUBS = {
   home: { name: '今日', icon: '☀' },
-  learn: { name: '学ぶ', icon: '📘', items: [['cards', '知識カード', '原因→過程→結果をスライドで'], ['types', '思考の型', '発想のきっかけと手順']] },
+  learn: { name: '学ぶ', icon: '📘', items: [['cards', '知識カード', '原因→過程→結果をスライドで'], ['types', '思考の型', '手がかり→手順→過去問での使い方をスライドで']] },
   practice: { name: '練習', icon: '✎', items: [['ox', '○×一問一答', '×なら違うところと正解'], ['drill', '並べ替え練習', '思考の型を使う順に並べる'], ['lab', '導出ラボ', 'プレート・海流・気候を仕組みから']] },
   maps: { name: '地図', icon: '🗺', items: [['diag', '図で考える', '地形・気候・モデルを模式図で描き足しながら'], ['vis', '図解で考える', '地図と統計表に矢印を引いて考える'], ['map', '地図で見る統計', '作物・家畜の主産地'], ['flows', 'モノ・人の流れ', '矢印で貿易・移動を見る'], ['plates', 'プレート', '境界の3種類']] },
   stats: { name: '記録', icon: '📈' },
 };
-const VIEW_HUB = { home: 'home', learn: 'learn', cards: 'learn', card: 'learn', types: 'learn', type: 'learn', practice: 'practice', ox: 'practice', drill: 'practice', lab: 'practice', maps: 'maps', map: 'maps', flows: 'maps', vis: 'maps', diag: 'maps', plates: 'maps', stats: 'stats' };
+const VIEW_HUB = { home: 'home', learn: 'learn', cards: 'learn', card: 'learn', types: 'learn', tps: 'learn', type: 'learn', practice: 'practice', ox: 'practice', drill: 'practice', lab: 'practice', maps: 'maps', map: 'maps', flows: 'maps', vis: 'maps', diag: 'maps', plates: 'maps', stats: 'stats' };
 (function setupNav() {
   const nav = document.getElementById('tabs');
   nav.innerHTML = Object.entries(HUBS).map(([k, h]) => `<button data-v="${k}"><span class="ic">${h.icon}</span>${h.name}</button>`).join('');

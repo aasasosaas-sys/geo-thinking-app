@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">バブル期の地価：都心から波のように上がり、崩れる</text>
+<!-- axes -->
+<line x1="80" y1="370" x2="588" y2="370" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="80" y1="370" x2="80" y2="60" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="90" y="66" font-size="15" fill="#1f2328">地価（高い）</text>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="90" y="392">1980</text><text x="240" y="392">1985</text><text x="390" y="392">1990</text><text x="540" y="392">1995</text>
+</g>
+<g stroke="#1f2328" stroke-width="2"><line x1="90" y1="370" x2="90" y2="377"/><line x1="240" y1="370" x2="240" y2="377"/><line x1="390" y1="370" x2="390" y2="377"/><line x1="540" y1="370" x2="540" y2="377"/></g>
+<text x="590" y="392" font-size="15" fill="#1f2328">年</text>
+
+<!-- step1: Tokyo rise -->
+<g data-step="1">
+<path d="M90,350 C180,345 220,335 250,320 C290,290 310,130 350,100 L375,95" fill="none" stroke="#e0603a" stroke-width="4.5"/>
+<line x1="104" y1="96" x2="134" y2="96" stroke="#e0603a" stroke-width="4.5"/>
+<text x="142" y="102" font-size="18" fill="#1f2328">東京都心</text>
+</g>
+
+<!-- step2: speculative cycle -->
+<g data-step="2">
+<text x="690" y="66" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">上昇が上昇を呼ぶ</text>
+<rect x="608" y="80" width="164" height="40" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="690" y="106" font-size="18" fill="#1f2328" text-anchor="middle">地価が上がる</text>
+<rect x="608" y="150" width="164" height="40" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="690" y="176" font-size="18" fill="#1f2328" text-anchor="middle">値上がりを期待</text>
+<rect x="608" y="220" width="164" height="40" rx="8" fill="#fff" stroke="#e0603a" stroke-width="2"/>
+<text x="690" y="246" font-size="16" fill="#1f2328" text-anchor="middle">借金して土地を買う</text>
+<line x1="690" y1="121" x2="690" y2="147" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="690" y1="191" x2="690" y2="217" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M608,240 C584,240 584,100 604,100" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+</g>
+
+<!-- step3: spread -->
+<g data-step="3">
+<path d="M90,360 C200,358 270,350 300,330 C340,290 370,180 400,170 L420,168" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<path d="M90,366 C250,364 320,356 350,342 C380,322 410,265 430,258 L445,257" fill="none" stroke="#8a96a8" stroke-width="4"/>
+<line x1="104" y1="124" x2="134" y2="124" stroke="#2f6fd0" stroke-width="4"/>
+<text x="142" y="130" font-size="18" fill="#1f2328">他の大都市圏</text>
+<line x1="104" y1="152" x2="134" y2="152" stroke="#8a96a8" stroke-width="4"/>
+<text x="142" y="158" font-size="18" fill="#1f2328">地方圏</text>
+<path d="M300,236 C340,236 350,230 372,214" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="200" y="230" font-size="18" fill="#1f2328" text-anchor="middle">遅れて周辺へ</text>
+<text x="200" y="252" font-size="18" fill="#1f2328" text-anchor="middle">波及する</text>
+</g>
+
+<!-- step4: peak & fall -->
+<g data-step="4">
+<line x1="390" y1="370" x2="390" y2="76" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="398" y="82" font-size="15" fill="#1f2328">1990年前後にピーク</text>
+<path d="M375,95 C400,96 410,130 430,190 C460,260 500,280 570,290" fill="none" stroke="#e0603a" stroke-width="4.5"/>
+<path d="M420,168 C440,170 455,220 475,260 C500,300 530,312 570,318" fill="none" stroke="#2f6fd0" stroke-width="4"/>
+<path d="M445,257 C470,262 500,300 570,340" fill="none" stroke="#8a96a8" stroke-width="4"/>
+<rect x="608" y="300" width="164" height="62" rx="8" fill="#fff" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="690" y="326" font-size="18" fill="#2f6fd0" text-anchor="middle">金融引き締め</text>
+<text x="690" y="350" font-size="15" fill="#1f2328" text-anchor="middle">（融資規制・利上げ）</text>
+<line x1="604" y1="316" x2="450" y2="146" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M578,160 l14,14 m0,-14 l-14,14" stroke="#2f6fd0" stroke-width="4"/>
+<text x="690" y="284" font-size="15" fill="#2f6fd0" text-anchor="middle">期待が崩れて下落</text>
+</g>
+<text x="780" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

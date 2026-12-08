@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">新幹線網の広がり</text>
+<!-- sea + islands (schematic) -->
+<rect x="14" y="46" width="516" height="392" rx="8" fill="#8fc1e3" opacity="0.35"/>
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2">
+<path d="M345,142 L340,122 L356,106 L368,94 L380,78 L386,54 L400,52 L420,74 L446,88 L472,94 L498,88 L492,106 L470,118 L446,128 L420,136 L400,130 L386,136 L370,150 Z"/>
+<path d="M88,346 L112,322 L150,306 L190,300 L226,292 L244,276 L254,256 L264,270 L290,252 L312,240 L330,218 L340,196 L342,172 L346,152 L362,150 L370,162 L384,162 L390,178 L396,202 L392,226 L382,242 L372,264 L366,286 L362,302 L348,312 L336,310 L320,324 L314,334 L298,324 L280,322 L258,324 L248,342 L232,362 L218,352 L212,338 L192,338 L168,336 L140,342 L114,350 L92,354 Z"/>
+<path d="M130,352 L160,348 L192,350 L198,362 L178,374 L152,370 L132,374 L126,362 Z"/>
+<path d="M60,352 L82,348 L96,356 L102,376 L98,396 L90,418 L76,428 L64,416 L54,400 L44,384 L42,368 L50,356 Z"/>
+</g>
+
+<!-- step1: Tokaido 1964 -->
+<g data-step="1">
+<path d="M328,302 L290,316 L252,314 L212,328" fill="none" stroke="#e0603a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="328" cy="302" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<circle cx="212" cy="328" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<line x1="332" y1="308" x2="350" y2="352" stroke="#1f2328" stroke-width="1.2"/>
+<text x="352" y="372" font-size="18" font-weight="bold" fill="#1f2328">東京</text>
+<line x1="210" y1="322" x2="200" y2="284" stroke="#1f2328" stroke-width="1.2"/>
+<text x="200" y="276" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">新大阪</text>
+<circle cx="580" cy="96" r="9" fill="#e0603a"/>
+<text x="600" y="103" font-size="22" font-weight="bold" fill="#e0603a">1964年</text>
+<text x="600" y="130" font-size="18" fill="#1f2328">東海道新幹線</text>
+<text x="600" y="152" font-size="15" fill="#1f2328">東京〜新大阪</text>
+</g>
+
+<!-- step2: Sanyo 1975 -->
+<g data-step="2">
+<path d="M212,328 L167,330 L128,338 L88,348 L70,358" fill="none" stroke="#2f6fd0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="212" cy="328" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<circle cx="70" cy="358" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<text x="56" y="336" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">博多</text>
+<line x1="580" y1="106" x2="580" y2="186" stroke="#8a96a8" stroke-width="2"/>
+<circle cx="580" cy="196" r="9" fill="#2f6fd0"/>
+<text x="600" y="203" font-size="22" font-weight="bold" fill="#2f6fd0">1975年</text>
+<text x="600" y="230" font-size="18" fill="#1f2328">山陽新幹線が全通</text>
+<text x="600" y="252" font-size="15" fill="#1f2328">新大阪〜博多</text>
+</g>
+
+<!-- step3: Kyushu 2011 -->
+<g data-step="3">
+<path d="M70,358 L80,380 L74,408" fill="none" stroke="#86b46f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70" cy="358" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<circle cx="74" cy="408" r="6" fill="#fbfaf6" stroke="#1f2328" stroke-width="2"/>
+<line x1="80" y1="412" x2="104" y2="420" stroke="#1f2328" stroke-width="1.2"/>
+<text x="108" y="428" font-size="18" font-weight="bold" fill="#1f2328">鹿児島中央</text>
+<line x1="580" y1="206" x2="580" y2="286" stroke="#8a96a8" stroke-width="2"/>
+<circle cx="580" cy="296" r="9" fill="#86b46f"/>
+<text x="600" y="303" font-size="22" font-weight="bold" fill="#5e8f48">2011年</text>
+<text x="600" y="330" font-size="18" fill="#1f2328">九州新幹線が全通</text>
+<text x="600" y="352" font-size="15" fill="#1f2328">博多〜鹿児島中央</text>
+</g>
+
+<!-- step4: direction -->
+<g data-step="4">
+<path d="M290,180 C230,200 160,250 108,292" fill="none" stroke="#8a96a8" stroke-width="4" marker-end="url(#ag)"/>
+<text x="40" y="160" font-size="18" font-weight="bold" fill="#1f2328">東京から西へ延びた</text>
+<rect x="556" y="378" width="220" height="40" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="666" y="404" font-size="15" fill="#1f2328" text-anchor="middle">西の端ほど開業が新しい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

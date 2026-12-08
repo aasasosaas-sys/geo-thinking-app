@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<g id="nut" fill="#7a5a2e"><circle cx="0" cy="0" r="2.2"/><circle cx="14" cy="9" r="2.2"/><circle cx="28" cy="2" r="2.2"/><circle cx="42" cy="11" r="2.2"/><circle cx="7" cy="18" r="2.2"/><circle cx="35" cy="20" r="2.2"/></g>
+<g id="pl" fill="#3f7d2a"><circle cx="0" cy="0" r="3"/><circle cx="10" cy="6" r="3"/><circle cx="20" cy="-2" r="3"/><circle cx="30" cy="5" r="3"/><circle cx="16" cy="12" r="3"/></g>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">好漁場ができる3つのしくみ</text>
+
+<!-- step1 : common principle, three sea panels -->
+<g data-step="1">
+<circle cx="36" cy="63" r="9" fill="#e0603a"/>
+<g stroke="#e0603a" stroke-width="2"><line x1="36" y1="48" x2="36" y2="51"/><line x1="36" y1="75" x2="36" y2="78"/><line x1="21" y1="63" x2="24" y2="63"/><line x1="48" y1="63" x2="51" y2="63"/></g>
+<text x="60" y="70" font-size="18" fill="#1f2328">プランクトンが増える ＝ 光の届く浅い層に栄養塩がある所</text>
+<g>
+<rect x="20" y="128" width="250" height="172" fill="#8fc1e3"/>
+<rect x="280" y="128" width="250" height="172" fill="#8fc1e3"/>
+<rect x="540" y="128" width="250" height="172" fill="#8fc1e3"/>
+<rect x="20" y="200" width="250" height="100" fill="#4f8fc9" fill-opacity="0.45"/>
+<rect x="280" y="200" width="250" height="100" fill="#4f8fc9" fill-opacity="0.45"/>
+<rect x="540" y="200" width="250" height="100" fill="#4f8fc9" fill-opacity="0.45"/>
+</g>
+<g stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="6 4"><line x1="20" y1="200" x2="270" y2="200"/><line x1="280" y1="200" x2="530" y2="200"/><line x1="540" y1="200" x2="790" y2="200"/></g>
+<use href="#nut" x="40" y="262"/><use href="#nut" x="110" y="268"/><use href="#nut" x="185" y="262"/>
+<use href="#nut" x="420" y="266"/>
+<use href="#nut" x="560" y="262"/><use href="#nut" x="630" y="266"/>
+<rect x="388" y="78" width="16" height="10" fill="#4f8fc9" fill-opacity="0.45" stroke="#8a96a8"/>
+<text x="410" y="88" font-size="15" fill="#1f2328">光が届きにくい深い層</text>
+<circle cx="578" cy="83" r="2.6" fill="#7a5a2e"/><circle cx="588" cy="86" r="2.6" fill="#7a5a2e"/>
+<text x="598" y="88" font-size="15" fill="#1f2328">栄養塩</text>
+<circle cx="664" cy="83" r="3" fill="#3f7d2a"/><circle cx="674" cy="86" r="3" fill="#3f7d2a"/>
+<text x="684" y="88" font-size="15" fill="#1f2328">プランクトン</text>
+</g>
+
+<!-- step2 : shiome -->
+<g data-step="2">
+<text x="28" y="114" font-size="18" font-weight="bold" fill="#1f2328">① 潮目（潮境）</text>
+<rect x="20" y="128" width="125" height="72" fill="#e0603a" fill-opacity="0.35"/>
+<rect x="145" y="128" width="125" height="72" fill="#2f6fd0" fill-opacity="0.3"/>
+<line x1="30" y1="150" x2="128" y2="150" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="260" y1="150" x2="162" y2="150" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="70" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">暖流</text>
+<text x="220" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">寒流</text>
+<path d="M120,285 Q112,230 138,168" fill="none" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M170,285 Q178,230 152,168" fill="none" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<use href="#pl" x="128" y="134"/>
+<text x="145" y="326" font-size="18" fill="#1f2328" text-anchor="middle">三陸沖（黒潮と親潮）</text>
+<text x="145" y="348" font-size="15" fill="#1f2328" text-anchor="middle">ニューファンドランド島沖</text>
+</g>
+
+<!-- step3 : continental shelf / bank -->
+<g data-step="3">
+<text x="288" y="114" font-size="18" font-weight="bold" fill="#1f2328">② 大陸棚・バンク</text>
+<path d="M280,118 L296,118 L306,128 L312,192 L372,194 L392,300 L420,300 L438,190 L478,190 L496,300 L530,300 L530,300 L280,300 Z" fill="#b89a6a"/>
+<path d="M280,118 L296,118 L306,128 L280,128 Z" fill="#86b46f"/>
+<g fill="#7a5a2e"><circle cx="322" cy="188" r="2.2"/><circle cx="338" cy="189" r="2.2"/><circle cx="356" cy="190" r="2.2"/><circle cx="448" cy="186" r="2.2"/><circle cx="466" cy="186" r="2.2"/></g>
+<line x1="330" y1="186" x2="330" y2="166" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="354" y1="186" x2="354" y2="166" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="458" y1="182" x2="458" y2="164" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="342" y="155" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">大陸棚</text>
+<text x="460" y="155" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">バンク</text>
+<use href="#pl" x="388" y="140"/>
+<text x="405" y="326" font-size="18" fill="#1f2328" text-anchor="middle">北海（ドッガーバンク）</text>
+<text x="405" y="348" font-size="15" fill="#1f2328" text-anchor="middle">水深約200mまでの浅い海</text>
+</g>
+
+<!-- step4 : upwelling -->
+<g data-step="4">
+<text x="548" y="114" font-size="18" font-weight="bold" fill="#1f2328">③ 湧昇流</text>
+<path d="M790,118 L774,118 L760,128 L705,300 L790,300 Z" fill="#b89a6a"/>
+<path d="M790,118 L774,118 L760,128 L790,128 Z" fill="#86b46f"/>
+<line x1="740" y1="146" x2="600" y2="146" stroke="#8a96a8" stroke-width="4" marker-end="url(#ag)"/>
+<text x="668" y="172" font-size="15" fill="#1f2328" text-anchor="middle">表層水が沖へ</text>
+<path d="M600,292 Q700,292 730,170" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="552" y="232" font-size="18" font-weight="bold" fill="#2f6fd0">冷たい深層水</text>
+<use href="#pl" x="650" y="186"/>
+<text x="665" y="326" font-size="18" fill="#1f2328" text-anchor="middle">ペルー沖（アンチョビー）</text>
+<text x="665" y="348" font-size="15" fill="#1f2328" text-anchor="middle">エルニーニョの年は不漁</text>
+</g>
+
+<!-- step5 : common conclusion -->
+<g data-step="5">
+<rect x="20" y="370" width="700" height="46" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="370" y="400" font-size="18" fill="#1f2328" text-anchor="middle">どれも「深い所の栄養塩 → 光の届く層 → プランクトン → 魚」</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

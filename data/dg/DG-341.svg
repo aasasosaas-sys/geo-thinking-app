@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">山岳氷河がつくる地形</text>
+<text x="30" y="64" font-size="18" font-weight="bold" fill="#2f6fd0">氷期（氷河がある）</text>
+
+<!-- left mountain (always) -->
+<path d="M40,330 L95,235 L140,190 L178,135 L205,88 L232,135 L270,190 L315,235 L370,330 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+
+<!-- step1 snowline + glacier -->
+<g data-step="1">
+<path d="M140,190 L178,135 L205,88 L232,135 L270,190" fill="#eef6fc" stroke="#b89a6a" stroke-width="2"/>
+<path d="M180,160 Q205,182 230,160 L264,300 Q205,326 146,300 Z" fill="#cfe6f5" stroke="#4f8fc9" stroke-width="2"/>
+<line x1="20" y1="190" x2="390" y2="190" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="24" y="182" font-size="18" fill="#2f6fd0">雪線</text>
+<line x1="205" y1="200" x2="205" y2="292" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="70" y1="246" x2="160" y2="250" stroke="#1f2328" stroke-width="1.2"/>
+<text x="26" y="252" font-size="18" font-weight="bold" fill="#1f2328">氷河</text>
+</g>
+
+<!-- step2 cirque + horn -->
+<g data-step="2">
+<path d="M170,150 Q205,214 240,150" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M178,135 L205,88 L232,135" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="242" y1="96" x2="211" y2="94" stroke="#1f2328" stroke-width="1.2"/>
+<text x="246" y="102" font-size="18" fill="#1f2328">ホルン（尖峰）</text>
+<line x1="152" y1="130" x2="180" y2="168" stroke="#1f2328" stroke-width="1.2"/>
+<text x="26" y="136" font-size="18" fill="#1f2328">カール（圏谷）</text>
+</g>
+
+<!-- step3 moraine -->
+<g data-step="3">
+<path d="M138,306 Q205,348 272,306" fill="none" stroke="#8a6a3a" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M176,200 L142,298 M234,200 L268,298" fill="none" stroke="#8a6a3a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 4"/>
+<text x="205" y="356" font-size="18" fill="#1f2328" text-anchor="middle">モレーン（堆石）</text>
+</g>
+
+<!-- step4 present -->
+<g data-step="4">
+<line x1="394" y1="64" x2="414" y2="64" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="420" y="64" font-size="18" font-weight="bold" fill="#e0603a">現在（氷河が融けた後）</text>
+<path d="M430,330 L485,235 L530,190 L568,135 L595,88 L622,135 L660,190 L705,235 L760,330 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M557.6,150 L568,135 L595,88 L622,135 L632.4,150" fill="#eef6fc" stroke="#b89a6a" stroke-width="2"/>
+<line x1="410" y1="150" x2="780" y2="150" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="414" y="142" font-size="15" fill="#2f6fd0">雪線は上がる</text>
+<path d="M560,150 Q595,214 630,150 Z" fill="#c4ab7e"/>
+<path d="M570,170 Q595,185 620,170 L654,300 L536,300 Z" fill="#86b46f" fill-opacity="0.75"/>
+<ellipse cx="595" cy="292" rx="52" ry="14" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1.5"/>
+<path d="M528,306 Q595,348 662,306" fill="none" stroke="#8a6a3a" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M595,306 L595,342" stroke="#4f8fc9" stroke-width="3"/>
+<line x1="470" y1="196" x2="578" y2="180" stroke="#1f2328" stroke-width="1.2"/>
+<text x="414" y="202" font-size="18" fill="#1f2328">カール</text>
+<line x1="700" y1="222" x2="636" y2="240" stroke="#1f2328" stroke-width="1.2"/>
+<text x="704" y="228" font-size="18" font-weight="bold" fill="#1f2328">U字谷</text>
+<line x1="700" y1="346" x2="640" y2="298" stroke="#1f2328" stroke-width="1.2"/>
+<text x="595" y="366" font-size="18" fill="#1f2328" text-anchor="middle"><tspan font-weight="bold">氷河湖</tspan>（モレーンがせき止め）</text>
+</g>
+
+<line x1="20" y1="374" x2="780" y2="374" stroke="#8a96a8" stroke-width="1"/>
+<!-- step5 cross sections -->
+<g data-step="5">
+<path d="M30,384 L68,432 L76,432 L114,384 L114,440 L30,440 Z" fill="#b89a6a"/>
+<path d="M68,432 L76,432 L74,436 L70,436 Z" fill="#4f8fc9"/>
+<text x="122" y="406" font-size="18" fill="#1f2328">V字谷</text>
+<text x="122" y="428" font-size="15" fill="#1f2328">川が削る</text>
+<path d="M210,384 Q212,430 248,432 Q284,430 286,384 L286,440 L210,440 Z" fill="#b89a6a"/>
+<text x="294" y="406" font-size="18" font-weight="bold" fill="#1f2328">U字谷</text>
+<text x="294" y="428" font-size="15" fill="#1f2328">氷河が削る</text>
+</g>
+<!-- step6 fjord -->
+<g data-step="6">
+<path d="M430,384 Q432,430 468,432 Q504,430 506,384 L506,440 L430,440 Z" fill="#b89a6a"/>
+<path d="M431.2,402 L504.8,402 Q503,430 468,432 Q433,430 431.2,402 Z" fill="#8fc1e3"/>
+<text x="514" y="406" font-size="18" font-weight="bold" fill="#1f2328">フィヨルド</text>
+<text x="514" y="428" font-size="15" fill="#1f2328">U字谷に海が入りこむ</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

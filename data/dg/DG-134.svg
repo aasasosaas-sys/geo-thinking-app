@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">集落は「水害を避け、水を得やすい」場所に立つ</text>
+<path d="M20,300 L20,64 L60,70 L110,140 L400,245 L430,252 L520,254 L550,238 L578,244 L582,266 L618,266 L622,244 L650,238 L680,254 L780,256 L780,300 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<rect x="582" y="252" width="36" height="14" fill="#4f8fc9"/>
+<text x="60" y="290" font-size="15" fill="#1f2328" text-anchor="middle">山地</text>
+<g data-step="1" font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="130" y="118">扇頂</text><text x="250" y="183">扇央</text><text x="398" y="276">扇端</text>
+<text x="470" y="284">後背湿地</text><text x="545" y="270">自然堤防</text><text x="600" y="286">河川</text><text x="730" y="284">後背湿地</text>
+</g>
+<text x="150" y="292" font-size="18" fill="#1f2328" text-anchor="middle">扇状地</text>
+<g data-step="2">
+<path d="M150,162 Q260,234 395,245" fill="none" stroke="#4f8fc9" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+<text x="300" y="269" font-size="15" fill="#2f6fd0" text-anchor="middle">川の水は地下へ（伏流）</text>
+<rect x="190" y="135" width="120" height="34" rx="6" fill="#e0603a" fill-opacity="0.18" stroke="#e0603a"/>
+<text x="250" y="158" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">水不足</text>
+<rect x="440" y="228" width="80" height="26" fill="#8fc1e3" fill-opacity="0.45"/>
+<rect x="684" y="228" width="96" height="26" fill="#8fc1e3" fill-opacity="0.45"/>
+<text x="480" y="222" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">浸水しやすい</text>
+<text x="732" y="222" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">浸水しやすい</text>
+</g>
+<g data-step="3">
+<rect x="381.0" y="230.9310344827586" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M379.0,230.9310344827586 L386,224.9310344827586 L393.0,230.9310344827586 Z" fill="#e0603a"/>
+<rect x="395.0" y="236.0" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M393.0,236.0 L400,230.0 L407.0,236.0 Z" fill="#e0603a"/>
+<rect x="409.0" y="241.0689655172414" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M407.0,241.0689655172414 L414,235.0689655172414 L421.0,241.0689655172414 Z" fill="#e0603a"/>
+<circle cx="420" cy="258" r="5" fill="#4f8fc9"/>
+<text x="425" y="200" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end">扇端の湧水帯に集落</text>
+<rect x="535.0" y="233" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M533.0,233 L540,227 L547.0,233 Z" fill="#e0603a"/>
+<rect x="551.0" y="230" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M549.0,230 L556,224 L563.0,230 Z" fill="#e0603a"/>
+<rect x="639.0" y="230" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M637.0,230 L644,224 L651.0,230 Z" fill="#e0603a"/>
+<rect x="655.0" y="233" width="10" height="10" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M653.0,233 L660,227 L667.0,233 Z" fill="#e0603a"/>
+<text x="600" y="212" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">自然堤防に集落</text>
+<text x="185" y="236" font-size="15" font-weight="bold" fill="#3f7a2a" text-anchor="middle">畑・果樹園</text>
+<text x="480" y="248" font-size="15" font-weight="bold" fill="#3f7a2a" text-anchor="middle">水田</text>
+<text x="732" y="248" font-size="15" font-weight="bold" fill="#3f7a2a" text-anchor="middle">水田</text>
+</g>
+<line x1="20" y1="312" x2="780" y2="312" stroke="#8a96a8"/>
+<g data-step="4">
+<text x="24" y="336" font-size="18" font-weight="bold" fill="#1f2328">輪中（濃尾平野・木曽三川下流）</text>
+<rect x="24" y="346" width="340" height="12" fill="#8fc1e3"/><rect x="24" y="412" width="340" height="12" fill="#8fc1e3"/>
+<ellipse cx="190" cy="385" rx="130" ry="21" fill="#c9d9a8" stroke="#8a6a3a" stroke-width="5"/>
+<rect x="145.5" y="381" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M143.5,381 L150,375 L156.5,381 Z" fill="#e0603a"/>
+<rect x="159.5" y="381" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M157.5,381 L164,375 L170.5,381 Z" fill="#e0603a"/>
+<rect x="173.5" y="381" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M171.5,381 L178,375 L184.5,381 Z" fill="#e0603a"/>
+<text x="248" y="391" font-size="15" fill="#1f2328" text-anchor="middle">耕地</text>
+<text x="372" y="390" font-size="15" fill="#1f2328">堤防で囲む</text>
+<line x1="370" y1="385" x2="322" y2="385" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+<g data-step="5">
+<line x1="458" y1="322" x2="458" y2="430" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<text x="470" y="336" font-size="18" font-weight="bold" fill="#1f2328">丘上集落（地中海沿岸）</text>
+<path d="M470,424 L560,424 Q600,360 640,358 Q680,360 720,424 L780,424 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="617.5" y="357" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M615.5,357 L622,351 L628.5,357 Z" fill="#e0603a"/>
+<rect x="631.5" y="353" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M629.5,353 L636,347 L642.5,353 Z" fill="#e0603a"/>
+<rect x="645.5" y="353" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M643.5,353 L650,347 L656.5,353 Z" fill="#e0603a"/>
+<rect x="659.5" y="357" width="9" height="9" fill="#b89a6a" stroke="#1f2328" stroke-width="1"/><path d="M657.5,357 L664,351 L670.5,357 Z" fill="#e0603a"/>
+<text x="512" y="416" font-size="15" fill="#2f6fd0" text-anchor="middle">低地</text>
+<text x="744" y="370" font-size="15" fill="#1f2328" text-anchor="middle">防御</text>
+<text x="744" y="390" font-size="15" fill="#1f2328" text-anchor="middle">衛生</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

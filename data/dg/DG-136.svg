@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">街路の形から「計画か自然発生か」を読む</text>
+<g data-step="1">
+<rect x="12" y="58" width="180" height="180" rx="6" fill="#ece3cc" stroke="#b89a6a"/>
+<line x1="38" y1="64" x2="38" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="84" x2="186" y2="84" stroke="#1f2328" stroke-width="2"/>
+<line x1="63" y1="64" x2="63" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="109" x2="186" y2="109" stroke="#1f2328" stroke-width="2"/>
+<line x1="89" y1="64" x2="89" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="135" x2="186" y2="135" stroke="#1f2328" stroke-width="2"/>
+<line x1="115" y1="64" x2="115" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="161" x2="186" y2="161" stroke="#1f2328" stroke-width="2"/>
+<line x1="141" y1="64" x2="141" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="187" x2="186" y2="187" stroke="#1f2328" stroke-width="2"/>
+<line x1="166" y1="64" x2="166" y2="232" stroke="#1f2328" stroke-width="2"/>
+<line x1="18" y1="212" x2="186" y2="212" stroke="#1f2328" stroke-width="2"/>
+<rect x="92" y="138" width="20" height="20" fill="#86b46f"/>
+<text x="102.0" y="264" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">格子状（碁盤目）</text>
+<text x="102.0" y="286" font-size="15" fill="#1f2328" text-anchor="middle">計画的につくる</text>
+<text x="102.0" y="306" font-size="15" fill="#1f2328" text-anchor="middle">新大陸・植民都市</text>
+</g>
+<g data-step="2">
+<rect x="208" y="58" width="180" height="180" rx="6" fill="#ece3cc" stroke="#b89a6a"/>
+<circle cx="298.0" cy="148.0" r="28" stroke="#1f2328" stroke-width="2" fill="none"/>
+<circle cx="298.0" cy="148.0" r="52" stroke="#1f2328" stroke-width="2" fill="none"/>
+<circle cx="298.0" cy="148.0" r="76" stroke="#1f2328" stroke-width="2" fill="none"/>
+<line x1="312.0" y1="148.0" x2="384.0" y2="148.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="307.9" y1="157.9" x2="358.8" y2="208.8" stroke="#1f2328" stroke-width="2"/>
+<line x1="298.0" y1="162.0" x2="298.0" y2="234.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="288.1" y1="157.9" x2="237.2" y2="208.8" stroke="#1f2328" stroke-width="2"/>
+<line x1="284.0" y1="148.0" x2="212.0" y2="148.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="288.1" y1="138.1" x2="237.2" y2="87.2" stroke="#1f2328" stroke-width="2"/>
+<line x1="298.0" y1="134.0" x2="298.0" y2="62.0" stroke="#1f2328" stroke-width="2"/>
+<line x1="307.9" y1="138.1" x2="358.8" y2="87.2" stroke="#1f2328" stroke-width="2"/>
+<circle cx="298.0" cy="148.0" r="12" fill="#e0603a"/>
+<text x="298.0" y="264" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">放射環状</text>
+<text x="298.0" y="286" font-size="15" fill="#1f2328" text-anchor="middle">中心（宮殿・広場）から</text>
+<text x="298.0" y="306" font-size="15" fill="#1f2328" text-anchor="middle">モスクワ・パリ</text>
+</g>
+<g data-step="3">
+<rect x="404" y="58" width="180" height="180" rx="6" fill="#ece3cc" stroke="#b89a6a"/>
+<ellipse cx="462" cy="156.0" rx="52" ry="72" fill="#d8c7a3" stroke="#8a6a3a" stroke-width="3"/>
+<path d="M422,126.0 q20,-10 30,6 t28,-10" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M452,86.0 q-8,20 6,34 t-4,40 q10,20 -2,48" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M418,166.0 q18,8 26,-6 q14,-8 22,10 l12,4" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M464,176.0 l-16,22 l8,10" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M492,108.0 l-10,14 l6,12" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M432,206.0 q10,-8 20,0 l6,18" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M478,144.0 l20,-4 l0,-14" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M426,108.0 l14,10" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M482,186.0 q12,6 18,22" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M438,182.0 l-14,8" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M498,162.0 l-10,10 l4,10" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M458,116.0 l-18,4" stroke="#1f2328" stroke-width="2" fill="none"/>
+<path d="M472,208.0 l-6,-10" stroke="#1f2328" stroke-width="2" fill="none"/>
+<rect x="453" y="147.0" width="18" height="18" fill="#2f6fd0"/>
+<text x="462" y="74" font-size="15" fill="#1f2328" text-anchor="middle">旧市街</text>
+<text x="494.0" y="264" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">不規則（迷路状）</text>
+<text x="494.0" y="286" font-size="15" fill="#1f2328" text-anchor="middle">自然発生の旧市街</text>
+<text x="494.0" y="306" font-size="15" fill="#1f2328" text-anchor="middle">袋小路・モスク・スーク</text>
+</g>
+<g data-step="5">
+<line x1="520" y1="86" x2="520" y2="228" stroke="#e0603a" stroke-width="2"/>
+<line x1="538" y1="86" x2="538" y2="228" stroke="#e0603a" stroke-width="2"/>
+<line x1="556" y1="86" x2="556" y2="228" stroke="#e0603a" stroke-width="2"/>
+<line x1="574" y1="86" x2="574" y2="228" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="86.0" x2="574" y2="86.0" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="103.8" x2="574" y2="103.8" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="121.5" x2="574" y2="121.5" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="139.2" x2="574" y2="139.2" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="157.0" x2="574" y2="157.0" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="174.8" x2="574" y2="174.8" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="192.5" x2="574" y2="192.5" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="210.2" x2="574" y2="210.2" stroke="#e0603a" stroke-width="2"/>
+<line x1="520" y1="228.0" x2="574" y2="228.0" stroke="#e0603a" stroke-width="2"/>
+<text x="547" y="76" font-size="15" fill="#e0603a" text-anchor="middle">新市街</text>
+</g>
+<g data-step="4">
+<rect x="600" y="58" width="180" height="180" rx="6" fill="#ece3cc" stroke="#b89a6a"/>
+<polygon points="690.0,64.0 709.8,93.5 744.0,83.7 740.2,119.0 772.7,133.4 747.1,158.1 762.7,190.0 727.3,192.4 718.7,226.9 690.0,206.0 661.3,226.9 652.7,192.4 617.3,190.0 632.9,158.1 607.3,133.4 639.8,119.0 636.0,83.7 670.2,93.5" fill="#d8c7a3" stroke="#8a6a3a" stroke-width="3"/>
+<line x1="690.0" y1="148.0" x2="707.8" y2="99.1" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="735.0" y2="122.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="741.2" y2="157.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="723.4" y2="187.8" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="690.0" y2="200.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="656.6" y2="187.8" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="638.8" y2="157.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="645.0" y2="122.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="690.0" y1="148.0" x2="672.2" y2="99.1" stroke="#1f2328" stroke-width="1.8"/>
+<circle cx="690.0" cy="148.0" r="9" fill="#e0603a"/>
+<text x="690.0" y="264" font-size="19" font-weight="bold" fill="#1f2328" text-anchor="middle">星型の城郭都市</text>
+<text x="690.0" y="286" font-size="15" fill="#1f2328" text-anchor="middle">稜堡で死角をなくす</text>
+<text x="690.0" y="306" font-size="15" fill="#1f2328" text-anchor="middle">火砲への防御</text>
+</g>
+<g data-step="6">
+<rect x="12" y="346" width="760" height="40" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="26" y="372" font-size="18" fill="#1f2328">地形図では：<tspan fill="#2f6fd0" font-weight="bold">埋立地</tspan>＝広く直線的な道　／　<tspan fill="#8a6a3a" font-weight="bold">旧海岸沿い</tspan>＝細い道と水路</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">迷惑施設はどこに立地するか</text>
+<!-- base map -->
+<rect x="24" y="52" width="536" height="386" rx="8" fill="#86b46f" fill-opacity="0.45" stroke="#8a96a8"/>
+<ellipse cx="150" cy="245" rx="110" ry="120" fill="#d8c7a3"/>
+<ellipse cx="440" cy="245" rx="100" ry="110" fill="#d8c7a3"/>
+<ellipse cx="150" cy="245" rx="52" ry="52" fill="#8a96a8"/>
+<ellipse cx="440" cy="245" rx="46" ry="46" fill="#8a96a8"/>
+<g fill="#ffffff" fill-opacity="0.75">
+<rect x="122" y="220" width="14" height="14"/><rect x="142" y="214" width="14" height="14"/><rect x="162" y="222" width="14" height="14"/><rect x="128" y="244" width="14" height="14"/><rect x="150" y="248" width="14" height="14"/><rect x="170" y="244" width="12" height="12"/><rect x="140" y="266" width="14" height="12"/>
+<rect x="418" y="226" width="12" height="12"/><rect x="436" y="220" width="12" height="12"/><rect x="452" y="230" width="12" height="12"/><rect x="424" y="246" width="12" height="12"/><rect x="442" y="250" width="12" height="12"/><rect x="434" y="266" width="12" height="12"/>
+</g>
+<path d="M296,52 C288,130 312,200 294,260 C280,320 306,380 298,438" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="150" y="80" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">A市</text>
+<text x="440" y="80" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">B市</text>
+<!-- legend -->
+<rect x="580" y="56" width="18" height="14" fill="#8a96a8"/><text x="606" y="69" font-size="16" fill="#1f2328">市街地（人口密集）</text>
+<rect x="580" y="82" width="18" height="14" fill="#d8c7a3"/><text x="606" y="95" font-size="16" fill="#1f2328">住宅地</text>
+<rect x="580" y="108" width="18" height="14" fill="#86b46f" fill-opacity="0.45"/><text x="606" y="121" font-size="16" fill="#1f2328">農地・林地</text>
+<line x1="580" y1="142" x2="598" y2="142" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="6 3"/><text x="606" y="147" font-size="16" fill="#1f2328">自治体の境界</text>
+<!-- step1 -->
+<g data-step="1">
+<path d="M125,220 L175,270 M175,220 L125,270" stroke="#e0603a" stroke-width="9" stroke-linecap="round"/>
+<rect x="572" y="166" width="212" height="74" rx="8" fill="#ffffff" stroke="#e0603a"/>
+<text x="584" y="190" font-size="17" fill="#e0603a" font-weight="bold">× 人口密集地は難しい</text>
+<text x="584" y="212" font-size="15" fill="#1f2328">広い用地が取れない</text>
+<text x="584" y="231" font-size="15" fill="#1f2328">周辺住民の合意を得にくい</text>
+</g>
+<!-- step2 -->
+<g data-step="2" stroke="#e0603a" stroke-width="3.5" fill="none">
+<path d="M190,215 C220,190 250,170 280,150" marker-end="url(#ao)"/>
+<path d="M195,270 C230,290 255,310 280,330" marker-end="url(#ao)"/>
+<path d="M110,290 C90,330 70,360 55,390" marker-end="url(#ao)"/>
+</g>
+<g data-step="2">
+<rect x="572" y="250" width="212" height="56" rx="8" fill="#ffffff" stroke="#e0603a"/>
+<text x="584" y="274" font-size="17" fill="#e0603a" font-weight="bold">→ 縁辺部へ</text>
+<text x="584" y="295" font-size="15" fill="#1f2328">用地が広く、住民が少ない</text>
+</g>
+<!-- step3: facilities -->
+<g data-step="3">
+<g stroke="#1f2328" stroke-width="1.2">
+<rect x="306" y="112" width="30" height="20" fill="#ffffff"/><rect x="326" y="94" width="7" height="18" fill="#ffffff"/>
+<ellipse cx="270" cy="250" rx="20" ry="12" fill="#b89a6a"/>
+<rect x="306" y="352" width="28" height="20" fill="#ffffff"/><path d="M304,352 L320,340 L336,352 Z" fill="#ffffff"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<circle cx="356" cy="112" r="12" fill="#ffffff" stroke="#1f2328"/><text x="356" y="118" font-size="15">1</text>
+<circle cx="234" cy="250" r="12" fill="#ffffff" stroke="#1f2328"/><text x="234" y="256" font-size="15">2</text>
+<circle cx="356" cy="356" r="12" fill="#ffffff" stroke="#1f2328"/><text x="356" y="362" font-size="15">3</text>
+</g>
+<rect x="572" y="316" width="212" height="104" rx="8" fill="#ffffff" stroke="#1f2328"/>
+<text x="584" y="340" font-size="16" fill="#1f2328" font-weight="bold">境界付近・縁辺部に並ぶ</text>
+<text x="584" y="364" font-size="16" fill="#1f2328">1 ごみ処理施設</text>
+<text x="584" y="387" font-size="16" fill="#1f2328">2 最終処分場</text>
+<text x="584" y="410" font-size="16" fill="#1f2328">3 火葬場</text>
+</g>
+<text x="782" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

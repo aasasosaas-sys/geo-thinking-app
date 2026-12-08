@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<line x1="80" y1="400" x2="480" y2="400" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="80" y1="400" x2="80" y2="40" stroke="#1f2328" stroke-width="2" marker-end="url(#ah)"/>
+<text x="480" y="430" font-size="18" fill="#1f2328" text-anchor="end">年 →</text>
+<text x="56" y="220" font-size="18" fill="#1f2328" text-anchor="middle" transform="rotate(-90 56 220)">1人当たりエネルギー供給量 →多い</text>
+<g data-step="1">
+<path d="M92,122 C170,106 230,96 290,98 C360,100 410,112 462,124" fill="none" stroke="#2f6fd0" stroke-width="5" stroke-linecap="round"/>
+<text x="170" y="88" font-size="18" fill="#2f6fd0" font-weight="bold">先進国</text>
+</g>
+<g data-step="2">
+<path d="M92,340 C200,334 260,318 320,270 C380,222 420,188 462,170" fill="none" stroke="#e0603a" stroke-width="5" stroke-linecap="round"/>
+<text x="330" y="226" font-size="18" fill="#e0603a" font-weight="bold" text-anchor="end">新興国</text>
+</g>
+<g data-step="3">
+<path d="M92,376 C220,373 340,366 462,358" fill="none" stroke="#86b46f" stroke-width="5" stroke-linecap="round"/>
+<text x="460" y="344" font-size="18" fill="#4f8a3a" font-weight="bold" text-anchor="end">途上国</text>
+</g>
+<g data-step="4">
+<circle cx="92" cy="340" r="7" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="104" y="320" font-size="15" fill="#e0603a">基準が小さい</text>
+</g>
+<g font-size="18" fill="#1f2328">
+<g data-step="1"><rect x="506" y="24" width="276" height="86" rx="8" fill="#eef4fc" stroke="#2f6fd0"/>
+<text x="520" y="52" font-weight="bold" fill="#2f6fd0">先進国：高い水準</text>
+<text x="520" y="78">横ばい〜減少</text>
+<text x="520" y="100" font-size="15">省エネ・産業構造の変化</text></g>
+<g data-step="2"><rect x="506" y="120" width="276" height="74" rx="8" fill="#fff4ee" stroke="#e0603a"/>
+<text x="520" y="148" font-weight="bold" fill="#e0603a">新興国：急増</text>
+<text x="520" y="178">工業化・都市化が進む</text></g>
+<g data-step="3"><rect x="506" y="204" width="276" height="74" rx="8" fill="#f1f7ed" stroke="#86b46f"/>
+<text x="520" y="232" font-weight="bold" fill="#4f8a3a">途上国：低い水準</text>
+<text x="520" y="262">ゆるやかに増加</text></g>
+<g data-step="4"><rect x="506" y="288" width="276" height="122" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="520" y="318" font-weight="bold">絶対量 → 先進国が多い</text>
+<text x="520" y="350" font-weight="bold">増加率 → 新興国が大きい</text>
+<text x="520" y="374">（量は少なくても率は高い）</text>
+<text x="520" y="398" font-size="15">（基準が小さいため）</text></g>
+</g>
+<text x="784" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

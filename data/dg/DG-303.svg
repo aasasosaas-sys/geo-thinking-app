@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">河谷の南向き斜面にぶどう畑が並ぶ理由</text>
+<text x="24" y="62" font-size="15" fill="#8a96a8">東西方向に流れる川（ライン川・モーゼル川など）の谷を南北に切った断面（左が南）</text>
+
+<!-- valley cross-section (always) -->
+<path d="M0,200 L40,200 L330,380 L470,380 L760,150 L800,150 L800,450 L0,450 Z" fill="#d8c7a3"/>
+<path d="M40,200 L330,380 L470,380 L760,150" fill="none" stroke="#b89a6a" stroke-width="3"/>
+<rect x="330" y="372" width="140" height="10" fill="#8fc1e3"/>
+<text x="400" y="410" font-size="18" fill="#1f2328" text-anchor="middle">川</text>
+<text x="20" y="190" font-size="18" font-weight="bold" fill="#1f2328">南</text>
+<text x="770" y="140" font-size="18" font-weight="bold" fill="#1f2328">北</text>
+
+<!-- step1: low sun in south -->
+<g data-step="1">
+<circle cx="70" cy="110" r="22" fill="#e0603a" fill-opacity="0.85"/>
+<text x="102" y="104" font-size="18" fill="#1f2328">太陽は南の低い空</text>
+<text x="102" y="128" font-size="15" fill="#8a96a8">高緯度（約50°N）で太陽高度が低い</text>
+</g>
+
+<!-- step2: rays -->
+<g data-step="2" stroke-width="3">
+<line x1="380" y1="200" x2="558" y2="303" stroke="#e0603a" marker-end="url(#ao)"/>
+<line x1="462" y1="138" x2="638" y2="240" stroke="#e0603a" marker-end="url(#ao)"/>
+<line x1="540" y1="80" x2="713" y2="180" stroke="#e0603a" marker-end="url(#ao)"/>
+<line x1="60" y1="180" x2="260" y2="295" stroke="#2f6fd0" stroke-dasharray="7 5" marker-end="url(#ab)"/>
+</g>
+<g data-step="2">
+<text x="590" y="318" font-size="18" font-weight="bold" fill="#e0603a">南向き斜面</text>
+<text x="590" y="342" font-size="15" fill="#1f2328">日光をほぼ正面から受ける</text>
+<text x="40" y="300" font-size="18" font-weight="bold" fill="#2f6fd0">北向き斜面</text>
+<text x="40" y="324" font-size="15" fill="#1f2328">日光が斜めにかすめ弱い</text>
+</g>
+
+<!-- step3: river reflection, rock heat -->
+<g data-step="3">
+<line x1="430" y1="370" x2="512" y2="336" stroke="#4f8fc9" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#aw)"/>
+<line x1="448" y1="370" x2="545" y2="316" stroke="#4f8fc9" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#aw)"/>
+<text x="470" y="432" font-size="15" fill="#1f2328" text-anchor="end">川面の反射光も当たる</text>
+<g fill="#8a96a8"><rect x="650" y="224" width="16" height="9" rx="2" transform="rotate(-38 658 228)"/><rect x="590" y="272" width="16" height="9" rx="2" transform="rotate(-38 598 276)"/></g>
+<text x="590" y="370" font-size="15" fill="#1f2328">岩が熱をため夜も冷えにくい</text>
+</g>
+
+<!-- step4: vines + drainage -->
+<g data-step="4">
+<g stroke="#86b46f" stroke-width="6" stroke-linecap="round">
+<line x1="512" y1="345" x2="512" y2="329"/><line x1="540" y1="322" x2="540" y2="306"/><line x1="568" y1="300" x2="568" y2="284"/><line x1="624" y1="256" x2="624" y2="240"/><line x1="680" y1="211" x2="680" y2="195"/><line x1="708" y1="189" x2="708" y2="173"/><line x1="736" y1="167" x2="736" y2="151"/>
+</g>
+<path d="M748,190 L700,228 M688,238 L640,276" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#aw)"/>
+<text x="590" y="396" font-size="15" fill="#1f2328">斜面は水はけがよい</text>
+<text x="580" y="424" font-size="18" font-weight="bold" fill="#1f2328">→ ぶどう畑が並ぶ</text>
+</g>
+
+<text x="776" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

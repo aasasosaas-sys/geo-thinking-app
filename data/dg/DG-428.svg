@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="mo" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4d7a3a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">印僑（インド系移民）の3つの波</text>
+<!-- sea -->
+<rect x="16" y="48" width="768" height="380" rx="8" fill="#8fc1e3" opacity="0.35"/>
+<!-- Europe -->
+<path d="M200,48 L330,48 L330,96 L280,110 L220,104 L196,84 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<ellipse cx="168" cy="72" rx="10" ry="18" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Africa -->
+<path d="M16,236 L120,226 L196,240 L222,282 L252,286 L232,330 L210,380 L196,428 L16,428 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Arabia -->
+<path d="M206,146 L280,140 L320,172 L336,206 L312,240 L262,260 L232,232 L214,190 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- India -->
+<path d="M384,118 L486,118 L494,164 L466,212 L440,282 L424,290 L408,236 L376,180 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<!-- SE Asia -->
+<path d="M560,150 L690,150 L680,196 L640,214 L628,262 L620,292 L608,262 L604,224 L580,198 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- Fiji -->
+<ellipse cx="740" cy="392" rx="10" ry="7" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<ellipse cx="760" cy="384" rx="7" ry="5" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- labels -->
+<text x="434" y="174" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">インド</text>
+<text x="168" y="112" font-size="15" fill="#1f2328" text-anchor="middle">イギリス</text>
+<text x="272" y="208" font-size="15" fill="#1f2328" text-anchor="middle">湾岸</text>
+<text x="100" y="318" font-size="18" fill="#1f2328" text-anchor="middle">東アフリカ</text>
+<text x="632" y="182" font-size="15" fill="#1f2328" text-anchor="middle">東南アジア</text>
+<text x="752" y="420" font-size="15" fill="#1f2328" text-anchor="middle">フィジー</text>
+<rect x="24" y="130" width="96" height="30" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-dasharray="4 3"/>
+<text x="72" y="151" font-size="15" fill="#1f2328" text-anchor="middle">アメリカ</text>
+<rect x="24" y="176" width="96" height="30" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-dasharray="4 3"/>
+<text x="72" y="197" font-size="15" fill="#1f2328" text-anchor="middle">カリブ海</text>
+
+<!-- legend frame -->
+<!-- step1: 19th c. contract labor to British colonies -->
+<g data-step="1">
+<g fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#mb)">
+<path d="M420,250 Q330,300 240,310"/>
+<path d="M410,240 Q240,280 124,196"/>
+<path d="M466,200 Q560,230 600,240"/>
+<path d="M444,272 Q560,300 724,384"/>
+</g>
+<rect x="530" y="58" width="246" height="84" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<line x1="540" y1="76" x2="566" y2="76" stroke="#2f6fd0" stroke-width="4"/>
+<text x="574" y="82" font-size="15" fill="#1f2328">① 19世紀　英領へ契約労働</text>
+</g>
+
+<!-- step2: 1970s- Gulf -->
+<g data-step="2">
+<path d="M390,166 Q350,170 318,186" fill="none" stroke="#e0603a" stroke-width="6" marker-end="url(#mo)"/>
+<line x1="540" y1="102" x2="566" y2="102" stroke="#e0603a" stroke-width="6"/>
+<text x="574" y="107" font-size="15" fill="#1f2328">② 1970年代〜 湾岸へ出稼ぎ</text>
+</g>
+
+<!-- step3: 1990s- IT to US/UK -->
+<g data-step="3">
+<g fill="none" stroke="#4d7a3a" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#mg)">
+<path d="M420,122 Q320,56 186,66"/>
+<path d="M404,124 Q260,110 124,146"/>
+</g>
+<line x1="540" y1="128" x2="566" y2="128" stroke="#4d7a3a" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="574" y="133" font-size="15" fill="#1f2328">③ 1990年代〜 米英へIT人材</text>
+</g>
+
+<!-- step4: reading nationality -->
+<g data-step="4">
+<rect x="246" y="318" width="270" height="50" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="258" y="340" font-size="15" fill="#1f2328">現地国籍の割合が高い</text>
+<text x="258" y="360" font-size="15" font-weight="bold" fill="#2f6fd0">→ 定住（①の行き先）</text>
+<rect x="246" y="374" width="270" height="50" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="258" y="396" font-size="15" fill="#1f2328">インド国籍の割合が高い</text>
+<text x="258" y="416" font-size="15" font-weight="bold" fill="#e0603a">→ 一時滞在・出稼ぎ（②の湾岸）</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

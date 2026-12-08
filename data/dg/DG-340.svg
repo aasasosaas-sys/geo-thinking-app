@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">離水海岸のでき方</text>
+
+<!-- step1: wave erosion -->
+<g data-step="1">
+<text x="16" y="66" font-size="15" fill="#1f2328">波が崖を削る</text>
+<rect x="134" y="176" width="102" height="64" fill="#8fc1e3"/>
+<path d="M16,110 L140,110 L140,160 L134,168 L142,182 L196,186 Q214,190 224,214 L236,228 L236,240 L16,240 Z" fill="#b89a6a"/>
+<line x1="226" y1="166" x2="150" y2="166" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="206" y="156" font-size="15" font-weight="bold" fill="#e0603a">波</text>
+<line x1="134" y1="98" x2="140" y2="128" stroke="#1f2328" stroke-width="1.2"/>
+<text x="130" y="96" font-size="18" fill="#1f2328" text-anchor="end">海食崖</text>
+<line x1="196" y1="250" x2="196" y2="188" stroke="#1f2328" stroke-width="1.2"/>
+<text x="196" y="270" font-size="18" fill="#1f2328" text-anchor="middle">波食棚</text>
+</g>
+
+<!-- step2: uplift -> marine terraces -->
+<g data-step="2">
+<line x1="242" y1="150" x2="284" y2="150" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="290" y="66" font-size="15" fill="#1f2328">隆起をくり返すと</text>
+<rect x="466" y="176" width="74" height="64" fill="#8fc1e3"/>
+<path d="M290,86 L320,86 L320,110 L400,110 L400,142 L470,142 L470,162 L464,170 L472,182 L508,186 Q522,190 530,214 L540,228 L540,240 L290,240 Z" fill="#b89a6a"/>
+<line x1="418" y1="98" x2="370" y2="108" stroke="#1f2328" stroke-width="1.2"/>
+<text x="412" y="96" font-size="18" fill="#1f2328">段丘面</text>
+<line x1="478" y1="122" x2="402" y2="120" stroke="#1f2328" stroke-width="1.2"/>
+<text x="480" y="128" font-size="18" fill="#1f2328">段丘崖</text>
+<g stroke="#e0603a" stroke-width="3"><line x1="298" y1="272" x2="298" y2="246" marker-end="url(#ao)"/><line x1="534" y1="272" x2="534" y2="246" marker-end="url(#ao)"/></g>
+<text x="416" y="266" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">土地の隆起（または海面低下）</text>
+</g>
+
+<!-- step3: coastal plain -->
+<g data-step="3">
+<text x="16" y="318" font-size="18" font-weight="bold" fill="#1f2328">海岸平野</text>
+<text x="98" y="318" font-size="15" fill="#1f2328">（九十九里平野など）</text>
+<rect x="370" y="372" width="170" height="52" fill="#8fc1e3"/>
+<path d="M16,350 Q150,354 236,362 L248,356 L260,363 L274,358 L286,366 L300,361 L312,369 L380,373 Q460,386 540,410 L540,424 L16,424 Z" fill="#d8c7a3"/>
+<line x1="16" y1="340" x2="540" y2="340" stroke="#2f6fd0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="540" y="334" font-size="15" fill="#2f6fd0" text-anchor="end">かつての海面</text>
+<line x1="236" y1="350" x2="252" y2="356" stroke="#1f2328" stroke-width="1.2"/>
+<text x="232" y="356" font-size="15" fill="#1f2328" text-anchor="end">浜堤</text>
+<text x="420" y="364" font-size="15" fill="#1f2328">遠浅の海</text>
+<text x="40" y="404" font-size="15" fill="#1f2328">浅い海底が陸になった低い平野</text>
+</g>
+
+<!-- step4: contrast with submerged coast -->
+<g data-step="4">
+<line x1="550" y1="56" x2="550" y2="430" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="566" y="66" font-size="18" font-weight="bold" fill="#2f6fd0">逆に、土地が沈降</text>
+<text x="566" y="90" font-size="18" font-weight="bold" fill="#2f6fd0">（海面上昇）すると</text>
+<rect x="566" y="104" width="214" height="214" rx="6" fill="#8fc1e3"/>
+<rect x="566" y="104" width="214" height="214" rx="6" fill="#d8c7a3"/>
+<path d="M702,104 L774,104 Q780,104 780,110 L780,312 Q780,318 774,318 L702,318 Q712,306 702,294 L702,262 Q690,244 702,226 L702,190 Q714,172 702,156 L702,128 Q712,116 702,104 Z" fill="#8fc1e3"/>
+<g fill="#8fc1e3"><path d="M704,128 C660,130 630,124 600,128 C630,140 660,150 704,156 Z"/><path d="M704,190 C650,194 624,204 596,200 C624,216 660,222 704,226 Z"/><path d="M664,196 C652,180 640,170 626,160 C642,178 652,192 676,208 Z"/><path d="M704,262 C660,266 632,262 606,272 C636,282 664,290 704,294 Z"/></g>
+<g fill="none" stroke="#4f8fc9" stroke-width="2"><path d="M600,129 Q588,124 572,126"/><path d="M596,201 Q584,196 570,200"/><path d="M626,160 Q618,150 610,140"/><path d="M606,272 Q590,276 572,272"/></g>
+<text x="770" y="304" font-size="15" fill="#1f2328" text-anchor="end">海</text>
+<text x="572" y="342" font-size="15" fill="#1f2328">谷に海が入り込む</text>
+<text x="572" y="364" font-size="15" fill="#1f2328">リアス海岸・フィヨルド</text>
+<text x="572" y="390" font-size="18" font-weight="bold" fill="#1f2328">＝沈水海岸</text>
+<text x="572" y="412" font-size="15" fill="#1f2328">海岸線の出入りが多い</text>
+</g>
+
+<!-- step5: land use on terraces -->
+<g data-step="5">
+<g fill="#e0603a"><path d="M410,134 l8,-8 l8,8 v8 h-16 z"/><path d="M430,134 l8,-8 l8,8 v8 h-16 z"/></g>
+<g stroke="#86b46f" stroke-width="2"><line x1="334" y1="109" x2="334" y2="101"/><line x1="344" y1="109" x2="344" y2="101"/><line x1="354" y1="109" x2="354" y2="101"/><line x1="380" y1="109" x2="380" y2="101"/><line x1="390" y1="109" x2="390" y2="101"/></g>
+<g fill="#86b46f"><circle cx="404" cy="124" r="5"/><circle cx="404" cy="136" r="5"/><circle cx="324" cy="96" r="5"/></g>
+<text x="290" y="292" font-size="15" fill="#1f2328">段丘面＝畑・集落、段丘崖＝森林</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

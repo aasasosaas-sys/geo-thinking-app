@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<pattern id="sd" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#ecdfba"/><circle cx="2" cy="2" r="1" fill="#b89a6a"/><circle cx="6" cy="6" r="1" fill="#b89a6a"/></pattern>
+<clipPath id="pc"><rect x="20" y="52" width="300" height="380" rx="8"/></clipPath>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">氾濫原の微地形と土地利用</text>
+
+<!-- plan view (base) -->
+<rect x="20" y="52" width="300" height="380" rx="8" fill="#d8c7a3"/>
+<g clip-path="url(#pc)">
+<path data-step="1" d="M150,35 C240,50 240,105 150,120 C60,135 60,190 150,205 C240,220 240,275 150,290 C60,305 60,360 150,375 C240,390 240,445 150,460" fill="none" stroke="#ecdfba" stroke-width="30"/>
+<g data-step="3">
+<path d="M228,212 C330,230 330,350 228,368" fill="none" stroke="#8fc1e3" stroke-width="10" stroke-dasharray="16 6"/>
+<path d="M98,380 C40,386 40,420 98,426" fill="none" stroke="#4f8fc9" stroke-width="8" stroke-linecap="round"/>
+</g>
+<path d="M150,35 C240,50 240,105 150,120 C60,135 60,190 150,205 C240,220 240,275 150,290 C60,305 60,360 150,375 C240,390 240,445 150,460" fill="none" stroke="#4f8fc9" stroke-width="6"/>
+</g>
+<text x="30" y="76" font-size="15" fill="#1f2328">上から見た図</text>
+<line x1="20" y1="290" x2="320" y2="290" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="28" y="282" font-size="15" fill="#1f2328">断面の位置</text>
+<line x1="322" y1="290" x2="344" y2="290" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g data-step="3">
+<text x="252" y="196" font-size="15" fill="#1f2328">旧河道</text>
+<text x="30" y="370" font-size="15" fill="#1f2328">三日月湖</text>
+</g>
+
+<!-- cross section (base) -->
+<text x="350" y="92" font-size="18" font-weight="bold" fill="#1f2328">川を横切る断面</text>
+<path d="M350,290 L522,290 L530,318 Q540,324 550,318 L558,290 L784,290 L784,338 L350,338 Z" fill="#d8c7a3"/>
+<path d="M524,298 L556,298 L550,318 Q540,324 530,318 Z" fill="#4f8fc9"/>
+<text x="540" y="282" font-size="15" fill="#2f6fd0" text-anchor="middle">川</text>
+
+<!-- step1: flood -> natural levee -->
+<g data-step="1">
+<path d="M440,290 Q480,258 505,255 L521,256 L523,290 Z" fill="url(#sd)" stroke="#b89a6a"/>
+<path d="M557,290 L559,256 L575,255 Q600,258 640,290 Z" fill="url(#sd)" stroke="#b89a6a"/>
+<g fill="none" stroke="#2f6fd0" stroke-width="2.5"><path d="M530,292 Q512,214 446,262" marker-end="url(#ab)"/><path d="M550,292 Q568,214 634,262" marker-end="url(#ab)"/></g>
+<text x="540" y="180" font-size="15" fill="#2f6fd0" text-anchor="middle">洪水であふれた水は</text><text x="540" y="200" font-size="15" fill="#2f6fd0" text-anchor="middle">川岸ですぐ砂を落とす</text>
+<text x="481" y="364" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">自然堤防</text>
+<text x="599" y="364" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">自然堤防</text>
+</g>
+
+<!-- step2: back marsh (mud) -->
+<g data-step="2">
+<path d="M350,284 L432,284 L440,290 L350,290 Z" fill="#a08660"/>
+<path d="M648,284 L784,284 L784,290 L640,290 Z" fill="#a08660"/>
+<text x="395" y="364" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">後背湿地</text>
+<text x="682" y="364" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">後背湿地</text>
+<text x="400" y="270" font-size="15" fill="#1f2328" text-anchor="middle">泥（低い）</text>
+<text x="700" y="270" font-size="15" fill="#1f2328" text-anchor="middle">泥（低い）</text>
+</g>
+
+<!-- step3: old channel in section -->
+<g data-step="3">
+<path d="M736,284 Q756,306 776,284 Z" fill="#fbfaf6"/>
+<path d="M740,290 Q756,304 772,290 Z" fill="#8fc1e3"/>
+<line x1="756" y1="240" x2="756" y2="286" stroke="#1f2328" stroke-width="1.2"/>
+<text x="756" y="234" font-size="15" fill="#1f2328" text-anchor="middle">旧河道</text>
+</g>
+
+<!-- step4: land use -->
+<g data-step="4">
+<g fill="#e0603a"><path d="M488,254 l7,-7 l7,7 v6 h-14 z"/><path d="M582,254 l7,-7 l7,7 v6 h-14 z"/></g>
+<g stroke="#86b46f" stroke-width="2"><line x1="362" y1="283" x2="362" y2="275"/><line x1="372" y1="283" x2="372" y2="275"/><line x1="382" y1="283" x2="382" y2="275"/><line x1="660" y1="283" x2="660" y2="275"/><line x1="670" y1="283" x2="670" y2="275"/><line x1="680" y1="283" x2="680" y2="275"/></g>
+<text x="395" y="388" font-size="15" fill="#1f2328" text-anchor="middle">水田</text>
+<text x="481" y="388" font-size="15" fill="#1f2328" text-anchor="middle">集落・畑</text>
+<text x="599" y="388" font-size="15" fill="#1f2328" text-anchor="middle">集落・畑</text>
+<text x="682" y="388" font-size="15" fill="#1f2328" text-anchor="middle">水田</text>
+<text x="752" y="388" font-size="15" fill="#1f2328" text-anchor="middle">水田・池</text>
+</g>
+
+<!-- step5: hazard -->
+<g data-step="5">
+<rect x="350" y="341" width="90" height="6" fill="#e0603a"/>
+<rect x="440" y="341" width="200" height="6" fill="#2f6fd0"/>
+<rect x="640" y="341" width="144" height="6" fill="#e0603a"/>
+<text x="395" y="412" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">浸水しやすい</text>
+<text x="540" y="412" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">比較的浸水しにくい</text>
+<text x="712" y="412" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">浸水しやすい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

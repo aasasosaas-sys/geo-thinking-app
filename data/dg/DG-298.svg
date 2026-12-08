@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d8a47"/></marker>
+</defs>
+<g data-step="1">
+<rect x="30" y="40" width="190" height="70" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="125" y="70" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">所得が上がる</text>
+<text x="125" y="94" font-size="15" fill="#1f2328" text-anchor="middle">中国など</text>
+<line x1="222" y1="75" x2="262" y2="75" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="265" y="40" width="220" height="70" rx="8" fill="#fde3d8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="375" y="70" font-size="18" fill="#1f2328" text-anchor="middle">肉・油脂の</text>
+<text x="375" y="94" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">消費が増える</text>
+</g>
+<g data-step="2">
+<line x1="487" y1="75" x2="527" y2="75" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="530" y="40" width="240" height="70" rx="8" fill="#fff6dc" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="650" y="70" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">家畜の飼料の需要↑</text>
+<text x="650" y="94" font-size="15" fill="#1f2328" text-anchor="middle">大豆かす・トウモロコシ</text>
+<text x="150" y="162" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">肉1kgに飼料は数kg</text>
+<path d="M120,190 L180,190 L190,232 L110,232 Z" fill="#e0603a"/>
+<text x="150" y="218" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">肉 1kg</text>
+<path d="M108,240 L192,240 L250,410 L50,410 Z" fill="#ecd89a" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="150" y="335" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">飼料の</text>
+<text x="150" y="359" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">穀物・大豆かす</text>
+<text x="150" y="383" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">数kg</text>
+<path d="M262,330 C262,290 230,240 200,225" fill="none" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="268" y="286" font-size="15" fill="#1f2328" text-anchor="start">家畜が</text>
+<text x="268" y="304" font-size="15" fill="#1f2328" text-anchor="start">食べて</text>
+<text x="268" y="322" font-size="15" fill="#1f2328" text-anchor="start">肉に</text>
+</g>
+<g data-step="3">
+<line x1="650" y1="112" x2="650" y2="178" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<text x="640" y="150" font-size="15" fill="#1f2328" text-anchor="end">国内では足りない</text>
+<rect x="590" y="180" width="180" height="64" rx="8" fill="#fde3d8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="680" y="207" font-size="20" fill="#1f2328" text-anchor="middle" font-weight="bold">中国</text>
+<text x="680" y="231" font-size="15" fill="#1f2328" text-anchor="middle">大豆を大量に輸入</text>
+<rect x="355" y="250" width="175" height="56" rx="8" fill="#eef6e8" stroke="#5d8a47" stroke-width="1.5"/>
+<text x="442" y="284" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ブラジル</text>
+<path d="M532,270 C570,262 600,256 620,246" fill="none" stroke="#5d8a47" stroke-width="5" marker-end="url(#av)"/>
+<text x="585" y="290" font-size="18" fill="#5d8a47" text-anchor="middle" font-weight="bold">大豆</text>
+</g>
+<g data-step="4">
+<text x="442" y="330" font-size="15" fill="#5d8a47" text-anchor="middle">セラード開発</text>
+<text x="442" y="348" font-size="15" fill="#5d8a47" text-anchor="middle">土壌改良・機械化で増産</text>
+</g>
+<g data-step="5">
+<rect x="355" y="362" width="175" height="56" rx="8" fill="#eef6e8" stroke="#5d8a47" stroke-width="1.5"/>
+<text x="442" y="386" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">アルゼンチン</text>
+<text x="442" y="407" font-size="15" fill="#1f2328" text-anchor="middle">大豆を搾油</text>
+<line x1="532" y1="390" x2="600" y2="390" stroke="#5d8a47" stroke-width="5" marker-end="url(#av)"/>
+<text x="610" y="384" font-size="18" fill="#5d8a47" text-anchor="start" font-weight="bold">大豆油・大豆かす</text>
+<text x="610" y="406" font-size="15" fill="#1f2328" text-anchor="start">を世界へ輸出</text>
+</g>
+<text x="786" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

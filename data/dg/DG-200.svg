@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">工業構成の移り変わりと、愛媛県の地域ごとの産業</text>
+
+<!-- flow -->
+<g data-step="1">
+<rect x="20" y="56" width="226" height="128" rx="10" fill="#ece4d4" stroke="#b89a6a" stroke-width="2"/>
+<text x="133" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">① 地場産業</text>
+<text x="133" y="112" font-size="15" fill="#1f2328" text-anchor="middle">地元の原料・技術を</text>
+<text x="133" y="132" font-size="15" fill="#1f2328" text-anchor="middle">生かした地方の工業</text>
+<text x="133" y="162" font-size="15" fill="#8a96a8" text-anchor="middle">繊維・食品など</text>
+</g>
+<g data-step="2">
+<path d="M250,120 L282,120" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="287" y="56" width="226" height="128" rx="10" fill="#dfe9f5" stroke="#2f6fd0" stroke-width="2"/>
+<text x="400" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">② 臨海型の素材工業</text>
+<text x="400" y="112" font-size="15" fill="#1f2328" text-anchor="middle">埋立地に大工場</text>
+<text x="400" y="132" font-size="15" fill="#1f2328" text-anchor="middle">輸入原料を船で受け入れ</text>
+<text x="400" y="162" font-size="15" fill="#8a96a8" text-anchor="middle">製鉄・石油化学</text>
+</g>
+<g data-step="3">
+<path d="M517,120 L549,120" stroke="#1f2328" stroke-width="3" marker-end="url(#a)"/>
+<rect x="554" y="56" width="226" height="128" rx="10" fill="#fbe3da" stroke="#e0603a" stroke-width="2"/>
+<text x="667" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">③ 加工組立型</text>
+<text x="667" y="112" font-size="15" fill="#1f2328" text-anchor="middle">部品を組み立てる</text>
+<text x="667" y="132" font-size="15" fill="#1f2328" text-anchor="middle">機械工業が増える</text>
+<text x="667" y="162" font-size="15" fill="#8a96a8" text-anchor="middle">電気機械・自動車関連</text>
+</g>
+
+<!-- Ehime map -->
+<g data-step="4">
+<rect x="20" y="202" width="480" height="224" rx="10" fill="#8fc1e3"/>
+<path d="M20,402 L500,262 L500,426 L20,426 Z" fill="#d8c7a3" opacity="0"/>
+<g transform="translate(262,322) rotate(-17) scale(0.92)">
+<rect x="-226" y="-38" width="452" height="96" fill="#b89a6a"/>
+<rect x="-226" y="-38" width="160" height="66" fill="#b9d3a0" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="-66" y="-38" width="110" height="66" fill="#f6dc8c" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="44" y="-38" width="182" height="66" fill="#f0b49c" stroke="#1f2328" stroke-width="1.5"/>
+<text x="-146" y="2" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">南予</text>
+<text x="-11" y="2" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">中予</text>
+<text x="135" y="2" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">東予</text>
+<text x="0" y="50" font-size="15" fill="#fbfaf6" text-anchor="middle">四国山地（南へ）</text>
+<circle cx="-22" cy="-30" r="6" fill="#1f2328"/>
+</g>
+<text x="300" y="236" font-size="18" fill="#1f2328" font-weight="bold">瀬戸内海</text>
+<text x="34" y="340" font-size="15" fill="#1f2328">宇和海</text>
+<text x="180" y="300" font-size="15" fill="#1f2328">松山</text>
+<line x1="208" y1="302" x2="226" y2="322" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+
+<!-- region notes -->
+<g data-step="4">
+<rect x="512" y="202" width="268" height="96" rx="8" fill="#f0b49c" fill-opacity="0.45" stroke="#e0603a"/>
+<text x="524" y="225" font-size="18" font-weight="bold" fill="#1f2328">東予＝工業</text>
+<text x="524" y="248" font-size="15" fill="#1f2328">造船・タオル・製紙</text>
+<text x="524" y="268" font-size="15" fill="#1f2328">非鉄金属・化学</text>
+<text x="524" y="289" font-size="15" fill="#8a96a8">瀬戸内の臨海部、銅山の歴史</text>
+</g>
+<g data-step="5">
+<rect x="512" y="302" width="268" height="54" rx="8" fill="#f6dc8c" fill-opacity="0.5" stroke="#b89a6a"/>
+<text x="524" y="324" font-size="18" font-weight="bold" fill="#1f2328">中予＝第三次産業</text>
+<text x="524" y="346" font-size="15" fill="#1f2328">県庁所在地の松山に商業・サービス</text>
+<rect x="512" y="360" width="268" height="72" rx="8" fill="#b9d3a0" fill-opacity="0.6" stroke="#5f8a48"/>
+<text x="524" y="382" font-size="18" font-weight="bold" fill="#1f2328">南予＝柑橘・養殖</text>
+<text x="524" y="404" font-size="15" fill="#1f2328">温暖な斜面の段々畑で柑橘</text>
+<text x="524" y="423" font-size="15" fill="#1f2328">入り組んだ湾で水産養殖</text>
+</g>
+<text x="780" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

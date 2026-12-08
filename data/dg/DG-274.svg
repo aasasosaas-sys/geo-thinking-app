@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker><marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#86b46f"/></marker><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b89a6a"/></marker></defs>
+<g data-step="1">
+<rect x="20" y="40" width="370" height="260" fill="#8fc1e3"/>
+<path d="M20,40 L390,40 L390,168 Q300,162 205,166 Q110,170 20,164 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M150,166 Q205,210 262,164 Z" fill="#d8c7a3" stroke="none" stroke-width="1.5"/>
+<path d="M205,166 Q190,215 132,250" fill="none" stroke="#d8c7a3" stroke-width="22" stroke-linecap="round"/>
+<path d="M205,166 L205,285" fill="none" stroke="#d8c7a3" stroke-width="22" stroke-linecap="round"/>
+<path d="M205,166 Q228,222 276,252" fill="none" stroke="#d8c7a3" stroke-width="22" stroke-linecap="round"/>
+<path d="M196,205 Q185,245 172,278" fill="none" stroke="#d8c7a3" stroke-width="22" stroke-linecap="round"/>
+<path d="M205,40 L205,166" fill="none" stroke="#4f8fc9" stroke-width="6"/>
+<path d="M205,166 Q190,215 132,250" fill="none" stroke="#4f8fc9" stroke-width="3.5"/>
+<path d="M205,166 L205,285" fill="none" stroke="#4f8fc9" stroke-width="3.5"/>
+<path d="M205,166 Q228,222 276,252" fill="none" stroke="#4f8fc9" stroke-width="3.5"/>
+<path d="M196,205 Q185,245 172,278" fill="none" stroke="#4f8fc9" stroke-width="3.5"/>
+<text x="205" y="30" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="bold">三角州（デルタ）</text>
+<text x="172" y="104" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#8a6a3a" font-weight="bold">土砂が多い</text>
+<line x1="188" y1="50" x2="188" y2="150" stroke="#8a6a3a" stroke-width="6" marker-end="url(#at)"/>
+<text x="32" y="205" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">鳥趾状</text>
+<text x="32" y="226" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">（ミシシッピ川）</text>
+<path d="M285,225 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M311,225 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M337,225 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<text x="385" y="290" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#2f6fd0" font-weight="bold">波・潮流が弱い</text>
+</g>
+<g data-step="2">
+<rect x="410" y="40" width="370" height="260" fill="#8fc1e3"/>
+<path d="M410,40 L780,40 L780,168 Q690,162 595,166 Q500,170 410,164 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M591,40 L599,40 Q612,110 690,167 L690,180 L500,180 L500,165 Q578,110 591,40 Z" fill="#8fc1e3" stroke="none" stroke-width="1.5"/>
+<path d="M500,165 Q578,110 591,40 M599,40 Q612,110 690,167" fill="none" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="595" y1="150" x2="595" y2="88" stroke="#2f6fd0" stroke-width="3" marker-start="url(#ab)" marker-end="url(#ab)"/>
+<text x="595" y="30" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="20" text-anchor="middle" fill="#1f2328" font-weight="bold">エスチュアリー（三角江）</text>
+<text x="542" y="74" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="end" fill="#8a6a3a" font-weight="bold">土砂が少ない</text>
+<line x1="554" y1="48" x2="554" y2="96" stroke="#8a6a3a" stroke-width="2" marker-end="url(#at)"/>
+<text x="636" y="92" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">ラッパ状に</text>
+<text x="636" y="114" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">開いた入り江</text>
+<path d="M556,200 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M582,200 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<path d="M608,200 q6,-7 12,0 t12,0" fill="none" stroke="#4f8fc9" stroke-width="2"/>
+<text x="595" y="240" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#2f6fd0" font-weight="bold">潮差が大きく潮流が強い</text>
+<text x="595" y="266" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">→ 土砂が沖へ運び去られる</text>
+</g>
+<g data-step="3">
+<path d="M286,415 L314,415 L300,390 Z" fill="#8a96a8" stroke="none" stroke-width="1.5"/>
+<line x1="225" y1="402" x2="375" y2="378" stroke="#1f2328" stroke-width="3"/>
+<rect x="200" y="370.8" width="64" height="28" rx="5" fill="#b89a6a"/>
+<text x="232" y="390.8" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#fbfaf6" font-weight="bold">土砂</text>
+<rect x="330" y="349.2" width="76" height="28" rx="5" fill="#4f8fc9"/>
+<text x="368" y="369.2" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#fbfaf6" font-weight="bold">海の力</text>
+<path d="M666,415 L694,415 L680,390 Z" fill="#8a96a8" stroke="none" stroke-width="1.5"/>
+<line x1="605" y1="378" x2="755" y2="402" stroke="#1f2328" stroke-width="3"/>
+<rect x="580" y="349.2" width="64" height="28" rx="5" fill="#b89a6a"/>
+<text x="612" y="369.2" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#fbfaf6" font-weight="bold">土砂</text>
+<rect x="710" y="370.8" width="76" height="28" rx="5" fill="#4f8fc9"/>
+<text x="748" y="390.8" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#fbfaf6" font-weight="bold">海の力</text>
+</g>
+<g data-step="4">
+<text x="36" y="336" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold">例</text>
+<text x="36" y="360" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">ナイル川</text>
+<text x="36" y="384" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">ミシシッピ川</text>
+<text x="36" y="408" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">ガンジス川</text>
+<text x="426" y="336" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#e0603a" font-weight="bold">例</text>
+<text x="426" y="360" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">テムズ川</text>
+<text x="426" y="384" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">セントローレンス川</text>
+<text x="426" y="408" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328">ラプラタ川</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

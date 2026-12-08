@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<clipPath id="isl"><path d="M245,70 L262,66 L272,86 L300,112 L322,142 L347,180 L372,216 L393,262 L405,305 L402,345 L380,385 L338,410 L292,428 L255,419 L232,385 L222,336 L218,280 L222,220 L228,170 L228,143 L238,122 L226,102 L232,82 Z"/></clipPath>
+<pattern id="tam" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.2" fill="#2f6fd0"/><circle cx="8" cy="8" r="2.2" fill="#2f6fd0"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">スリランカの民族と宗教</text>
+<!-- sea, India, island -->
+<rect x="14" y="46" width="420" height="392" rx="8" fill="#8fc1e3" opacity="0.35"/>
+<path d="M14,46 L204,46 L206,70 L180,98 L150,110 L104,150 L64,198 L14,236 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<text x="30" y="80" font-size="18" fill="#1f2328">インド南部</text>
+<path d="M245,70 L262,66 L272,86 L300,112 L322,142 L347,180 L372,216 L393,262 L405,305 L402,345 L380,385 L338,410 L292,428 L255,419 L232,385 L222,336 L218,280 L222,220 L228,170 L228,143 L238,122 L226,102 L232,82 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+
+<!-- step1: Sinhalese majority -->
+<g data-step="1">
+<path d="M245,70 L262,66 L272,86 L300,112 L322,142 L347,180 L372,216 L393,262 L405,305 L402,345 L380,385 L338,410 L292,428 L255,419 L232,385 L222,336 L218,280 L222,220 L228,170 L228,143 L238,122 L226,102 L232,82 Z" fill="#e0603a" opacity="0.4"/>
+<rect x="452" y="68" width="22" height="22" rx="3" fill="#e0603a" opacity="0.55"/>
+<text x="484" y="86" font-size="18" font-weight="bold" fill="#1f2328">シンハラ人＝仏教</text>
+<text x="484" y="108" font-size="15" fill="#1f2328">島の大部分・古くからの多数派</text>
+</g>
+
+<!-- step2: Tamils in north and east -->
+<g data-step="2">
+<g clip-path="url(#isl)"><path d="M200,40 L440,40 L440,335 L390,335 L370,280 L345,220 L310,185 L200,185 Z" fill="#fbfaf6"/><path d="M200,40 L440,40 L440,335 L390,335 L370,280 L345,220 L310,185 L200,185 Z" fill="#2f6fd0" opacity="0.45"/></g>
+<path d="M140,128 C170,104 200,96 236,98" fill="none" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="112" y="176" font-size="18" font-weight="bold" fill="#2f6fd0">南インドから</text>
+<text x="112" y="200" font-size="18" font-weight="bold" fill="#2f6fd0">移住</text>
+<text x="318" y="92" font-size="18" fill="#1f2328">北部</text>
+<text x="386" y="198" font-size="18" fill="#1f2328">東部</text>
+<rect x="452" y="140" width="22" height="22" rx="3" fill="#2f6fd0" opacity="0.6"/>
+<text x="484" y="158" font-size="18" font-weight="bold" fill="#1f2328">タミル人＝ヒンドゥー教</text>
+<text x="484" y="180" font-size="15" fill="#1f2328">北部・東部に多い少数派</text>
+</g>
+
+<!-- step3: plantation Tamils in central highlands -->
+<g data-step="3">
+<ellipse cx="300" cy="318" rx="32" ry="26" fill="url(#tam)" stroke="#2f6fd0" stroke-width="2"/>
+<path d="M60,222 C110,300 190,330 262,322" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ab)"/>
+<line x1="276" y1="334" x2="196" y2="384" stroke="#1f2328" stroke-width="1.2"/>
+<text x="118" y="402" font-size="18" fill="#1f2328">中央高地</text>
+<rect x="452" y="212" width="22" height="22" rx="3" fill="url(#tam)" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="484" y="230" font-size="18" font-weight="bold" fill="#1f2328">茶園で働くタミル人</text>
+<text x="484" y="252" font-size="15" fill="#1f2328">イギリス植民地期に労働者として移住</text>
+</g>
+
+<!-- step4: religious composition -->
+<g data-step="4">
+<text x="452" y="312" font-size="18" font-weight="bold" fill="#1f2328">宗教別の人口（模式）</text>
+<rect x="452" y="326" width="224" height="34" fill="#e0603a" opacity="0.85"/>
+<rect x="676" y="326" width="44" height="34" fill="#2f6fd0" opacity="0.85"/>
+<rect x="720" y="326" width="56" height="34" fill="#8a96a8"/>
+<text x="564" y="350" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">仏教（最多）</text>
+<line x1="698" y1="362" x2="698" y2="378" stroke="#1f2328" stroke-width="1.2"/>
+<text x="698" y="396" font-size="15" fill="#1f2328" text-anchor="middle">ヒンドゥー教</text>
+<text x="748" y="349" font-size="15" fill="#ffffff" text-anchor="middle">他</text>
+<text x="452" y="420" font-size="15" fill="#1f2328">他＝イスラーム・キリスト教など</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

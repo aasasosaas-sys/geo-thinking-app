@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">乾燥シイタケの生産と山間部の立地</text>
+
+<!-- base: mountain slope cross-section -->
+<path d="M20,120 L140,110 L440,290 L560,332 L780,336 L780,400 L20,400 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<text x="40" y="388" font-size="15" fill="#1f2328">山地の斜面（断面）</text>
+<text x="660" y="388" font-size="15" fill="#1f2328">谷底</text>
+
+<!-- step1: coppice forest -->
+<g data-step="1">
+<g stroke="#8b7048" stroke-width="4">
+<line x1="50" y1="118" x2="50" y2="88"/><line x1="95" y1="114" x2="95" y2="84"/><line x1="170" y1="128" x2="170" y2="98"/><line x1="220" y1="158" x2="220" y2="128"/><line x1="270" y1="188" x2="270" y2="158"/>
+</g>
+<g fill="#86b46f">
+<circle cx="50" cy="76" r="18"/><circle cx="95" cy="72" r="18"/><circle cx="170" cy="86" r="18"/><circle cx="220" cy="116" r="18"/><circle cx="270" cy="146" r="18"/>
+</g>
+<line x1="290" y1="132" x2="330" y2="96" stroke="#1f2328" stroke-width="1.2"/>
+<text x="334" y="80" font-size="18" font-weight="bold" fill="#1f2328">クヌギ・コナラの雑木林</text>
+<text x="334" y="102" font-size="15" fill="#1f2328">伐っても切り株から再び育つ</text>
+</g>
+
+<!-- step2: logs inoculated, laid in shaded forest (hodaba) -->
+<g data-step="2">
+<rect x="306" y="199" width="12" height="10" fill="#8b7048"/>
+<path d="M290,168 C310,178 330,200 340,222" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<g stroke="#8b7048" stroke-width="9" stroke-linecap="round">
+<line x1="352" y1="250" x2="378" y2="212"/><line x1="404" y1="250" x2="378" y2="212"/>
+<line x1="382" y1="268" x2="408" y2="230"/><line x1="434" y1="268" x2="408" y2="230"/>
+</g>
+<g fill="#fbfaf6">
+<circle cx="360" cy="239" r="2"/><circle cx="368" cy="227" r="2"/><circle cx="396" cy="239" r="2"/><circle cx="388" cy="226" r="2"/>
+<circle cx="390" cy="257" r="2"/><circle cx="398" cy="245" r="2"/><circle cx="426" cy="257" r="2"/><circle cx="418" cy="244" r="2"/>
+</g>
+<g stroke="#8b7048" stroke-width="4"><line x1="460" y1="300" x2="460" y2="262"/></g>
+<circle cx="460" cy="248" r="20" fill="#86b46f"/>
+<line x1="420" y1="214" x2="470" y2="176" stroke="#1f2328" stroke-width="1.2"/>
+<text x="474" y="160" font-size="18" font-weight="bold" fill="#1f2328">ほだ場</text>
+<text x="474" y="182" font-size="15" fill="#1f2328">原木に菌を植え、林の日陰で育てる</text>
+<text x="322" y="142" font-size="18" font-weight="bold" fill="#e0603a">伐って原木に</text>
+</g>
+
+<!-- step3: harvest, drying, shipping -->
+<g data-step="3">
+<path d="M440,276 C480,300 520,312 556,318" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M570,333 L570,300 L600,280 L630,300 L630,333 Z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<rect x="590" y="308" width="20" height="25" fill="#e0603a"/>
+<line x1="640" y1="316" x2="760" y2="316" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<text x="600" y="266" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">収穫・乾燥</text>
+<text x="700" y="304" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">出荷</text>
+</g>
+
+<!-- step4: location principle -->
+<g data-step="4">
+<path d="M40,408 L40,414 L640,414 L640,408" fill="none" stroke="#e0603a" stroke-width="2"/>
+<text x="340" y="438" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">原木（原料）の得られる山間部で一続きに生産</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

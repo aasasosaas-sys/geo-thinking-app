@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">営力（氷河・風・河川・地殻変動）と代表地形</text>
+<text x="110" y="70" font-size="18" fill="#5b6472" text-anchor="middle" font-weight="bold">営力</text>
+<text x="232" y="70" font-size="15" fill="#5b6472" text-anchor="middle">はたらき</text>
+<text x="458" y="70" font-size="18" fill="#5b6472" text-anchor="middle" font-weight="bold">代表的な地形</text>
+<text x="710" y="70" font-size="18" fill="#5b6472" text-anchor="middle" font-weight="bold">どこで</text>
+<g data-step="1">
+<rect x="30" y="82" width="160" height="74" rx="10" fill="#ffffff" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="110" y="116" font-size="22" fill="#2f6fd0" text-anchor="middle" font-weight="bold">氷河</text>
+<text x="110" y="140" font-size="15" fill="#5b6472" text-anchor="middle">外的営力</text>
+<line x1="196" y1="119.0" x2="272" y2="119.0" stroke="#2f6fd0" stroke-width="3.5"/>
+<line x1="268" y1="119.0" x2="282" y2="119.0" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="234" y="111.0" font-size="15" fill="#2f6fd0" text-anchor="middle">削る・運ぶ</text>
+<rect x="292" y="127" width="110" height="10" rx="0" fill="#8fc1e3" stroke="none" stroke-width="0"/>
+<path d="M292,92 L314,92 C317,149 377,149 380,92 L402,92 L402,151 L292,151 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="415" y="114" font-size="20" fill="#1f2328" text-anchor="start" font-weight="bold">U字谷・フィヨルド</text>
+<text x="415" y="140" font-size="18" fill="#1f2328" text-anchor="start">モレーン</text>
+<text x="710" y="114" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">高緯度・高山</text>
+<text x="710" y="138" font-size="15" fill="#5b6472" text-anchor="middle">（北欧など）</text>
+</g>
+<g data-step="2">
+<rect x="30" y="162" width="160" height="74" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="2.5"/>
+<text x="110" y="196" font-size="22" fill="#8a96a8" text-anchor="middle" font-weight="bold">風</text>
+<text x="110" y="220" font-size="15" fill="#5b6472" text-anchor="middle">外的営力</text>
+<line x1="196" y1="199.0" x2="272" y2="199.0" stroke="#8a96a8" stroke-width="3.5"/>
+<line x1="268" y1="199.0" x2="282" y2="199.0" stroke="#8a96a8" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="234" y="191.0" font-size="15" fill="#8a96a8" text-anchor="middle">砂を運ぶ</text>
+<path d="M292,227 Q322,187 347,193 L362,227 Z" fill="#efe3bf" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M347,227 Q372,203 390,207 L402,227 Z" fill="#efe3bf" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="294" y1="177" x2="342" y2="177" stroke="#8a96a8" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="415" y="206" font-size="20" fill="#1f2328" text-anchor="start" font-weight="bold">砂丘</text>
+<text x="710" y="194" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">乾燥地域</text>
+<text x="710" y="218" font-size="15" fill="#5b6472" text-anchor="middle">（砂漠など）</text>
+</g>
+<g data-step="3">
+<rect x="30" y="242" width="160" height="74" rx="10" fill="#ffffff" stroke="#4f8fc9" stroke-width="2.5"/>
+<text x="110" y="276" font-size="22" fill="#4f8fc9" text-anchor="middle" font-weight="bold">河川</text>
+<text x="110" y="300" font-size="15" fill="#5b6472" text-anchor="middle">外的営力</text>
+<line x1="196" y1="279.0" x2="272" y2="279.0" stroke="#4f8fc9" stroke-width="3.5"/>
+<line x1="268" y1="279.0" x2="282" y2="279.0" stroke="#4f8fc9" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="234" y="271.0" font-size="15" fill="#4f8fc9" text-anchor="middle">削る・運ぶ</text>
+<text x="234" y="301.0" font-size="15" fill="#4f8fc9" text-anchor="middle">積もらせる</text>
+<path d="M347,255 L302,309 Q347,319 392,309 Z" fill="#efe3bf" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M347,251 L347,277 M347,277 L327,305 M347,277 L367,305 M347,277 L347,309" fill="none" stroke="#4f8fc9" stroke-width="2.5"/>
+<text x="415" y="274" font-size="20" fill="#1f2328" text-anchor="start" font-weight="bold">扇状地・三角州</text>
+<text x="415" y="300" font-size="18" fill="#1f2328" text-anchor="start">V字谷・氾濫原</text>
+<text x="710" y="274" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">山地〜河口</text>
+<text x="710" y="298" font-size="15" fill="#5b6472" text-anchor="middle">（大河の下流など）</text>
+</g>
+<g data-step="4">
+<rect x="30" y="322" width="160" height="74" rx="10" fill="#ffffff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="110" y="356" font-size="22" fill="#e0603a" text-anchor="middle" font-weight="bold">地殻変動</text>
+<text x="110" y="380" font-size="15" fill="#5b6472" text-anchor="middle">内的営力</text>
+<line x1="196" y1="359.0" x2="272" y2="359.0" stroke="#e0603a" stroke-width="3.5"/>
+<line x1="268" y1="359.0" x2="282" y2="359.0" stroke="#e0603a" stroke-width="3.5" marker-end="url(#a)"/>
+<text x="234" y="351.0" font-size="15" fill="#e0603a" text-anchor="middle">隆起・断層</text>
+<text x="234" y="381.0" font-size="15" fill="#e0603a" text-anchor="middle">褶曲</text>
+<path d="M292,391 L322,341 L340,363 L362,331 L402,391 Z" fill="#b89a6a" stroke="#8b6b40" stroke-width="1.5"/>
+<line x1="310" y1="383" x2="384" y2="383" stroke="#e0603a" stroke-width="0"/>
+<text x="415" y="354" font-size="20" fill="#1f2328" text-anchor="start" font-weight="bold">山地・山脈</text>
+<text x="415" y="380" font-size="18" fill="#1f2328" text-anchor="start">断層地形</text>
+<text x="710" y="354" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">変動帯</text>
+<text x="710" y="378" font-size="15" fill="#5b6472" text-anchor="middle">（プレート境界）</text>
+</g>
+<g data-step="5">
+<rect x="30" y="404" width="600" height="36" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="1.5"/>
+<text x="330" y="428" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">地形を見たら「どの営力？」→「どんな地域？」と逆にたどる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

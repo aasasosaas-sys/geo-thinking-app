@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<linearGradient id="mud" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#b89a6a" stop-opacity="0.6"/><stop offset="0.6" stop-color="#b89a6a" stop-opacity="0.35"/><stop offset="1" stop-color="#b89a6a" stop-opacity="0"/></linearGradient>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">サンゴ礁は澄んだ沖、マングローブは濁った河口</text>
+
+<!-- base cross-section -->
+<rect x="160" y="210" width="620" height="120" fill="#8fc1e3"/>
+<line x1="160" y1="210" x2="780" y2="210" stroke="#4f8fc9" stroke-width="2"/>
+<rect data-step="2" x="160" y="211" width="320" height="60" fill="url(#mud)"/>
+<path d="M20,190 L150,190 Q170,194 180,212 L340,236 L470,262 L500,256 L660,256 L700,296 L780,320 L780,330 L20,330 Z" fill="#d8c7a3"/>
+<text x="774" y="230" font-size="15" fill="#1f2328" text-anchor="end">海面</text>
+<text x="40" y="182" font-size="18" fill="#1f2328">陸</text>
+<text x="740" y="270" font-size="15" fill="#1f2328" text-anchor="middle">沖</text>
+
+<!-- step1: coral reef -->
+<g data-step="1">
+<circle cx="762" cy="78" r="17" fill="#f2c14e"/>
+<line x1="752" y1="94" x2="600" y2="214" stroke="#f2c14e" stroke-width="3"/>
+<line x1="760" y1="97" x2="640" y2="214" stroke="#f2c14e" stroke-width="3"/>
+<line x1="766" y1="97" x2="700" y2="208" stroke="#f2c14e" stroke-width="3"/>
+<path d="M505,256 L515,218 L645,218 L655,256 Z" fill="#e0603a" fill-opacity="0.9"/>
+<text x="580" y="244" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">サンゴ礁</text>
+<text x="545" y="146" font-size="18" fill="#1f2328" text-anchor="middle">暖かく澄んだ・塩分の高い浅い海</text>
+<text x="545" y="170" font-size="15" fill="#1f2328" text-anchor="middle">光が海底まで届く</text>
+</g>
+
+<!-- step2: mangrove -->
+<g data-step="2">
+<path d="M180,212 L340,236 L340,240 L180,216 Z" fill="#b89a6a"/>
+<path d="M40,140 Q120,150 172,200" fill="none" stroke="#4f8fc9" stroke-width="4" marker-end="url(#ab)"/>
+<text x="24" y="128" font-size="16" fill="#4f8fc9">川から淡水と泥</text>
+<g stroke="#8a6d45" stroke-width="4" fill="none">
+<line x1="200" y1="185" x2="200" y2="140"/><path d="M200,186 Q186,196 184,215"/><path d="M200,186 Q214,196 216,218"/>
+<line x1="255" y1="193" x2="255" y2="140"/><path d="M255,194 Q241,204 239,222"/><path d="M255,194 Q269,204 271,226"/>
+<line x1="310" y1="201" x2="310" y2="140"/><path d="M310,202 Q296,212 294,230"/><path d="M310,202 Q324,212 326,234"/>
+</g>
+<ellipse cx="200" cy="136" rx="30" ry="18" fill="#86b46f"/>
+<ellipse cx="255" cy="136" rx="30" ry="18" fill="#86b46f"/>
+<ellipse cx="310" cy="136" rx="30" ry="18" fill="#86b46f"/>
+<text x="255" y="112" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">マングローブ</text>
+<line x1="326" y1="226" x2="372" y2="196" stroke="#1f2328" stroke-width="1"/>
+<text x="350" y="190" font-size="16" fill="#1f2328">根が泥をとらえる</text>
+<text x="260" y="292" font-size="18" fill="#1f2328" text-anchor="middle">汽水・泥質の海岸</text>
+</g>
+
+<!-- step3: functions -->
+<g data-step="3">
+<rect x="24" y="54" width="158" height="38" rx="19" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="103" y="79" font-size="18" fill="#1f2328" text-anchor="middle">稚魚の育成場</text>
+<rect x="190" y="54" width="158" height="38" rx="19" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="269" y="79" font-size="18" fill="#1f2328" text-anchor="middle">波・高潮を弱める</text>
+<rect x="356" y="54" width="158" height="38" rx="19" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="435" y="79" font-size="18" fill="#1f2328" text-anchor="middle">泥に炭素を貯める</text>
+</g>
+
+<!-- step4: shrimp ponds -->
+<g data-step="4">
+<g stroke="#e0603a" stroke-width="3"><line x1="36" y1="73" x2="170" y2="73"/><line x1="202" y1="73" x2="336" y2="73"/><line x1="368" y1="73" x2="502" y2="73"/></g>
+<rect x="24" y="344" width="560" height="84" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<rect x="44" y="362" width="80" height="48" fill="#8fc1e3" stroke="#b89a6a" stroke-width="6"/>
+<path d="M228,300 Q170,318 106,354" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="140" y="378" font-size="18" fill="#1f2328">伐採してエビ養殖池に（東南・南アジア）</text>
+<text x="140" y="408" font-size="18" font-weight="bold" fill="#e0603a">→ 育成場・防災・炭素貯留の役割が失われる</text>
+</g>
+
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

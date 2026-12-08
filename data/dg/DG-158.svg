@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<pattern id="field" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f2c9a0"/><line x1="0" y1="5" x2="10" y2="5" stroke="#d39a63" stroke-width="1.5"/></pattern>
+<pattern id="mix" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#e6dcae"/><rect width="10" height="10" fill="#f2c9a0"/><rect x="10" y="10" width="10" height="10" fill="#f2c9a0"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">気候・地形・人口圧と土地被覆（農地率）</text>
+<!-- axes -->
+<line x1="92" y1="380" x2="418" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="92" y1="380" x2="92" y2="70" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="100" y="404" font-size="18" fill="#1f2328">乾燥</text>
+<text x="410" y="404" font-size="18" fill="#1f2328" text-anchor="end">湿潤</text>
+<text x="82" y="98" font-size="18" fill="#1f2328" text-anchor="end">高地</text>
+<text x="82" y="120" font-size="15" fill="#1f2328" text-anchor="end">山がち</text>
+<text x="82" y="350" font-size="18" fill="#1f2328" text-anchor="end">低地</text>
+<text x="82" y="372" font-size="15" fill="#1f2328" text-anchor="end">平坦</text>
+<!-- step1 -->
+<g data-step="1">
+<rect x="256" y="82" width="152" height="140" rx="8" fill="#86b46f"/>
+<text x="332" y="150" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="middle">森林</text>
+<text x="332" y="176" font-size="15" fill="#1f2328" text-anchor="middle">湿潤で山がち</text>
+<rect x="256" y="232" width="152" height="140" rx="8" fill="url(#field)"/>
+<text x="332" y="300" font-size="22" font-weight="bold" fill="#1f2328" text-anchor="middle">耕地</text>
+<text x="332" y="326" font-size="15" fill="#1f2328" text-anchor="middle">平坦で肥沃</text>
+</g>
+<!-- step2 -->
+<g data-step="2">
+<rect x="100" y="82" width="148" height="140" rx="8" fill="#d8c7a3"/>
+<text x="174" y="146" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">草地・裸地</text>
+<text x="174" y="172" font-size="15" fill="#1f2328" text-anchor="middle">高所・寒冷・乾燥</text>
+<rect x="100" y="232" width="148" height="140" rx="8" fill="url(#mix)"/>
+<rect x="110" y="282" width="128" height="52" rx="6" fill="#fbfaf6" fill-opacity="0.9"/>
+<text x="174" y="304" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">草地＋耕地</text>
+<text x="174" y="326" font-size="15" fill="#1f2328" text-anchor="middle">半乾燥</text>
+</g>
+<!-- step3: dense country -->
+<g data-step="3">
+<text x="446" y="80" font-size="18" font-weight="bold" fill="#e0603a">人口圧が高い国</text>
+<path d="M450,200 L520,200 L560,170 L580,170 L600,150 L620,150 L640,128 L660,128 L680,108 L700,108 L720,128 L740,150 L760,175 L780,200" fill="url(#field)" stroke="#b89a6a" stroke-width="2"/>
+<rect x="450" y="200" width="330" height="10" fill="#b89a6a"/>
+<text x="446" y="234" font-size="18" fill="#1f2328">山の上まで耕地 → 農地率 高い</text>
+</g>
+<!-- step4: sparse country -->
+<g data-step="4">
+<text x="446" y="270" font-size="18" font-weight="bold" fill="#2f6fd0">人口が希薄な国</text>
+<path d="M450,370 L520,370 L560,340 L600,318 L640,298 L680,278 L700,278 L720,298 L740,320 L760,345 L780,370 Z" fill="#86b46f" stroke="#5f8f4a" stroke-width="2"/>
+<rect x="450" y="352" width="72" height="18" fill="url(#field)"/>
+<rect x="450" y="370" width="330" height="10" fill="#b89a6a"/>
+<text x="446" y="402" font-size="18" fill="#1f2328">山は森林のまま → 農地率 低い</text>
+</g>
+<!-- step5 -->
+<g data-step="5">
+<rect x="18" y="412" width="700" height="30" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="30" y="434" font-size="18" fill="#1f2328">農地率＝耕地＋樹園地＋<tspan font-weight="bold" fill="#e0603a">牧草地</tspan> → 乾燥国も牧草地で高くなりうる</text>
+</g>
+<text x="785" y="436" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

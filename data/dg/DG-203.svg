@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">バッファ分析：施設から一定距離の外に住む人は？</text>
+<rect x="20" y="92" width="270" height="270" rx="6" fill="#ece4d4" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="20" y="80" font-size="18" font-weight="bold" fill="#1f2328">A 施設が多く散らばる</text>
+<g data-step="1">
+<circle cx="143" cy="242" r="4" fill="#1f2328"/>
+<circle cx="259" cy="219" r="4" fill="#1f2328"/>
+<circle cx="77" cy="230" r="4" fill="#1f2328"/>
+<circle cx="187" cy="299" r="4" fill="#1f2328"/>
+<circle cx="55" cy="179" r="4" fill="#1f2328"/>
+<circle cx="54" cy="303" r="4" fill="#1f2328"/>
+<circle cx="203" cy="114" r="4" fill="#1f2328"/>
+<circle cx="274" cy="341" r="4" fill="#1f2328"/>
+<circle cx="193" cy="255" r="4" fill="#1f2328"/>
+<circle cx="71" cy="108" r="4" fill="#1f2328"/>
+<circle cx="162" cy="119" r="4" fill="#1f2328"/>
+<circle cx="79" cy="164" r="4" fill="#1f2328"/>
+<circle cx="39" cy="218" r="4" fill="#1f2328"/>
+<circle cx="140" cy="311" r="4" fill="#1f2328"/>
+<circle cx="160" cy="262" r="4" fill="#1f2328"/>
+<circle cx="145" cy="172" r="4" fill="#1f2328"/>
+<circle cx="239" cy="278" r="4" fill="#1f2328"/>
+<circle cx="110" cy="160" r="4" fill="#1f2328"/>
+<circle cx="103" cy="121" r="4" fill="#1f2328"/>
+<circle cx="221" cy="202" r="4" fill="#1f2328"/>
+<circle cx="240" cy="199" r="4" fill="#1f2328"/>
+<circle cx="268" cy="312" r="4" fill="#1f2328"/>
+<circle cx="32" cy="156" r="4" fill="#1f2328"/>
+<circle cx="273" cy="202" r="4" fill="#1f2328"/>
+<circle cx="50" cy="259" r="4" fill="#1f2328"/>
+<circle cx="224" cy="170" r="4" fill="#1f2328"/>
+<circle cx="269" cy="290" r="4" fill="#1f2328"/>
+<circle cx="57" cy="119" r="4" fill="#1f2328"/>
+<circle cx="228" cy="148" r="4" fill="#1f2328"/>
+<circle cx="166" cy="212" r="4" fill="#1f2328"/>
+<circle cx="79" cy="284" r="4" fill="#1f2328"/>
+<circle cx="61" cy="208" r="4" fill="#1f2328"/>
+<circle cx="107" cy="322" r="4" fill="#1f2328"/>
+<circle cx="84" cy="201" r="4" fill="#1f2328"/>
+<circle cx="242" cy="262" r="4" fill="#1f2328"/>
+<circle cx="57" cy="347" r="4" fill="#1f2328"/>
+<circle cx="92" cy="252" r="4" fill="#1f2328"/>
+<circle cx="123" cy="215" r="4" fill="#1f2328"/>
+<circle cx="173" cy="317" r="4" fill="#1f2328"/>
+<circle cx="77" cy="142" r="4" fill="#1f2328"/>
+<circle cx="93" cy="151" r="4" fill="#1f2328"/>
+<circle cx="214" cy="335" r="4" fill="#1f2328"/>
+<circle cx="80" cy="338" r="4" fill="#1f2328"/>
+<circle cx="136" cy="130" r="4" fill="#1f2328"/>
+<circle cx="42" cy="341" r="4" fill="#1f2328"/>
+<circle cx="95" cy="307" r="4" fill="#1f2328"/>
+<circle cx="179" cy="176" r="4" fill="#1f2328"/>
+<circle cx="49" cy="160" r="4" fill="#1f2328"/>
+<circle cx="258" cy="154" r="4" fill="#1f2328"/>
+<circle cx="173" cy="136" r="4" fill="#1f2328"/>
+<circle cx="273" cy="266" r="4" fill="#1f2328"/>
+<circle cx="151" cy="284" r="4" fill="#1f2328"/>
+<circle cx="110" cy="350" r="4" fill="#1f2328"/>
+<circle cx="51" cy="238" r="4" fill="#1f2328"/>
+<circle cx="213" cy="277" r="4" fill="#1f2328"/>
+<circle cx="119" cy="273" r="4" fill="#1f2328"/>
+<circle cx="244" cy="245" r="4" fill="#1f2328"/>
+<circle cx="186" cy="198" r="4" fill="#1f2328"/>
+<circle cx="175" cy="254" r="4" fill="#1f2328"/>
+<circle cx="213" cy="247" r="4" fill="#1f2328"/>
+<circle cx="204" cy="226" r="4" fill="#1f2328"/>
+<circle cx="183" cy="330" r="4" fill="#1f2328"/>
+<circle cx="95" cy="107" r="4" fill="#1f2328"/>
+<circle cx="230" cy="329" r="4" fill="#1f2328"/>
+<circle cx="238" cy="313" r="4" fill="#1f2328"/>
+<circle cx="186" cy="225" r="4" fill="#1f2328"/>
+<circle cx="247" cy="114" r="4" fill="#1f2328"/>
+<circle cx="37" cy="137" r="4" fill="#1f2328"/>
+<circle cx="144" cy="110" r="4" fill="#1f2328"/>
+<circle cx="200" cy="153" r="4" fill="#1f2328"/>
+</g>
+<g data-step="3">
+<clipPath id="c20"><rect x="20" y="92" width="270" height="270" rx="6"/></clipPath>
+<g clip-path="url(#c20)">
+<circle cx="75" cy="152" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="180" cy="142" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="250" cy="222" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="90" cy="267" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="185" cy="252" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="130" cy="327" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="240" cy="322" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+</g></g>
+<g data-step="4">
+<circle cx="39" cy="218" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="57" cy="347" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="123" cy="215" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="42" cy="341" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="258" cy="154" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="247" cy="114" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+</g>
+<g data-step="2">
+<path d="M75,141 L85,159 L65,159 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M180,131 L190,149 L170,149 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M250,211 L260,229 L240,229 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M90,256 L100,274 L80,274 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M185,241 L195,259 L175,259 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M130,316 L140,334 L120,334 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M240,311 L250,329 L230,329 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<rect x="306" y="92" width="270" height="270" rx="6" fill="#ece4d4" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="306" y="80" font-size="18" font-weight="bold" fill="#1f2328">B 施設が少なく偏る</text>
+<g data-step="1">
+<circle cx="429" cy="242" r="4" fill="#1f2328"/>
+<circle cx="545" cy="219" r="4" fill="#1f2328"/>
+<circle cx="363" cy="230" r="4" fill="#1f2328"/>
+<circle cx="473" cy="299" r="4" fill="#1f2328"/>
+<circle cx="341" cy="179" r="4" fill="#1f2328"/>
+<circle cx="340" cy="303" r="4" fill="#1f2328"/>
+<circle cx="489" cy="114" r="4" fill="#1f2328"/>
+<circle cx="560" cy="341" r="4" fill="#1f2328"/>
+<circle cx="479" cy="255" r="4" fill="#1f2328"/>
+<circle cx="357" cy="108" r="4" fill="#1f2328"/>
+<circle cx="448" cy="119" r="4" fill="#1f2328"/>
+<circle cx="365" cy="164" r="4" fill="#1f2328"/>
+<circle cx="325" cy="218" r="4" fill="#1f2328"/>
+<circle cx="426" cy="311" r="4" fill="#1f2328"/>
+<circle cx="446" cy="262" r="4" fill="#1f2328"/>
+<circle cx="431" cy="172" r="4" fill="#1f2328"/>
+<circle cx="525" cy="278" r="4" fill="#1f2328"/>
+<circle cx="396" cy="160" r="4" fill="#1f2328"/>
+<circle cx="389" cy="121" r="4" fill="#1f2328"/>
+<circle cx="507" cy="202" r="4" fill="#1f2328"/>
+<circle cx="526" cy="199" r="4" fill="#1f2328"/>
+<circle cx="554" cy="312" r="4" fill="#1f2328"/>
+<circle cx="318" cy="156" r="4" fill="#1f2328"/>
+<circle cx="559" cy="202" r="4" fill="#1f2328"/>
+<circle cx="336" cy="259" r="4" fill="#1f2328"/>
+<circle cx="510" cy="170" r="4" fill="#1f2328"/>
+<circle cx="555" cy="290" r="4" fill="#1f2328"/>
+<circle cx="343" cy="119" r="4" fill="#1f2328"/>
+<circle cx="514" cy="148" r="4" fill="#1f2328"/>
+<circle cx="452" cy="212" r="4" fill="#1f2328"/>
+<circle cx="365" cy="284" r="4" fill="#1f2328"/>
+<circle cx="347" cy="208" r="4" fill="#1f2328"/>
+<circle cx="393" cy="322" r="4" fill="#1f2328"/>
+<circle cx="370" cy="201" r="4" fill="#1f2328"/>
+<circle cx="528" cy="262" r="4" fill="#1f2328"/>
+<circle cx="343" cy="347" r="4" fill="#1f2328"/>
+<circle cx="378" cy="252" r="4" fill="#1f2328"/>
+<circle cx="409" cy="215" r="4" fill="#1f2328"/>
+<circle cx="459" cy="317" r="4" fill="#1f2328"/>
+<circle cx="363" cy="142" r="4" fill="#1f2328"/>
+<circle cx="379" cy="151" r="4" fill="#1f2328"/>
+<circle cx="500" cy="335" r="4" fill="#1f2328"/>
+<circle cx="366" cy="338" r="4" fill="#1f2328"/>
+<circle cx="422" cy="130" r="4" fill="#1f2328"/>
+<circle cx="328" cy="341" r="4" fill="#1f2328"/>
+<circle cx="381" cy="307" r="4" fill="#1f2328"/>
+<circle cx="465" cy="176" r="4" fill="#1f2328"/>
+<circle cx="335" cy="160" r="4" fill="#1f2328"/>
+<circle cx="544" cy="154" r="4" fill="#1f2328"/>
+<circle cx="459" cy="136" r="4" fill="#1f2328"/>
+<circle cx="559" cy="266" r="4" fill="#1f2328"/>
+<circle cx="437" cy="284" r="4" fill="#1f2328"/>
+<circle cx="396" cy="350" r="4" fill="#1f2328"/>
+<circle cx="337" cy="238" r="4" fill="#1f2328"/>
+<circle cx="499" cy="277" r="4" fill="#1f2328"/>
+<circle cx="405" cy="273" r="4" fill="#1f2328"/>
+<circle cx="530" cy="245" r="4" fill="#1f2328"/>
+<circle cx="472" cy="198" r="4" fill="#1f2328"/>
+<circle cx="461" cy="254" r="4" fill="#1f2328"/>
+<circle cx="499" cy="247" r="4" fill="#1f2328"/>
+<circle cx="490" cy="226" r="4" fill="#1f2328"/>
+<circle cx="469" cy="330" r="4" fill="#1f2328"/>
+<circle cx="381" cy="107" r="4" fill="#1f2328"/>
+<circle cx="516" cy="329" r="4" fill="#1f2328"/>
+<circle cx="524" cy="313" r="4" fill="#1f2328"/>
+<circle cx="472" cy="225" r="4" fill="#1f2328"/>
+<circle cx="533" cy="114" r="4" fill="#1f2328"/>
+<circle cx="323" cy="137" r="4" fill="#1f2328"/>
+<circle cx="430" cy="110" r="4" fill="#1f2328"/>
+<circle cx="486" cy="153" r="4" fill="#1f2328"/>
+</g>
+<g data-step="3">
+<clipPath id="c306"><rect x="306" y="92" width="270" height="270" rx="6"/></clipPath>
+<g clip-path="url(#c306)">
+<circle cx="361" cy="152" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+<circle cx="411" cy="177" r="58" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/>
+</g></g>
+<g data-step="4">
+<circle cx="429" cy="242" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="545" cy="219" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="363" cy="230" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="473" cy="299" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="340" cy="303" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="489" cy="114" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="560" cy="341" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="479" cy="255" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="448" cy="119" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="325" cy="218" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="426" cy="311" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="446" cy="262" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="525" cy="278" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="507" cy="202" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="526" cy="199" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="554" cy="312" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="559" cy="202" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="336" cy="259" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="510" cy="170" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="555" cy="290" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="514" cy="148" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="365" cy="284" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="393" cy="322" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="528" cy="262" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="343" cy="347" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="378" cy="252" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="459" cy="317" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="500" cy="335" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="366" cy="338" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="328" cy="341" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="381" cy="307" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="544" cy="154" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="459" cy="136" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="559" cy="266" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="437" cy="284" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="396" cy="350" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="337" cy="238" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="499" cy="277" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="405" cy="273" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="530" cy="245" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="472" cy="198" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="461" cy="254" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="499" cy="247" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="490" cy="226" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="469" cy="330" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="516" cy="329" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="524" cy="313" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="472" cy="225" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="533" cy="114" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="430" cy="110" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+<circle cx="486" cy="153" r="6" fill="#e0603a" stroke="#1f2328" stroke-width="1"/>
+</g>
+<g data-step="2">
+<path d="M361,141 L371,159 L351,159 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M411,166 L421,184 L401,184 Z" fill="#2f6fd0" stroke="#1f2328" stroke-width="1.5"/>
+</g>
+<g data-step="3"><line x1="75" y1="152" x2="133" y2="152" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/></g>
+<g data-step="4">
+<text x="155.0" y="388" font-size="18" fill="#1f2328" text-anchor="middle">円の外に住む人：<tspan fill="#e0603a" font-weight="bold">少ない</tspan></text>
+<text x="441.0" y="388" font-size="18" fill="#1f2328" text-anchor="middle">円の外に住む人：<tspan fill="#e0603a" font-weight="bold">多い</tspan></text>
+</g>
+<g data-step="3">
+<text x="690" y="80" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">レイヤーを重ねる</text>
+<path d="M620,96 L740,96 L770,136 L600,136 Z" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<path d="M660,108 L668,122 L652,122 Z" fill="#2f6fd0"/><path d="M715,108 L723,122 L707,122 Z" fill="#2f6fd0"/>
+<text x="685" y="160" font-size="15" fill="#1f2328" text-anchor="middle">施設（点）</text>
+<path d="M620,180 L740,180 L770,220 L600,220 Z" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.5"/>
+<ellipse cx="660" cy="200" rx="26" ry="13" fill="#2f6fd0" fill-opacity="0.2" stroke="#2f6fd0" stroke-width="2"/><ellipse cx="715" cy="200" rx="26" ry="13" fill="#2f6fd0" fill-opacity="0.2" stroke="#2f6fd0" stroke-width="2"/>
+<text x="685" y="244" font-size="15" fill="#1f2328" text-anchor="middle">バッファ（円）</text>
+<path d="M620,264 L740,264 L770,304 L600,304 Z" fill="#ece4d4" stroke="#1f2328" stroke-width="1.5"/>
+<circle cx="630" cy="294" r="3" fill="#1f2328"/><circle cx="650" cy="278" r="3" fill="#1f2328"/><circle cx="672" cy="292" r="3" fill="#1f2328"/><circle cx="690" cy="276" r="3" fill="#1f2328"/><circle cx="708" cy="296" r="3" fill="#1f2328"/><circle cx="728" cy="282" r="3" fill="#1f2328"/><circle cx="748" cy="294" r="3" fill="#1f2328"/><circle cx="700" cy="286" r="3" fill="#1f2328"/>
+<text x="685" y="328" font-size="15" fill="#1f2328" text-anchor="middle">人口（点）</text>
+<path d="M786,104 V330" stroke="#1f2328" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="685" y="356" font-size="15" fill="#1f2328" text-anchor="middle">円内・円外の人口を集計</text>
+</g>
+<g data-step="1"><circle cx="30" cy="415" r="5" fill="#1f2328"/><text x="42" y="421" font-size="15" fill="#1f2328">住民（AとBは同じ分布）</text></g>
+<g data-step="2"><path d="M232,404 L241,421 L223,421 Z" fill="#2f6fd0" stroke="#1f2328"/><text x="248" y="421" font-size="15" fill="#1f2328">施設</text></g>
+<g data-step="3"><circle cx="304" cy="415" r="9" fill="#2f6fd0" fill-opacity="0.16" stroke="#2f6fd0" stroke-width="2"/><text x="318" y="421" font-size="15" fill="#1f2328">一定距離の範囲（バッファ）</text></g>
+<g data-step="4"><circle cx="530" cy="415" r="6" fill="#e0603a" stroke="#1f2328"/><text x="542" y="421" font-size="15" fill="#1f2328">円の外の住民</text></g>
+<text x="780" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

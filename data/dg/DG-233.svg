@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">衝突帯と陸上の広がる境界</text>
+<line x1="400" y1="45" x2="400" y2="345" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+<!-- step1 collision -->
+<g data-step="1">
+  <text x="205" y="64" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">衝突帯（例：ヒマラヤ）</text>
+  <path d="M20,262 L140,262 L158,222 L175,150 L190,178 L205,128 L222,168 L238,138 L255,174 L270,174 L390,174 L390,318 L300,334 L220,342 L150,322 L20,302 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <path d="M165,212 q12,-14 24,0 t24,0 t24,0 t24,0" fill="none" stroke="#b89a6a" stroke-width="2"/>
+  <path d="M160,240 q12,-14 24,0 t24,0 t24,0 t24,0 t24,0" fill="none" stroke="#b89a6a" stroke-width="2"/>
+  <line x1="30" y1="288" x2="112" y2="288" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+  <line x1="380" y1="288" x2="298" y2="288" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+  <text x="208" y="112" font-size="18" fill="#1f2328" text-anchor="middle">褶曲山脈</text>
+  <text x="330" y="162" font-size="18" fill="#1f2328" text-anchor="middle">高原</text>
+  <text x="220" y="364" font-size="15" fill="#1f2328" text-anchor="middle">地殻が厚くなる</text>
+</g>
+<!-- step2 foreland + quakes -->
+<g data-step="2">
+  <path d="M20,244 L136,244 L144,262 L20,262 z" fill="#d8c7a3" fill-opacity="0.5" stroke="#b89a6a" stroke-dasharray="4 3"/>
+  <text x="76" y="232" font-size="15" fill="#1f2328" text-anchor="middle">平野（沈降帯）</text>
+  <line x1="160" y1="310" x2="205" y2="200" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="230" y1="320" x2="262" y2="210" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="172" cy="281" r="5" fill="#e0603a"/><circle cx="190" cy="238" r="5" fill="#e0603a"/><circle cx="238" cy="292" r="5" fill="#e0603a"/><circle cx="252" cy="246" r="5" fill="#e0603a"/>
+  <text x="315" y="110" font-size="16" font-weight="bold" fill="#e0603a" text-anchor="middle">火山は少ない</text>
+</g>
+<!-- step3 rift -->
+<g data-step="3">
+  <text x="595" y="64" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">広がる境界（例：東アフリカ）</text>
+  <path d="M420,206 L535,200 L550,255 L640,255 L655,200 L770,206 L770,300 L660,300 L595,284 L530,300 L420,300 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+  <line x1="535" y1="200" x2="560" y2="295" stroke="#b89a6a" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="655" y1="200" x2="630" y2="295" stroke="#b89a6a" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M546,240 L644,240 L640,255 L550,255 z" fill="#4f8fc9"/>
+  <line x1="520" y1="272" x2="436" y2="272" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+  <line x1="670" y1="272" x2="754" y2="272" stroke="#1f2328" stroke-width="4" marker-end="url(#ak)"/>
+  <text x="595" y="192" font-size="18" fill="#1f2328" text-anchor="middle">地溝</text>
+  <text x="595" y="232" font-size="15" fill="#1f2328" text-anchor="middle">断層湖</text>
+</g>
+<!-- step4 volcanoes -->
+<g data-step="4">
+  <ellipse cx="595" cy="318" rx="60" ry="13" fill="#e0603a" opacity="0.75"/>
+  <text x="595" y="350" font-size="15" fill="#e0603a" text-anchor="middle">マグマが上昇</text>
+  <path d="M482,204 L498,162 L514,202 z" fill="#b89a6a" stroke="#e0603a" stroke-width="2"/>
+  <path d="M676,202 L692,162 L708,204 z" fill="#b89a6a" stroke="#e0603a" stroke-width="2"/>
+  <line x1="560" y1="308" x2="505" y2="210" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="630" y1="308" x2="686" y2="210" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="498" y="152" font-size="18" fill="#e0603a" text-anchor="middle">火山</text>
+  <text x="692" y="152" font-size="18" fill="#e0603a" text-anchor="middle">火山</text>
+  <text x="595" y="110" font-size="15" fill="#1f2328" text-anchor="middle">海底の境界が陸上に出たアイスランドも同じ</text>
+</g>
+<!-- step5 comparison -->
+<g data-step="5">
+  <rect x="40" y="374" width="330" height="44" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+  <text x="205" y="403" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">地震 多い ／ 火山 少ない</text>
+  <rect x="430" y="374" width="330" height="44" rx="8" fill="#fbfaf6" stroke="#e0603a" stroke-width="2"/>
+  <text x="595" y="403" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">火山 目立つ ／ 大地震は少ない</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

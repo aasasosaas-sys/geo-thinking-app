@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a94k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="a94r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="a94g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+
+<!-- 軸 -->
+<g data-step="1">
+<line x1="40" y1="40" x2="756" y2="40" stroke="#8a96a8" stroke-width="4" marker-end="url(#a94g)"/>
+<text x="400" y="30" font-size="15" text-anchor="middle" fill="#8a96a8">輸出の中心：資源そのもの → 人手で作る製品 → 技術で作る製品</text>
+<rect x="40" y="56" width="230" height="214" rx="10" fill="#d8c7a3"/>
+<text x="155" y="86" font-size="21" font-weight="bold" text-anchor="middle">資源国</text>
+<text x="155" y="109" font-size="15" text-anchor="middle">原燃料・一次産品</text>
+<text x="155" y="142" font-size="18" text-anchor="middle">原油・天然ガス</text>
+<text x="155" y="167" font-size="18" text-anchor="middle">銅鉱・ダイヤモンド</text>
+<text x="155" y="203" font-size="15" text-anchor="middle">例：ノルウェー・ロシア</text>
+<text x="155" y="224" font-size="15" text-anchor="middle">チリ・ボツワナ</text>
+<text x="155" y="257" font-size="15" text-anchor="middle" fill="#7a5a2a">※所得の高い国も低い国もある</text>
+</g>
+
+<g data-step="2">
+<rect x="285" y="56" width="230" height="214" rx="10" fill="#f2dccf"/>
+<text x="400" y="86" font-size="21" font-weight="bold" text-anchor="middle">低賃金国</text>
+<text x="400" y="109" font-size="15" text-anchor="middle">労働集約型の製品</text>
+<text x="400" y="142" font-size="18" text-anchor="middle">衣料品・はきもの</text>
+<text x="400" y="167" font-size="18" text-anchor="middle">簡単な組み立て</text>
+<text x="400" y="203" font-size="15" text-anchor="middle">例：ベトナム・スリランカ</text>
+<text x="400" y="257" font-size="15" text-anchor="middle" fill="#b5442a">安く豊富な労働力が強み</text>
+</g>
+
+<g data-step="3">
+<rect x="530" y="56" width="230" height="214" rx="10" fill="#d3e3f4"/>
+<text x="645" y="86" font-size="21" font-weight="bold" text-anchor="middle">先進工業国</text>
+<text x="645" y="109" font-size="15" text-anchor="middle">高付加価値の製品</text>
+<text x="645" y="142" font-size="18" text-anchor="middle">機械類・自動車</text>
+<text x="645" y="167" font-size="18" text-anchor="middle">医薬品・精密機器</text>
+<text x="645" y="203" font-size="15" text-anchor="middle">例：日本・ドイツ・アメリカ</text>
+<text x="645" y="257" font-size="15" text-anchor="middle" fill="#2f6fd0">研究開発・高い技術が強み</text>
+</g>
+
+<!-- 移り変わり -->
+<g data-step="4">
+<text x="40" y="304" font-size="18" font-weight="bold" fill="#e0603a">工業化すると輸出品が右へ移る</text>
+<text x="155" y="345" font-size="18" text-anchor="middle">茶・天然ゴム</text>
+<line x1="222" y1="339" x2="350" y2="339" stroke="#e0603a" stroke-width="3" marker-end="url(#a94r)"/>
+<text x="286" y="328" font-size="15" text-anchor="middle">スリランカ</text>
+<text x="400" y="345" font-size="18" text-anchor="middle">衣料品</text>
+
+<text x="155" y="385" font-size="18" text-anchor="middle">原油</text>
+<line x1="185" y1="379" x2="596" y2="379" stroke="#e0603a" stroke-width="3" marker-end="url(#a94r)"/>
+<text x="390" y="370" font-size="15" text-anchor="middle">メキシコ（外資の工場・北米との結びつき）</text>
+<text x="645" y="385" font-size="18" text-anchor="middle">機械類</text>
+
+<text x="400" y="425" font-size="18" text-anchor="middle">繊維品</text>
+<line x1="440" y1="419" x2="596" y2="419" stroke="#e0603a" stroke-width="3" marker-end="url(#a94r)"/>
+<text x="518" y="410" font-size="15" text-anchor="middle">トルコ</text>
+<text x="645" y="425" font-size="18" text-anchor="middle">機械類</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</g>
+</svg>

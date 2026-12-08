@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<!-- step1: bare slope -->
+<g data-step="1">
+  <text x="40" y="60" font-size="18" fill="#1f2328" font-weight="bold">急斜面のまま</text>
+  <path d="M40,110 L280,330 L280,360 L40,360 Z" fill="#b89a6a"/>
+  <path d="M40,110 L280,330" stroke="#86b46f" stroke-width="4"/>
+  <g stroke="#4f8fc9" stroke-width="2" marker-end="url(#ahb)">
+    <line x1="90" y1="80" x2="90" y2="130"/>
+    <line x1="140" y1="120" x2="140" y2="175"/>
+  </g>
+  <line x1="70" y1="125" x2="232" y2="272" stroke="#4f8fc9" stroke-width="5" marker-end="url(#ahb)"/>
+  <text x="225" y="115" font-size="18" fill="#1f2328" text-anchor="middle">水が流れ下る</text>
+  <text x="225" y="140" font-size="15" fill="#1f2328" text-anchor="middle">土も流されやすい</text>
+  <text x="225" y="165" font-size="15" fill="#e0603a" text-anchor="middle">→ 耕作しにくい</text>
+</g>
+<line x1="305" y1="40" x2="305" y2="360" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<!-- step2: terraces -->
+<g data-step="2">
+  <path d="M330,90 L420,90 L426,140 L510,140 L516,190 L600,190 L606,240 L690,240 L696,290 L775,290 L775,360 L330,360 Z" fill="#b89a6a"/>
+  <path d="M330,63 L775,310" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.6"/>
+  <g fill="#8fc1e3">
+    <rect x="334" y="83" width="76" height="7"/>
+    <rect x="430" y="133" width="70" height="7"/>
+    <rect x="520" y="183" width="70" height="7"/>
+    <rect x="610" y="233" width="70" height="7"/>
+    <rect x="700" y="283" width="66" height="7"/>
+  </g>
+  <g fill="#d8c7a3">
+    <rect x="410" y="80" width="10" height="10"/>
+    <rect x="500" y="130" width="10" height="10"/>
+    <rect x="590" y="180" width="10" height="10"/>
+    <rect x="680" y="230" width="10" height="10"/>
+    <rect x="766" y="280" width="9" height="10"/>
+  </g>
+  <g stroke="#86b46f" stroke-width="2.5">
+    <path d="M350,84 v-12 M370,84 v-12 M390,84 v-12 M445,134 v-12 M465,134 v-12 M485,134 v-12 M535,184 v-12 M555,184 v-12 M575,184 v-12 M625,234 v-12 M645,234 v-12 M665,234 v-12 M715,284 v-12 M735,284 v-12 M755,284 v-12"/>
+  </g>
+  <text x="440" y="60" font-size="18" fill="#1f2328" font-weight="bold">階段状に造成した水平な田</text>
+  <text x="345" y="345" font-size="15" fill="#fbfaf6">点線＝元の斜面（削る・盛る）</text>
+  <text x="762" y="248" font-size="15" fill="#1f2328" text-anchor="middle">畦</text><line x1="768" y1="254" x2="770" y2="277" stroke="#1f2328" stroke-width="1"/>
+</g>
+<!-- step3: water -->
+<g data-step="3">
+  <circle cx="352" cy="68" r="11" fill="#86b46f"/>
+  <circle cx="372" cy="62" r="12" fill="#86b46f"/>
+  <path d="M396,66 C405,72 405,78 400,82" fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ahb)"/>
+  <g fill="none" stroke="#4f8fc9" stroke-width="3" marker-end="url(#ahb)">
+    <path d="M414,78 C432,82 436,108 448,128"/>
+    <path d="M504,128 C522,132 526,158 538,178"/>
+    <path d="M594,178 C612,182 616,208 628,228"/>
+    <path d="M684,228 C702,232 706,258 718,278"/>
+  </g>
+  <text x="550" y="110" font-size="18" fill="#2f6fd0" font-weight="bold">水路：上の田から下の田へ</text>
+  <text x="550" y="133" font-size="15" fill="#2f6fd0">水をためて順に落とす</text>
+  <text x="335" y="40" font-size="15" fill="#1f2328">水源の森</text>
+</g>
+<!-- step4: heritage -->
+<g data-step="4">
+  <rect x="30" y="372" width="680" height="62" rx="10" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+  <text x="370" y="398" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">伝統的な農法を続ける → 景観が保たれる → 世界遺産</text>
+  <text x="370" y="423" font-size="15" fill="#1f2328" text-anchor="middle">例：フィリピンや中国（紅河）の棚田、ポルトガル（ドウロ川）のブドウ段々畑</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

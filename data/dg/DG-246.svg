@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">地形は「つくる力」と「ならす力」の綱引き</text>
+<!-- base landscape -->
+<rect x="24" y="300" width="406" height="70" fill="#b89a6a"/>
+<rect x="336" y="282" width="94" height="18" fill="#8fc1e3"/>
+<path d="M44,300 L120,230 L170,150 L200,122 L230,150 L290,240 L336,290 L336,300 Z" fill="#d8c7a3" stroke="#1f2328" stroke-width="1.5"/>
+<!-- step1 internal -->
+<g data-step="1">
+<line x1="150" y1="362" x2="150" y2="312" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="200" y1="362" x2="200" y2="312" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<line x1="250" y1="362" x2="250" y2="312" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="24" y="396" font-size="18" font-weight="bold" fill="#e0603a">内的営力：隆起・火山・地震</text>
+<text x="290" y="396" font-size="15" fill="#e0603a">→ 起伏を大きく</text>
+</g>
+<!-- step2 external -->
+<g data-step="2">
+<path d="M214,140 Q250,190 280,232 Q306,266 332,284" fill="none" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+<path d="M186,140 Q150,190 110,240" fill="none" stroke="#2f6fd0" stroke-width="3.5" marker-end="url(#ab)"/>
+<path d="M340,300 L430,300 L430,290 Q380,288 340,296 Z" fill="#4f8fc9"/>
+<g stroke="#2f6fd0" stroke-width="2" stroke-dasharray="3 3"><line x1="206" y1="108" x2="212" y2="100"/><line x1="194" y1="108" x2="188" y2="100"/><line x1="200" y1="106" x2="200" y2="96"/></g>
+<text x="24" y="78" font-size="18" font-weight="bold" fill="#2f6fd0">外的営力：風化・侵食・運搬・堆積</text>
+<text x="24" y="100" font-size="15" fill="#2f6fd0">→ 起伏を小さく</text>
+<text x="224" y="110" font-size="15" fill="#1f2328">風化</text>
+<text x="300" y="214" font-size="15" fill="#1f2328">侵食・運搬</text>
+<text x="390" y="270" font-size="15" fill="#1f2328" text-anchor="middle">海に堆積</text>
+</g>
+<!-- step3 balance -->
+<g data-step="3">
+<text x="24" y="424" font-size="18" fill="#1f2328">どちらが強いかで、山は高くも低くもなる</text>
+</g>
+<!-- step4 scale chart -->
+<g data-step="4">
+<line x1="444" y1="56" x2="444" y2="436" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<text x="460" y="78" font-size="18" font-weight="bold" fill="#1f2328">地形の大きさと形成の時間</text>
+<line x1="490" y1="380" x2="770" y2="380" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="490" y1="380" x2="490" y2="100" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="770" y="404" font-size="15" fill="#1f2328" text-anchor="end">空間の大きさ（大）</text>
+<text x="500" y="112" font-size="15" fill="#1f2328">時間（長）</text>
+<line x1="520" y1="368" x2="752" y2="128" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<ellipse cx="545" cy="345" rx="14" ry="8" fill="#86b46f"/>
+<text x="568" y="351" font-size="18" fill="#1f2328">自然堤防</text>
+<text x="568" y="370" font-size="15" fill="#1f2328">洪水のたびに積もる</text>
+<ellipse cx="628" cy="262" rx="28" ry="16" fill="#d8c7a3" stroke="#1f2328"/>
+<text x="664" y="268" font-size="18" fill="#1f2328">海岸段丘</text>
+<ellipse cx="690" cy="170" rx="46" ry="28" fill="#b89a6a" stroke="#1f2328"/>
+<text x="690" y="132" font-size="18" fill="#1f2328" text-anchor="middle">構造平野</text>
+</g>
+<text x="790" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

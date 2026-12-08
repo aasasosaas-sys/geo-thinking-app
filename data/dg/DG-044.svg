@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2328">左右対称グラフと貿易収支指数の読み方</text>
+
+<g data-step="1">
+  <text x="300" y="70" text-anchor="end" font-size="18" font-weight="bold" fill="#8a6a3a">← 輸入</text>
+  <text x="340" y="70" font-size="18" font-weight="bold" fill="#2f6fd0">輸出 →</text>
+  <text x="30" y="70" font-size="15" fill="#8a96a8">数値は架空の例</text>
+  <line x1="320" y1="80" x2="320" y2="212" stroke="#1f2328" stroke-width="2"/>
+  <text x="85" y="106" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">A国</text>
+  <rect x="232" y="88" width="88" height="26" fill="#b89a6a"/>
+  <rect x="320" y="88" width="132" height="26" fill="#4f8fc9"/>
+  <text x="226" y="107" text-anchor="end" font-size="15" fill="#1f2328">80</text>
+  <text x="458" y="107" font-size="15" fill="#1f2328">120</text>
+  <text x="85" y="151" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">B国</text>
+  <rect x="155" y="133" width="165" height="26" fill="#b89a6a"/>
+  <rect x="320" y="133" width="55" height="26" fill="#4f8fc9"/>
+  <text x="149" y="152" text-anchor="end" font-size="15" fill="#1f2328">150</text>
+  <text x="381" y="152" font-size="15" fill="#1f2328">50</text>
+  <text x="85" y="196" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2328">C国</text>
+  <rect x="309" y="178" width="11" height="26" fill="#b89a6a"/>
+  <rect x="320" y="178" width="176" height="26" fill="#4f8fc9"/>
+  <text x="303" y="197" text-anchor="end" font-size="15" fill="#1f2328">10</text>
+  <text x="502" y="197" font-size="15" fill="#1f2328">160</text>
+</g>
+
+<g data-step="2">
+  <text x="560" y="107" font-size="18" fill="#1f2328">右が長い → <tspan font-weight="bold">黒字</tspan></text>
+  <text x="560" y="152" font-size="18" fill="#1f2328">左が長い → <tspan font-weight="bold" fill="#e0603a">赤字</tspan></text>
+  <text x="560" y="197" font-size="18" fill="#1f2328">右が長い → <tspan font-weight="bold">黒字</tspan></text>
+</g>
+
+<g data-step="3">
+  <rect x="80" y="226" width="640" height="68" rx="10" fill="#fff" stroke="#8a96a8" stroke-width="1.5"/>
+  <text x="400" y="254" text-anchor="middle" font-size="19" font-weight="bold" fill="#1f2328">貿易収支指数 ＝（輸出 − 輸入）÷（輸出 ＋ 輸入）× 100</text>
+  <text x="400" y="282" text-anchor="middle" font-size="16" fill="#1f2328">A国：（120 − 80）÷（120 ＋ 80）× 100 ＝ ＋20</text>
+</g>
+
+<g data-step="4">
+  <line x1="100" y1="345" x2="700" y2="345" stroke="#1f2328" stroke-width="2"/>
+  <line x1="100" y1="337" x2="100" y2="353" stroke="#1f2328" stroke-width="2"/>
+  <line x1="250" y1="339" x2="250" y2="351" stroke="#1f2328" stroke-width="1.5"/>
+  <line x1="400" y1="335" x2="400" y2="355" stroke="#1f2328" stroke-width="2.5"/>
+  <line x1="550" y1="339" x2="550" y2="351" stroke="#1f2328" stroke-width="1.5"/>
+  <line x1="700" y1="337" x2="700" y2="353" stroke="#1f2328" stroke-width="2"/>
+  <text x="100" y="373" text-anchor="middle" font-size="15" fill="#1f2328">−100</text>
+  <text x="250" y="373" text-anchor="middle" font-size="15" fill="#1f2328">−50</text>
+  <text x="400" y="373" text-anchor="middle" font-size="15" fill="#1f2328">0</text>
+  <text x="550" y="373" text-anchor="middle" font-size="15" fill="#1f2328">＋50</text>
+  <text x="700" y="373" text-anchor="middle" font-size="15" fill="#1f2328">＋100</text>
+  <circle cx="460" cy="345" r="8" fill="#1f2328"/>
+  <text x="460" y="327" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2328">A ＋20</text>
+  <circle cx="250" cy="345" r="8" fill="#e0603a"/>
+  <text x="250" y="327" text-anchor="middle" font-size="16" font-weight="bold" fill="#e0603a">B −50</text>
+  <circle cx="664" cy="345" r="8" fill="#1f2328"/>
+  <text x="664" y="327" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2328">C ＋88</text>
+  <text x="100" y="398" font-size="16" fill="#e0603a">← 赤字（輸入が多い）</text>
+  <text x="700" y="398" text-anchor="end" font-size="16" fill="#1f2328">黒字（輸出が多い）→</text>
+</g>
+
+<g data-step="5">
+  <line x1="385" y1="420" x2="140" y2="420" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="415" y1="420" x2="660" y2="420" stroke="#e0603a" stroke-width="3" marker-end="url(#ar)"/>
+  <rect x="290" y="408" width="220" height="26" fill="#fbfaf6"/>
+  <text x="400" y="427" text-anchor="middle" font-size="16" font-weight="bold" fill="#e0603a">0から遠いほど偏りが強い</text>
+</g>
+<text x="785" y="444" text-anchor="end" font-size="15" fill="#8a96a8">模式図</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<g id="tuber"><ellipse cx="0" cy="0" rx="13" ry="9" fill="#b89a6a" stroke="#8b7048" stroke-width="1.2"/><path d="M0,-8 C-6,-20 -14,-22 -18,-20 M0,-8 C4,-22 12,-24 16,-20" fill="none" stroke="#86b46f" stroke-width="3"/></g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">太平洋の熱帯の島国：主食と食文化の変化</text>
+
+<!-- base: island on sea -->
+<path d="M24,214 Q120,206 220,214 T420,214 T620,214 T776,214 L776,236 L24,236 Z" fill="#8fc1e3"/>
+<path d="M70,214 Q90,170 160,162 Q260,154 330,172 Q370,190 380,214 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<g stroke="#8b7048" stroke-width="4" fill="none"><path d="M130,166 Q126,140 134,118"/><path d="M330,174 Q336,150 328,128"/></g>
+<g fill="#86b46f"><path d="M134,118 q-22,-2 -30,12 q16,-10 30,-12 q-8,-18 -24,-20 q18,4 24,20 q10,-16 28,-14 q-18,2 -28,14 q22,0 28,14 q-12,-12 -28,-14 z"/><path d="M328,128 q-22,-2 -30,12 q16,-10 30,-12 q-8,-18 -24,-20 q18,4 24,20 q10,-16 28,-14 q-18,2 -28,14 q22,0 28,14 q-12,-12 -28,-14 z"/></g>
+<text x="225" y="258" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">熱帯の島国</text>
+
+<!-- step1: traditional tubers -->
+<g data-step="1">
+<use href="#tuber" x="190" y="190"/><use href="#tuber" x="232" y="186"/><use href="#tuber" x="274" y="190"/>
+<text x="400" y="80" font-size="18" font-weight="bold" fill="#1f2328">伝統的な主食＝イモ類</text>
+<text x="400" y="106" font-size="18" fill="#1f2328">タロイモ・ヤムイモ・キャッサバ</text>
+<line x1="396" y1="114" x2="290" y2="178" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+
+<!-- step2: imported wheat and rice -->
+<g data-step="2">
+<path d="M600,212 L700,212 L688,230 L612,230 Z" fill="#8a96a8"/>
+<rect x="618" y="190" width="30" height="22" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="652" y="190" width="30" height="22" fill="#fbfaf6" stroke="#1f2328" stroke-width="1.2"/>
+<text x="633" y="207" font-size="15" fill="#1f2328" text-anchor="middle">麦</text>
+<text x="667" y="207" font-size="15" fill="#1f2328" text-anchor="middle">米</text>
+<path d="M592,196 C520,170 460,170 394,190" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ao)"/>
+<text x="560" y="150" font-size="18" font-weight="bold" fill="#e0603a">輸入の小麦・米</text>
+<text x="560" y="174" font-size="15" fill="#1f2328">パン・米の消費が広がる</text>
+</g>
+
+<!-- lower: India -> Fiji -->
+<line x1="24" y1="282" x2="776" y2="282" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4"/>
+<g data-step="3">
+<path d="M40,326 L130,314 L150,348 L118,404 L96,416 L74,376 L44,356 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="164" y="342" font-size="18" font-weight="bold" fill="#1f2328">インド</text>
+<path d="M640,394 Q668,376 700,386 Q714,404 686,414 Q652,416 640,394 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="676" y="440" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">フィジー</text>
+<path d="M160,372 C300,424 480,428 630,398" fill="none" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="230" y="312" font-size="18" font-weight="bold" fill="#2f6fd0">植民地期（英領）に移住</text>
+<text x="230" y="336" font-size="15" fill="#1f2328">サトウキビ農園の契約労働者として</text>
+</g>
+<g data-step="4">
+<rect x="566" y="290" width="210" height="84" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="671" y="314" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">インド系住民が定着</text>
+<text x="671" y="338" font-size="15" fill="#1f2328" text-anchor="middle">人口の大きな割合に</text>
+<text x="671" y="362" font-size="15" fill="#1f2328" text-anchor="middle">米食などの食文化をもたらす</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

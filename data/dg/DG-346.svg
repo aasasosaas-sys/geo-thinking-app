@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">ケッペンの気候区分：判定の順序</text>
+
+<!-- step1: E -->
+<g data-step="1">
+<rect x="30" y="60" width="300" height="44" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="180" y="88" font-size="18" fill="#1f2328" text-anchor="middle">最暖月の平均気温が10℃未満？</text>
+<line x1="330" y1="82" x2="383" y2="82" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="356" y="74" font-size="15" fill="#1f2328" text-anchor="middle">はい</text>
+<rect x="385" y="55" width="210" height="54" rx="8" fill="#e6eef9" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="397" y="79" font-size="18" font-weight="bold" fill="#2f6fd0">E　寒帯（樹木なし）</text>
+<text x="397" y="100" font-size="15" fill="#1f2328">ET・EF　例：バロー</text>
+</g>
+
+<!-- step2: B -->
+<g data-step="2">
+<line x1="180" y1="104" x2="180" y2="128" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="122" font-size="15" fill="#8a96a8">いいえ</text>
+<rect x="30" y="130" width="300" height="44" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="180" y="158" font-size="18" fill="#1f2328" text-anchor="middle">年降水量が乾燥限界未満？</text>
+<line x1="330" y1="152" x2="383" y2="152" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="356" y="144" font-size="15" fill="#1f2328" text-anchor="middle">はい</text>
+<rect x="385" y="125" width="210" height="54" rx="8" fill="#f6ead6" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="397" y="149" font-size="18" font-weight="bold" fill="#8a6a35">B　乾燥帯（樹木なし）</text>
+<text x="397" y="170" font-size="15" fill="#1f2328">BW・BS　例：カイロ</text>
+</g>
+
+<!-- step3: A -->
+<g data-step="3">
+<line x1="180" y1="174" x2="180" y2="198" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="192" font-size="15" fill="#8a96a8">いいえ</text>
+<rect x="30" y="200" width="300" height="44" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="180" y="228" font-size="18" fill="#1f2328" text-anchor="middle">最寒月の平均気温が18℃以上？</text>
+<line x1="330" y1="222" x2="383" y2="222" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="356" y="214" font-size="15" fill="#1f2328" text-anchor="middle">はい</text>
+<rect x="385" y="195" width="210" height="54" rx="8" fill="#fbe3da" stroke="#e0603a" stroke-width="1.5"/>
+<text x="397" y="219" font-size="18" font-weight="bold" fill="#c4461f">A　熱帯</text>
+<text x="397" y="240" font-size="15" fill="#1f2328">例：シンガポール</text>
+</g>
+
+<!-- step4: C / D -->
+<g data-step="4">
+<line x1="180" y1="244" x2="180" y2="268" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="262" font-size="15" fill="#8a96a8">いいえ</text>
+<rect x="30" y="270" width="300" height="44" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="180" y="298" font-size="18" fill="#1f2328" text-anchor="middle">最寒月の平均気温が−3℃以上？</text>
+<line x1="330" y1="292" x2="383" y2="292" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="356" y="284" font-size="15" fill="#1f2328" text-anchor="middle">はい</text>
+<rect x="385" y="265" width="210" height="54" rx="8" fill="#e5f0dd" stroke="#86b46f" stroke-width="1.5"/>
+<text x="397" y="289" font-size="18" font-weight="bold" fill="#4d7a37">C　温帯</text>
+<text x="397" y="310" font-size="15" fill="#1f2328">例：ローマ・東京・ロンドン</text>
+<path d="M180,314 L180,362 L383,362" fill="none" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="190" y="340" font-size="15" fill="#8a96a8">いいえ</text>
+<rect x="385" y="335" width="210" height="54" rx="8" fill="#e8ecf2" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="397" y="359" font-size="18" font-weight="bold" fill="#1f2328">D　亜寒帯（冷帯）</text>
+<text x="397" y="380" font-size="15" fill="#1f2328">例：モスクワ</text>
+</g>
+
+<!-- step5: second letter -->
+<g data-step="5">
+<rect x="610" y="55" width="175" height="194" rx="8" fill="#ffffff" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="622" y="80" font-size="18" font-weight="bold" fill="#1f2328">2文字目＝降水</text>
+<text x="622" y="110" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#2f6fd0">f</tspan>　年中湿潤</text>
+<text x="622" y="138" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#2f6fd0">s</tspan>　夏に乾燥</text>
+<text x="622" y="166" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#2f6fd0">w</tspan>　冬に乾燥</text>
+<text x="622" y="194" font-size="15" fill="#1f2328">A・C・Dに付く</text>
+<text x="622" y="216" font-size="15" fill="#1f2328">（Aには m もある）</text>
+<text x="622" y="238" font-size="15" fill="#1f2328">例：ローマ＝Cs</text>
+</g>
+
+<!-- step6: third letter -->
+<g data-step="6">
+<rect x="610" y="265" width="175" height="136" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="622" y="290" font-size="18" font-weight="bold" fill="#1f2328">3文字目＝暑さ</text>
+<text x="622" y="318" font-size="15" fill="#1f2328"><tspan font-size="18" font-weight="bold" fill="#e0603a">a</tspan>　最暖月22℃以上</text>
+<text x="622" y="344" font-size="15" fill="#1f2328"><tspan font-size="18" font-weight="bold" fill="#e0603a">b</tspan>　最暖月22℃未満</text>
+<text x="622" y="370" font-size="15" fill="#1f2328">例：東京＝Cfa</text>
+<text x="622" y="388" font-size="15" fill="#1f2328">　　ロンドン＝Cfb</text>
+</g>
+
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

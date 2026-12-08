@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<clipPath id="cs"><path d="M300,220 Q382,202 398,116 L422,116 Q438,202 520,220 Z"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">火山の形とマグマの粘り気</text>
+<line x1="20" y1="220" x2="780" y2="220" stroke="#b89a6a" stroke-width="2"/>
+<g data-step="1">
+<path d="M30,220 C90,190 125,174 150,172 C175,174 210,190 270,220 Z" fill="#8a7560"/>
+<path d="M150,172 C175,174 205,188 250,212" fill="none" stroke="#c0504d" stroke-width="3"/>
+<path d="M150,172 C125,174 95,188 50,212" fill="none" stroke="#c0504d" stroke-width="3"/>
+<text x="150" y="156" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">楯状火山</text>
+<text x="150" y="244" font-size="15" fill="#1f2328" text-anchor="middle">ハワイ島の火山</text>
+<line x1="40" y1="266" x2="760" y2="266" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<text x="400" y="292" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">マグマの粘り気</text>
+<text x="40" y="292" font-size="15" fill="#1f2328">小：溶岩が流れやすい</text>
+<text x="760" y="292" font-size="15" fill="#1f2328" text-anchor="end">大：爆発的に噴火</text>
+</g>
+<line x1="20" y1="308" x2="780" y2="308" stroke="#8a96a8" stroke-width="1"/>
+<g data-step="2">
+<text x="30" y="334" font-size="18" fill="#1f2328"><tspan font-weight="bold">溶岩台地</tspan><tspan font-size="15">（デカン高原）</tspan></text>
+<text x="30" y="356" font-size="15" fill="#1f2328">割れ目から大量の溶岩が流出</text>
+<rect x="40" y="382" width="240" height="12" fill="#8a7560"/>
+<rect x="40" y="394" width="240" height="12" fill="#a08a72"/>
+<rect x="40" y="406" width="240" height="12" fill="#8a7560"/>
+<rect x="40" y="418" width="240" height="12" fill="#a08a72"/>
+<g stroke="#c0504d" stroke-width="2.5"><line x1="110" y1="430" x2="110" y2="382"/><line x1="200" y1="430" x2="200" y2="382"/></g>
+<rect x="40" y="378" width="240" height="5" fill="#c0504d"/>
+</g>
+<g data-step="3">
+<path d="M300,220 Q382,202 398,116 L422,116 Q438,202 520,220 Z" fill="#8a7560"/>
+<g clip-path="url(#cs)"><path d="M290,100 Q410,60 530,100" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,114 Q410,74 530,114" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,128 Q410,88 530,128" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,142 Q410,102 530,142" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,156 Q410,116 530,156" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,170 Q410,130 530,170" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,184 Q410,144 530,184" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,198 Q410,158 530,198" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,212 Q410,172 530,212" fill="none" stroke="#c9b48a" stroke-width="5"/><path d="M290,226 Q410,186 530,226" fill="none" stroke="#c9b48a" stroke-width="5"/></g>
+<rect x="407" y="116" width="6" height="104" fill="#c0504d"/>
+<text x="410" y="102" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">成層火山</text>
+<text x="410" y="244" font-size="15" fill="#1f2328" text-anchor="middle">富士山</text>
+<line x1="476" y1="150" x2="440" y2="176" stroke="#1f2328" stroke-width="1.2"/>
+<text x="480" y="148" font-size="15" fill="#1f2328">溶岩と火山灰が</text>
+<text x="480" y="166" font-size="15" fill="#1f2328">交互に積もる</text>
+</g>
+<g data-step="4">
+<path d="M590,220 C593,160 610,140 630,140 C650,140 667,160 670,220 Z" fill="#8a7560"/>
+<path d="M600,212 C603,170 615,154 630,154 C645,154 657,170 660,212" fill="none" stroke="#a08a72" stroke-width="3"/>
+<text x="630" y="126" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">溶岩ドーム</text>
+<text x="630" y="244" font-size="15" fill="#1f2328" text-anchor="middle">昭和新山・雲仙普賢岳</text>
+<path d="M668,186 Q700,205 762,212" fill="none" stroke="#8a96a8" stroke-width="7" marker-end="url(#ag)"/>
+<text x="716" y="184" font-size="18" fill="#1f2328">火砕流</text>
+</g>
+<g data-step="5">
+<text x="330" y="334" font-size="18" font-weight="bold" fill="#1f2328">カルデラのでき方</text>
+<text x="400" y="358" font-size="15" fill="#1f2328" text-anchor="middle">①火山の下にマグマ</text>
+<rect x="340" y="400" width="120" height="30" fill="#d8c7a3"/>
+<path d="M350,400 L392,364 L408,364 L450,400 Z" fill="#8a7560"/>
+<ellipse cx="400" cy="416" rx="34" ry="9" fill="#c0504d"/>
+<line x1="465" y1="400" x2="485" y2="400" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="550" y="358" font-size="15" fill="#1f2328" text-anchor="middle">②大噴火で空になる</text>
+<rect x="490" y="400" width="120" height="30" fill="#d8c7a3"/>
+<path d="M500,400 L542,370 L558,370 L600,400 Z" fill="#8a7560"/>
+<ellipse cx="550" cy="416" rx="34" ry="9" fill="#fbfaf6" stroke="#c0504d" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M550,368 L550,372" stroke="#8a96a8"/>
+<ellipse cx="540" cy="374" rx="12" ry="5" fill="#8a96a8"/><ellipse cx="562" cy="372" rx="10" ry="5" fill="#8a96a8"/>
+<line x1="615" y1="400" x2="635" y2="400" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="690" y="358" font-size="15" fill="#1f2328" text-anchor="middle">③陥没→カルデラ</text>
+<rect x="640" y="400" width="120" height="30" fill="#d8c7a3"/>
+<path d="M645,400 L664,374 L672,374 L680,394 L700,394 L708,374 L716,374 L735,400 Z" fill="#8a7560"/>
+<path d="M674,386 L706,386 L702,394 L678,394 Z" fill="#8fc1e3"/>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

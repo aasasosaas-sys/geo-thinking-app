@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">都市を機能で分類する</text>
+
+<!-- step1: tree -->
+<g data-step="1">
+<rect x="20" y="194" width="88" height="62" rx="8" fill="#1f2328"/>
+<text x="64" y="220" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">都市の</text>
+<text x="64" y="244" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">機能</text>
+<g fill="none" stroke="#8a96a8" stroke-width="2">
+<path d="M108,225 H124"/><path d="M124,72 V372"/>
+<path d="M124,72 H140"/><path d="M124,120 H140"/><path d="M124,168 H140"/><path d="M124,220 H140"/><path d="M124,268 H140"/><path d="M124,320 H140"/><path d="M124,372 H140"/>
+</g>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.5">
+<rect x="140" y="54" width="112" height="36" rx="6"/><rect x="140" y="102" width="112" height="36" rx="6"/><rect x="140" y="150" width="112" height="36" rx="6"/><rect x="140" y="202" width="112" height="36" rx="6"/><rect x="140" y="250" width="112" height="36" rx="6"/><rect x="140" y="302" width="112" height="36" rx="6"/><rect x="140" y="354" width="112" height="36" rx="6"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="196" y="78">鉱工業</text><text x="196" y="126">港湾・交通</text><text x="196" y="174">商業</text><text x="196" y="226">学術</text><text x="196" y="274">宗教</text><text x="196" y="326">観光</text><text x="196" y="378">政治</text>
+</g>
+<text x="24" y="420" font-size="15" fill="#1f2328">なぜそこに都市ができ、</text>
+<text x="24" y="440" font-size="15" fill="#1f2328">何で人を集めるか</text>
+</g>
+
+<!-- step2: canals -->
+<g data-step="2">
+<rect x="140" y="102" width="112" height="36" rx="6" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="252" y1="120" x2="290" y2="120" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="290" y="48" width="490" height="134" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="302" y="70" font-size="18" font-weight="bold" fill="#1f2328">交通の要地：2つの海を結ぶ運河</text>
+<!-- Suez -->
+<rect x="302" y="80" width="226" height="28" fill="#8fc1e3"/>
+<rect x="302" y="108" width="226" height="40" fill="#d8c7a3"/>
+<rect x="302" y="148" width="226" height="28" fill="#8fc1e3"/>
+<rect x="356" y="106" width="8" height="44" fill="#4f8fc9"/>
+<line x1="344" y1="112" x2="344" y2="144" stroke="#2f6fd0" stroke-width="2.5" marker-start="url(#ab)" marker-end="url(#ab)"/>
+<text x="415" y="100" font-size="15" fill="#1f2328" text-anchor="middle">地中海</text>
+<text x="415" y="168" font-size="15" fill="#1f2328" text-anchor="middle">紅海</text>
+<text x="378" y="135" font-size="18" font-weight="bold" fill="#1f2328">スエズ運河</text>
+<!-- Panama -->
+<rect x="542" y="80" width="226" height="28" fill="#8fc1e3"/>
+<rect x="542" y="108" width="226" height="40" fill="#d8c7a3"/>
+<rect x="542" y="148" width="226" height="28" fill="#8fc1e3"/>
+<rect x="596" y="106" width="8" height="44" fill="#4f8fc9"/>
+<line x1="584" y1="112" x2="584" y2="144" stroke="#2f6fd0" stroke-width="2.5" marker-start="url(#ab)" marker-end="url(#ab)"/>
+<text x="655" y="100" font-size="15" fill="#1f2328" text-anchor="middle">大西洋（カリブ海）</text>
+<text x="655" y="168" font-size="15" fill="#1f2328" text-anchor="middle">太平洋</text>
+<text x="618" y="135" font-size="18" font-weight="bold" fill="#1f2328">パナマ運河</text>
+</g>
+
+<!-- step3: academic / religious -->
+<g data-step="3">
+<rect x="140" y="202" width="112" height="36" rx="6" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<rect x="140" y="250" width="112" height="36" rx="6" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="252" y1="220" x2="290" y2="220" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="252" y1="268" x2="290" y2="268" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="290" y="194" width="240" height="108" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="540" y="194" width="240" height="108" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<!-- university icon -->
+<g fill="#8a96a8" transform="translate(0,-6)"><path d="M302,236 L326,222 L350,236 Z"/><rect x="306" y="238" width="5" height="20"/><rect x="316" y="238" width="5" height="20"/><rect x="331" y="238" width="5" height="20"/><rect x="341" y="238" width="5" height="20"/><rect x="302" y="258" width="48" height="5"/></g>
+<text x="360" y="220" font-size="18" font-weight="bold" fill="#1f2328">学術都市</text>
+<text x="360" y="246" font-size="15" fill="#1f2328">ケンブリッジ（英）</text>
+<text x="360" y="268" font-size="15" fill="#1f2328">ハイデルベルク（独）</text>
+<text x="302" y="292" font-size="15" fill="#1f2328">大学を中心に発達</text>
+<!-- cathedral icon -->
+<g fill="#8a96a8" transform="translate(0,-6)"><path d="M556,262 L556,236 L562,214 L568,236 L568,262 Z"/><path d="M582,262 L582,236 L588,214 L594,236 L594,262 Z"/><rect x="566" y="242" width="18" height="20"/></g>
+<text x="608" y="220" font-size="18" font-weight="bold" fill="#1f2328">宗教都市</text>
+<text x="608" y="246" font-size="15" fill="#1f2328">ケルン（独）</text>
+<text x="608" y="268" font-size="15" fill="#1f2328">バルセロナ（西）</text>
+<text x="552" y="292" font-size="15" fill="#1f2328">大聖堂が人を集める</text>
+</g>
+
+<!-- step4: Strasbourg -->
+<g data-step="4">
+<rect x="140" y="354" width="112" height="36" rx="6" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="252" y1="372" x2="290" y2="372" stroke="#e0603a" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="290" y="314" width="490" height="110" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="300" y="324" width="80" height="90" fill="#d8c7a3"/>
+<rect x="380" y="324" width="80" height="90" fill="#e8dcc0"/>
+<path d="M386,324 C378,348 392,370 382,392 C378,402 384,410 382,414" fill="none" stroke="#4f8fc9" stroke-width="5"/>
+<circle cx="368" cy="366" r="7" fill="#e0603a"/>
+<text x="306" y="344" font-size="15" fill="#1f2328">フランス</text>
+<text x="396" y="344" font-size="15" fill="#1f2328">ドイツ</text>
+<text x="396" y="404" font-size="15" fill="#2f6fd0">ライン川</text>
+<text x="474" y="342" font-size="18" font-weight="bold" fill="#e0603a">ストラスブール</text>
+<text x="474" y="366" font-size="15" fill="#1f2328">アルザスの中心。独仏の間で</text>
+<text x="474" y="386" font-size="15" fill="#1f2328">帰属が何度も変わった</text>
+<text x="474" y="410" font-size="15" font-weight="bold" fill="#1f2328">→ 欧州議会など国際機関</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

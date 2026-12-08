@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">土砂災害の3タイプ：斜面の傾きと水で見分ける</text>
+<line x1="272" y1="64" x2="272" y2="310" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<line x1="528" y1="64" x2="528" y2="310" stroke="#8a96a8" stroke-dasharray="4 4"/>
+<!-- step1: cliff failure -->
+<g data-step="1">
+<text x="30" y="82" font-size="20" font-weight="bold" fill="#1f2328">崖崩れ</text>
+<text x="30" y="104" font-size="15" fill="#1f2328">急斜面が突然崩れる</text>
+<polygon points="30,130 110,130 160,280 30,280" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M118,152 Q140,190 140,222" fill="none" stroke="#b89a6a" stroke-width="2" stroke-dasharray="5 3"/>
+<polygon points="150,236 168,262 190,280 160,280" fill="#b89a6a"/>
+<circle cx="182" cy="270" r="6" fill="#b89a6a"/>
+<line x1="130" y1="170" x2="160" y2="238" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<rect x="215" y="262" width="28" height="18" fill="#8a96a8"/><polygon points="211,262 229,248 247,262" fill="#8a96a8"/>
+<line x1="20" y1="280" x2="268" y2="280" stroke="#b89a6a" stroke-width="2"/><rect x="194" y="244" width="9" height="36" fill="#1f2328"/>
+<text x="30" y="304" font-size="17" fill="#2f6fd0">対策：擁壁・のり面保護</text>
+</g>
+<!-- step2: landslide -->
+<g data-step="2">
+<text x="286" y="82" font-size="20" font-weight="bold" fill="#1f2328">地すべり</text>
+<text x="286" y="104" font-size="15" fill="#1f2328">緩斜面の土塊がまとまって滑る</text>
+<polygon points="282,150 360,150 520,243 520,280 282,280" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<path d="M372,157 Q404,236 520,250 L520,243 Z" fill="#b89a6a" fill-opacity="0.6"/>
+<path d="M372,157 Q404,236 520,250" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="398" y1="158" x2="470" y2="200" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<line x1="432" y1="190" x2="436" y2="262" stroke="#1f2328" stroke-width="3"/>
+<line x1="470" y1="212" x2="474" y2="268" stroke="#1f2328" stroke-width="3"/>
+<text x="300" y="262" font-size="15" fill="#2f6fd0">すべり面</text>
+<text x="286" y="304" font-size="17" fill="#2f6fd0">対策：排水・杭</text>
+</g>
+<!-- step3: debris flow -->
+<g data-step="3">
+<text x="542" y="82" font-size="20" font-weight="bold" fill="#1f2328">土石流</text>
+<text x="542" y="104" font-size="15" fill="#1f2328">谷を土砂と水が一気に流下</text>
+<path d="M538,122 Q600,214 780,262 L780,280 L538,280 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<polygon points="566,148 629,192 697,222 772,248 772,260 697,235 629,203 576,165" fill="#b89a6a"/>
+<circle cx="700" cy="224" r="7" fill="#8a96a8"/><circle cx="728" cy="236" r="5" fill="#8a96a8"/><circle cx="672" cy="212" r="5" fill="#8a96a8"/>
+<line x1="565" y1="126" x2="614" y2="172" stroke="#e0603a" stroke-width="3.5" marker-end="url(#ao)"/>
+<rect x="640" y="182" width="12" height="30" fill="#1f2328"/>
+<text x="542" y="304" font-size="17" fill="#2f6fd0">対策：砂防堰堤</text>
+
+</g>
+<!-- step4: calendar rain/snowmelt -->
+<g data-step="4" font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="175" y="340">1</text><text x="225" y="340">2</text><text x="275" y="340">3</text><text x="325" y="340">4</text><text x="375" y="340">5</text><text x="425" y="340">6</text><text x="475" y="340">7</text><text x="525" y="340">8</text><text x="575" y="340">9</text><text x="625" y="340">10</text><text x="675" y="340">11</text><text x="725" y="340">12月</text>
+<text x="30" y="365" font-size="16" text-anchor="start">大雨</text>
+<rect x="400" y="348" width="250" height="22" rx="4" fill="#e0603a"/>
+<text x="525" y="365" fill="#ffffff" font-weight="bold">梅雨・台風期に最多</text>
+<text x="30" y="393" font-size="16" text-anchor="start">融雪</text>
+<rect x="250" y="376" width="150" height="22" rx="4" fill="#2f6fd0"/>
+<text x="325" y="393" fill="#ffffff" font-weight="bold">地すべり</text>
+</g>
+<!-- step5: avalanches -->
+<g data-step="5" font-size="15" text-anchor="middle">
+<text x="30" y="421" font-size="16" fill="#1f2328" text-anchor="start">雪崩</text>
+<rect x="150" y="404" width="100" height="22" rx="4" fill="#8a96a8"/>
+<rect x="700" y="404" width="40" height="22" rx="4" fill="#8a96a8"/>
+<text x="200" y="421" fill="#ffffff" font-weight="bold">表層（冬）</text>
+<rect x="250" y="404" width="100" height="22" rx="4" fill="#4f8fc9"/>
+<text x="300" y="421" fill="#ffffff" font-weight="bold">全層（春）</text>
+</g>
+<text x="780" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

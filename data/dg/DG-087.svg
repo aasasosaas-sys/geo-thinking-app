@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#1f2328">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<clipPath id="cp"><rect x="15" y="48" width="555" height="397" rx="8"/></clipPath>
+</defs>
+<text x="400" y="32" font-size="22" font-weight="bold" text-anchor="middle">スエズ運河：ヨーロッパ〜アジア航路の近道</text>
+
+<g clip-path="url(#cp)">
+<rect x="15" y="48" width="555" height="397" fill="#8fc1e3"/>
+<path d="M62,55 L570,55 L570,270 L545,276 L530,252 L505,252 L488,330 L466,258 L452,240 L410,272 L364,278 L314,196 L300,186 L292,172 L270,145 L230,135 L200,145 L160,130 L110,140 L80,132 L70,112 L62,95 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M98,215 L110,205 L200,200 L280,198 L298,202 L346,286 L388,296 L348,342 L305,400 L250,425 L222,418 L196,345 L150,305 L98,292 L82,250 Z" fill="#d8c7a3" stroke="#b89a6a"/>
+<path d="M280,198 L288,180 L300,186 L314,196 L304,206 L296,201 Z" fill="#d8c7a3"/>
+</g>
+<rect x="15" y="48" width="555" height="397" rx="8" fill="none" stroke="#8a96a8"/>
+<text x="150" y="92" font-size="20">ヨーロッパ</text>
+<text x="440" y="120" font-size="20">アジア</text>
+<text x="130" y="262" font-size="20">アフリカ</text>
+<text x="160" y="178" font-size="16" fill="#1f4f80">地中海</text>
+<text x="395" y="395" font-size="18" fill="#1f4f80">インド洋</text>
+<line x1="380" y1="228" x2="340" y2="245" stroke="#1f2328"/>
+<text x="384" y="230" font-size="16" fill="#1f4f80">紅海</text>
+
+<g data-step="1">
+<circle cx="295" cy="192" r="16" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="310" y1="180" x2="345" y2="160" stroke="#1f2328"/>
+<text x="348" y="162" font-size="18" font-weight="bold">スエズ地峡</text>
+</g>
+
+<g data-step="2">
+<path d="M50,112 C25,210 30,300 85,335 S 190,450 255,436 S 410,372 470,350" fill="none" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#ab)"/>
+<circle cx="236" cy="421" r="4" fill="#1f2328"/>
+<text x="238" y="402" font-size="16">喜望峰</text>
+</g>
+
+<g data-step="3">
+<line x1="285" y1="186" x2="308" y2="205" stroke="#4f8fc9" stroke-width="6"/>
+<line x1="284" y1="214" x2="235" y2="226" stroke="#1f2328"/>
+<text x="232" y="232" font-size="16" text-anchor="end">運河</text>
+</g>
+
+<g data-step="4">
+<path d="M50,112 Q70,190 140,190 L280,186 L310,206 L355,282 Q420,285 470,345" fill="none" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+</g>
+
+<g data-step="2">
+<line x1="590" y1="72" x2="640" y2="72" stroke="#2f6fd0" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="648" y="78" font-size="17">喜望峰まわり</text>
+</g>
+<g data-step="3">
+<text x="590" y="122" font-size="17">1869年 運河開通</text>
+<text x="590" y="146" font-size="15" fill="#1f4f80">地中海と紅海がつながる</text>
+</g>
+<g data-step="4">
+<line x1="590" y1="186" x2="640" y2="186" stroke="#e0603a" stroke-width="4"/>
+<text x="648" y="192" font-size="17">スエズ経由</text>
+</g>
+
+<g data-step="5">
+<text x="590" y="250" font-size="17" font-weight="bold">航路の長さ（模式）</text>
+<text x="590" y="280" font-size="16">喜望峰まわり</text>
+<rect x="590" y="288" width="180" height="22" fill="#2f6fd0"/>
+<text x="590" y="338" font-size="16">スエズ経由</text>
+<rect x="590" y="346" width="105" height="22" fill="#e0603a"/>
+<line x1="770" y1="357" x2="702" y2="357" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="680" y="398" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">大幅に短縮</text>
+</g>
+
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

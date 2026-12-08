@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">地形性降雨と雨陰：山の風上と風下</text>
+<!-- ground -->
+<rect x="20" y="214" width="150" height="16" fill="#8fc1e3"/>
+<path d="M170,230 L170,222 L190,222 L400,92 L610,222 L780,222 L780,230 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2"/>
+<!-- step1 -->
+<g data-step="1">
+<path d="M30,196 H170" stroke="#2f6fd0" stroke-width="6" fill="none" marker-end="url(#ab)"/>
+<text x="96" y="182" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">湿った風</text>
+</g>
+<!-- step2 rising, cloud, rain -->
+<g data-step="2">
+<path d="M190,198 L372,80" stroke="#2f6fd0" stroke-width="4" fill="none" marker-end="url(#ab)"/>
+<path d="M286,132 a13,13 0 0 1 10,-20 a18,18 0 0 1 32,-4 a13,13 0 0 1 12,24 z" fill="#ffffff" stroke="#4f8fc9" stroke-width="2"/>
+<g stroke="#4f8fc9" stroke-width="2.5"><path d="M296,140 l-5,14"/><path d="M312,140 l-5,14"/><path d="M328,140 l-5,14"/></g>
+<text x="150" y="88" font-size="18" fill="#1f2328" text-anchor="middle">上昇して冷える</text>
+<text x="150" y="112" font-size="18" fill="#1f2328" text-anchor="middle">→ 雲ができ雨</text>
+<text x="240" y="256" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">風上側：多雨</text>
+</g>
+<!-- step3 descending -->
+<g data-step="3">
+<path d="M428,80 L620,204 H740" stroke="#e0603a" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ao)"/>
+<text x="650" y="88" font-size="18" fill="#1f2328" text-anchor="middle">乾いた空気が下降</text>
+<text x="650" y="112" font-size="18" fill="#1f2328" text-anchor="middle">→ 昇温（フェーン）</text>
+<text x="590" y="256" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">風下側：少雨（雨陰）</text>
+</g>
+<!-- table -->
+<g data-step="4">
+<rect x="20" y="272" width="760" height="148" rx="8" fill="#8a96a8" fill-opacity="0.10"/>
+<g font-size="16" fill="#8a96a8" font-weight="bold"><text x="40" y="294">例</text><text x="250" y="294">当たる風</text><text x="460" y="294">多雨（風上）</text><text x="620" y="294">少雨（風下）</text></g>
+<line x1="30" y1="302" x2="770" y2="302" stroke="#8a96a8" stroke-width="1"/>
+<g font-size="18" fill="#1f2328"><text x="40" y="328">西ガーツ山脈</text><text x="250" y="328">夏の南西季節風</text></g>
+<text x="460" y="328" font-size="18" fill="#2f6fd0" font-weight="bold">西岸</text><text x="620" y="328" font-size="18" fill="#e0603a" font-weight="bold">デカン高原</text>
+<g font-size="18" fill="#1f2328"><text x="40" y="356">マダガスカル島</text><text x="250" y="356">南東貿易風</text></g>
+<text x="460" y="356" font-size="18" fill="#2f6fd0" font-weight="bold">東側</text><text x="620" y="356" font-size="18" fill="#e0603a" font-weight="bold">西側</text>
+</g>
+<g data-step="5">
+<g font-size="18" fill="#1f2328"><text x="40" y="384">ニュージーランド南島</text><text x="250" y="384">偏西風</text></g>
+<text x="460" y="384" font-size="18" fill="#2f6fd0" font-weight="bold">西岸</text><text x="620" y="384" font-size="18" fill="#e0603a" font-weight="bold">東側</text>
+<g font-size="18" fill="#1f2328"><text x="40" y="412">カスケード山脈</text><text x="250" y="412">偏西風</text></g>
+<text x="460" y="412" font-size="18" fill="#2f6fd0" font-weight="bold">太平洋岸</text><text x="620" y="412" font-size="18" fill="#e0603a" font-weight="bold">内陸側</text>
+</g>
+<text x="790" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

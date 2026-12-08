@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">貿易品を用途で分ける</text>
+
+<!-- root -->
+<rect x="24" y="206" width="110" height="64" rx="10" fill="#1f2328"/>
+<text x="79" y="245" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">貿易品</text>
+<line x1="134" y1="238" x2="170" y2="238" stroke="#8a96a8" stroke-width="2"/>
+
+<!-- step1: capital goods -->
+<g data-step="1">
+<path d="M170,238 V97 H206" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="210" y="62" width="290" height="70" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<g transform="translate(240,97)" fill="none" stroke="#e0603a" stroke-width="4">
+<circle r="12"/><circle r="4" fill="#e0603a"/>
+<g stroke-width="5"><line x1="0" y1="-18" x2="0" y2="-12"/><line x1="0" y1="18" x2="0" y2="12"/><line x1="-18" y1="0" x2="-12" y2="0"/><line x1="18" y1="0" x2="12" y2="0"/><line x1="-13" y1="-13" x2="-8" y2="-8"/><line x1="13" y1="13" x2="8" y2="8"/><line x1="13" y1="-13" x2="8" y2="-8"/><line x1="-13" y1="13" x2="-8" y2="8"/></g>
+</g>
+<text x="276" y="90" font-size="18" font-weight="bold" fill="#1f2328">資本財</text>
+<text x="276" y="116" font-size="15" fill="#1f2328">生産に使い続ける機械など</text>
+</g>
+
+<!-- step2: raw materials / fuel -->
+<g data-step="2">
+<path d="M170,238 V187 H206" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="210" y="152" width="290" height="70" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<g transform="translate(240,187)">
+<rect x="-12" y="-18" width="24" height="36" rx="4" fill="#b89a6a"/>
+<line x1="-12" y1="-6" x2="12" y2="-6" stroke="#fbfaf6" stroke-width="2"/><line x1="-12" y1="6" x2="12" y2="6" stroke="#fbfaf6" stroke-width="2"/>
+</g>
+<text x="276" y="180" font-size="18" font-weight="bold" fill="#1f2328">工業用原料・燃料</text>
+<text x="276" y="206" font-size="15" fill="#1f2328">鉄鉱石・原油など</text>
+<path d="M508,66 h10 V218 h-10" fill="none" stroke="#e0603a" stroke-width="2"/>
+<text x="526" y="136" font-size="15" font-weight="bold" fill="#e0603a">生産に</text>
+<text x="526" y="156" font-size="15" font-weight="bold" fill="#e0603a">使う</text>
+</g>
+
+<!-- step3: durable consumer goods -->
+<g data-step="3">
+<path d="M170,238 V289 H206" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="210" y="254" width="290" height="70" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<g transform="translate(240,289)" fill="#2f6fd0">
+<path d="M-18,4 L-14,-6 L-8,-12 H8 L14,-6 L18,4 V10 H-18 Z"/>
+<circle cx="-10" cy="12" r="5" fill="#1f2328"/><circle cx="10" cy="12" r="5" fill="#1f2328"/>
+</g>
+<text x="276" y="282" font-size="18" font-weight="bold" fill="#1f2328">耐久消費財</text>
+<text x="276" y="308" font-size="15" fill="#1f2328">家電・自動車など長く使う物</text>
+</g>
+
+<!-- step4: direct consumer goods -->
+<g data-step="4">
+<path d="M170,238 V379 H206" fill="none" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="210" y="344" width="290" height="70" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<g transform="translate(240,381)">
+<path d="M-18,-4 H18 A18,16 0 0 1 -18,-4 Z" fill="#2f6fd0"/>
+<circle cx="-5" cy="-10" r="6" fill="#86b46f"/><circle cx="6" cy="-11" r="6" fill="#e0603a"/>
+</g>
+<text x="276" y="372" font-size="18" font-weight="bold" fill="#1f2328">直接消費財</text>
+<text x="276" y="398" font-size="15" fill="#1f2328">食品など使えばなくなる物</text>
+<path d="M508,258 h10 V410 h-10" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<text x="526" y="328" font-size="15" font-weight="bold" fill="#2f6fd0">家計が</text>
+<text x="526" y="348" font-size="15" font-weight="bold" fill="#2f6fd0">使う</text>
+</g>
+
+<!-- step5: reading example -->
+<g data-step="5">
+<rect x="590" y="62" width="194" height="352" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="604" y="90" font-size="18" font-weight="bold" fill="#1f2328">読み方の例</text>
+<text x="604" y="128" font-size="18" fill="#1f2328">工業化を</text>
+<text x="604" y="152" font-size="18" fill="#1f2328">進める国</text>
+<line x1="640" y1="166" x2="640" y2="210" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="604" y="240" font-size="18" font-weight="bold" fill="#e0603a">資本財と</text>
+<text x="604" y="264" font-size="18" font-weight="bold" fill="#e0603a">原料・燃料の</text>
+<text x="604" y="288" font-size="18" font-weight="bold" fill="#e0603a">輸入が大きい</text>
+<text x="604" y="330" font-size="15" fill="#1f2328">工場を建てる機械や</text>
+<text x="604" y="352" font-size="15" fill="#1f2328">加工する原料を</text>
+<text x="604" y="374" font-size="15" fill="#1f2328">外から買う</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

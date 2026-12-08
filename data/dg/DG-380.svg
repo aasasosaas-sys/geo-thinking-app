@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<g id="car"><rect x="-13" y="-20" width="26" height="40" rx="6" fill="#2f6fd0"/><rect x="-10" y="-12" width="20" height="10" rx="2" fill="#8fc1e3"/><rect x="-8" y="14" width="16" height="5" fill="#ffffff"/></g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">ナンバープレートで道の駅の利用圏を調べる</text>
+
+<!-- step1: parking -->
+<g data-step="1">
+<rect x="24" y="56" width="196" height="270" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="122" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">① 駐車場の車</text>
+<rect x="62" y="96" width="120" height="40" rx="4" fill="#d8c7a3"/>
+<text x="122" y="122" font-size="18" fill="#1f2328" text-anchor="middle">道の駅</text>
+<rect x="40" y="150" width="164" height="108" fill="#e6e3dc"/>
+<g stroke="#fbfaf6" stroke-width="2"><line x1="72" y1="152" x2="72" y2="200"/><line x1="104" y1="152" x2="104" y2="200"/><line x1="136" y1="152" x2="136" y2="200"/><line x1="168" y1="152" x2="168" y2="200"/></g>
+<use href="#car" x="56" y="176"/><use href="#car" x="88" y="176"/><use href="#car" x="152" y="176"/><use href="#car" x="186" y="176"/>
+<use href="#car" x="72" y="230"/><use href="#car" x="120" y="230"/><use href="#car" x="168" y="230"/>
+<line x1="120" y1="252" x2="104" y2="282" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="60" y="282" width="92" height="30" rx="4" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="106" y="304" font-size="18" fill="#1f2328" text-anchor="middle">地名ア</text>
+</g>
+
+<!-- step2: tally -->
+<g data-step="2">
+<line x1="224" y1="190" x2="250" y2="190" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="254" y="56" width="168" height="270" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="338" y="82" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">② 地名ごとに集計</text>
+<g font-size="18" fill="#1f2328">
+<text x="266" y="130">地名ア</text><text x="330" y="130" fill="#e0603a">正正正</text>
+<text x="266" y="174">地名イ</text><text x="330" y="174" fill="#e0603a">正正</text>
+<text x="266" y="218">地名ウ</text><text x="330" y="218" fill="#e0603a">正丁</text>
+<text x="266" y="262">地名エ</text><text x="330" y="262" fill="#e0603a">丁</text>
+</g>
+<text x="338" y="306" font-size="15" fill="#1f2328" text-anchor="middle">台数の多い順に並べる</text>
+</g>
+
+<!-- step3: map -->
+<g data-step="3">
+<line x1="426" y1="190" x2="452" y2="190" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="456" y="56" width="320" height="270" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="468" y="82" font-size="18" font-weight="bold" fill="#1f2328">③ 地図に戻す</text>
+<path d="M470,300 L560,236 L612,196 L680,148 L764,96" fill="none" stroke="#b89a6a" stroke-width="6"/>
+<g fill="none" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"><circle cx="612" cy="196" r="44"/><circle cx="612" cy="196" r="90"/></g>
+<g fill="#e0603a">
+<circle cx="596" cy="180" r="5"/><circle cx="630" cy="184" r="5"/><circle cx="600" cy="216" r="5"/><circle cx="628" cy="214" r="5"/><circle cx="582" cy="198" r="5"/><circle cx="640" cy="200" r="5"/><circle cx="614" cy="170" r="5"/><circle cx="616" cy="226" r="5"/>
+<circle cx="568" cy="160" r="5"/><circle cx="660" cy="236" r="5"/><circle cx="650" cy="150" r="5"/><circle cx="560" cy="226" r="5"/>
+<circle cx="702" cy="140" r="5"/><circle cx="724" cy="118" r="5"/><circle cx="748" cy="112" r="5"/><circle cx="534" cy="262" r="5"/><circle cx="508" cy="276" r="5"/>
+</g>
+<path d="M612,184 l4,8 h9 l-7,6 l3,9 l-9,-5 l-9,5 l3,-9 l-7,-6 h9 z" fill="#1f2328"/>
+<text x="664" y="292" font-size="15" fill="#1f2328">近いほど多い</text>
+<line x1="662" y1="286" x2="640" y2="234" stroke="#1f2328" stroke-width="1"/>
+<text x="604" y="82" font-size="15" fill="#1f2328">幹線道路沿いに延びる</text>
+<line x1="724" y1="88" x2="714" y2="124" stroke="#1f2328" stroke-width="1"/>
+<text x="476" y="312" font-size="15" fill="#1f2328">★道の駅　<tspan fill="#e0603a">●</tspan>来訪車の地名</text>
+</g>
+
+<!-- step4: caveat -->
+<g data-step="4">
+<rect x="24" y="342" width="752" height="80" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="40" y="373" font-size="18" font-weight="bold" fill="#e0603a">限界</text>
+<text x="92" y="373" font-size="18" fill="#1f2328">ナンバーの地名は車の「登録地」で、出発地そのものではない。</text>
+<text x="92" y="405" font-size="18" fill="#1f2328">レンタカーや転居した人の車は、実際の出発地と一致しないことがある。</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>
