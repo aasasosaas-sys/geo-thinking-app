@@ -356,3 +356,54 @@ button.btn.big .ico{width:18px;height:18px}
 
 .klegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:14px}
 .klegend span{display:flex;align-items:center;gap:5px}.klegend i{width:16px;height:16px;border-radius:4px;display:inline-block}
+
+/* ===== 設定で切りかえる見た目 ===== */
+html.t-dark{--bg:#111317;--card:#1b1e24;--ink:#e8e8e6;--sub:#9aa1ab;--line:#2b2f37;--acc:#6cc0a3;--acc2:#ef8a5f;--blue:#7aa7ec;--chip:#232a2a;color-scheme:dark}
+html.t-dark .land{fill:#3a3e45;stroke:#202328}html.t-dark .sphere{fill:#1b2530}html.t-dark mark.em{background:linear-gradient(transparent 55%,#8a6d00 55%)}
+html.t-light{--bg:#f7f6f2;--card:#fff;--ink:#1f2328;--sub:#5b6270;--line:#e3e1da;--acc:#2f6f5e;--acc2:#c2562f;--blue:#2f5fa7;--chip:#eef3f0;color-scheme:light}
+html.t-light .land{fill:#d9d6cc;stroke:#fff}html.t-light .sphere{fill:#e8f0f3}html.t-light mark.em{background:linear-gradient(transparent 55%,#ffd34d 55%)}
+html.fs-s #view{zoom:.9}html.fs-l #view{zoom:1.12}html.fs-xl #view{zoom:1.25}
+html.noanim *,html.noanim *::before{animation:none!important;transition:none!important}
+html.noemph mark.em{background:none!important;font-weight:inherit}html.noemph .em-c,html.noemph .em-w,html.noemph .em-a,html.noemph .em-b{color:inherit;font-weight:inherit}
+/* 不安マーク */
+.flagb{display:inline-flex;align-items:center;gap:4px;font:inherit;font-size:13px;font-weight:700;color:var(--sub);background:none;border:1.5px solid var(--line);border-radius:999px;padding:3px 10px 3px 7px;cursor:pointer;white-space:nowrap}
+.flagb .ico{width:16px;height:16px}.flagb.on{color:#fff;background:#e8743b;border-color:#e8743b}
+.cnt{font-size:14px;color:var(--sub);font-weight:600;margin-left:4px}
+/* 設定 */
+.gearb{background:var(--card);border:1px solid var(--line);border-radius:50%;width:46px;height:46px;display:flex;align-items:center;justify-content:center;color:var(--sub);cursor:pointer;flex:none}
+.sets{display:flex;flex-direction:column;gap:16px;max-width:760px}
+.sets section{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.sets h2{margin:0 0 10px;font-size:18px}
+.sets .sw-t{font-weight:700;font-size:15px;margin:12px 0 6px}
+.swrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.swrow:first-of-type{border-top:0}.swrow .sw-t{margin:0}
+.sw{appearance:none;-webkit-appearance:none;width:50px;height:30px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;flex:none;transition:background .2s}
+.sw::after{content:'';position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:left .2s}
+.sw:checked{background:var(--acc)}.sw:checked::after{left:23px}
+.sets .segtabs{flex-wrap:wrap;overflow:visible}
+.btn.danger{border-color:#d9534f;color:#d9534f}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;z-index:50;font-weight:700}
+#setb{display:none}
+@media (min-width:1000px){ body.bottomnav nav #setb{display:flex;margin-top:auto} .gearb{display:none} }
+/* ○×（カードのスライド内） */
+.oxb{font:inherit;font-size:34px;font-weight:800;width:110px;height:86px;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.oxb.ok{border-color:#2fa37d;background:color-mix(in srgb,#2fa37d 18%,var(--card))}.oxb.ng{border-color:#d9534f;background:color-mix(in srgb,#d9534f 16%,var(--card))}.oxb.dim{opacity:.45}
+/* 図の拡大（スマホ） */
+.zoomov{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+.zbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px calc(10px);border-bottom:1px solid var(--line);font-size:13px;color:var(--sub)}
+.zbox{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;display:flex;align-items:center}
+.zbox svg{width:max(100vw,880px);height:auto;flex:none;display:block}
+/* スマホ: スライドを画面いっぱいに */
+@media (max-width:600px){
+ body.focus main,body.bottomnav.focus main{padding:4px 0}
+ body.focus .slide{border:0;border-radius:0;padding:10px 12px;height:calc(100dvh - 8px - env(safe-area-inset-bottom))}
+ .sl-title{font-size:13px;margin:6px 0 4px}
+ .vwrap{gap:6px}.vfig .vmap svg,.dg svg{max-height:none}
+ .dg,.vmap{margin:0 -6px}
+ .vfig::after{content:'図をタップで拡大';display:block;text-align:right;font-size:11px;color:var(--sub);padding:2px 6px}
+ .vsteps li.on{font-size:16.5px}
+ .hello{flex-direction:column;align-items:flex-start;gap:8px}
+ .hello-r{width:100%;justify-content:space-between}
+ .pill{white-space:nowrap}
+ .sl-nav .btn{padding:10px 18px}
+}

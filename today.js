@@ -28,10 +28,11 @@ oxAns = function (a) { const it = oxState.list[oxState.i]; const was = oxState.a
 const _oxStart = oxStart;
 oxStart = function (preset) {
   if (preset === 'due') {
-    const s = store.get('srs', {}); const t = today(); const items = oxItems();
+    const s = store.get('srs', {}); const t = today(); const C = typeof cfg === 'function' ? cfg() : { oxN: 10, oxScope: 'all' };
+    const items = oxItems().filter(i => C.oxScope === 'all' || i.g === C.oxScope);
     const due = items.filter(i => s[i.id] && s[i.id].due <= t);
     const fresh = shuffle(items.filter(i => !s[i.id] && i.pri === 'A'));
-    oxState = { list: [...shuffle(due), ...fresh].slice(0, 10), i: 0, ok: 0 };
+    oxState = { list: [...shuffle(due), ...fresh].slice(0, C.oxN), i: 0, ok: 0 };
     if (!document.getElementById('oxbox')) { ox(); }
     return oxShow();
   }

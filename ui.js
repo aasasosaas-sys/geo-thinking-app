@@ -52,13 +52,14 @@ home = function () {
   const t = today(); const log = (store.get('daylog', {})[t]) || {};
   const s = store.get('srs', {}); const due = Object.values(s).filter(c => c.due <= t).length;
   const seen = store.get('seen', {});
-  const unreadA = D.knowledge.filter(k => k.pri === 'A' && !seen[k.id]).sort((a, b) => b.freq - a.freq);
+  const np = typeof cfg === 'function' ? cfg().nextPri : 'A', priOk = k => np === 'all' || (np === 'AB' ? k.pri !== 'C' : k.pri === 'A');
+  const unreadA = D.knowledge.filter(k => priOk(k) && !seen[k.id]).sort((a, b) => (a.pri || 'C').localeCompare(b.pri || 'C') || b.freq - a.freq);
   const kd = knDue();
   const next = kd.length ? D.kn[kd[0]] : (unreadA[0] || D.knowledge[0]);
   const nextImg = IMG(next.id) ? `<img src="img/${next.id}.jpg" alt=""><span class="hero-cr">${credit(IMG(next.id))}</span>` : (dgFor(next.id)[0] ? dgThumb(dgFor(next.id)[0]) : '');
   const tasks = [
-    ['card', 'card', kd.length ? 'カードの復習' : '知識カード', kd.length ? `復習 ${kd.length}枚` : `未読A ${unreadA.length}枚`, `go('card/${next.id}')`, 'learn'],
-    ['ox', 'ox', '○× 10問', due ? `復習 ${due}問` : '新しい問題', `go('ox');setTimeout(()=>oxStart('due'),50)`, 'practice'],
+    ['card', 'card', kd.length ? 'カードの復習' : '知識カード', kd.length ? `復習 ${kd.length}枚` : `未読 ${unreadA.length}枚`, `go('card/${next.id}')`, 'learn'],
+    ['ox', 'ox', `○× ${typeof cfg === 'function' ? cfg().oxN : 10}問`, due ? `復習 ${due}問` : '新しい問題', `go('ox');setTimeout(()=>oxStart('due'),50)`, 'practice'],
     ['drill', 'order', '並べ替え', '思考の型を順に', `startDrill({mode:'new'})`, 'practice'],
     ['lab', 'lab', '導出クイズ', '気候・海流・プレート', `go('lab/'+['climate','current','plate'][new Date().getDate()%3])`, 'practice'],
   ];
@@ -75,8 +76,8 @@ home = function () {
   const dstr = new Date().toLocaleDateString('ja-JP', { month: 'long', day: 'numeric', weekday: 'short' });
   $v.innerHTML = `
   <div class="hello"><div><div class="hi-date">${dstr}</div><div class="hi-t">今日も1枚から</div></div>
-    <div class="hello-r"><div class="pill acctp" onclick="go('account')">${ic('user')}<span>${typeof auth !== 'undefined' && auth.s ? esc(auth.s.id) : 'ログイン'}</span></div><div class="pill streakp">${ic('flame')}<b>${streak()}</b><span>日連続</span></div>
-    <div class="goal">${ring(doneN / tasks.length)}<div class="goal-n"><b>${doneN}</b>/${tasks.length}</div></div></div></div>
+    <div class="hello-r"><div class="pill streakp">${ic('flame')}<b>${streak()}</b><span>日連続</span></div>
+    <div class="goal">${ring(doneN / tasks.length)}<div class="goal-n"><b>${doneN}</b>/${tasks.length}</div></div><button class="gearb" onclick="go('settings')" title="設定">${ic('gear')}</button></div></div>
   <div class="hero" onclick="go('card/${next.id}')">
     <div class="hero-img">${nextImg}</div>
     <div class="hero-b"><div class="eyebrow">${kd.length ? '復習の時間です' : '次の1枚'}・${esc(next.g)}</div>
@@ -266,7 +267,7 @@ function search(q0) {
   };
   // 打ち終えて0.5秒たってから検索（1文字ごとには動かさない。日本語変換中も待つ）
   let tm = null, composing = false;
-  const later = () => { clearTimeout(tm); tm = setTimeout(() => { if (!composing) run() }, 500) };
+  const later = () => { clearTimeout(tm); tm = setTimeout(() => { if (!composing) run() }, window.SEARCH_WAIT ? SEARCH_WAIT() : 500) };
   inp.addEventListener('compositionstart', () => { composing = true; clearTimeout(tm) });
   inp.addEventListener('compositionend', () => { composing = false; later() });
   inp.oninput = () => { search.f = 'all'; if (!composing) later() };
