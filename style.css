@@ -133,3 +133,28 @@ body.bottomnav .slide{height:calc(100dvh - 128px - env(safe-area-inset-bottom))}
 .thumb{width:84px;height:64px;object-fit:cover;border-radius:8px;flex:none;background:var(--chip)}
 .tileimg{width:100%;height:110px;object-fit:cover;border-radius:10px;margin-bottom:8px}
 @media (max-width:600px){.fig.hero img{max-height:26vh}.thumb{width:64px;height:52px}}
+/* 図解スライド */
+.vis{display:flex;flex-direction:column;gap:10px;width:100%}
+.vis.both{display:grid;grid-template-columns:1.6fr 1fr;gap:12px;align-items:start}
+.vmap svg{width:100%;height:auto;display:block;border-radius:10px;background:color-mix(in srgb,var(--blue) 6%,var(--card))}
+.vtab{position:relative;font-size:15px;padding-right:34px}
+.vtab .vt tr.mk td{background:color-mix(in srgb,#e0603a 20%,var(--card));font-weight:700}
+.vth{font-weight:700;margin-bottom:4px}
+.vcall{margin-top:12px;margin-left:auto;max-width:92%;background:#fff6e8;color:#1f2328;border:2px solid #e0603a;border-radius:12px;padding:8px 12px;font-weight:600;position:relative;z-index:1}
+.vover{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.vsrc2{font-size:11px;color:var(--sub);margin-top:6px}
+.vsay{margin-top:10px;font-size:19px;line-height:1.6;background:var(--chip);border-radius:12px;padding:10px 14px;animation:pop .25s}
+.vsay .vn{display:inline-block;font-size:12px;color:var(--sub);margin-right:8px}
+.vlbl{font-size:17px;font-weight:700;paint-order:stroke}
+.vsrc{font-size:12px;fill:var(--sub)}
+@media (max-width:760px){.vis.both{grid-template-columns:1fr}.vsay{font-size:16px}.vtab{font-size:13px}.vlbl{font-size:22px}}
+/* 注目語の強調 */
+mark.em{background:linear-gradient(transparent 55%,#ffd34d 55%);color:inherit;font-weight:700;padding:0 1px}
+@media (prefers-color-scheme:dark){mark.em{background:linear-gradient(transparent 55%,#8a6d00 55%)}}
+.em-c{color:var(--acc2);font-weight:700}
+.em-w{color:#c98a00;font-weight:700}
+.em-a{color:#ff5a1f}.em-b{color:#4f8ff0}
+.sl-box.dim{opacity:.7}
+.fbody{justify-content:flex-start}
+.fbody #fside{font-size:18px}
+@media (max-width:820px){.fbody #fside{font-size:16px}}

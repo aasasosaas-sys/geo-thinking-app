@@ -11,9 +11,18 @@ const store = {
 const jaName = (() => { let dn; try { dn = new Intl.DisplayNames(['ja'], { type: 'region' }) } catch {} return (num, fallback) => { const a2 = D.iso && D.iso[String(+num)]; try { return (a2 && dn && dn.of(a2)) || fallback } catch { return fallback } } })();
 const showTip = (e, html) => { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = Math.min(e.clientX + 12, innerWidth - 200) + 'px'; tip.style.top = (e.clientY + 12) + 'px' };
 const hideTip = () => tip.style.opacity = 0;
+// 注目語の強調: data/emph.json の {id: [語句]} を色付け。加えて「→ 結論」の結論部分、「例外」「ただし」を自動で強調。
+function emph(t, id) {
+  let h = esc(t);
+  const ph = ((D.emph && id && D.emph[id]) || []).filter(p => p && p.length >= 2).sort((a, b) => b.length - a.length);
+  const marks = []; ph.forEach(p => { const e = esc(p); if (h.includes(e)) h = h.split(e).join(`{{EM${marks.push(e) - 1}}}`) });
+  h = h.replace(/(→|⇒)\s*([^→⇒（(。]+)/g, (m, a, b) => `${a} <span class="em-c">${b}</span>`);
+  h = h.replace(/(例外|ただし|注意)/g, '<span class="em-w">$1</span>');
+  return h.replace(/\{\{EM(\d+)\}\}/g, (m, i) => `<mark class="em">${marks[+i]}</mark>`);
+}
 
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images'];
+  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images', 'visual', 'emph'];
   const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
   names.forEach((n, i) => D[n] = r[i]);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));

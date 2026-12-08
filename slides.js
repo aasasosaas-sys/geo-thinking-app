@@ -7,6 +7,7 @@ function cardSlides(k) {
   const exc = [...nonEmpty(k.exceptions), ...nonEmpty(k.counter)], cond = nonEmpty(k.cond);
   const S = [];
   S.push({ kind: 'q', title: '説明できる？', items: [k.summary + (k.detail && k.detail !== k.summary ? `\n\n${k.detail}` : '')], q: k.name });
+  (typeof visFor === 'function' ? visFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'vis', title: '図解：' + L.title, items: vScenes(L) }));
   if (causes.length) S.push({ kind: 'causes', title: 'なぜ？ ― 要因', note: causes.length > 1 ? '要因は並んで働く（1つだけで決まるわけではない）' : '', items: causes });
   if (steps.length) S.push({ kind: 'process', title: 'どう進む？ ― 過程', items: steps });
   if (results.length) S.push({ kind: 'results', title: 'その結果', items: results });
@@ -19,13 +20,14 @@ function cardSlides(k) {
     const s = S[st.i];
     const shown = s.items.slice(0, st.r);
     let body = '';
-    if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${esc(s.items[0]).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
+    if (s.kind === 'vis') body = vSceneHTML(s.items[st.r - 1], st.r - 1, s.items.length);
+    else if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${emph(s.items[0], k.id).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
     else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
-    else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
+    else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
       ${st.r === s.items.length ? `<div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div>` : ''}${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
-    else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
-    else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${esc(c)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
-    else if (s.kind === 'list' || s.kind === 'limits') body = (s.kind === 'list' ? figHTML(k.id, 'side') : '') + `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${esc(c)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
+    else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
+    else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
+    else if (s.kind === 'list' || s.kind === 'limits') body = (s.kind === 'list' ? figHTML(k.id, 'side') : '') + `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
     else body = `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
       <h3>関連する知識</h3><div>${[...(k.rel || []), ...(k.pre || [])].map(chipKN).join('') || '<span class="sub">—</span>'}</div>
       ${(k.qs || []).length ? `<h3>この知識を使う過去問</h3><div>${k.qs.filter(q => D.drills.some(d => d.id === q)).slice(0, 8).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}
@@ -39,7 +41,7 @@ function cardSlides(k) {
   };
   const el = document.createElement('div'); el.className = 'slide';
   $v.innerHTML = ''; $v.appendChild(el);
-  const draw = () => { el.innerHTML = html() };
+  const draw = () => { el.innerHTML = html(); const s = S[st.i]; if (s.kind === 'vis' && st.r) vRender(el.querySelector('.sl-body'), s.items[st.r - 1]) };
   window.slNext = () => { const s = S[st.i]; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } draw() };
   window.slPrev = () => { if (st.r > (S[st.i].kind === 'q' ? 0 : 1)) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a')) return; (e.clientX < window.innerWidth * 0.25 ? slPrev : slNext)() };
@@ -52,7 +54,7 @@ function cardSlides(k) {
 function cmpBody(s, r, k) {
   const tag = s.kind === 'causes' ? k.cmp.causes : k.cmp.results;
   const cls = s.kind === 'causes' ? 'cause' : 'result';
-  const cell = i => i < r ? `<div class="sl-box ${cls}">${esc(s.items[i])}</div>` : '<div class="sl-box ghostbox">？</div>';
+  const cell = i => i < r ? `<div class="sl-box ${cls}">${emph(s.items[i], k.id)}</div>` : '<div class="sl-box ghostbox">？</div>';
   const idx = side => s.items.map((_, i) => i).filter(i => tag[i] === side);
   const com = idx('共通');
   return `${com.length ? `<div class="sl-from">共通</div><div class="sl-causes">${com.map(cell).join('')}</div>` : ''}

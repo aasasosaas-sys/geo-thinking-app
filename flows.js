@@ -116,9 +116,9 @@ function flows(sel) {
   let p = 0;
   $v.innerHTML = `<div class="slide" id="fslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();go('flows')">← テーマ一覧</button><div class="sl-dots" id="fdots"></div><span class="sub">${year}</span></div>
     <div class="sl-title">${esc(st.title)}</div>
-    <div class="two" style="align-items:start"><div class="mapwrap"><svg class="map" id="fsvg" viewBox="0 0 960 500"></svg></div><div id="fside" style="font-size:18px"></div></div>
-    <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();fPrev()">←</button><span class="sub">タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();fNext()">→</button></div>
-    <div class="sub" style="font-size:11px;margin-top:6px">出典: ${esc(srcNote)}</div></div>`;
+    <div class="sl-body fbody"><div class="two" style="align-items:start"><div class="mapwrap"><svg class="map" id="fsvg" viewBox="0 0 960 500"></svg></div><div id="fside"></div></div>
+    <div class="sub" style="font-size:11px">出典: ${esc(srcNote)}</div></div>
+    <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();fPrev()">←</button><span class="sub">タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();fNext()">→</button></div></div>`;
   const feats = topojson.feature(D.world, D.world.objects.countries).features;
   // 国の代表点（経緯度）。大きな国はセントロイドが偏るので補正
   const LL = {}; feats.forEach(f => { const c = d3.geoCentroid(f); if (isFinite(c[0])) LL[+f.id] = c });
@@ -140,6 +140,8 @@ function flows(sel) {
   const cen = {}; Object.entries(LL).forEach(([k, ll]) => cen[k] = proj(ll));
   const defs = svg.append('defs'); defs.append('marker').attr('id', 'fa').attr('viewBox', '0 0 10 10').attr('refX', 7).attr('refY', 5).attr('markerUnits', 'userSpaceOnUse').attr('markerWidth', 13).attr('markerHeight', 13).attr('orient', 'auto').append('path').attr('d', 'M0,0L10,5L0,10z').attr('fill', '#e0603a');
   const max = d3.max(arrows, a => a.v) || 1; const wscale = d3.scaleSqrt().domain([0, max]).range([1.5, 11]);
+  defs.append('marker').attr('id', 'fg').attr('viewBox', '0 0 10 10').attr('refX', 7).attr('refY', 5).attr('markerUnits', 'userSpaceOnUse').attr('markerWidth', 11).attr('markerHeight', 11).attr('orient', 'auto').append('path').attr('d', 'M0,0L10,5L0,10z').attr('fill', '#8a96a8');
+  const land = svg.selectAll('path.land');
   const gA = svg.append('g'), gL = svg.append('g');
   const nm = c => jaName(c, String(c));
   const fmt = v => unit === '人' ? (v >= 1e4 ? `${Math.round(v / 1e4)}万人` : `${v}人`) : (v >= 1e8 ? `${d3.format(',')(Math.round(v / 1e8))}億ドル` : `${Math.round(v / 1e6)}百万ドル`);
@@ -147,18 +149,22 @@ function flows(sel) {
   const draw = () => {
     const s = S[p]; const nA = S.slice(0, p + 1).filter(x => x.k === 'arrow').length;
     gA.selectAll('*').remove(); gL.selectAll('*').remove();
+    const ca = s.k === 'arrow' ? arrows[s.i] : null;
+    land.attr('style', d => ca && +d.id === +ca.s ? 'fill:#ff5a1f;fill-opacity:.55' : ca && +d.id === +ca.d ? 'fill:#2f6fd0;fill-opacity:.55' : null);
     arrows.slice(0, nA).forEach((a, i) => {
       const A = cen[a.s], B = cen[a.d]; if (!A || !B) return; const cur = i === nA - 1 && s.k === 'arrow';
-      gA.append('path').attr('d', curve(A, B)).attr('fill', 'none').attr('stroke', '#e0603a').attr('stroke-opacity', cur ? 0.95 : 0.55).attr('stroke-width', wscale(a.v)).attr('stroke-linecap', 'round').attr('marker-end', 'url(#fa)');
+      const pth = gA.append('path').attr('d', curve(A, B)).attr('fill', 'none').attr('stroke', cur ? '#ff5a1f' : s.k === 'arrow' ? '#8a96a8' : '#e0603a').attr('stroke-opacity', cur ? 1 : s.k === 'arrow' ? 0.45 : 0.75).attr('stroke-width', cur ? Math.max(5, wscale(a.v)) : wscale(a.v)).attr('stroke-linecap', 'round').attr('marker-end', cur || s.k !== 'arrow' ? 'url(#fa)' : 'url(#fg)');
+      if (cur) { pth.raise(); const L = pth.node().getTotalLength(); pth.attr('stroke-dasharray', L).attr('stroke-dashoffset', L).transition().duration(650).attr('stroke-dashoffset', 0) }
       [[a.s, A], [a.d, B]].forEach(([c, P]) => gL.append('circle').attr('cx', P[0]).attr('cy', P[1]).attr('r', 3).attr('fill', '#fff').attr('stroke', '#333'));
-      if (cur) { gL.append('text').attr('x', A[0] + 6).attr('y', A[1] - 6).attr('font-size', 14).attr('font-weight', 700).attr('fill', 'currentColor').text(nm(a.s)); gL.append('text').attr('x', B[0] + 6).attr('y', B[1] - 6).attr('font-size', 14).attr('font-weight', 700).attr('fill', 'currentColor').text(nm(a.d)) }
+      if (cur) { vLabel(gL, A[0], A[1] - 16, nm(a.s) + '（送り出し）', '#ff5a1f'); vLabel(gL, B[0], B[1] - 16, nm(a.d) + '（受け入れ）', '#2f6fd0') }
+      if (cur) vLayout(gL);
     });
     let side = '';
-    if (s.k === 'q') side = figHTML('FL-' + st.id, 'side') + `<div class="sl-q" style="font-size:22px;text-align:left">${esc(st.q)}</div><div class="sl-hint" style="text-align:left;margin-top:10px">予想してからタップ → 大きい流れから順に矢印が出ます</div>`;
-    else if (s.k === 'arrow') side = `<div class="sub">流れ ${s.i + 1} / ${arrows.length}</div><div style="font-size:22px;font-weight:700;margin:6px 0">${esc(nm(arrows[s.i].s))} → ${esc(nm(arrows[s.i].d))}</div><div class="stat">${fmt(arrows[s.i].v)}</div>
+    if (s.k === 'q') side = figHTML('FL-' + st.id, 'side') + `<div class="sl-q" style="font-size:22px;text-align:left">${emph(st.q, 'FL-' + st.id)}</div><div class="sl-hint" style="text-align:left;margin-top:10px">予想してからタップ → 大きい流れから順に矢印が出ます</div>`;
+    else if (s.k === 'arrow') side = `<div class="sub">流れ ${s.i + 1} / ${arrows.length}</div><div style="font-size:22px;font-weight:700;margin:6px 0"><span class="em-a">${esc(nm(arrows[s.i].s))}</span> → <span class="em-b">${esc(nm(arrows[s.i].d))}</span></div><div class="stat">${fmt(arrows[s.i].v)}</div>
       <ol class="tight sub" style="margin-top:10px">${arrows.slice(0, s.i + 1).map(a => `<li>${esc(nm(a.s))} → ${esc(nm(a.d))}　${fmt(a.v)}</li>`).join('')}</ol>`;
-    else if (s.k === 'why') side = `<div class="sub">なぜこう流れる？ (${s.i + 1}/${st.why.length})</div><div class="sl-flow" style="margin-top:8px">${st.why.slice(0, s.i + 1).map((w, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box ${i === s.i ? 'cause' : 'step'}">${esc(w)}</div>`).join('')}</div>`;
-    else side = `<div class="sub">共通テストでの考え方</div>${st.tips.map(t => `<div class="sl-box warn" style="margin-top:8px">${esc(t)}</div>`).join('')}
+    else if (s.k === 'why') side = `<div class="sub">なぜこう流れる？ (${s.i + 1}/${st.why.length})</div><div class="sl-flow" style="margin-top:8px">${st.why.slice(0, s.i + 1).map((w, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box ${i === s.i ? 'cause' : 'step dim'}">${emph(w, 'FL-' + st.id)}</div>`).join('')}</div>`;
+    else side = `<div class="sub">共通テストでの考え方</div>${st.tips.map(t => `<div class="sl-box warn" style="margin-top:8px">${emph(t, 'FL-' + st.id)}</div>`).join('')}
       <h3>関係する知識カード</h3><div>${D.knowledge.filter(k => st.kn.test(k.name + k.summary)).sort((a, b) => (a.pri || 'C').localeCompare(b.pri || 'C')).slice(0, 8).map(k => chipKN(k.id)).join('') || '<span class="sub">—</span>'}</div>
       <div class="row" style="margin-top:12px"><button class="btn" onclick="event.stopPropagation();go('flows/${STORIES[(STORIES.indexOf(st) + 1) % STORIES.length].id}')">次のテーマ</button></div>`;
     document.getElementById('fside').innerHTML = side;
