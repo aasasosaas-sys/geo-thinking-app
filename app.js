@@ -22,7 +22,7 @@ function emph(t, id) {
 }
 
 async function load() {
-  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images', 'visual', 'emph'];
+  const names = ['knowledge', 'patterns', 'misconceptions', 'drills', 'crops', 'plates', 'world', 'iso', 'ox', 'flows', 'oxseg', 'images', 'visual', 'emph', 'diagrams'];
   const r = await Promise.all(names.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
   names.forEach((n, i) => D[n] = r[i]);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));

@@ -49,8 +49,12 @@ function vScenes(L) {
   const out = []; let prev = null; const av = vAutoView(L);
   L.steps.forEach(s => {
     let m = s.map ? JSON.parse(JSON.stringify(s.map)) : null;
+    if (m && !m.view && s.add && prev && prev.map) m.view = JSON.parse(JSON.stringify(prev.map.view || null));
     if (m && !m.view && av) m.view = av;
-    if (m && Array.isArray(m.view)) { const v = m.view; [...(m.pts || []).map(p => p.ll), ...(m.ar || []).flatMap(a => [vLL(a.from), vLL(a.to)])].filter(Boolean).forEach(([x, y]) => { if (x < v[0]) v[0] = x - 4; if (x > v[2]) v[2] = x + 4; if (y < v[1]) v[1] = y - 4; if (y > v[3]) v[3] = y + 4 }) }
+    if (m && Array.isArray(m.view)) { const v = m.view; [...(m.pts || []).map(p => p.ll), ...(m.ar || []).flatMap(a => [vLL(a.from), vLL(a.to)])].filter(Boolean).forEach(([x, y]) => { if (x < v[0]) v[0] = x - 4; if (x > v[2]) v[2] = x + 4; if (y < v[1]) v[1] = y - 4; if (y > v[3]) v[3] = y + 4 });
+      // ズームしすぎると場所がわからない → 最低でも経度24°×緯度13°は見せる
+      if (v[2] - v[0] < 24) { const c = (v[0] + v[2]) / 2; v[0] = c - 12; v[2] = c + 12 }
+      if (v[3] - v[1] < 13) { const c = (v[1] + v[3]) / 2; v[1] = c - 6.5; v[3] = c + 6.5 } }
     if (s.add && prev && prev.map && m) {
       m.view = m.view || prev.map.view; m.choro = m.choro || prev.map.choro;
       ['hl', 'pts', 'ar', 'band'].forEach(k => { m[k] = [...(prev.map[k] || []).map(x => ({ ...x, old: 1 })), ...(m[k] || [])] });
@@ -59,12 +63,13 @@ function vScenes(L) {
   });
   return out;
 }
-function vSceneHTML(sc, i, n) {
+function vSceneHTML(sc, i, n, all) {
   const tb = sc.table && vItem(sc.table.item);
-  return `<div class="vis ${sc.map && tb ? 'both' : ''}">
+  const steps = (all || [sc]).slice(0, i + 1).map((s, j) => j === i || !all ? `<li class="on"><span class="vn">${i + 1}/${n}</span>${emph(s.say, s.lid)}</li>` : `<li class="past"><span class="vn">${j + 1}</span>${emph(s.say, s.lid)}</li>`);
+  return `<div class="vwrap"><div class="vfig ${sc.map && tb ? 'both' : ''}">
     ${sc.map ? `<div class="vmap"><svg viewBox="0 0 960 500" class="map"></svg></div>` : ''}
     ${tb ? `<div class="vtab"></div>` : ''}
-  </div><div class="vsay"><span class="vn">${i + 1}/${n}</span>${emph(sc.say, sc.lid)}</div>`;
+  </div><ol class="vsteps">${steps.join('')}</ol></div>`;
 }
 function vDrawMap(svgEl, m) {
   vGeo();
@@ -100,17 +105,30 @@ function vDrawMap(svgEl, m) {
     if (a.t) vLabel(gL, mx - dy * k / 2, my + dx * k / 2, a.t, c, a.old);
   });
   (m.hl || []).forEach(h => { if (!h.t) return; const ps = (h.c || []).map(c => _vll[+c] && proj(_vll[+c])).filter(Boolean); if (!ps.length) return; vLabel(gL, d3.mean(ps, p => p[0]), d3.min(ps, p => p[1]) - 14, h.t, VTONE[h.tone] || VTONE.a, h.old) });
-  (m.pts || []).forEach(p => { const P = proj(p.ll); if (!P) return; gL.append('circle').attr('cx', P[0]).attr('cy', P[1]).attr('r', 6).attr('fill', '#fff').attr('stroke', '#222').attr('stroke-width', 2); if (p.t) vLabel(gL, P[0], P[1] - 16, p.t, '#222', p.old) });
+  const many = (m.pts || []).filter(p => p.t && !p.old).length > 3;
+  (m.pts || []).forEach(p => { const P = proj(p.ll); if (!P) return; gL.append('circle').attr('cx', P[0]).attr('cy', P[1]).attr('r', many ? 5 : 6).attr('fill', '#fff').attr('stroke', '#222').attr('stroke-width', 2); if (p.t) vLabel(gL, P[0], P[1] - (many ? 13 : 16), p.t, '#222', p.old, many) });
   vLayout(gL);
+  if (Array.isArray(m.view) && m.view[2] - m.view[0] < 110) vLocator(svg, m.view);
   if (m.choro) { const it = vItem(m.choro.item); if (it) gL.append('text').attr('class', 'vsrc').attr('x', 12).attr('y', 490).text(`色が濃いほど多い：${it.item}（${it.year}年・上位${m.choro.top || 10}か国）`) }
 }
 // ラベル: 前のステップのものは出さない（図形は残す）。重なったら上下にずらし、元の位置へ引き出し線を引く。
-function vLabel(g, x, y, t, c, old) {
+// 拡大図の右下に小さな地球儀を出して、どこを見ているかを示す
+function vLocator(svg, v) {
+  const [w, s, e, n] = v, cx = (w + e) / 2, cy = Math.max(-60, Math.min(60, (s + n) / 2));
+  const pr = d3.geoOrthographic().scale(52).translate([896, 436]).rotate([-cx, -cy * 0.8]).clipAngle(90), pa = d3.geoPath(pr);
+  const g = svg.append('g').attr('class', 'vloc');
+  g.append('circle').attr('cx', 896).attr('cy', 436).attr('r', 55).attr('fill', '#fff').attr('opacity', .9);
+  g.append('path').attr('d', pa({ type: 'Sphere' })).attr('fill', '#cfe0f2').attr('stroke', '#7a8794').attr('stroke-width', 1);
+  g.append('path').attr('d', pa({ type: 'FeatureCollection', features: _vfeat })).attr('fill', '#9aa5b1').attr('stroke', 'none');
+  const ring = []; for (let x = w; x <= e; x += 2) ring.push([x, n]); for (let y = n; y >= s; y -= 2) ring.push([e, y]); for (let x = e; x >= w; x -= 2) ring.push([x, s]); for (let y = s; y <= n; y += 2) ring.push([w, y]);
+  g.append('path').attr('d', pa({ type: 'LineString', coordinates: ring })).attr('fill', 'none').attr('stroke', '#e0603a').attr('stroke-width', 3);
+}
+function vLabel(g, x, y, t, c, old, sm) {
   if (old) return;
   const lg = g.append('g').attr('class', 'vlab').attr('transform', `translate(${x},${y})`);
-  const tx = lg.append('text').attr('class', 'vlbl').attr('x', 0).attr('y', 0).attr('text-anchor', 'middle').attr('dominant-baseline', 'middle').text(t).attr('fill', '#1f2328');
+  const tx = lg.append('text').attr('class', sm ? 'vlbl sm' : 'vlbl').attr('x', 0).attr('y', 0).attr('text-anchor', 'middle').attr('dominant-baseline', 'middle').text(t).attr('fill', '#1f2328');
   const b = tx.node().getBBox();
-  lg.insert('rect', 'text').attr('x', b.x - 7).attr('y', b.y - 4).attr('width', b.width + 14).attr('height', b.height + 8).attr('rx', 7).attr('fill', '#fff').attr('stroke', c).attr('stroke-width', 2.5);
+  lg.insert('rect', 'text').attr('x', b.x - 7).attr('y', b.y - 4).attr('width', b.width + 14).attr('height', b.height + 8).attr('rx', 7).attr('fill', '#fff').attr('stroke', c).attr('stroke-width', sm ? 1.5 : 2.5);
   (g.node()._labs = g.node()._labs || []).push({ lg, ax: x, ay: y, x, y, w: b.width + 14, h: b.height + 8, c });
 }
 function vLayout(g) {
@@ -157,6 +175,7 @@ function vDrawTable(box, t) {
 function vRender(root, sc) {
   const svg = root.querySelector('.vmap svg'); if (svg && sc.map) vDrawMap(svg, sc.map);
   const tb = root.querySelector('.vtab'); if (tb && sc.table) vDrawTable(tb, sc.table);
+  const st = root.querySelector('.vsteps'); if (st) st.scrollTop = st.scrollHeight;
 }
 // 一覧・単独表示（#vis, #vis/<id>）
 function vis(id) {
@@ -177,7 +196,7 @@ function vis(id) {
     document.getElementById('vdots').innerHTML = [-1, ...SC.keys()].map(i => `<i class="${i === p ? 'on' : i < p ? 'done' : ''}"></i>`).join('');
     if (p < 0) { body.innerHTML = `<div class="sl-q">${emph(L.q, L.id)}</div><div class="sl-hint">予想してからタップ → 地図と表で順に考えます</div>`; return }
     if (p >= SC.length) { body.innerHTML = vEndHTML(L); return }
-    body.innerHTML = vSceneHTML(SC[p], p, SC.length); vRender(body, SC[p]);
+    body.innerHTML = vSceneHTML(SC[p], p, SC.length, SC); vRender(body, SC[p]);
   };
   window.vNext = () => { if (p < SC.length) { p++; draw() } };
   window.vPrev = () => { if (p > -1) { p--; draw() } };

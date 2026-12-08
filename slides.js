@@ -7,6 +7,7 @@ function cardSlides(k) {
   const exc = [...nonEmpty(k.exceptions), ...nonEmpty(k.counter)], cond = nonEmpty(k.cond);
   const S = [];
   S.push({ kind: 'q', title: '説明できる？', items: [k.summary + (k.detail && k.detail !== k.summary ? `\n\n${k.detail}` : '')], q: k.name });
+  (typeof dgFor === 'function' ? dgFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'diag', title: '図で考える：' + L.title, items: L.steps, L }));
   (typeof visFor === 'function' ? visFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'vis', title: '図解：' + L.title, items: vScenes(L) }));
   if (causes.length) S.push({ kind: 'causes', title: 'なぜ？ ― 要因', note: causes.length > 1 ? '要因は並んで働く（1つだけで決まるわけではない）' : '', items: causes });
   if (steps.length) S.push({ kind: 'process', title: 'どう進む？ ― 過程', items: steps });
@@ -20,7 +21,8 @@ function cardSlides(k) {
     const s = S[st.i];
     const shown = s.items.slice(0, st.r);
     let body = '';
-    if (s.kind === 'vis') body = vSceneHTML(s.items[st.r - 1], st.r - 1, s.items.length);
+    if (s.kind === 'diag') body = dgHTML(s.L, st.r - 1);
+    else if (s.kind === 'vis') body = vSceneHTML(s.items[st.r - 1], st.r - 1, s.items.length, s.items);
     else if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${emph(s.items[0], k.id).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
     else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
     else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
@@ -41,7 +43,7 @@ function cardSlides(k) {
   };
   const el = document.createElement('div'); el.className = 'slide';
   $v.innerHTML = ''; $v.appendChild(el);
-  const draw = () => { el.innerHTML = html(); const s = S[st.i]; if (s.kind === 'vis' && st.r) vRender(el.querySelector('.sl-body'), s.items[st.r - 1]) };
+  const draw = () => { el.innerHTML = html(); const s = S[st.i]; if (s.kind === 'vis' && st.r) vRender(el.querySelector('.sl-body'), s.items[st.r - 1]); if (s.kind === 'diag' && st.r) dgRender(el.querySelector('.sl-body'), st.r - 1) };
   window.slNext = () => { const s = S[st.i]; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } draw() };
   window.slPrev = () => { if (st.r > (S[st.i].kind === 'q' ? 0 : 1)) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a')) return; (e.clientX < window.innerWidth * 0.25 ? slPrev : slNext)() };
