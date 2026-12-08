@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">指標は「分子÷分母」に分解してから読む</text>
+
+<!-- base: indicator name as in a table header -->
+<rect x="32" y="56" width="340" height="44" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="202" y="85" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">1人当たり穀物生産量</text>
+
+<!-- step1: fraction -->
+<g data-step="1">
+<line x1="202" y1="100" x2="202" y2="120" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="50" y="150" font-size="15" fill="#8a96a8">分子</text>
+<rect x="110" y="128" width="184" height="32" rx="6" fill="#86b46f" opacity="0.35"/>
+<text x="202" y="151" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">穀物生産量</text>
+<line x1="100" y1="170" x2="304" y2="170" stroke="#1f2328" stroke-width="2.5"/>
+<text x="50" y="200" font-size="15" fill="#8a96a8">分母</text>
+<rect x="110" y="178" width="184" height="32" rx="6" fill="#8fc1e3" opacity="0.5"/>
+<text x="202" y="201" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">人口</text>
+</g>
+
+<!-- step2: unit / year / note -->
+<g data-step="2">
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"><rect x="32" y="226" width="108" height="32" rx="16"/><rect x="148" y="226" width="108" height="32" rx="16"/><rect x="264" y="226" width="108" height="32" rx="16"/></g>
+<g font-size="15" fill="#1f2328" text-anchor="middle"><text x="86" y="247">単位：重さ/人</text><text x="202" y="247">年次：2時点</text><text x="318" y="247">注記・範囲</text></g>
+</g>
+
+<!-- step3: when does it get high -->
+<g data-step="3">
+<rect x="32" y="274" width="340" height="132" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="46" y="300" font-size="18" font-weight="bold" fill="#1f2328">高くなる条件は？</text>
+<text x="46" y="328" font-size="17" fill="#1f2328">分子が大きい：大規模な穀物生産</text>
+<text x="46" y="354" font-size="17" fill="#1f2328">分母が小さい：人口が少ない</text>
+<text x="46" y="388" font-size="18" font-weight="bold" fill="#e0603a">→ 人口が少なく農地の広い地域</text>
+</g>
+
+<!-- step4: two time points -->
+<g data-step="4">
+<rect x="396" y="56" width="384" height="220" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="410" y="82" font-size="18" font-weight="bold" fill="#1f2328">2時点で何が動いたか</text>
+<text x="410" y="114" font-size="16" fill="#1f2328">分子</text>
+<text x="456" y="106" font-size="15" fill="#8a96a8">前</text><rect x="480" y="94" width="110" height="14" fill="#86b46f" opacity="0.55"/>
+<text x="456" y="128" font-size="15" fill="#8a96a8">後</text><rect x="480" y="116" width="146" height="14" fill="#86b46f"/>
+<text x="640" y="128" font-size="17" fill="#1f2328">増える</text>
+<text x="410" y="170" font-size="16" fill="#1f2328">分母</text>
+<text x="456" y="162" font-size="15" fill="#8a96a8">前</text><rect x="480" y="150" width="90" height="14" fill="#4f8fc9" opacity="0.55"/>
+<text x="456" y="184" font-size="15" fill="#8a96a8">後</text><rect x="480" y="172" width="196" height="14" fill="#4f8fc9"/>
+<text x="684" y="184" font-size="17" font-weight="bold" fill="#2f6fd0">大きく増</text>
+<line x1="404" y1="204" x2="772" y2="204" stroke="#8a96a8" stroke-width="1"/>
+<text x="410" y="236" font-size="18" fill="#1f2328">指標＝分子÷分母</text>
+<line x1="580" y1="216" x2="580" y2="242" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="596" y="246" font-size="18" font-weight="bold" fill="#e0603a">下がる</text>
+<text x="410" y="266" font-size="15" fill="#1f2328">生産が増えても、人口がもっと増えれば低下</text>
+</g>
+
+<!-- step5: match with candidates -->
+<g data-step="5">
+<rect x="396" y="290" width="384" height="116" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="410" y="316" font-size="18" font-weight="bold" fill="#1f2328">候補の地域と照合</text>
+<text x="410" y="346" font-size="17" fill="#1f2328">人口増加が速い地域 → 伸びにくい</text>
+<text x="410" y="376" font-size="17" fill="#1f2328">人口が少なく農地が広い地域 → 高い</text>
+<text x="410" y="398" font-size="15" fill="#8a96a8">※倍率と向き（増・減）で行を分類する</text>
+</g>
+<text x="776" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">読めた事実を言葉にしてから知識と照らす</text>
+
+<!-- base: bubble chart -->
+<rect x="24" y="56" width="276" height="364" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="82" font-size="15" fill="#1f2328">資料：二酸化炭素排出の変化</text>
+<line x1="70" y1="100" x2="70" y2="350" stroke="#1f2328" stroke-width="1.5" marker-start="url(#ak)"/>
+<line x1="70" y1="350" x2="288" y2="350" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="54" y="225" font-size="15" fill="#1f2328" text-anchor="middle" transform="rotate(-90 54 225)">1人当たり排出量</text>
+<text x="284" y="374" font-size="15" fill="#1f2328" text-anchor="end">排出量の伸び →</text>
+<line x1="130" y1="104" x2="130" y2="350" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="80" y="398" font-size="15" fill="#8a96a8">増減なし</text>
+<line x1="130" y1="380" x2="130" y2="356" stroke="#8a96a8" stroke-width="1"/>
+<circle cx="120" cy="140" r="26" fill="#2f6fd0" fill-opacity="0.75"/>
+<text x="120" y="147" font-size="20" font-weight="bold" fill="#fbfaf6" text-anchor="middle">P</text>
+<circle cx="236" cy="290" r="38" fill="#e0603a" fill-opacity="0.75"/>
+<text x="236" y="297" font-size="20" font-weight="bold" fill="#fbfaf6" text-anchor="middle">Q</text>
+<text x="290" y="414" font-size="15" fill="#8a96a8" text-anchor="end">円の大きさ＝排出量</text>
+
+<!-- step1: facts in words -->
+<g data-step="1">
+<line x1="150" y1="134" x2="316" y2="92" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="320" y="58" width="384" height="76" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="332" y="80" font-size="15" font-weight="bold" fill="#8a96a8">① 資料の事実</text>
+<text x="332" y="104" font-size="18" fill="#1f2328">P：1人当たり多い・量はほぼ横ばい</text>
+<text x="332" y="127" font-size="18" fill="#1f2328">Q：1人当たり少ない・量は大きく増加</text>
+</g>
+
+<!-- step2: knowledge -->
+<g data-step="2">
+<rect x="320" y="146" width="384" height="76" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="332" y="168" font-size="15" font-weight="bold" fill="#2f6fd0">② 知っていること</text>
+<text x="332" y="192" font-size="18" fill="#1f2328">先進国：1人当たり多い・伸び小さい</text>
+<text x="332" y="215" font-size="18" fill="#1f2328">新興国：工業化で排出が急増</text>
+</g>
+
+<!-- step3: match -->
+<g data-step="3">
+<path d="M708,96 C728,96 728,184 708,184" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<circle cx="762" cy="124" r="16" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="762" y="166" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">矛盾なし</text>
+</g>
+
+<!-- step4: options: fact or guess -->
+<g data-step="4">
+<text x="320" y="260" font-size="15" font-weight="bold" fill="#8a96a8">③ 選択肢の文は、事実？推測？</text>
+<rect x="320" y="270" width="300" height="42" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="332" y="297" font-size="18" fill="#1f2328">Qの排出量は大きく増えた</text>
+<rect x="632" y="276" width="146" height="30" rx="15" fill="#2f6fd0"/>
+<text x="705" y="297" font-size="15" font-weight="bold" fill="#fbfaf6" text-anchor="middle">資料で読める</text>
+<rect x="320" y="320" width="300" height="42" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="332" y="347" font-size="18" fill="#1f2328">Qの増加の背景は工業化</text>
+<rect x="632" y="326" width="146" height="30" rx="15" fill="#86b46f"/>
+<text x="705" y="347" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">推測・知識で妥当</text>
+<rect x="320" y="370" width="300" height="42" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="332" y="397" font-size="18" fill="#1f2328">Pは再エネ普及で横ばいに</text>
+<rect x="632" y="376" width="146" height="30" rx="15" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="705" y="397" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">理由は図にない？</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

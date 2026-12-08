@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">都市の指標を「都心からの距離」で読む</text>
+
+<!-- base: concentric city -->
+<circle cx="200" cy="255" r="165" fill="#86b46f" fill-opacity="0.35" stroke="#8a96a8" stroke-width="1.2"/>
+<circle cx="200" cy="255" r="112" fill="#d8c7a3" stroke="#8a96a8" stroke-width="1.2"/>
+<circle cx="200" cy="255" r="56" fill="#e0603a" fill-opacity="0.75" stroke="#8a96a8" stroke-width="1.2"/>
+
+<!-- step1: zones + indicators -->
+<g data-step="1">
+<text x="200" y="250" font-size="20" font-weight="bold" fill="#fbfaf6" text-anchor="middle">都心</text>
+<text x="200" y="182" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">郊外</text>
+<text x="200" y="123" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">外縁</text>
+<rect x="430" y="58" width="346" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="444" y="87" font-size="18" fill="#1f2328">資料の指標は、どの圏で高い？</text>
+</g>
+
+<!-- step2: outward change graph -->
+<g data-step="2">
+<line x1="262" y1="255" x2="352" y2="255" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="450" y1="124" x2="450" y2="362" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="450" y1="362" x2="772" y2="362" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="440" y="138" font-size="15" fill="#8a96a8" text-anchor="end">高</text>
+<text x="440" y="358" font-size="15" fill="#8a96a8" text-anchor="end">低</text>
+<g stroke="#8a96a8" stroke-width="1" stroke-dasharray="3 4"><line x1="540" y1="130" x2="540" y2="362"/><line x1="660" y1="130" x2="660" y2="362"/></g>
+<text x="495" y="384" font-size="15" fill="#1f2328" text-anchor="middle">都心</text>
+<text x="600" y="384" font-size="15" fill="#1f2328" text-anchor="middle">郊外</text>
+<text x="716" y="384" font-size="15" fill="#1f2328" text-anchor="middle">外縁</text>
+<text x="770" y="406" font-size="15" fill="#1f2328" text-anchor="end">都心からの距離 →</text>
+<path d="M455,138 C490,280 540,330 600,340 C660,346 720,348 768,350" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<text x="478" y="150" font-size="18" font-weight="bold" fill="#e0603a">地価</text>
+<path d="M455,170 C500,300 540,316 600,318 C660,318 720,292 768,284" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<text x="668" y="262" font-size="18" font-weight="bold" fill="#2f6fd0">昼夜間人口比</text>
+</g>
+
+<!-- step3: functions + commuting -->
+<g data-step="3">
+<text x="200" y="274" font-size="15" fill="#fbfaf6" text-anchor="middle">業務・商業</text>
+<text x="200" y="342" font-size="15" fill="#1f2328" text-anchor="middle">住宅地</text>
+<text x="200" y="400" font-size="15" fill="#1f2328" text-anchor="middle">農地・工場</text>
+<g stroke="#2f6fd0" stroke-width="2.5">
+<line x1="112" y1="210" x2="150" y2="228" marker-end="url(#ab)"/>
+<line x1="288" y1="300" x2="250" y2="282" marker-end="url(#ab)"/>
+<line x1="118" y1="306" x2="152" y2="286" marker-end="url(#ab)"/>
+</g>
+<text x="96" y="200" font-size="15" fill="#2f6fd0" text-anchor="middle">通勤</text>
+<path d="M455,340 C520,336 560,230 620,206 C680,190 720,188 768,186" fill="none" stroke="#86b46f" stroke-width="3.5"/>
+<text x="640" y="184" font-size="18" font-weight="bold" fill="#5f8f4a">戸建て住宅の割合</text>
+</g>
+
+<!-- step4: exceptions -->
+<g data-step="4">
+<path d="M35,330 C70,325 92,350 98,380 C102,405 118,420 140,432 L35,432 Z" fill="#8fc1e3"/>
+<text x="44" y="420" font-size="18" fill="#2f6fd0" font-weight="bold">海</text>
+<line x1="230" y1="214" x2="380" y2="90" stroke="#1f2328" stroke-width="3"/>
+<line x1="230" y1="214" x2="380" y2="90" stroke="#fbfaf6" stroke-width="1.5" stroke-dasharray="6 6"/>
+<g fill="#b89a6a"><rect x="312" y="122" width="10" height="10"/><rect x="334" y="104" width="10" height="10"/><rect x="352" y="90" width="10" height="10"/><rect x="330" y="128" width="10" height="10"/><rect x="350" y="112" width="10" height="10"/></g>
+<rect x="430" y="58" width="346" height="44" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="444" y="87" font-size="18" fill="#1f2328">例外：鉄道沿いに伸びる・地形でゆがむ</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

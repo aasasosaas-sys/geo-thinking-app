@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">設問を「対象・範囲・答えの形」に分解する</text>
+
+<!-- question strip -->
+<rect x="24" y="48" width="752" height="48" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="48" y="80" font-size="20" fill="#1f2328">メキシコに該当する推移（図２）とピラミッド（図３）の組合せは？</text>
+
+<!-- step1: comparison targets -->
+<g data-step="1">
+<line x1="48" y1="88" x2="128" y2="88" stroke="#e0603a" stroke-width="3"/>
+<text x="24" y="128" font-size="18" font-weight="bold" fill="#1f2328">比べる対象</text>
+<rect x="24" y="142" width="180" height="58" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="166" font-size="18" font-weight="bold" fill="#1f2328">フィンランド</text>
+<text x="38" y="190" font-size="15" fill="#1f2328">先進国</text>
+<rect x="24" y="212" width="180" height="58" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="2.5"/>
+<text x="38" y="236" font-size="18" font-weight="bold" fill="#e0603a">メキシコ</text>
+<text x="38" y="260" font-size="15" fill="#1f2328">中所得国</text>
+<rect x="24" y="282" width="180" height="58" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="306" font-size="18" font-weight="bold" fill="#1f2328">マリ</text>
+<text x="38" y="330" font-size="15" fill="#1f2328">低所得国</text>
+<text x="24" y="368" font-size="15" fill="#1f2328">3か国＝発展段階が</text>
+<text x="24" y="388" font-size="15" fill="#1f2328">異なる組</text>
+</g>
+
+<!-- step2: scope of materials -->
+<g data-step="2">
+<line x1="228" y1="88" x2="348" y2="88" stroke="#2f6fd0" stroke-width="3"/>
+<line x1="368" y1="88" x2="548" y2="88" stroke="#2f6fd0" stroke-width="3"/>
+<text x="232" y="128" font-size="18" font-weight="bold" fill="#1f2328">資料の範囲・単位</text>
+<rect x="232" y="140" width="338" height="162" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="246" y="162" font-size="15" fill="#2f6fd0">図２ 自然増加率（‰）の推移</text>
+<line x1="262" y1="176" x2="262" y2="280" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="262" y1="252" x2="540" y2="252" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="248" y="257" font-size="15" fill="#8a96a8">0</text>
+<line x1="262" y1="280" x2="540" y2="280" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="262" y="297" font-size="15" fill="#2f6fd0" text-anchor="middle">1950</text>
+<text x="530" y="297" font-size="15" fill="#2f6fd0" text-anchor="middle">2020</text>
+<path d="M262,186 C340,182 440,190 530,198" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<path d="M262,192 C330,184 420,226 530,238" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<path d="M262,232 C360,238 440,248 530,266" fill="none" stroke="#1f2328" stroke-width="2.5"/>
+<text x="540" y="204" font-size="18" fill="#1f2328">①</text>
+<text x="540" y="240" font-size="18" fill="#1f2328">②</text>
+<text x="540" y="274" font-size="18" fill="#1f2328">③</text>
+
+<rect x="232" y="312" width="338" height="110" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="246" y="334" font-size="15" fill="#2f6fd0">図３ 3時点の人口ピラミッド</text>
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1">
+<!-- ア: stays wide -->
+<path d="M245,390 L271,390 L258,350 Z"/><path d="M277,390 L303,390 L290,350 Z"/><path d="M309,390 L335,390 L322,352 Z"/>
+<!-- イ: wide -> narrowing -->
+<path d="M355,390 L381,390 L368,350 Z"/><path d="M389,390 L411,390 L409,372 L400,350 L391,372 Z"/><path d="M423,390 L441,390 L443,370 L432,350 L421,370 Z"/>
+<!-- ウ: already narrow -->
+<path d="M467,390 L487,390 L486,372 L477,350 L468,372 Z"/><path d="M502,390 L516,390 L520,372 L515,355 L509,350 L503,355 L498,372 Z"/><path d="M534,390 L546,390 L551,370 L546,354 L540,350 L534,354 L529,370 Z"/>
+</g>
+<text x="290" y="414" font-size="18" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="400" y="414" font-size="18" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="509" y="414" font-size="18" fill="#1f2328" text-anchor="middle">ウ</text>
+</g>
+
+<!-- step3: answer form -->
+<g data-step="3">
+<line x1="568" y1="88" x2="628" y2="88" stroke="#1f2328" stroke-width="3"/>
+<text x="596" y="128" font-size="18" font-weight="bold" fill="#1f2328">答えの形</text>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="656" y="164">ア</text><text x="700" y="164">イ</text><text x="744" y="164">ウ</text>
+<text x="612" y="198">①</text><text x="612" y="242">②</text><text x="612" y="286">③</text>
+</g>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="634" y="172" width="44" height="44"/><rect x="678" y="172" width="44" height="44"/><rect x="722" y="172" width="44" height="44"/>
+<rect x="634" y="216" width="44" height="44"/><rect x="678" y="216" width="44" height="44"/><rect x="722" y="216" width="44" height="44"/>
+<rect x="634" y="260" width="44" height="44"/><rect x="678" y="260" width="44" height="44"/><rect x="722" y="260" width="44" height="44"/>
+</g>
+<text x="596" y="330" font-size="15" fill="#1f2328">推移 × ピラミッド</text>
+<text x="596" y="352" font-size="15" fill="#1f2328">＝9通りから1組</text>
+</g>
+
+<!-- step4: match -->
+<g data-step="4">
+<path d="M262,192 C330,184 420,226 530,238" fill="none" stroke="#e0603a" stroke-width="5"/>
+<rect x="350" y="342" width="100" height="56" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<rect x="678" y="216" width="44" height="44" fill="#e0603a"/>
+<text x="700" y="244" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">○</text>
+<line x1="204" y1="241" x2="320" y2="214" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+<text x="596" y="390" font-size="15" fill="#e0603a">人口転換の途中：</text>
+<text x="596" y="412" font-size="15" fill="#e0603a">高い → 下がる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">輸出品目から国をしぼる</text>
+
+<!-- base: data panel -->
+<rect x="24" y="56" width="270" height="360" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="40" y="84" font-size="18" font-weight="bold" fill="#1f2328">資料：輸出品目の構成</text>
+<text x="100" y="402" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">A国</text>
+<text x="220" y="402" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">B国</text>
+<!-- A bar -->
+<rect x="62" y="104" width="76" height="210" fill="#b89a6a"/>
+<rect x="62" y="314" width="76" height="34" fill="#8a96a8"/>
+<rect x="62" y="348" width="76" height="30" fill="#d8c7a3"/>
+<text x="100" y="214" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">原油</text>
+<text x="100" y="337" font-size="15" fill="#fbfaf6" text-anchor="middle">石油製品</text>
+<text x="100" y="369" font-size="15" fill="#1f2328" text-anchor="middle">その他</text>
+<!-- B bar -->
+<rect x="182" y="104" width="76" height="150" fill="#2f6fd0"/>
+<rect x="182" y="254" width="76" height="66" fill="#8fc1e3"/>
+<rect x="182" y="320" width="76" height="58" fill="#d8c7a3"/>
+<text x="220" y="184" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">機械類</text>
+<text x="220" y="293" font-size="18" fill="#1f2328" text-anchor="middle">自動車</text>
+<text x="220" y="355" font-size="15" fill="#1f2328" text-anchor="middle">その他</text>
+
+<!-- column headers -->
+<g data-step="2"><text x="381" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">仮説</text></g>
+<g data-step="3"><text x="533" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">所得水準</text></g>
+<g data-step="4"><text x="700" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">相手国で確定</text></g>
+
+<!-- step1: biggest item -->
+<g data-step="1">
+<rect x="58" y="100" width="84" height="218" fill="none" stroke="#e0603a" stroke-width="4"/>
+<rect x="178" y="100" width="84" height="158" fill="none" stroke="#e0603a" stroke-width="4"/>
+<text x="160" y="436" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">まず最大の品目</text>
+</g>
+
+<!-- step2: hypotheses -->
+<g data-step="2">
+<line x1="296" y1="160" x2="312" y2="160" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="296" y1="290" x2="312" y2="290" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="316" y="120" width="130" height="80" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="381" y="142" font-size="15" font-weight="bold" fill="#8a96a8" text-anchor="middle">A国</text>
+<text x="381" y="166" font-size="18" fill="#1f2328" text-anchor="middle">資源国</text>
+<text x="381" y="190" font-size="18" fill="#1f2328" text-anchor="middle">（産油国）？</text>
+<rect x="316" y="250" width="130" height="80" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="381" y="272" font-size="15" font-weight="bold" fill="#8a96a8" text-anchor="middle">B国</text>
+<text x="381" y="304" font-size="18" fill="#1f2328" text-anchor="middle">工業国？</text>
+</g>
+
+<!-- step3: income -->
+<g data-step="3">
+<line x1="446" y1="160" x2="470" y2="160" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="446" y1="290" x2="470" y2="290" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="474" y="120" width="118" height="80" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="533" y="148" font-size="18" fill="#1f2328" text-anchor="middle">高い</text>
+<line x1="492" y1="174" x2="574" y2="174" stroke="#8a96a8" stroke-width="3"/>
+<circle cx="562" cy="174" r="7" fill="#e0603a"/>
+<text x="492" y="194" font-size="15" fill="#8a96a8" text-anchor="middle">低</text>
+<text x="574" y="194" font-size="15" fill="#8a96a8" text-anchor="middle">高</text>
+<rect x="474" y="250" width="118" height="80" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="533" y="278" font-size="18" fill="#1f2328" text-anchor="middle">中くらい</text>
+<line x1="492" y1="304" x2="574" y2="304" stroke="#8a96a8" stroke-width="3"/>
+<circle cx="533" cy="304" r="7" fill="#e0603a"/>
+<text x="492" y="324" font-size="15" fill="#8a96a8" text-anchor="middle">低</text>
+<text x="574" y="324" font-size="15" fill="#8a96a8" text-anchor="middle">高</text>
+<text x="454" y="370" font-size="15" fill="#1f2328">中位の所得 ＝ 先進工業国では</text>
+<text x="454" y="390" font-size="15" fill="#1f2328">なく、工場が進出した新興国</text>
+</g>
+
+<!-- step4: partner -->
+<g data-step="4">
+<line x1="592" y1="160" x2="616" y2="160" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="592" y1="290" x2="616" y2="290" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="620" y="120" width="160" height="80" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="700" y="146" font-size="15" fill="#1f2328" text-anchor="middle">輸出先はアジア諸国</text>
+<text x="700" y="182" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">サウジアラビア</text>
+<rect x="620" y="250" width="160" height="80" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2.5"/>
+<text x="700" y="276" font-size="15" fill="#1f2328" text-anchor="middle">輸出先は</text>
+<text x="700" y="296" font-size="15" fill="#1f2328" text-anchor="middle">アメリカ合衆国に集中</text>
+<text x="700" y="320" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">メキシコ</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

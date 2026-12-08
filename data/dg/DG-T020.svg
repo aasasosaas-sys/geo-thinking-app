@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">下線部の文を「事実」と「理由」に分けて検証する</text>
+
+<!-- sentence (given) -->
+<rect x="24" y="52" width="752" height="64" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<g font-size="20" fill="#1f2328">
+<text x="40" y="92">チリ北部の海岸に砂漠が広がる</text>
+<text x="320" y="92">のは、</text>
+<text x="380" y="92">偏西風が山脈にさえぎられる</text>
+<text x="647" y="92">ためである。</text>
+</g>
+
+<!-- step1: split -->
+<g data-step="1">
+<line x1="40" y1="102" x2="320" y2="102" stroke="#2f6fd0" stroke-width="4"/>
+<line x1="380" y1="102" x2="640" y2="102" stroke="#e0603a" stroke-width="4"/>
+<rect x="643" y="70" width="48" height="30" rx="6" fill="none" stroke="#8a96a8" stroke-width="2"/>
+<text x="180" y="142" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">事実（結果）の部分</text>
+<text x="510" y="142" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">理由（原因）の部分</text>
+<text x="700" y="142" font-size="15" fill="#8a96a8" text-anchor="middle">「ため」でつなぐ</text>
+</g>
+
+<!-- step2: check fact -->
+<g data-step="2">
+<line x1="180" y1="150" x2="180" y2="170" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<rect x="24" y="176" width="350" height="150" rx="10" fill="#eaf1fb" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="40" y="206" font-size="18" font-weight="bold" fill="#1f2328">事実を確かめる</text>
+<circle cx="340" cy="204" r="18" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<text x="40" y="240" font-size="18" fill="#1f2328">北部の海岸に砂漠がある</text>
+<text x="40" y="266" font-size="18" fill="#1f2328">（アタカマ砂漠）</text>
+<text x="40" y="302" font-size="15" fill="#1f2328">地図・知識で確認できる → 正しい</text>
+</g>
+
+<!-- step3: check reason -->
+<g data-step="3">
+<line x1="510" y1="150" x2="510" y2="170" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="396" y="176" width="380" height="150" rx="10" fill="#fdeee8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="412" y="206" font-size="18" font-weight="bold" fill="#1f2328">理由の妥当性を確かめる</text>
+<g stroke="#e0603a" stroke-width="4"><line x1="728" y1="190" x2="756" y2="218"/><line x1="756" y1="190" x2="728" y2="218"/></g>
+<text x="412" y="240" font-size="18" fill="#1f2328">偏西風が卓越するのは南部</text>
+<text x="412" y="266" font-size="18" fill="#1f2328">（より高緯度）</text>
+<text x="412" y="294" font-size="15" fill="#1f2328">北部の乾燥は 寒流と亜熱帯高圧帯の</text>
+<text x="412" y="314" font-size="15" fill="#1f2328">影響が大きい → 理由が合わない</text>
+</g>
+
+<!-- step4: relation / verdict -->
+<g data-step="4">
+<rect x="24" y="344" width="752" height="80" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="400" y="376" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle"><tspan fill="#2f6fd0">事実 ○</tspan>　＋　<tspan fill="#e0603a">理由 ×</tspan>　→　文全体は ×</text>
+<text x="400" y="408" font-size="15" fill="#1f2328" text-anchor="middle">事実が正しくても○にしない。理由が正しくても、その結果を本当に生むか（因果のつながり）まで確かめる</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

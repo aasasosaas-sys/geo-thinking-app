@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<pattern id="sd" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#eadcb4"/><circle cx="3" cy="3" r="1.3" fill="#b89a6a"/><circle cx="8" cy="6" r="1.1" fill="#b89a6a"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">結果から原因へ、間の過程をつなぐ</text>
+
+<!-- map base -->
+<rect x="24" y="50" width="360" height="370" rx="8" fill="#8fc1e3"/>
+<path d="M24,58 Q24,50 32,50 L376,50 Q384,50 384,58 L384,302 L24,302 Z" fill="#d8c7a3"/>
+<path d="M24,292 L120,292 Q150,280 180,279 L384,279 L384,304 L24,304 Z" fill="url(#sd)"/>
+<path d="M104,50 C116,120 96,180 132,236 C152,264 196,272 256,272 L318,272 C336,274 344,286 350,304" fill="none" stroke="#4f8fc9" stroke-width="10" stroke-linecap="round"/>
+<text x="40" y="84" font-size="18" fill="#1f2328">陸</text>
+<text x="140" y="110" font-size="18" fill="#1f2328">川</text>
+<text x="350" y="404" font-size="18" fill="#1f2328">海</text>
+
+<!-- step1: result -->
+<g data-step="1">
+<ellipse cx="250" cy="276" rx="118" ry="30" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="7 4"/>
+<line x1="236" y1="246" x2="236" y2="212" stroke="#1f2328" stroke-width="1.2"/>
+<text x="200" y="204" font-size="18" font-weight="bold" fill="#e0603a">海岸と平行</text>
+<rect x="404" y="50" width="372" height="62" rx="8" fill="#fdeee8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="420" y="76" font-size="18" font-weight="bold" fill="#e0603a">結果</text>
+<text x="420" y="100" font-size="18" fill="#1f2328">河口付近で川が曲がり、海岸と平行に</text>
+</g>
+
+<!-- step2: candidate causes -->
+<g data-step="2">
+<text x="444" y="264" font-size="15" fill="#8a96a8">原因の候補を分けて挙げる</text>
+<rect x="404" y="272" width="180" height="62" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="420" y="298" font-size="18" font-weight="bold" fill="#2f6fd0">海の作用</text>
+<text x="420" y="322" font-size="15" fill="#1f2328">沿岸流が砂を運ぶ</text>
+<rect x="596" y="272" width="180" height="62" rx="8" fill="#ffffff" stroke="#4f8fc9" stroke-width="1.5"/>
+<text x="612" y="298" font-size="18" font-weight="bold" fill="#4f8fc9">川の作用</text>
+<text x="612" y="322" font-size="15" fill="#1f2328">流量・押し流す力</text>
+</g>
+
+<!-- step3: middle process -->
+<g data-step="3">
+<rect x="404" y="140" width="372" height="88" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="420" y="164" font-size="15" fill="#8a96a8">中間の過程</text>
+<text x="420" y="190" font-size="18" fill="#1f2328">沿岸流が砂を運び、河口の前にためる</text>
+<text x="420" y="216" font-size="18" fill="#1f2328">→ 出口が流れの下手側へずれる</text>
+<line x1="430" y1="270" x2="430" y2="232" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="590" y1="138" x2="590" y2="116" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="56" y1="340" x2="330" y2="340" stroke="#2f6fd0" stroke-width="4" marker-end="url(#ab)"/>
+<text x="236" y="372" font-size="18" font-weight="bold" fill="#2f6fd0">沿岸流</text>
+<g stroke="#2f6fd0" stroke-width="2"><line x1="200" y1="334" x2="212" y2="310" marker-end="url(#ab)"/><line x1="250" y1="334" x2="262" y2="310" marker-end="url(#ab)"/></g>
+<line x1="290" y1="292" x2="290" y2="314" stroke="#1f2328" stroke-width="1.2"/>
+<text x="296" y="326" font-size="15" font-weight="bold" fill="#1f2328">砂州</text>
+</g>
+
+<!-- step4: condition -->
+<g data-step="4">
+<rect x="404" y="350" width="372" height="66" rx="8" fill="#eef4fb" stroke="#2f6fd0" stroke-width="1.2"/>
+<text x="420" y="376" font-size="18" font-weight="bold" fill="#1f2328">条件：川の流量が少ない季節</text>
+<text x="420" y="402" font-size="15" fill="#1f2328">海の運搬・堆積が川の力を上回る</text>
+</g>
+
+<!-- step5: alternative / exceptions -->
+<g data-step="5">
+<path d="M144,256 L150,322" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+<line x1="140" y1="330" x2="120" y2="380" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="38" y="380" width="256" height="30" rx="4" fill="#fbfaf6" opacity="0.92"/>
+<text x="46" y="401" font-size="15" fill="#e0603a" font-weight="bold">増水時は砂州を切って出口が変わる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

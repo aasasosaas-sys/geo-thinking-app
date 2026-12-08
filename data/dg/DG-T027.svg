@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">わかっている国を物差しにする</text>
+<text x="24" y="60" font-size="15" fill="#1f2328">資料：台湾のリンゴ輸入量の月別変化（AとBは日本とチリのいずれか）</text>
+
+<!-- step2 band (behind lines) -->
+<g data-step="2">
+<rect x="60" y="80" width="114" height="250" fill="#f6dccf"/>
+<rect x="402" y="80" width="114" height="250" fill="#f6dccf"/>
+<text x="288" y="98" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">基準：アメリカが多い時期</text>
+<line x1="200" y1="93" x2="178" y2="93" stroke="#e0603a" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="376" y1="93" x2="398" y2="93" stroke="#e0603a" stroke-width="2" marker-end="url(#ak)"/>
+</g>
+
+<!-- chart base -->
+<line x1="60" y1="80" x2="60" y2="330" stroke="#1f2328" stroke-width="1.5"/>
+<line x1="60" y1="330" x2="520" y2="330" stroke="#1f2328" stroke-width="1.5"/>
+<text x="40" y="96" font-size="15" fill="#1f2328" text-anchor="middle">多</text>
+<text x="40" y="326" font-size="15" fill="#1f2328" text-anchor="middle">少</text>
+<g font-size="15" fill="#1f2328"><text x="79" y="352" text-anchor="middle">1</text><text x="117" y="352" text-anchor="middle">2</text><text x="155" y="352" text-anchor="middle">3</text><text x="193" y="352" text-anchor="middle">4</text><text x="231" y="352" text-anchor="middle">5</text><text x="269" y="352" text-anchor="middle">6</text><text x="307" y="352" text-anchor="middle">7</text><text x="345" y="352" text-anchor="middle">8</text><text x="383" y="352" text-anchor="middle">9</text><text x="421" y="352" text-anchor="middle">10</text><text x="459" y="352" text-anchor="middle">11</text><text x="497" y="352" text-anchor="middle">12</text></g>
+<text x="290" y="374" font-size="15" fill="#1f2328" text-anchor="middle">月</text>
+<path d="M79,180 L117,190 L155,200 L193,220 L231,240 L269,260 L307,270 L345,270 L383,250 L421,200 L459,170 L497,170" fill="none" stroke="#8a96a8" stroke-width="3"/>
+<path d="M79,210 L117,240 L155,290 L193,310 L231,320 L269,325 L307,325 L345,325 L383,315 L421,280 L459,220 L497,180" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="9 5"/>
+<path d="M79,325 L117,325 L155,310 L193,260 L231,220 L269,210 L307,230 L345,270 L383,300 L421,320 L459,325 L497,325" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<!-- legend -->
+<g font-size="15" fill="#1f2328">
+<line x1="60" y1="404" x2="96" y2="404" stroke="#8a96a8" stroke-width="3"/><text x="104" y="409">アメリカ合衆国</text>
+<line x1="232" y1="404" x2="268" y2="404" stroke="#e0603a" stroke-width="3" stroke-dasharray="9 5"/><text x="276" y="409">A</text>
+<line x1="310" y1="404" x2="346" y2="404" stroke="#2f6fd0" stroke-width="3"/><text x="354" y="409">B</text>
+</g>
+
+<!-- step1: the known one -->
+<g data-step="1">
+<path d="M79,180 L117,190 L155,200 L193,220 L231,240 L269,260 L307,270 L345,270 L383,250 L421,200 L459,170 L497,170" fill="none" stroke="#1f2328" stroke-width="5"/>
+<rect x="548" y="80" width="232" height="70" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/>
+<text x="562" y="108" font-size="18" font-weight="bold" fill="#1f2328">確定：アメリカ</text>
+<text x="562" y="134" font-size="15" fill="#1f2328">北半球。秋に収穫する</text>
+<line x1="60" y1="404" x2="96" y2="404" stroke="#1f2328" stroke-width="5"/>
+</g>
+
+<!-- step3: compare unknowns with the yardstick -->
+<g data-step="3">
+<rect x="548" y="166" width="232" height="70" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="562" y="194" font-size="18" font-weight="bold" fill="#e0603a">A：基準と同じ時期</text>
+<text x="562" y="220" font-size="15" fill="#1f2328">→ 北半球 ＝ 日本</text>
+<rect x="548" y="252" width="232" height="70" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="562" y="280" font-size="18" font-weight="bold" fill="#2f6fd0">B：基準と半年ずれる</text>
+<text x="562" y="306" font-size="15" fill="#1f2328">→ 南半球 ＝ チリ</text>
+</g>
+
+<!-- step4: confirm with location -->
+<g data-step="4">
+<rect x="548" y="338" width="232" height="84" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="560" y1="381" x2="664" y2="381" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="672" y="386" font-size="15" fill="#8a96a8">赤道</text>
+<circle cx="572" cy="358" r="5" fill="#1f2328"/><circle cx="588" cy="358" r="5" fill="#e0603a"/>
+<text x="602" y="364" font-size="15" fill="#1f2328">米・日：北半球</text>
+<circle cx="572" cy="404" r="5" fill="#2f6fd0"/>
+<text x="602" y="410" font-size="15" fill="#1f2328">チリ：南半球</text>
+<text x="770" y="410" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="end">季節が逆</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

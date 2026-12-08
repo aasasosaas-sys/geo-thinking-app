@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<clipPath id="city"><path d="M60,140 L190,126 L300,136 L420,158 L444,250 L428,330 L372,392 L240,404 L130,396 L52,330 Z"/></clipPath>
+<pattern id="ht" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f6d2c4"/><line x1="0" y1="0" x2="0" y2="10" stroke="#e0603a" stroke-width="3"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">「すべて」は反例を1つ探す</text>
+
+<!-- map base -->
+<rect x="24" y="52" width="446" height="372" rx="6" fill="#efe6d0" stroke="#8a96a8" stroke-width="1.2"/>
+<path d="M24,58 Q24,52 30,52 L464,52 Q470,52 470,58 L470,96 C420,104 360,92 300,102 C240,112 160,98 100,106 C70,110 40,104 24,108 Z" fill="#8fc1e3"/>
+<text x="400" y="82" font-size="18" fill="#2f6fd0">海</text>
+<path d="M60,140 L190,126 L300,136 L420,158 L444,250 L428,330 L372,392 L240,404 L130,396 L52,330 Z" fill="#fbfaf6" fill-opacity="0.55" stroke="#1f2328" stroke-width="2" stroke-dasharray="8 5"/>
+<!-- mountains -->
+<g fill="#b89a6a"><path d="M320,170 l12,-18 l12,18 z"/><path d="M332,232 l12,-18 l12,18 z"/><path d="M314,290 l12,-18 l12,18 z"/><path d="M336,356 l12,-18 l12,18 z"/></g>
+<!-- river A -->
+<path d="M190,410 C200,360 176,320 196,280 C214,240 190,200 210,160 C220,140 214,120 222,104" fill="none" stroke="#4f8fc9" stroke-width="5" marker-end="url(#aw)"/>
+<path d="M80,300 C120,296 160,300 194,288" fill="none" stroke="#4f8fc9" stroke-width="2.5"/>
+<path d="M300,250 C270,240 240,230 204,226" fill="none" stroke="#4f8fc9" stroke-width="2.5"/>
+<text x="120" y="232" font-size="20" font-weight="bold" fill="#2f6fd0">A川</text>
+<!-- river B -->
+<path d="M376,176 C396,220 380,260 404,300 C420,330 430,370 452,412" fill="none" stroke="#4f8fc9" stroke-width="4" marker-end="url(#aw)"/>
+<text x="395" y="250" font-size="20" font-weight="bold" fill="#2f6fd0">B川</text>
+<line x1="98" y1="378" x2="72" y2="404" stroke="#1f2328" stroke-width="1.2"/>
+<text x="36" y="418" font-size="15" fill="#1f2328">市の境界</text>
+
+<!-- statement card -->
+<rect x="490" y="52" width="286" height="94" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="504" y="80" font-size="15" fill="#8a96a8">選択肢の文</text>
+<text x="504" y="110" font-size="18" fill="#1f2328">市域は<tspan font-weight="bold">すべて</tspan><tspan dx="6">A川の</tspan></text>
+<text x="504" y="134" font-size="18" fill="#1f2328">流域にある。</text>
+
+<!-- step1: find the absolute word -->
+<g data-step="1">
+<rect x="555" y="91" width="61" height="26" rx="4" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="624" y="80" font-size="15" font-weight="bold" fill="#e0603a">断定の語</text>
+</g>
+
+<!-- step2: restate the scope -->
+<g data-step="2">
+<line x1="633" y1="148" x2="633" y2="168" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="490" y="172" width="286" height="88" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="504" y="200" font-size="18" fill="#1f2328">市内のどこに降った雨も</text>
+<text x="504" y="224" font-size="18" fill="#1f2328">A川に流れこむ？</text>
+<text x="504" y="250" font-size="15" fill="#e0603a">1か所でも外れたら成り立たない</text>
+</g>
+
+<!-- step3: search for counterexample on the map -->
+<g data-step="3">
+<path d="M290,52 C300,110 336,160 330,206 C324,250 312,280 322,320 C330,360 350,390 352,424 L470,424 L470,52 Z" clip-path="url(#city)" fill="url(#ht)" opacity="0.7"/>
+<g fill="#b89a6a"><path d="M320,170 l12,-18 l12,18 z"/><path d="M332,232 l12,-18 l12,18 z"/><path d="M314,290 l12,-18 l12,18 z"/><path d="M336,356 l12,-18 l12,18 z"/></g>
+<path d="M376,176 C396,220 380,260 404,300 C420,330 430,370 452,412" fill="none" stroke="#4f8fc9" stroke-width="4" marker-end="url(#aw)"/>
+<rect x="393" y="232" width="44" height="24" rx="4" fill="#fbfaf6"/>
+<text x="395" y="250" font-size="20" font-weight="bold" fill="#2f6fd0">B川</text>
+<path d="M300,118 C312,150 336,170 330,206 C324,250 312,280 322,320 C330,360 350,390 352,420" fill="none" stroke="#e0603a" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
+<text x="232" y="146" font-size="18" font-weight="bold" fill="#e0603a">分水界</text>
+<rect x="490" y="280" width="286" height="54" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="504" y="304" font-size="18" font-weight="bold" fill="#e0603a">反例：市の東部</text>
+<text x="504" y="326" font-size="15" fill="#1f2328">分水界の外側＝B川の流域</text>
+<path d="M486,306 C470,320 450,330 426,340" fill="none" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+</g>
+
+<!-- step4: verdict -->
+<g data-step="4">
+<rect x="490" y="352" width="286" height="66" rx="8" fill="#e0603a"/>
+<text x="633" y="380" font-size="20" font-weight="bold" fill="#fbfaf6" text-anchor="middle">反例が1つ → 誤り</text>
+<text x="633" y="404" font-size="15" fill="#fbfaf6" text-anchor="middle">行政の境界と流域は一致しないことが多い</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

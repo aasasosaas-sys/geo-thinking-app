@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">ピラミッドの形から人口転換の段階を仮置き</text>
+
+<!-- pyramids -->
+<g fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5">
+<path d="M95,70 C112,140 130,195 150,220 L40,220 C60,195 78,140 95,70 Z"/>
+<path d="M215,70 L235,70 C255,110 268,140 270,170 L272,220 L178,220 L180,170 C182,140 195,110 215,70 Z"/>
+<path d="M347,70 L363,70 C385,100 400,140 398,170 C394,200 380,210 378,220 L332,220 C330,210 316,200 312,170 C310,140 325,100 347,70 Z"/>
+</g>
+<g stroke="#fbfaf6" stroke-width="1.5"><line x1="95" y1="70" x2="95" y2="220"/><line x1="225" y1="70" x2="225" y2="220"/><line x1="355" y1="70" x2="355" y2="220"/></g>
+<g font-size="15" fill="#8a96a8"></g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="95" y="246">富士山型</text><text x="225" y="246">つりがね型</text><text x="355" y="246">つぼ型</text></g>
+
+<!-- step1: base & top -->
+<g data-step="1">
+<g stroke="#e0603a" stroke-width="4"><line x1="40" y1="222" x2="150" y2="222"/><line x1="178" y1="222" x2="272" y2="222"/><line x1="332" y1="222" x2="378" y2="222"/></g>
+<g font-size="15" fill="#e0603a" text-anchor="middle"><text x="95" y="268">底が広い</text><text x="225" y="268">底と中ほどが同程度</text><text x="355" y="268">底が狭い</text></g>
+<rect x="452" y="56" width="328" height="58" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="466" y="80" font-size="18" font-weight="bold" fill="#1f2328">① 底（年少人口）と頂部を見る</text>
+<text x="466" y="102" font-size="15" fill="#1f2328">底の広さ＝出生の多さの手がかり</text>
+</g>
+
+<!-- step2: transition model -->
+<g data-step="2">
+<line x1="60" y1="400" x2="430" y2="400" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60" y1="400" x2="60" y2="294" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<g stroke="#8a96a8" stroke-dasharray="4 4"><line x1="170" y1="298" x2="170" y2="400"/><line x1="290" y1="298" x2="290" y2="400"/></g>
+
+<path d="M60,316 L190,316 C240,316 260,382 320,388 L420,388" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M60,322 L150,322 C180,368 205,386 260,392 L420,392" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<text x="66" y="309" font-size="15" fill="#e0603a">出生率</text>
+<text x="66" y="350" font-size="15" fill="#2f6fd0">死亡率</text>
+<g font-size="15" fill="#1f2328" text-anchor="middle"><text x="115" y="420">多産多死</text><text x="230" y="420">多産少死</text><text x="355" y="420">少産少死</text></g>
+<g stroke="#e0603a" stroke-width="2"><line x1="92" y1="276" x2="128" y2="300" marker-end="url(#ao)"/><line x1="108" y1="276" x2="206" y2="300" marker-end="url(#ao)"/><line x1="246" y1="276" x2="334" y2="300" marker-end="url(#ao)"/><line x1="368" y1="276" x2="392" y2="300" marker-end="url(#ao)"/></g>
+<rect x="452" y="126" width="328" height="58" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="466" y="150" font-size="18" font-weight="bold" fill="#1f2328">② 出生・死亡の高低を推測</text>
+<text x="466" y="172" font-size="15" fill="#1f2328">→ 人口転換のどの段階かを仮置き</text>
+</g>
+
+<!-- step3: anomaly -->
+<g data-step="3">
+<text x="466" y="214" font-size="18" font-weight="bold" fill="#1f2328">③ くびれ・性比の偏りを探す</text>
+<path d="M700,228 L688,228 C682,256 638,268 636,292 C638,314 676,318 678,334 L682,344 L700,344 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M700,228 L712,228 C720,262 730,306 728,344 L700,344 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<g font-size="15" fill="#1f2328" text-anchor="middle"><text x="668" y="362">男</text><text x="716" y="362">女</text></g>
+<line x1="620" y1="262" x2="642" y2="280" stroke="#1f2328" stroke-width="1.2"/>
+<text x="466" y="250" font-size="15" fill="#1f2328">働く世代の男性が突出</text>
+<text x="466" y="272" font-size="15" fill="#e0603a">→ 労働力の流入？</text>
+<text x="466" y="314" font-size="15" fill="#1f2328">移民・戦争・政策でも</text>
+<text x="466" y="334" font-size="15" fill="#1f2328">形は変わる</text>
+</g>
+
+<!-- step4 -->
+<g data-step="4">
+<rect x="452" y="372" width="328" height="50" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="466" y="394" font-size="18" font-weight="bold" fill="#2f6fd0">④ 確実な指標で先に確定</text>
+<text x="466" y="414" font-size="15" fill="#1f2328">人口規模などで決め、残りを割り当て</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

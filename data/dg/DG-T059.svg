@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<clipPath id="mc"><rect x="24" y="50" width="400" height="370"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">方位・流れの向き・左右を変換する</text>
+
+<!-- map: north is NOT up -->
+<g clip-path="url(#mc)">
+<rect x="24" y="50" width="400" height="370" fill="#e8dcc0"/>
+<path d="M24,50 H424 V100 C380,112 340,96 300,110 C270,120 250,104 240,112 C228,104 210,120 180,108 C140,96 90,114 24,100 Z" fill="#b89a6a"/>
+<path d="M24,380 C100,372 180,388 260,378 C330,370 380,384 424,376 V420 H24 Z" fill="#8fc1e3"/>
+<path d="M232,80 C256,140 196,190 226,250 C250,300 212,340 236,382" fill="none" stroke="#4f8fc9" stroke-width="9" stroke-linecap="round"/>
+<path d="M92,50 C96,160 100,260 100,380" fill="none" stroke="#8a96a8" stroke-width="5"/>
+<g fill="#86b46f"><circle cx="330" cy="200" r="6"/><circle cx="346" cy="210" r="6"/><circle cx="330" cy="222" r="6"/><circle cx="350" cy="232" r="6"/></g>
+</g>
+<rect x="24" y="50" width="400" height="370" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<g>
+<circle cx="384" cy="148" r="24" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="366" y1="148" x2="404" y2="148" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+<text x="384" y="194" font-size="16" font-weight="bold" fill="#1f2328" text-anchor="middle" stroke="#ffffff" stroke-width="4" paint-order="stroke">北</text>
+<text x="300" y="80" font-size="15" fill="#fbfaf6">山地</text>
+<text x="300" y="408" font-size="15" fill="#1f2328">海</text>
+</g>
+
+<!-- step1: north arrow -->
+<g data-step="1">
+<circle cx="384" cy="148" r="30" fill="none" stroke="#e0603a" stroke-width="3"/>
+<rect x="444" y="50" width="332" height="66" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="458" y="75" font-size="18" font-weight="bold" fill="#e0603a">① 北の向きを確かめる</text>
+<text x="458" y="102" font-size="15" fill="#1f2328">この図は北が右。上が北ではない</text>
+</g>
+
+<!-- step2: flow direction -->
+<g data-step="2">
+<g stroke="#2f6fd0" stroke-width="3"><line x1="262" y1="128" x2="258" y2="168" marker-end="url(#ab)"/><line x1="262" y1="290" x2="252" y2="330" marker-end="url(#ab)"/></g>
+<text x="270" y="150" font-size="15" font-weight="bold" fill="#2f6fd0" stroke="#ffffff" stroke-width="4" paint-order="stroke">上流（山）</text>
+<text x="268" y="316" font-size="15" font-weight="bold" fill="#2f6fd0" stroke="#ffffff" stroke-width="4" paint-order="stroke">下流（海）</text>
+<rect x="444" y="124" width="332" height="66" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="458" y="149" font-size="18" font-weight="bold" fill="#2f6fd0">② 基準の向きを決める</text>
+<text x="458" y="176" font-size="15" fill="#1f2328">川は山から海へ。図では下向きに流れる</text>
+</g>
+
+<!-- step3: face downstream -->
+<g data-step="3">
+<circle cx="222" cy="226" r="13" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<path d="M214,236 L230,236 L222,250 Z" fill="#1f2328"/>
+<line x1="208" y1="226" x2="166" y2="226" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<line x1="236" y1="226" x2="290" y2="226" stroke="#8a96a8" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="120" y="216" font-size="15" fill="#e0603a" stroke="#ffffff" stroke-width="4" paint-order="stroke">右手</text>
+<text x="294" y="216" font-size="15" fill="#1f2328" stroke="#ffffff" stroke-width="4" paint-order="stroke">左手</text>
+<text x="124" y="272" font-size="22" font-weight="bold" fill="#e0603a" stroke="#ffffff" stroke-width="5" paint-order="stroke">右岸</text>
+<text x="296" y="272" font-size="22" font-weight="bold" fill="#1f2328" stroke="#ffffff" stroke-width="5" paint-order="stroke">左岸</text>
+<rect x="444" y="198" width="332" height="66" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="458" y="223" font-size="18" font-weight="bold" fill="#e0603a">③ 下流を向いて左右を決める</text>
+<text x="458" y="250" font-size="15" fill="#1f2328">右手側が右岸 → 図では左側になる</text>
+</g>
+
+<!-- step4: convert to compass directions -->
+<g data-step="4" font-size="16" font-weight="bold" fill="#2f6fd0" stroke="#ffffff" stroke-width="4" paint-order="stroke">
+<text x="40" y="256">南</text>
+<text x="160" y="86" fill="#fbfaf6" stroke="none">西</text>
+<text x="168" y="368">東</text>
+</g>
+<g data-step="4">
+<rect x="444" y="272" width="332" height="66" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="458" y="297" font-size="18" font-weight="bold" fill="#2f6fd0">④ 方位に直す</text>
+<text x="458" y="324" font-size="15" fill="#1f2328">下＝東へ流れる → 右岸は南側</text>
+</g>
+
+<!-- step5: confirm with a landmark -->
+<g data-step="5">
+<circle cx="98" cy="140" r="11" fill="#ffffff" stroke="#e0603a" stroke-width="3"/>
+<line x1="87" y1="140" x2="64" y2="140" stroke="#e0603a" stroke-width="3"/>
+<line x1="108" y1="148" x2="124" y2="164" stroke="#1f2328" stroke-width="1.2"/>
+<text x="112" y="182" font-size="15" fill="#1f2328" stroke="#ffffff" stroke-width="4" paint-order="stroke">高速道路のIC</text>
+<rect x="444" y="346" width="332" height="74" rx="8" fill="#fff4ef" stroke="#e0603a" stroke-width="2"/>
+<text x="458" y="371" font-size="18" font-weight="bold" fill="#1f2328">⑤ 地物で確かめる</text>
+<text x="458" y="394" font-size="15" fill="#1f2328">ICは右岸（南側）にある、と読める</text>
+<text x="458" y="412" font-size="15" fill="#8a96a8">上流向きや図の左右で判断しない</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

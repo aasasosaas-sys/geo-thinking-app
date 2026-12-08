@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<pattern id="pk" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e9e6dc"/><line x1="0" y1="4" x2="8" y2="4" stroke="#c9c3b2" stroke-width="1"/></pattern>
+<pattern id="fd" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#b9d6a6"/><line x1="0" y1="5" x2="10" y2="5" stroke="#86b46f" stroke-width="1.5"/></pattern>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">写真で確かめる文と、知識で判断する文を分ける</text>
+
+<!-- photo panels (schematic aerial photos) -->
+<rect x="24" y="56" width="132" height="150" rx="4" fill="url(#fd)" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="88" y="62" width="62" height="138" fill="#a9b0bb" stroke="#6f7886" stroke-width="1"/>
+<g stroke="#6f7886" stroke-width="1"><line x1="88" y1="108" x2="150" y2="108"/><line x1="88" y1="154" x2="150" y2="154"/></g>
+<line x1="80" y1="56" x2="80" y2="206" stroke="#ffffff" stroke-width="4"/>
+<rect x="168" y="56" width="132" height="150" rx="4" fill="#e9e6dc" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="224" y1="56" x2="224" y2="206" stroke="#ffffff" stroke-width="4"/>
+<g fill="#c98f6e">
+<rect x="174" y="64" width="12" height="10"/><rect x="194" y="64" width="12" height="10"/><rect x="174" y="84" width="12" height="10"/><rect x="194" y="84" width="12" height="10"/><rect x="174" y="104" width="12" height="10"/><rect x="194" y="104" width="12" height="10"/><rect x="174" y="124" width="12" height="10"/><rect x="194" y="124" width="12" height="10"/><rect x="174" y="144" width="12" height="10"/><rect x="194" y="144" width="12" height="10"/><rect x="174" y="164" width="12" height="10"/><rect x="194" y="164" width="12" height="10"/><rect x="174" y="184" width="12" height="10"/><rect x="194" y="184" width="12" height="10"/>
+</g>
+<rect x="232" y="62" width="62" height="40" fill="#a9b0bb" stroke="#6f7886" stroke-width="1"/>
+<rect x="232" y="108" width="62" height="42" fill="#f3efe4" stroke="#6f7886" stroke-width="1"/>
+<rect x="232" y="154" width="62" height="46" fill="url(#pk)" stroke="#6f7886" stroke-width="1"/>
+<text x="90" y="230" font-size="18" fill="#1f2328" text-anchor="middle">1990年ごろ</text>
+<text x="234" y="230" font-size="18" fill="#1f2328" text-anchor="middle">2015年ごろ</text>
+<text x="24" y="252" font-size="15" fill="#8a96a8">空中写真（同じ範囲・上が北）</text>
+
+<!-- statement cards -->
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="326" y="56" width="450" height="52" rx="6"/>
+<rect x="326" y="116" width="450" height="52" rx="6"/>
+<rect x="326" y="176" width="450" height="52" rx="6"/>
+<rect x="326" y="236" width="450" height="52" rx="6"/>
+</g>
+<g font-size="18" fill="#1f2328">
+<text x="338" y="89"><tspan font-weight="bold">A</tspan>　工場跡地に大型商業施設ができた</text>
+<text x="338" y="149"><tspan font-weight="bold">B</tspan>　工場の西側は戸建て住宅地になった</text>
+<text x="338" y="209"><tspan font-weight="bold">C</tspan>　この時期、繊維工場は農村部へ移った</text>
+<text x="338" y="269"><tspan font-weight="bold">D</tspan>　大型商業施設は広い範囲から客が来る</text>
+</g>
+
+<!-- step1: classify -->
+<g data-step="1">
+<g font-size="15" font-weight="bold" fill="#fbfaf6" text-anchor="middle">
+<rect x="688" y="70" width="46" height="24" rx="12" fill="#e0603a"/><text x="711" y="88">写真</text>
+<rect x="688" y="130" width="46" height="24" rx="12" fill="#e0603a"/><text x="711" y="148">写真</text>
+<rect x="688" y="190" width="46" height="24" rx="12" fill="#2f6fd0"/><text x="711" y="208">知識</text>
+<rect x="688" y="250" width="46" height="24" rx="12" fill="#2f6fd0"/><text x="711" y="268">知識</text>
+</g>
+</g>
+
+<!-- step2: verify photo statements first -->
+<g data-step="2">
+<g font-size="15" font-weight="bold" fill="#fbfaf6" text-anchor="middle">
+<circle cx="263" cy="129" r="12" fill="#e0603a"/><text x="263" y="134">A</text>
+</g>
+<rect x="170" y="58" width="44" height="146" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="5 3"/>
+<circle cx="214" cy="58" r="12" fill="#e0603a"/><text x="214" y="63" font-size="15" font-weight="bold" fill="#fbfaf6" text-anchor="middle">B</text>
+<g font-size="26" font-weight="bold" fill="#e0603a" text-anchor="middle"><text x="760" y="92">○</text><text x="760" y="152">○</text></g>
+</g>
+
+<!-- step3: judge the rest with knowledge -->
+<g data-step="3">
+<g font-size="26" font-weight="bold" text-anchor="middle"><text x="760" y="212" fill="#2f6fd0">×</text><text x="760" y="272" fill="#e0603a">○</text></g>
+<rect x="24" y="270" width="290" height="124" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="38" y="296" font-size="18" font-weight="bold" fill="#2f6fd0">知識で判断</text>
+<text x="38" y="324" font-size="18" fill="#1f2328">C 当時の移転先は</text>
+<text x="58" y="348" font-size="18" fill="#1f2328">海外が中心 → 時期が合わない</text>
+<text x="38" y="378" font-size="18" fill="#1f2328">D 大型店は商圏が広い</text>
+</g>
+
+<!-- step4: overall -->
+<g data-step="4">
+<line x1="550" y1="294" x2="550" y2="326" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<rect x="326" y="332" width="450" height="62" rx="8" fill="#e0603a"/>
+<text x="551" y="358" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">確かな「写真」組を先に確定し、</text>
+<text x="551" y="383" font-size="18" font-weight="bold" fill="#fbfaf6" text-anchor="middle">残りを知識で → 誤りは C</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

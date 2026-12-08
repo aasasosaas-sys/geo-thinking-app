@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker></defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">確実な組を先に決め、選択肢を消す</text>
+<text x="24" y="70" font-size="18" font-weight="bold" fill="#8a96a8">地点（地図）</text>
+<text x="24" y="98" font-size="18" fill="#1f2328">ア　湾岸の産油国の都市</text>
+<text x="24" y="128" font-size="18" fill="#1f2328">イ　高い山脈のふもと</text>
+<text x="24" y="158" font-size="18" fill="#1f2328">ウ　乾燥地を流れる大河の沿岸</text>
+<text x="24" y="196" font-size="18" font-weight="bold" fill="#8a96a8">水の利用（文）</text>
+<text x="24" y="224" font-size="18" fill="#1f2328">A　海水を淡水化した水</text>
+<text x="24" y="254" font-size="18" fill="#1f2328">B　雪や氷河がとけて増える川の水</text>
+<text x="24" y="284" font-size="18" fill="#1f2328">C　湿潤な上流から流れてくる川の水</text>
+<rect x="466" y="52" width="310" height="332" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="506" y="82">選択肢</text><text x="590" y="82">ア</text><text x="660" y="82">イ</text><text x="730" y="82">ウ</text></g>
+<line x1="476" y1="94" x2="766" y2="94" stroke="#8a96a8" stroke-width="1"/>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="127">①</text><text x="590" y="127">A</text><text x="660" y="127">B</text><text x="730" y="127">C</text></g>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="171">②</text><text x="590" y="171">A</text><text x="660" y="171">C</text><text x="730" y="171">B</text></g>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="215">③</text><text x="590" y="215">B</text><text x="660" y="215">A</text><text x="730" y="215">C</text></g>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="259">④</text><text x="590" y="259">B</text><text x="660" y="259">C</text><text x="730" y="259">A</text></g>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="303">⑤</text><text x="590" y="303">C</text><text x="660" y="303">A</text><text x="730" y="303">B</text></g>
+<g font-size="20" fill="#1f2328" text-anchor="middle"><text x="506" y="347">⑥</text><text x="590" y="347">C</text><text x="660" y="347">B</text><text x="730" y="347">A</text></g>
+<g data-step="1"><rect x="16" y="78" width="236" height="28" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/><rect x="16" y="204" width="210" height="28" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/><path d="M252,92 C300,100 300,210 226,218" fill="none" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/><text x="300" y="164" font-size="18" font-weight="bold" fill="#e0603a">確実</text><rect x="568" y="60" width="44" height="316" rx="6" fill="#e0603a" fill-opacity="0.12"/><text x="24" y="336" font-size="18" fill="#1f2328">確実：ア＝A（湾岸の産油国は淡水化に頼る）</text></g>
+<g data-step="2"><rect x="474" y="188" width="294" height="40" fill="#fbfaf6" fill-opacity="0.75"/><line x1="480" y1="208" x2="762" y2="208" stroke="#8a96a8" stroke-width="2.5"/><rect x="474" y="232" width="294" height="40" fill="#fbfaf6" fill-opacity="0.75"/><line x1="480" y1="252" x2="762" y2="252" stroke="#8a96a8" stroke-width="2.5"/><rect x="474" y="276" width="294" height="40" fill="#fbfaf6" fill-opacity="0.75"/><line x1="480" y1="296" x2="762" y2="296" stroke="#8a96a8" stroke-width="2.5"/><rect x="474" y="320" width="294" height="40" fill="#fbfaf6" fill-opacity="0.75"/><line x1="480" y1="340" x2="762" y2="340" stroke="#8a96a8" stroke-width="2.5"/></g>
+<g data-step="3"><rect x="474" y="144" width="294" height="40" fill="#fbfaf6" fill-opacity="0.75"/><line x1="480" y1="164" x2="762" y2="164" stroke="#8a96a8" stroke-width="2.5"/><rect x="632" y="100" width="128" height="84" rx="6" fill="none" stroke="#2f6fd0" stroke-width="2.5"/><circle cx="506" cy="120" r="17" fill="none" stroke="#e0603a" stroke-width="3"/><text x="24" y="370" font-size="18" fill="#1f2328">残る①②の違いはイ・ウだけ → イ＝B</text></g>
+<g data-step="4"><text x="24" y="404" font-size="18" fill="#1f2328">確認：ウ＝C（乾燥地の大河＝外来河川）</text><text x="364" y="404" font-size="22" font-weight="bold" fill="#e0603a">○</text><text x="620" y="412" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">① に決定</text></g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

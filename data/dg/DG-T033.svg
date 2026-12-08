@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b7048"/></marker>
+<g id="mill"><rect x="-18" y="-14" width="36" height="20" fill="#e0603a"/><rect x="8" y="-30" width="7" height="18" fill="#e0603a"/></g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">製鉄所は「重い原料」に近づく</text>
+
+<!-- base: left panel frame + map -->
+<rect x="24" y="56" width="262" height="370" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="40" y="84" font-size="18" font-weight="bold" fill="#1f2328">鉄鋼1トンあたりの原料の量</text>
+<rect x="306" y="56" width="474" height="370" rx="8" fill="#d8c7a3"/>
+<path d="M306,330 C380,318 440,345 520,336 C600,326 680,346 780,332 L780,418 Q780,426 772,426 L314,426 Q306,426 306,418 Z" fill="#8fc1e3"/>
+<text x="740" y="410" font-size="18" fill="#2f6fd0" text-anchor="end">海</text>
+<g fill="#1f2328"><rect x="360" y="96" width="12" height="12"/><rect x="380" y="110" width="12" height="12"/><rect x="364" y="122" width="12" height="12"/></g>
+<text x="400" y="122" font-size="18" fill="#1f2328">炭田</text>
+<g fill="#8b7048"><path d="M690,92 l8,14 h-16 z"/><path d="M710,100 l8,14 h-16 z"/><path d="M694,114 l8,14 h-16 z"/></g>
+<text x="680" y="152" font-size="18" fill="#1f2328">鉄鉱石の鉱山</text>
+<circle cx="560" cy="332" r="9" fill="none" stroke="#1f2328" stroke-width="2.5"/><circle cx="560" cy="332" r="3.5" fill="#1f2328"/>
+<text x="576" y="318" font-size="18" fill="#1f2328">港</text>
+
+<!-- step1: raw-material weights -->
+<g data-step="1">
+<rect x="44" y="98" width="16" height="16" fill="#1f2328"/><text x="66" y="112" font-size="15" fill="#1f2328">石炭</text>
+<rect x="130" y="98" width="16" height="16" fill="#b89a6a"/><text x="152" y="112" font-size="15" fill="#1f2328">鉄鉱石</text>
+<line x1="44" y1="330" x2="270" y2="330" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="60" y="134" width="36" height="196" fill="#1f2328"/>
+<rect x="100" y="222" width="36" height="108" fill="#b89a6a"/>
+<text x="98" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">昔</text>
+<rect x="176" y="270" width="36" height="60" fill="#1f2328"/>
+<rect x="216" y="222" width="36" height="108" fill="#b89a6a"/>
+<text x="214" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">のち</text>
+<text x="40" y="388" font-size="15" fill="#1f2328">原料は製品より重い</text>
+<text x="40" y="410" font-size="15" fill="#e0603a" font-weight="bold">→ 重い原料の産地に近いほど得</text>
+</g>
+
+<!-- step2: era 1 near coal -->
+<g data-step="2">
+<line x1="390" y1="136" x2="418" y2="176" stroke="#1f2328" stroke-width="9" marker-end="url(#ak)"/>
+<path d="M680,118 C600,130 520,170 462,192" fill="none" stroke="#8b7048" stroke-width="4" marker-end="url(#am)"/>
+<use href="#mill" x="432" y="206"/>
+<text x="400" y="240" font-size="18" font-weight="bold" fill="#e0603a">昔の製鉄所</text>
+</g>
+
+<!-- step3: era 2 near ore -->
+<g data-step="3">
+<rect x="56" y="130" width="84" height="204" fill="none" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="172" y="218" width="84" height="116" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M392,140 C470,170 560,196 616,206" fill="none" stroke="#1f2328" stroke-width="3.5" marker-end="url(#ak)"/>
+<line x1="700" y1="160" x2="676" y2="188" stroke="#8b7048" stroke-width="8" marker-end="url(#am)"/>
+<use href="#mill" x="656" y="214"/>
+<text x="612" y="250" font-size="18" font-weight="bold" fill="#e0603a">のちの製鉄所</text>
+</g>
+
+<!-- step4: imports -> coast -->
+<g data-step="4">
+<path d="M760,392 C700,396 620,370 574,342" fill="none" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<text x="770" y="370" font-size="18" fill="#2f6fd0" text-anchor="end">輸入した原料</text>
+<use href="#mill" x="508" y="318"/>
+<text x="350" y="300" font-size="18" font-weight="bold" fill="#e0603a">臨海の製鉄所</text>
+</g>
+
+<!-- step5: exceptions -->
+<g data-step="5">
+<rect x="414" y="178" width="38" height="34" fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="4 3"/>
+<line x1="446" y1="178" x2="500" y2="112" stroke="#2f6fd0" stroke-width="1.2"/>
+<rect x="470" y="62" width="200" height="50" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="482" y="83" font-size="15" fill="#2f6fd0" font-weight="bold">原則で説明できない要因</text>
+<text x="482" y="104" font-size="15" fill="#1f2328">設備の蓄積・政策など</text>
+</g>
+<text x="785" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

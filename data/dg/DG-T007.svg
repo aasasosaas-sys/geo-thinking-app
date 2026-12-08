@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">推移の「形」を型に分ける（3か国の自然増加率）</text>
+<rect x="24" y="50" width="232" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="76" font-size="20" font-weight="bold" fill="#1f2328">A</text>
+<line x1="44" y1="88" x2="44" y2="220" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="44" y1="200" x2="246" y2="200" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="36" y="205" font-size="15" fill="#8a96a8" text-anchor="end">0</text>
+<text x="44" y="238" font-size="15" fill="#1f2328">1950</text><text x="246" y="238" font-size="15" fill="#1f2328" text-anchor="end">2020年</text>
+<polyline points="44,164 72,172 100,186 128,189 156,189 184,194 212,194 239,203" fill="none" stroke="#2f6fd0" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="284" y="50" width="232" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="296" y="76" font-size="20" font-weight="bold" fill="#1f2328">B</text>
+<line x1="304" y1="88" x2="304" y2="220" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="304" y1="200" x2="506" y2="200" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="296" y="205" font-size="15" fill="#8a96a8" text-anchor="end">0</text>
+<text x="304" y="238" font-size="15" fill="#1f2328">1950</text><text x="506" y="238" font-size="15" fill="#1f2328" text-anchor="end">2020年</text>
+<polyline points="304,119 332,105 360,108 388,127 416,138 444,150 472,161 499,178" fill="none" stroke="#2f6fd0" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="544" y="50" width="232" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="556" y="76" font-size="20" font-weight="bold" fill="#1f2328">C</text>
+<line x1="564" y1="88" x2="564" y2="220" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="564" y1="200" x2="766" y2="200" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="556" y="205" font-size="15" fill="#8a96a8" text-anchor="end">0</text>
+<text x="564" y="238" font-size="15" fill="#1f2328">1950</text><text x="766" y="238" font-size="15" fill="#1f2328" text-anchor="end">2020年</text>
+<polyline points="564,144 592,138 620,133 648,127 676,122 704,116 732,113 759,116" fill="none" stroke="#2f6fd0" stroke-width="3.5" stroke-linejoin="round"/>
+
+<g data-step="1"><text x="140" y="272" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">低下して0付近</text><text x="400" y="272" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">山型（上昇→低下）</text><text x="660" y="272" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">高い水準が続く</text></g>
+<g data-step="2"><text x="140" y="298" font-size="15" fill="#1f2328" text-anchor="middle">水準：低い</text><text x="140" y="318" font-size="15" fill="#1f2328" text-anchor="middle">変化：ゆるやかに低下</text><text x="400" y="298" font-size="15" fill="#1f2328" text-anchor="middle">水準：高→中</text><text x="400" y="318" font-size="15" fill="#1f2328" text-anchor="middle">変化：大きく低下</text><text x="660" y="298" font-size="15" fill="#1f2328" text-anchor="middle">水準：高い</text><text x="660" y="318" font-size="15" fill="#1f2328" text-anchor="middle">変化：小さい</text></g>
+<g data-step="3"><rect x="40" y="332" width="200" height="38" rx="19" fill="#86b46f" fill-opacity="0.18" stroke="#86b46f" stroke-width="1.5"/><text x="140" y="357" font-size="18" fill="#1f2328" text-anchor="middle">少産少死の段階</text><rect x="300" y="332" width="200" height="38" rx="19" fill="#86b46f" fill-opacity="0.18" stroke="#86b46f" stroke-width="1.5"/><text x="400" y="357" font-size="18" fill="#1f2328" text-anchor="middle">少産少死へ移行中</text><rect x="560" y="332" width="200" height="38" rx="19" fill="#86b46f" fill-opacity="0.18" stroke="#86b46f" stroke-width="1.5"/><text x="660" y="357" font-size="18" fill="#1f2328" text-anchor="middle">多産少死の段階</text></g>
+<g data-step="4"><text x="140" y="406" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">① フィンランド</text><rect x="24" y="50" width="232" height="196" rx="8" fill="none" stroke="#e0603a" stroke-width="3"/><text x="400" y="406" font-size="20" font-weight="bold" fill="#2f6fd0" text-anchor="middle">② メキシコ</text><text x="660" y="406" font-size="20" font-weight="bold" fill="#e0603a" text-anchor="middle">① マリ</text><rect x="544" y="50" width="232" height="196" rx="8" fill="none" stroke="#e0603a" stroke-width="3"/></g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text></svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">分布の形を言葉にしてから成因と結ぶ</text>
+
+<!-- map panel -->
+<rect x="24" y="52" width="410" height="350" rx="8" fill="#8fc1e3"/>
+<path d="M60,80 L300,72 C340,90 370,130 390,170 C405,220 395,280 370,330 C330,370 260,385 200,380 C140,372 90,350 66,300 C48,240 46,150 60,80 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<!-- mountains & river -->
+<g fill="#b89a6a"><path d="M150,176 l14,-22 l14,22 z"/><path d="M172,170 l14,-22 l14,22 z"/></g>
+<path d="M190,172 C210,190 230,200 260,230 C290,260 330,270 386,262" fill="none" stroke="#4f8fc9" stroke-width="4"/>
+<!-- proportional circles -->
+<g fill="#e0603a" fill-opacity="0.85" stroke="#fbfaf6" stroke-width="1">
+<circle cx="204" cy="196" r="9"/><circle cx="236" cy="214" r="11"/><circle cx="270" cy="244" r="14"/><circle cx="310" cy="262" r="15"/><circle cx="350" cy="256" r="12"/>
+<circle cx="360" cy="196" r="10"/><circle cx="374" cy="300" r="9"/><circle cx="340" cy="330" r="8"/><circle cx="366" cy="150" r="7"/>
+<circle cx="160" cy="350" r="4"/><circle cx="100" cy="250" r="3"/>
+</g>
+<!-- legend -->
+<rect x="36" y="64" width="128" height="58" rx="6" fill="#ffffff" stroke="#8a96a8"/>
+<text x="46" y="84" font-size="15" fill="#1f2328">凡例：生産量</text>
+<g fill="#e0603a" fill-opacity="0.85"><circle cx="58" cy="104" r="4"/><circle cx="118" cy="104" r="10"/></g>
+<text x="68" y="110" font-size="15" fill="#1f2328">少</text><text x="134" y="110" font-size="15" fill="#1f2328">多</text>
+
+<!-- step1: check legend -->
+<g data-step="1">
+<rect x="32" y="60" width="136" height="66" rx="8" fill="none" stroke="#e0603a" stroke-width="3"/>
+<rect x="452" y="56" width="328" height="58" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="466" y="80" font-size="18" font-weight="bold" fill="#1f2328">① 凡例：円の大きさ＝量</text>
+<text x="466" y="102" font-size="15" fill="#1f2328">割合や密度ではないことを先に確認</text>
+</g>
+
+<!-- step2: verbalize -->
+<g data-step="2">
+<path d="M200,186 C230,196 270,226 330,246" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="300" y1="236" x2="300" y2="96" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="244" y="74" width="136" height="28" rx="6" fill="#ffffff" stroke="#1f2328"/>
+<text x="312" y="94" font-size="18" fill="#1f2328" text-anchor="middle">川沿いに帯状</text>
+<line x1="372" y1="318" x2="300" y2="352" stroke="#1f2328" stroke-width="1.2"/>
+<rect x="228" y="352" width="130" height="28" rx="6" fill="#ffffff" stroke="#1f2328"/>
+<text x="293" y="372" font-size="18" fill="#1f2328" text-anchor="middle">沿岸にも集中</text>
+<ellipse cx="128" cy="230" rx="52" ry="40" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="64" y="282" width="126" height="28" rx="6" fill="#ffffff" stroke="#1f2328"/>
+<text x="127" y="302" font-size="18" fill="#1f2328" text-anchor="middle">内陸はほぼ空白</text>
+<rect x="452" y="126" width="328" height="34" rx="8" fill="#ffffff" stroke="#8a96a8"/>
+<text x="466" y="150" font-size="18" font-weight="bold" fill="#1f2328">② 大きい円・空白を3点で言葉に</text>
+</g>
+
+<!-- step3: link to causes -->
+<g data-step="3">
+<text x="466" y="190" font-size="18" font-weight="bold" fill="#1f2328">③ 形 → 成因の候補</text>
+<g font-size="15" fill="#1f2328">
+<rect x="466" y="200" width="132" height="26" rx="5" fill="#ffffff" stroke="#8a96a8"/><text x="474" y="218">川沿いに帯状</text>
+<rect x="466" y="232" width="132" height="26" rx="5" fill="#ffffff" stroke="#8a96a8"/><text x="474" y="250">沿岸に集中</text>
+<rect x="466" y="264" width="132" height="26" rx="5" fill="#ffffff" stroke="#8a96a8"/><text x="474" y="282">内陸は空白</text>
+<rect x="636" y="200" width="144" height="26" rx="5" fill="#8fc1e3"/><text x="644" y="218">水が得やすい</text>
+<rect x="636" y="232" width="144" height="26" rx="5" fill="#d8c7a3"/><text x="644" y="250">平野・港・人口</text>
+<rect x="636" y="264" width="144" height="26" rx="5" fill="#d8c7a3"/><text x="644" y="282">乾燥？山地？</text>
+</g>
+<g stroke="#e0603a" stroke-width="2"><line x1="600" y1="213" x2="632" y2="213" marker-end="url(#ao)"/><line x1="600" y1="245" x2="632" y2="245" marker-end="url(#ao)"/><line x1="600" y1="277" x2="632" y2="277" marker-end="url(#ao)"/></g>
+</g>
+
+<!-- step4: match candidates -->
+<g data-step="4">
+<text x="466" y="320" font-size="18" font-weight="bold" fill="#1f2328">④ 候補と照合</text>
+<rect x="466" y="328" width="314" height="26" rx="5" fill="#ffffff" stroke="#86b46f" stroke-width="2"/>
+<text x="474" y="346" font-size="15" fill="#1f2328">水を多く使う作物</text><text x="770" y="347" font-size="18" font-weight="bold" fill="#2f8a3a" text-anchor="end">○ 矛盾なし</text>
+<rect x="466" y="358" width="314" height="26" rx="5" fill="#ffffff" stroke="#8a96a8"/>
+<text x="474" y="376" font-size="15" fill="#8a96a8">乾燥地に広がる牧畜</text><text x="770" y="377" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">× 空白と矛盾</text>
+</g>
+
+<!-- step5: verify -->
+<g data-step="5">
+<rect x="24" y="408" width="560" height="34" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="38" y="431" font-size="18" fill="#2f6fd0">⑤ 分布の一致は因果の証明ではない → 別資料で確かめる</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

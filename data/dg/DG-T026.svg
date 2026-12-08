@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">知識を当てはめて国を同定する</text>
+<text x="24" y="60" font-size="15" fill="#1f2328">資料：ア〜ウ国の発電量の構成と人口（ア〜ウはどの国か）</text>
+
+<!-- data panel (base) -->
+<rect x="300" y="76" width="476" height="296" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="490" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">発電量の構成</text>
+<text x="705" y="104" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">人口</text>
+<line x1="310" y1="116" x2="766" y2="116" stroke="#8a96a8" stroke-width="1"/>
+<g font-size="22" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="335" y="152">ア</text><text x="335" y="240">イ</text><text x="335" y="328">ウ</text>
+</g>
+<!-- ア: Norway-like: hydro dominant -->
+<rect x="370" y="130" width="208" height="28" fill="#4f8fc9"/><rect x="578" y="130" width="32" height="28" fill="#8a96a8"/>
+<!-- イ: Saudi-like: thermal almost all -->
+<rect x="370" y="218" width="236" height="28" fill="#e0603a"/><rect x="606" y="218" width="4" height="28" fill="#8a96a8"/>
+<!-- ウ: Brazil-like: hydro majority + others -->
+<rect x="370" y="306" width="142" height="28" fill="#4f8fc9"/><rect x="512" y="306" width="38" height="28" fill="#e0603a"/><rect x="550" y="306" width="60" height="28" fill="#8a96a8"/>
+<!-- population bars -->
+<rect x="650" y="130" width="6" height="28" fill="#b89a6a"/>
+<rect x="650" y="218" width="20" height="28" fill="#b89a6a"/>
+<rect x="650" y="306" width="110" height="28" fill="#b89a6a"/>
+<!-- legend -->
+<g font-size="15" fill="#1f2328">
+<rect x="300" y="388" width="16" height="16" fill="#4f8fc9"/><text x="322" y="402">水力</text>
+<rect x="372" y="388" width="16" height="16" fill="#e0603a"/><text x="394" y="402">火力</text>
+<rect x="444" y="388" width="16" height="16" fill="#8a96a8"/><text x="466" y="402">その他（風力など）</text>
+</g>
+
+<!-- step1: list candidates -->
+<g data-step="1">
+<text x="24" y="104" font-size="18" font-weight="bold" fill="#1f2328">候補</text>
+<g fill="#ffffff" stroke="#1f2328" stroke-width="1.4">
+<rect x="24" y="118" width="226" height="68" rx="8"/>
+<rect x="24" y="206" width="226" height="68" rx="8"/>
+<rect x="24" y="294" width="226" height="68" rx="8"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#1f2328">
+<text x="38" y="144">ノルウェー</text><text x="38" y="232">サウジアラビア</text><text x="38" y="320">ブラジル</text>
+</g>
+</g>
+
+<!-- step2: one key fact per candidate -->
+<g data-step="2" font-size="15" fill="#2f6fd0">
+<text x="38" y="172">多雨の山がち地形 → 水力</text>
+<text x="38" y="260" fill="#e0603a">産油国 → 石油・ガスで火力</text>
+<text x="38" y="348">大河川が多い → 水力</text>
+</g>
+
+<!-- step3: choose the indicator that reflects the facts directly -->
+<g data-step="3">
+<rect x="362" y="84" width="256" height="282" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="490" y="68" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="middle">まず見る指標</text>
+</g>
+
+<!-- step4: fix the surest one -->
+<g data-step="4">
+<line x1="252" y1="240" x2="318" y2="232" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="370" y="268" font-size="15" font-weight="bold" fill="#e0603a">○ ほぼ火力 → サウジアラビア</text>
+<text x="370" y="180" font-size="15" fill="#1f2328">？ 水力が多い</text>
+<text x="370" y="356" font-size="15" fill="#1f2328">？ 水力が多い</text>
+</g>
+
+<!-- step5: separate remaining two by another indicator -->
+<g data-step="5">
+<rect x="640" y="84" width="130" height="282" rx="6" fill="none" stroke="#2f6fd0" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="252" y1="152" x2="318" y2="146" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="252" y1="328" x2="318" y2="322" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<text x="648" y="180" font-size="15" font-weight="bold" fill="#2f6fd0">少→ノルウェー</text>
+<text x="648" y="356" font-size="15" font-weight="bold" fill="#2f6fd0">多→ブラジル</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

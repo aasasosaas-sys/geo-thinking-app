@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">「適当でないもの」は×を1つ探す</text>
+<rect x="24" y="52" width="752" height="48" rx="8" fill="#f4f2ec" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="40" y="83" font-size="18" fill="#1f2328">問：モロッコの建物とナツメヤシの文の下線部のうち、<tspan id="neg">適当でないもの</tspan>を選べ</text>
+<rect x="24" y="118" width="520" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="44" y="150" font-size="20" font-weight="bold" fill="#1f2328">①</text><text x="76" y="150" font-size="18" fill="#1f2328">建物の素材は日干しレンガが主</text><rect x="24" y="178" width="520" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="44" y="210" font-size="20" font-weight="bold" fill="#1f2328">②</text><text x="76" y="210" font-size="18" fill="#1f2328">窓が小さい目的の一つは砂ぼこり防止</text><rect x="24" y="238" width="520" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="44" y="270" font-size="20" font-weight="bold" fill="#1f2328">③</text><text x="76" y="270" font-size="18" fill="#1f2328">ナツメヤシはオアシスで栽培</text><rect x="24" y="298" width="520" height="50" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="44" y="330" font-size="20" font-weight="bold" fill="#1f2328">④</text><text x="76" y="330" font-size="18" fill="#1f2328">実の大部分は工業用として輸出</text>
+<text x="590" y="112" font-size="15" fill="#8a96a8" text-anchor="middle">判定</text>
+
+<g data-step="1">
+<line x1="486" y1="92" x2="622" y2="92" stroke="#e0603a" stroke-width="3.5"/>
+<text x="776" y="112" font-size="15" font-weight="bold" fill="#e0603a" text-anchor="end">向き：×を探す</text>
+</g>
+<g data-step="2">
+<text x="590" y="153" font-size="26" font-weight="bold" fill="#2f6fd0" text-anchor="middle">○</text><text x="590" y="213" font-size="26" font-weight="bold" fill="#2f6fd0" text-anchor="middle">○</text><text x="590" y="273" font-size="26" font-weight="bold" fill="#2f6fd0" text-anchor="middle">○</text><text x="590" y="333" font-size="26" font-weight="bold" fill="#e0603a" text-anchor="middle">×</text><text x="620" y="330" font-size="15" fill="#e0603a">実は主に食用</text>
+</g>
+<g data-step="3">
+<rect x="24" y="364" width="360" height="62" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="38" y="388" font-size="15" fill="#1f2328">途中で「正しいもの」探しに戻ると…</text>
+<text x="38" y="414" font-size="18" fill="#8a96a8">最初の○で①を選んでしまう</text>
+<text x="360" y="408" font-size="28" font-weight="bold" fill="#e0603a" text-anchor="middle">×</text>
+</g>
+<g data-step="4">
+<rect x="22" y="296" width="524" height="54" rx="9" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<rect x="404" y="364" width="372" height="62" rx="8" fill="#fde9e1" stroke="#e0603a" stroke-width="2"/>
+<text x="418" y="388" font-size="15" fill="#1f2328">選ぶ前に設問の向きをもう一度見る</text>
+<text x="418" y="414" font-size="18" font-weight="bold" fill="#e0603a">×の④を選ぶ</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

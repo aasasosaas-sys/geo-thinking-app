@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">歴史・宗教・言語の手がかりで国を絞る</text>
+<rect x="24" y="50" width="752" height="40" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="77" font-size="18" fill="#1f2328">文：かつてフランスの植民地で、イスラームの信者が多く、アラビア語が公用語の国</text>
+
+<!-- step1: extract clue words -->
+<g data-step="1">
+<g stroke-width="3"><line x1="140" y1="82" x2="282" y2="82" stroke="#e0603a"/><line x1="303" y1="82" x2="480" y2="82" stroke="#2f6fd0"/><line x1="498" y1="82" x2="700" y2="82" stroke="#1f2328"/></g>
+<text x="24" y="128" font-size="18" font-weight="bold" fill="#1f2328">手がかり</text>
+<rect x="24" y="140" width="220" height="42" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="38" y="168" font-size="18" fill="#1f2328">① 旧フランス植民地</text>
+<rect x="24" y="194" width="220" height="42" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="38" y="222" font-size="18" fill="#1f2328">② イスラームが多数</text>
+<rect x="24" y="248" width="220" height="42" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="38" y="276" font-size="18" fill="#1f2328">③ アラビア語が公用語</text>
+</g>
+
+<!-- step2: recall countries for each clue (circles) -->
+<g data-step="2">
+<circle cx="450" cy="282" r="130" fill="#e0603a" fill-opacity="0.08" stroke="#e0603a" stroke-width="2.5"/>
+<circle cx="590" cy="282" r="130" fill="#2f6fd0" fill-opacity="0.08" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="400" y="138" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">①に当たる国（例）</text>
+<text x="640" y="138" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">②に当たる国（例）</text>
+</g>
+
+<!-- step3: overlap = consistent candidates -->
+<g data-step="3">
+<path d="M520,172.5 A130,130 0 0 1 520,391.5 A130,130 0 0 1 520,172.5 Z" fill="#f6dccf" stroke="#e0603a" stroke-width="1.5"/>
+<text x="24" y="330" font-size="15" fill="#1f2328">重なりの2国はアフリカの北西部と西部。</text>
+<text x="24" y="352" font-size="15" fill="#1f2328">周りも旧フランス領が多く矛盾なし。</text>
+</g>
+
+<g data-step="2" font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="385" y="278">ベトナム</text>
+<text x="655" y="266">インドネシア</text>
+<text x="655" y="302">パキスタン</text>
+<text x="520" y="266" font-weight="bold">アルジェリア</text>
+<text x="520" y="310" font-weight="bold">セネガル</text>
+</g>
+
+<!-- step4: narrow with the remaining clue -->
+<g data-step="4">
+<path d="M246,269 C330,250 380,240 456,256" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="460" y="244" width="120" height="30" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<line x1="482" y1="304" x2="558" y2="304" stroke="#1f2328" stroke-width="2"/>
+<text x="24" y="392" font-size="15" fill="#e0603a">③で絞る：セネガルの公用語はフランス語。</text>
+<text x="24" y="414" font-size="15" fill="#1f2328">（公用語と日常の言語がずれる国もある）</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

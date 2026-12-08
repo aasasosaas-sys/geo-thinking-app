@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">その指標は、確かめたいことを直接測るか</text>
+
+<!-- column heads -->
+<text x="24" y="114" font-size="15" fill="#8a96a8">解決策（手段）</text>
+<text x="572" y="114" font-size="15" fill="#8a96a8">主題図の指標</text>
+
+<!-- solutions -->
+<rect x="24" y="124" width="236" height="70" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="40" y="152" font-size="18" font-weight="bold" fill="#1f2328">Ｘ</text>
+<text x="40" y="180" font-size="18" fill="#1f2328">衛生的な設備の充実</text>
+<rect x="24" y="214" width="236" height="70" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="40" y="242" font-size="18" font-weight="bold" fill="#1f2328">Ｙ</text>
+<text x="40" y="270" font-size="18" fill="#1f2328">出産時の医療体制の充実</text>
+<rect x="24" y="304" width="236" height="70" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<text x="40" y="332" font-size="18" font-weight="bold" fill="#1f2328">Ｚ</text>
+<text x="40" y="360" font-size="18" fill="#1f2328">食料生産の充実</text>
+
+<!-- indicators -->
+<g>
+<rect x="556" y="124" width="220" height="70" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="572" y="152" font-size="18" fill="#1f2328">安全な飲用水源の</text>
+<text x="572" y="180" font-size="18" fill="#1f2328">設備の割合</text>
+<rect x="556" y="214" width="220" height="70" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="572" y="242" font-size="18" fill="#1f2328">HIV／エイズに</text>
+<text x="572" y="270" font-size="18" fill="#1f2328">よる死亡率</text>
+<rect x="556" y="304" width="220" height="70" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="572" y="332" font-size="18" fill="#1f2328">農林水産業人口の</text>
+<text x="572" y="360" font-size="18" fill="#1f2328">割合</text>
+</g>
+
+<!-- step1: goal -->
+<g data-step="1">
+<rect x="24" y="48" width="752" height="44" rx="8" fill="#fdeee8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="40" y="77" font-size="18" fill="#1f2328"><tspan font-weight="bold" fill="#e0603a">目的</tspan>　5歳未満児の死亡を減らす解決策の「必要性」を示す</text>
+</g>
+
+<!-- step2: needed information -->
+<g data-step="2">
+<text x="296" y="114" font-size="15" fill="#8a96a8">確かめたいこと</text>
+<g stroke="#8a96a8" stroke-width="2"><line x1="262" y1="159" x2="284" y2="159" marker-end="url(#ag)"/><line x1="262" y1="249" x2="284" y2="249" marker-end="url(#ag)"/><line x1="262" y1="339" x2="284" y2="339" marker-end="url(#ag)"/></g>
+<rect x="288" y="130" width="212" height="58" rx="29" fill="#eef4fb"/>
+<text x="394" y="155" font-size="15" text-anchor="middle" fill="#1f2328">衛生設備が</text>
+<text x="394" y="176" font-size="15" text-anchor="middle" fill="#1f2328">足りない地域がある</text>
+<rect x="288" y="220" width="212" height="58" rx="29" fill="#eef4fb"/>
+<text x="394" y="245" font-size="15" text-anchor="middle" fill="#1f2328">専門家の立ち会いの</text>
+<text x="394" y="266" font-size="15" text-anchor="middle" fill="#1f2328">ない出産が多い</text>
+<rect x="288" y="310" width="212" height="58" rx="29" fill="#eef4fb"/>
+<text x="394" y="335" font-size="15" text-anchor="middle" fill="#1f2328">子どもの栄養状態が</text>
+<text x="394" y="356" font-size="15" text-anchor="middle" fill="#1f2328">悪い地域がある</text>
+</g>
+
+<!-- step3: X matches -->
+<g data-step="3">
+<line x1="502" y1="159" x2="552" y2="159" stroke="#2f6fd0" stroke-width="3" marker-end="url(#ab)"/>
+<circle cx="527" cy="138" r="11" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<rect x="556" y="124" width="220" height="70" rx="8" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+</g>
+
+<!-- step4: Z mismatch -->
+<g data-step="4">
+<line x1="502" y1="339" x2="552" y2="339" stroke="#e0603a" stroke-width="3" stroke-dasharray="5 4"/>
+<g stroke="#e0603a" stroke-width="3.5"><line x1="518" y1="308" x2="536" y2="326"/><line x1="536" y1="308" x2="518" y2="326"/></g>
+<line x1="630" y1="372" x2="630" y2="392" stroke="#1f2328" stroke-width="1.2"/>
+<text x="776" y="410" font-size="15" text-anchor="end" fill="#e0603a" font-weight="bold">示すのは働く人の構成、栄養ではない</text>
+</g>
+
+<!-- step5: Y mismatch, eliminate -->
+<g data-step="5">
+<line x1="502" y1="249" x2="552" y2="249" stroke="#e0603a" stroke-width="3" stroke-dasharray="5 4"/>
+<g stroke="#e0603a" stroke-width="3.5"><line x1="518" y1="218" x2="536" y2="236"/><line x1="536" y1="218" x2="518" y2="236"/></g>
+<rect x="24" y="386" width="420" height="36" rx="6" fill="#ffffff" stroke="#8a96a8" stroke-width="1"/>
+<text x="38" y="410" font-size="15" fill="#1f2328">字面が近いだけの組合せ（食料生産↔農林水産業）を消す</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

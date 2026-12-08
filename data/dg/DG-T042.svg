@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">組合せ表は「確実な1項目」から消す</text>
+<text x="24" y="62" font-size="15" fill="#1f2328">問：生産国の分布図ア〜ウは、綿花・ジュート・亜麻のどれか（一対一）</text>
+
+<!-- map cards -->
+<g font-size="15" fill="#1f2328">
+<rect x="24" y="84" width="250" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="110" font-size="20" font-weight="bold">図ア</text>
+<text x="38" y="136">南北アメリカ・アジアなど</text><text x="38" y="158">広い範囲に分散</text>
+<rect x="24" y="184" width="250" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="210" font-size="20" font-weight="bold">図イ</text>
+<text x="38" y="236">南アジアの大河の</text><text x="38" y="258">デルタに集中</text>
+<rect x="24" y="284" width="250" height="88" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="310" font-size="20" font-weight="bold">図ウ</text>
+<text x="38" y="336">西ヨーロッパの</text><text x="38" y="358">冷涼な地域に集中</text>
+</g>
+
+<!-- table -->
+<rect x="300" y="84" width="476" height="34" fill="#e9e4d6"/>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="430" y="108">綿花</text><text x="560" y="108">ジュート</text><text x="690" y="108">亜麻</text></g>
+<rect x="300" y="118" width="476" height="46" fill="#ffffff"/>
+<text x="330" y="148" font-size="20" fill="#1f2328" text-anchor="middle">①</text>
+<text x="430" y="148" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="560" y="148" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="690" y="148" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<rect x="300" y="164" width="476" height="46" fill="#f4f2ec"/>
+<text x="330" y="194" font-size="20" fill="#1f2328" text-anchor="middle">②</text>
+<text x="430" y="194" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="560" y="194" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<text x="690" y="194" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<rect x="300" y="210" width="476" height="46" fill="#ffffff"/>
+<text x="330" y="240" font-size="20" fill="#1f2328" text-anchor="middle">③</text>
+<text x="430" y="240" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="560" y="240" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="690" y="240" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<rect x="300" y="256" width="476" height="46" fill="#f4f2ec"/>
+<text x="330" y="286" font-size="20" fill="#1f2328" text-anchor="middle">④</text>
+<text x="430" y="286" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="560" y="286" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<text x="690" y="286" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<rect x="300" y="302" width="476" height="46" fill="#ffffff"/>
+<text x="330" y="332" font-size="20" fill="#1f2328" text-anchor="middle">⑤</text>
+<text x="430" y="332" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<text x="560" y="332" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="690" y="332" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<rect x="300" y="348" width="476" height="46" fill="#f4f2ec"/>
+<text x="330" y="378" font-size="20" fill="#1f2328" text-anchor="middle">⑥</text>
+<text x="430" y="378" font-size="20" fill="#1f2328" text-anchor="middle">ウ</text>
+<text x="560" y="378" font-size="20" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="690" y="378" font-size="20" fill="#1f2328" text-anchor="middle">ア</text>
+<rect x="300" y="84" width="476" height="310" fill="none" stroke="#8a96a8" stroke-width="1.2"/>
+
+<g data-step="1">
+<rect x="500" y="86" width="120" height="304" fill="none" stroke="#2f6fd0" stroke-width="3" rx="4"/>
+<rect x="24" y="184" width="250" height="88" rx="8" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<text x="120" y="210" font-size="18" font-weight="bold" fill="#2f6fd0">確実：ジュート</text>
+<path d="M274,206 C296,206 284,72 330,72 L536,72 L548,82" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+</g>
+<g data-step="2">
+<rect x="300" y="164" width="476" height="46" fill="#fbfaf6" opacity="0.6"/><line x1="310" y1="187.0" x2="766" y2="187.0" stroke="#e0603a" stroke-width="2.5"/><rect x="300" y="210" width="476" height="46" fill="#fbfaf6" opacity="0.6"/><line x1="310" y1="233.0" x2="766" y2="233.0" stroke="#e0603a" stroke-width="2.5"/><rect x="300" y="256" width="476" height="46" fill="#fbfaf6" opacity="0.6"/><line x1="310" y1="279.0" x2="766" y2="279.0" stroke="#e0603a" stroke-width="2.5"/><rect x="300" y="302" width="476" height="46" fill="#fbfaf6" opacity="0.6"/><line x1="310" y1="325.0" x2="766" y2="325.0" stroke="#e0603a" stroke-width="2.5"/>
+<text x="24" y="400" font-size="18" fill="#1f2328">ジュート≠イの②③④⑤を消す</text>
+</g>
+<g data-step="3">
+<rect x="300" y="348" width="476" height="46" fill="#fbfaf6" opacity="0.6"/><line x1="310" y1="371.0" x2="766" y2="371.0" stroke="#e0603a" stroke-width="2.5"/>
+<rect x="630" y="86" width="120" height="304" fill="none" stroke="#e0603a" stroke-width="3" rx="4" stroke-dasharray="6 4"/>
+<text x="24" y="426" font-size="18" fill="#1f2328">残る①⑥は亜麻で比べる：冷涼→ウ</text>
+</g>
+<g data-step="4">
+<rect x="302" y="120" width="472" height="42" fill="none" stroke="#e0603a" stroke-width="3.5" rx="4"/>
+<text x="776" y="420" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="end">①：ア・イ・ウが1回ずつ ○</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

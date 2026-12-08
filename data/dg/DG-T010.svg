@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<clipPath id="c1"><rect x="40" y="56" width="200" height="170" rx="6"/></clipPath>
+<clipPath id="c2"><rect x="300" y="56" width="200" height="170" rx="6"/></clipPath>
+<clipPath id="c3"><rect x="560" y="56" width="200" height="170" rx="6"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">唯一の特徴から先に確定する（海底地形）</text>
+<text x="776" y="34" font-size="15" fill="#8a96a8" text-anchor="end">色が薄いほど浅い</text>
+
+<!-- panel ア: chain of seamounts -->
+<g clip-path="url(#c1)">
+<rect x="40" y="56" width="200" height="170" fill="#4f8fc9"/>
+<g fill="#8fc1e3"><circle cx="66" cy="80" r="6"/><circle cx="88" cy="98" r="7"/><circle cx="110" cy="118" r="8"/><circle cx="134" cy="138" r="10"/><circle cx="160" cy="158" r="12"/><circle cx="190" cy="180" r="16"/></g>
+<g fill="#d8c7a3"><circle cx="160" cy="158" r="4"/><circle cx="190" cy="181" r="8"/></g>
+</g>
+<!-- panel イ: ridge with offsets -->
+<g clip-path="url(#c2)">
+<rect x="300" y="56" width="200" height="170" fill="#4f8fc9"/>
+<g stroke="#8fc1e3" stroke-width="2" opacity="0.8"><line x1="300" y1="112" x2="500" y2="112"/><line x1="300" y1="170" x2="500" y2="170"/></g>
+<g fill="#8fc1e3"><rect x="372" y="56" width="34" height="56"/><rect x="404" y="112" width="34" height="58"/><rect x="360" y="170" width="34" height="56"/></g>
+</g>
+<!-- panel ウ: trench -->
+<g clip-path="url(#c3)">
+<rect x="560" y="56" width="200" height="170" fill="#4f8fc9"/>
+<path d="M560,56 L650,56 C640,110 640,170 652,226 L560,226 Z" fill="#8fc1e3"/>
+<path d="M560,56 L590,56 C584,110 586,170 594,226 L560,226 Z" fill="#d8c7a3"/>
+<path d="M676,56 C668,110 670,170 684,226 L700,226 C688,170 686,110 694,56 Z" fill="#1d4f86"/>
+</g>
+<g fill="#ffffff" stroke="#8a96a8"><rect x="46" y="62" width="30" height="28" rx="5"/><rect x="306" y="62" width="30" height="28" rx="5"/><rect x="726" y="62" width="30" height="28" rx="5"/></g>
+<g font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle"><text x="61" y="83">ア</text><text x="321" y="83">イ</text><text x="741" y="83">ウ</text></g>
+
+<!-- answer cards -->
+<g font-size="18" fill="#1f2328">
+<rect x="40" y="336" width="200" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="56" y="365">A　日本の東方沖</text>
+<rect x="300" y="336" width="200" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="316" y="365">B　ハワイ付近</text>
+<rect x="560" y="336" width="200" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="576" y="365">C　大西洋の中央部</text>
+</g>
+
+<!-- step1 distinctive -->
+<g data-step="1">
+<ellipse cx="684" cy="141" rx="26" ry="92" fill="none" stroke="#e0603a" stroke-width="3"/>
+<text x="660" y="254" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">深く細長い溝</text>
+<text x="660" y="276" font-size="15" fill="#e0603a" text-anchor="middle">ほかの2枚にはない</text>
+</g>
+<!-- step2 typical -->
+<g data-step="2">
+<line x1="620" y1="286" x2="200" y2="332" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<rect x="40" y="336" width="200" height="44" rx="8" fill="none" stroke="#e0603a" stroke-width="3"/>
+<text x="140" y="404" font-size="15" fill="#e0603a" text-anchor="middle">海溝＝プレートの沈み込み</text>
+</g>
+<!-- step3 check -->
+<g data-step="3">
+<text x="140" y="254" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">島・海山が一列</text>
+<line x1="150" y1="266" x2="372" y2="332" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="400" y="404" font-size="15" fill="#2f6fd0" text-anchor="middle">ホットスポットの典型</text>
+</g>
+<!-- step4 remaining -->
+<g data-step="4">
+<text x="400" y="254" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">筋状の高まりとずれ</text>
+<line x1="430" y1="266" x2="640" y2="332" stroke="#8a96a8" stroke-width="2.5" marker-end="url(#ag)"/>
+<text x="660" y="404" font-size="15" fill="#1f2328" text-anchor="middle">海嶺の形 → 残りも整合</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

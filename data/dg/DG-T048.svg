@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">組合せ問題を「2つの独立した判定」に分ける</text>
+
+<!-- step1: answer format -->
+<g data-step="1">
+<rect x="24" y="52" width="232" height="368" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="80" font-size="18" font-weight="bold" fill="#1f2328">解答の形式</text>
+<g font-size="15">
+<rect x="38" y="92" width="62" height="28" rx="14" fill="#ffffff" stroke="#8a96a8"/><text x="69" y="111" fill="#8a96a8" text-anchor="middle">一つ</text>
+<rect x="106" y="92" width="62" height="28" rx="14" fill="#e0603a"/><text x="137" y="111" fill="#ffffff" text-anchor="middle">組合せ</text>
+<rect x="174" y="92" width="70" height="28" rx="14" fill="#ffffff" stroke="#8a96a8"/><text x="209" y="111" fill="#8a96a8" text-anchor="middle">すべて</text>
+</g>
+<text x="38" y="150" font-size="15" fill="#1f2328">ウズベキスタンに該当する</text>
+<text x="38" y="170" font-size="15" fill="#1f2328">表１と図２の組合せは？</text>
+<g font-size="18" fill="#1f2328">
+<text x="52" y="216">①　ア ・ Ａ</text>
+<text x="52" y="256">②　ア ・ Ｂ</text>
+<text x="52" y="296">③　イ ・ Ａ</text>
+<text x="52" y="336">④　イ ・ Ｂ</text>
+</g>
+<text x="38" y="378" font-size="15" fill="#1f2328">表１：ア・イ＝標高別の面積</text>
+<text x="38" y="400" font-size="15" fill="#1f2328">図２：Ａ・Ｂ＝雨温図</text>
+</g>
+
+<!-- step2: 2x2 structure -->
+<g data-step="2">
+<line x1="262" y1="270" x2="300" y2="270" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="420" y="80" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">2×2 に並べ直す</text>
+<text x="420" y="118" font-size="15" fill="#1f2328" text-anchor="middle">図２（雨温図）</text>
+<text x="388" y="144" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Ａ</text>
+<text x="466" y="144" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Ｂ</text>
+<text x="330" y="198" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ア</text>
+<text x="330" y="276" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">イ</text>
+<text x="330" y="166" font-size="15" fill="#1f2328" text-anchor="middle">表１</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.2">
+<rect x="350" y="154" width="78" height="78"/><rect x="428" y="154" width="78" height="78"/>
+<rect x="350" y="232" width="78" height="78"/><rect x="428" y="232" width="78" height="78"/>
+</g>
+<g font-size="20" fill="#8a96a8" text-anchor="middle"><text x="389" y="200">①</text><text x="467" y="200">②</text><text x="389" y="278">③</text><text x="467" y="278">④</text></g>
+<text x="428" y="360" font-size="15" fill="#1f2328" text-anchor="middle">行（ア/イ）と列（Ａ/Ｂ）は</text>
+<text x="428" y="382" font-size="15" fill="#1f2328" text-anchor="middle">別々に決められる</text>
+</g>
+
+<!-- step3: judge rows (altitude) -->
+<g data-step="3">
+<rect x="532" y="52" width="244" height="168" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="546" y="78" font-size="15" fill="#1f2328">判定１：高い土地の割合</text>
+<text x="556" y="118" font-size="18" fill="#1f2328">ア</text>
+<rect x="584" y="100" width="170" height="24" fill="#d8c7a3"/><rect x="746" y="100" width="8" height="24" fill="#b89a6a"/>
+<text x="556" y="162" font-size="18" fill="#1f2328">イ</text>
+<rect x="584" y="144" width="170" height="24" fill="#d8c7a3"/><rect x="722" y="144" width="32" height="24" fill="#b89a6a"/>
+<rect x="584" y="186" width="14" height="14" fill="#d8c7a3"/><text x="604" y="199" font-size="15" fill="#1f2328">低い</text>
+<rect x="650" y="186" width="14" height="14" fill="#b89a6a"/><text x="670" y="199" font-size="15" fill="#1f2328">高い</text>
+<rect x="350" y="232" width="156" height="78" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="532" y1="160" x2="510" y2="250" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+<text x="546" y="240" font-size="15" fill="#e0603a">東部に山地 → イ</text>
+</g>
+
+<!-- step4: judge columns (climograph) -->
+<g data-step="4">
+<rect x="532" y="256" width="244" height="164" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="546" y="280" font-size="15" fill="#1f2328">判定２：降水の量と季節</text>
+<!-- A: summer-peak rain -->
+<g fill="#8fc1e3"><rect x="548" y="364" width="6" height="16"/><rect x="556" y="366" width="6" height="14"/><rect x="564" y="364" width="6" height="16"/><rect x="572" y="360" width="6" height="20"/><rect x="580" y="352" width="6" height="28"/><rect x="588" y="346" width="6" height="34"/><rect x="596" y="344" width="6" height="36"/><rect x="604" y="348" width="6" height="32"/><rect x="612" y="356" width="6" height="24"/><rect x="620" y="360" width="6" height="20"/><rect x="628" y="362" width="6" height="18"/><rect x="636" y="362" width="6" height="18"/></g>
+<path d="M551,352 C575,348 590,302 600,302 C612,302 625,340 639,350" fill="none" stroke="#e0603a" stroke-width="2"/>
+<line x1="546" y1="380" x2="646" y2="380" stroke="#8a96a8"/>
+<text x="596" y="404" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Ａ</text>
+<!-- B: scarce rain, spring peak, summer near zero -->
+<g fill="#8fc1e3"><rect x="666" y="368" width="6" height="12"/><rect x="674" y="366" width="6" height="14"/><rect x="682" y="362" width="6" height="18"/><rect x="690" y="364" width="6" height="16"/><rect x="698" y="372" width="6" height="8"/><rect x="706" y="377" width="6" height="3"/><rect x="714" y="378" width="6" height="2"/><rect x="722" y="378" width="6" height="2"/><rect x="730" y="378" width="6" height="2"/><rect x="738" y="374" width="6" height="6"/><rect x="746" y="370" width="6" height="10"/><rect x="754" y="368" width="6" height="12"/></g>
+<path d="M669,344 C692,330 708,294 718,294 C730,294 744,326 757,340" fill="none" stroke="#e0603a" stroke-width="2"/>
+<line x1="664" y1="380" x2="764" y2="380" stroke="#8a96a8"/>
+<text x="714" y="404" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Ｂ</text>
+<rect x="660" y="288" width="108" height="122" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<rect x="428" y="154" width="78" height="156" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="532" y1="336" x2="512" y2="300" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+<text x="546" y="434" font-size="15" fill="#e0603a">雨が少なく夏に乾く → Ｂ</text>
+</g>
+
+<!-- step5: intersection -->
+<g data-step="5">
+<rect x="430" y="234" width="74" height="74" fill="#e0603a"/>
+<text x="467" y="280" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle">④</text>
+<text x="300" y="414" font-size="18" font-weight="bold" fill="#e0603a">交わるマス＝答え</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

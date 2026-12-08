@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">答えを「別の資料」で検算する</text>
+
+<!-- climograph panel -->
+<rect x="24" y="52" width="240" height="228" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="36" y="76" font-size="18" font-weight="bold" fill="#1f2328">資料1：雨温図</text>
+<line x1="54" y1="246" x2="250" y2="246" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="54" y1="246" x2="54" y2="92" stroke="#1f2328" stroke-width="1.2"/>
+<g fill="#8fc1e3">
+<rect x="58" y="150" width="12" height="96"/><rect x="74" y="168" width="12" height="78"/><rect x="90" y="196" width="12" height="50"/>
+<rect x="106" y="228" width="12" height="18"/><rect x="122" y="240" width="12" height="6"/><rect x="138" y="242" width="12" height="4"/>
+<rect x="154" y="242" width="12" height="4"/><rect x="170" y="240" width="12" height="6"/><rect x="186" y="232" width="12" height="14"/>
+<rect x="202" y="216" width="12" height="30"/><rect x="218" y="196" width="12" height="50"/><rect x="234" y="164" width="12" height="82"/>
+</g>
+<polyline points="64,130 80,131 96,132 112,135 128,139 144,142 160,142 176,140 192,136 208,133 224,131 240,130" fill="none" stroke="#e0603a" stroke-width="3"/>
+<text x="56" y="268" font-size="15" fill="#1f2328">1月</text>
+<text x="250" y="268" font-size="15" fill="#1f2328" text-anchor="end">12月</text>
+<text x="160" y="112" font-size="15" fill="#e0603a">気温</text>
+<text x="150" y="226" font-size="15" fill="#4f8fc9">降水</text>
+
+<!-- South America map -->
+<path d="M330,82 L375,70 L415,88 L450,100 L480,118 L500,150 L495,190 L478,225 L455,255 L430,285 L415,315 L400,345 L388,380 L378,420 L368,418 L362,385 L360,345 L358,300 L352,255 L338,215 L318,185 L305,155 L312,120 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M318,122 L312,155 L326,186 L345,218 L356,256 L364,300 L366,345 L370,390" fill="none" stroke="#8b7048" stroke-width="3" stroke-dasharray="2 5"/>
+<g fill="#1f2328" font-size="18" font-weight="bold">
+<circle cx="425" cy="160" r="6"/><text x="436" y="166">ア</text>
+<circle cx="352" cy="238" r="6"/><text x="306" y="244">イ</text>
+<circle cx="410" cy="318" r="6"/><text x="421" y="324">ウ</text>
+<circle cx="378" cy="392" r="6"/><text x="389" y="398">エ</text>
+</g>
+<text x="404" y="62" font-size="15" fill="#8a96a8" text-anchor="middle">図2：候補地点</text>
+
+<!-- step1: provisional answer -->
+<g data-step="1">
+<text x="30" y="306" font-size="15" fill="#1f2328">気温は年中低く、差が小さい</text>
+<text x="30" y="328" font-size="15" fill="#1f2328">雨は12〜2月（南半球の夏）に集中</text>
+<rect x="30" y="346" width="200" height="44" rx="8" fill="#fde9e1" stroke="#e0603a" stroke-width="2"/>
+<text x="130" y="375" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">暫定の答え：イ</text>
+<path d="M230,360 C280,330 300,280 340,246" fill="none" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="130" y="414" font-size="15" fill="#8a96a8" text-anchor="middle">低緯度の高地？</text>
+</g>
+
+<!-- step2: independent evidence agrees -->
+<g data-step="2">
+<rect x="530" y="52" width="246" height="116" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="544" y="78" font-size="18" font-weight="bold" fill="#2f6fd0">別の資料：生活文化</text>
+<text x="544" y="104" font-size="15" fill="#1f2328">ジャガイモ・リャマ・アルパカ</text>
+<text x="544" y="126" font-size="15" fill="#1f2328">→ アンデスの高地の暮らし</text>
+<text x="544" y="155" font-size="18" font-weight="bold" fill="#2f6fd0">イと一致 ○</text>
+<path d="M530,140 C470,170 420,200 364,232" fill="none" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+</g>
+
+<!-- step3: same evidence is not a check -->
+<g data-step="3">
+<rect x="530" y="184" width="246" height="96" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="544" y="210" font-size="18" fill="#8a96a8">雨温図をもう一度見る</text>
+<line x1="544" y1="204" x2="724" y2="204" stroke="#e0603a" stroke-width="2.5"/>
+<text x="544" y="236" font-size="15" fill="#1f2328">同じ根拠の見直しは</text>
+<text x="544" y="258" font-size="15" fill="#1f2328">検算にならない</text>
+<text x="744" y="238" font-size="30" font-weight="bold" fill="#e0603a" text-anchor="middle">×</text>
+</g>
+
+<!-- step4: contradiction -> reconsider -->
+<g data-step="4">
+<rect x="530" y="296" width="246" height="124" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="544" y="322" font-size="18" font-weight="bold" fill="#e0603a">もし合わなければ</text>
+<text x="544" y="348" font-size="15" fill="#1f2328">例：資料が「牛の大規模放牧」</text>
+<text x="544" y="370" font-size="15" fill="#1f2328">なら、イとは食い違う</text>
+<text x="544" y="400" font-size="18" font-weight="bold" fill="#1f2328">→ 暫定の答えを見直す</text>
+<path d="M530,400 C440,440 300,430 232,380" fill="none" stroke="#e0603a" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

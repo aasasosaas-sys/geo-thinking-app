@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<clipPath id="mc"><rect x="24" y="50" width="352" height="286"/></clipPath>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">輪郭・緯度・位置関係から地域を同定する</text>
+
+<!-- unlabeled outline map -->
+<g clip-path="url(#mc)">
+<rect x="24" y="50" width="352" height="286" fill="#d8c7a3"/>
+<path d="M53,95 L62,127 L84,166 L103,208 L128,252 L150,276 L168,296 L189,310 L233,300 L258,294 L255,314 L242,336 L376,336 L376,147 L361,146 L330,142 L319,126 L313,125 L294,131 L272,123 L253,106 L247,95 L231,91 L222,101 L231,120 L245,134 L253,151 L257,137 L262,146 L262,153 L272,158 L292,156 L302,146 L311,136 L313,134 L314,145 L317,156 L339,164 L352,176 L341,198 L330,215 L317,224 L299,233 L288,237 L268,252 L234,264 L189,283 L171,285 L164,254 L162,238 L140,210 L125,188 L113,159 L96,140 L79,116 L78,100 L72,116 L64,113 Z" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1"/>
+<path d="M24,80 L49,81 L70,80 L75,72 L79,61 L86,50 L24,50 Z" fill="#8fc1e3" stroke="#4f8fc9" stroke-width="1"/>
+<g stroke="#8a96a8" stroke-width="0.8" opacity="0.7"><line x1="24" y1="94" x2="376" y2="94"/><line x1="24" y1="204" x2="376" y2="204"/><line x1="24" y1="314" x2="376" y2="314"/><line x1="134" y1="50" x2="134" y2="336"/><line x1="244" y1="50" x2="244" y2="336"/><line x1="354" y1="50" x2="354" y2="336"/></g>
+</g>
+<rect x="24" y="50" width="352" height="286" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="200" y="360" font-size="15" fill="#8a96a8" text-anchor="middle">地名の入っていない輪郭図（経緯線は10度ごと）</text>
+
+<!-- step1: orientation -->
+<g data-step="1">
+<circle cx="352" cy="306" r="18" fill="#ffffff" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="352" y1="320" x2="352" y2="294" stroke="#1f2328" stroke-width="2.5" marker-end="url(#ak)"/>
+<text x="328" y="312" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">北</text>
+<rect x="396" y="50" width="380" height="64" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="410" y="74" font-size="18" font-weight="bold" fill="#1f2328">① 図の向きを確かめる</text>
+<text x="410" y="100" font-size="15" fill="#1f2328">方位記号は上が北、経線・緯線は直交</text>
+</g>
+
+<!-- step2: distinctive coastline -->
+<g data-step="2">
+<path d="M62,127 L84,166 L103,208 L128,252 L150,276 L168,296 M164,254 L162,238 L140,210 L125,188 L113,159 L96,140 L79,116" fill="none" stroke="#e0603a" stroke-width="3"/>
+<path d="M231,91 L222,101 L231,120 L245,134 L253,151 M272,123 L253,106 L247,95 L231,91" fill="none" stroke="#e0603a" stroke-width="3"/>
+<line x1="70" y1="200" x2="104" y2="186" stroke="#1f2328" stroke-width="1.2"/>
+<text x="32" y="222" font-size="18" font-weight="bold" fill="#e0603a" stroke="#ffffff" stroke-width="4" paint-order="stroke">細長い海</text>
+<line x1="284" y1="108" x2="254" y2="122" stroke="#1f2328" stroke-width="1.2"/>
+<text x="280" y="102" font-size="18" font-weight="bold" fill="#e0603a" stroke="#ffffff" stroke-width="4" paint-order="stroke">奥まった湾</text>
+<rect x="396" y="124" width="380" height="64" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="410" y="148" font-size="18" font-weight="bold" fill="#e0603a">② 特徴的な海岸線を探す</text>
+<text x="410" y="174" font-size="15" fill="#1f2328">細長い海と奥まった湾にはさまれた半島</text>
+</g>
+
+<!-- step3: latitude -> climate -->
+<g data-step="3">
+<line x1="24" y1="166" x2="376" y2="166" stroke="#e0603a" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="30" y="158" font-size="15" font-weight="bold" fill="#e0603a" stroke="#ffffff" stroke-width="4" paint-order="stroke">北回帰線</text>
+<rect x="396" y="198" width="380" height="64" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="410" y="222" font-size="18" font-weight="bold" fill="#e0603a">③ 緯線から気候帯を推測</text>
+<text x="410" y="248" font-size="15" fill="#1f2328">回帰線付近は亜熱帯高圧帯 → 乾燥しやすい</text>
+</g>
+
+<!-- step4: neighbours -->
+<g data-step="4">
+<line x1="176" y1="214" x2="58" y2="252" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="32" y="284" font-size="15" font-weight="bold" fill="#2f6fd0" stroke="#ffffff" stroke-width="4" paint-order="stroke">対岸は別の大陸</text>
+<line x1="180" y1="150" x2="180" y2="82" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="190" y="72" font-size="15" font-weight="bold" fill="#2f6fd0" stroke="#ffffff" stroke-width="4" paint-order="stroke">北は陸続き</text>
+<rect x="396" y="272" width="380" height="64" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="410" y="296" font-size="18" font-weight="bold" fill="#2f6fd0">④ 隣との位置関係を確かめる</text>
+<text x="410" y="322" font-size="15" fill="#1f2328">西の対岸に別の大陸、北は大陸と陸続き</text>
+</g>
+
+<!-- step5: identify -->
+<g data-step="5">
+<text x="214" y="214" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">アラビア半島</text>
+<rect x="396" y="346" width="380" height="76" rx="8" fill="#fff4ef" stroke="#e0603a" stroke-width="2"/>
+<text x="410" y="372" font-size="18" font-weight="bold" fill="#1f2328">⑤ 手がかりを合わせて同定</text>
+<text x="410" y="396" font-size="15" fill="#1f2328">→ アラビア半島（紅海・ペルシア湾）</text>
+<text x="410" y="414" font-size="15" fill="#8a96a8">候補が残るときは別の資料で絞る</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

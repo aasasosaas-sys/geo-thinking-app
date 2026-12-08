@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">雨温図から気候型を推定する順番</text>
+<!-- chart -->
+<rect x="72" y="70" width="300" height="260" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="77" y="322" width="15" height="8" fill="#8fc1e3"/><rect x="102" y="320" width="15" height="10" fill="#8fc1e3"/><rect x="127" y="315" width="15" height="15" fill="#8fc1e3"/><rect x="152" y="295" width="15" height="35" fill="#8fc1e3"/><rect x="177" y="255" width="15" height="75" fill="#8fc1e3"/><rect x="202" y="225" width="15" height="105" fill="#8fc1e3"/><rect x="227" y="220" width="15" height="110" fill="#8fc1e3"/><rect x="252" y="240" width="15" height="90" fill="#8fc1e3"/><rect x="277" y="275" width="15" height="55" fill="#8fc1e3"/><rect x="302" y="298" width="15" height="32" fill="#8fc1e3"/><rect x="327" y="312" width="15" height="18" fill="#8fc1e3"/><rect x="352" y="320" width="15" height="10" fill="#8fc1e3"/>
+<polyline points="84.5,91.6 109.5,90.0 134.5,99.6 159.5,119.6 184.5,139.6 209.5,154.0 234.5,159.6 259.5,155.6 284.5,146.0 309.5,130.0 334.5,111.6 359.5,98.0" fill="none" stroke="#e0603a" stroke-width="3"/><circle cx="84.5" cy="91.6" r="3.5" fill="#e0603a"/><circle cx="109.5" cy="90.0" r="3.5" fill="#e0603a"/><circle cx="134.5" cy="99.6" r="3.5" fill="#e0603a"/><circle cx="159.5" cy="119.6" r="3.5" fill="#e0603a"/><circle cx="184.5" cy="139.6" r="3.5" fill="#e0603a"/><circle cx="209.5" cy="154.0" r="3.5" fill="#e0603a"/><circle cx="234.5" cy="159.6" r="3.5" fill="#e0603a"/><circle cx="259.5" cy="155.6" r="3.5" fill="#e0603a"/><circle cx="284.5" cy="146.0" r="3.5" fill="#e0603a"/><circle cx="309.5" cy="130.0" r="3.5" fill="#e0603a"/><circle cx="334.5" cy="111.6" r="3.5" fill="#e0603a"/><circle cx="359.5" cy="98.0" r="3.5" fill="#e0603a"/>
+<text x="72" y="62" font-size="16" fill="#e0603a">気温</text>
+<text x="372" y="62" font-size="16" fill="#4f8fc9" text-anchor="end">降水量</text>
+<g font-size="15" fill="#1f2328" text-anchor="middle"><text x="84.5" y="350">1</text><text x="159.5" y="350">4</text><text x="234.5" y="350">7</text><text x="309.5" y="350">10</text><text x="359.5" y="350">12</text></g>
+<text x="222" y="372" font-size="15" fill="#1f2328" text-anchor="middle">（月）</text>
+
+<g data-step="1">
+<rect x="404" y="60" width="380" height="60" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.3"/>
+<circle cx="434" cy="90" r="20" fill="#8fc1e3" stroke="#4f8fc9"/><line x1="414" y1="90" x2="454" y2="90" stroke="#1f2328" stroke-width="1.2"/><circle cx="428" cy="102" r="4" fill="#e0603a"/>
+<text x="466" y="86" font-size="18" font-weight="bold" fill="#1f2328">① 緯度・半球</text>
+<text x="466" y="110" font-size="15" fill="#1f2328">南半球の中緯度・大陸西岸の海沿い</text>
+</g>
+<g data-step="2">
+<rect x="404" y="128" width="380" height="60" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.3"/>
+<text x="420" y="154" font-size="18" font-weight="bold" fill="#1f2328">② 気温の山はいつ？</text>
+<text x="420" y="178" font-size="15" fill="#1f2328">1月ごろ高く7月ごろ低い → 南半球</text>
+<path d="M84.5,84 L84.5,76 L118,76" fill="none" stroke="#e0603a" stroke-width="1.5"/>
+<text x="122" y="81" font-size="16" font-weight="bold" fill="#e0603a">最高は1月ごろ</text>
+<line x1="234.5" y1="134" x2="234.5" y2="152" stroke="#e0603a" stroke-width="1.5"/>
+<text x="234.5" y="128" font-size="16" font-weight="bold" fill="#e0603a" text-anchor="middle">最低は7月ごろ</text>
+</g>
+<g data-step="3">
+<rect x="404" y="196" width="380" height="60" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.3"/>
+<text x="420" y="222" font-size="18" font-weight="bold" fill="#1f2328">③ 雨の季節は？</text>
+<text x="420" y="246" font-size="15" fill="#1f2328">夏（12〜2月）少雨・冬（6〜8月）多雨</text>
+<path d="M200,214 L200,206 L272,206 L272,214" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<text x="236" y="198" font-size="16" font-weight="bold" fill="#2f6fd0" text-anchor="middle">冬に多雨</text>
+<path d="M76,306 L76,298 M76,298 L120,298 L120,306" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<path d="M346,306 L346,298 L370,298 L370,306" fill="none" stroke="#2f6fd0" stroke-width="2"/>
+<text x="98" y="290" font-size="16" font-weight="bold" fill="#2f6fd0" text-anchor="middle">夏に少雨</text>
+</g>
+<g data-step="4">
+<rect x="404" y="264" width="380" height="60" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.3"/>
+<text x="420" y="290" font-size="18" font-weight="bold" fill="#1f2328">④ 海沿い・標高で補正</text>
+<text x="420" y="314" font-size="15" fill="#1f2328">海に近い低地 → 年較差は大きすぎない</text>
+<path d="M386,88 L386,162" stroke="#8a96a8" stroke-width="2" marker-start="url(#ag)" marker-end="url(#ag)"/>
+<text x="366" y="186" font-size="15" fill="#8a96a8" text-anchor="end">年較差</text>
+</g>
+<g data-step="5">
+<rect x="404" y="334" width="380" height="64" rx="8" fill="#fbe3d9" stroke="#e0603a" stroke-width="2"/>
+<text x="420" y="362" font-size="18" font-weight="bold" fill="#1f2328">⑤ 地中海性気候（夏に乾燥）</text>
+<text x="420" y="386" font-size="15" fill="#1f2328">選択肢の地点・植生（硬葉樹）と照合する</text>
+<line x1="372" y1="366" x2="398" y2="366" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

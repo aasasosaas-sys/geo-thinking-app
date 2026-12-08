@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<linearGradient id="ns" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6fd0" stop-opacity="0.55"/><stop offset="1" stop-color="#e0603a" stop-opacity="0.6"/></linearGradient>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">広域の傾向と地点の条件を切り替えて見る</text>
+
+<!-- step1: wide scale -->
+<g data-step="1">
+<rect x="24" y="52" width="236" height="368" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="80" font-size="18" font-weight="bold" fill="#2f6fd0">広域：全国スケール</text>
+<rect x="48" y="112" width="48" height="250" rx="6" fill="url(#ns)"/>
+<text x="72" y="104" font-size="18" fill="#1f2328" text-anchor="middle">北</text>
+<text x="72" y="384" font-size="18" fill="#1f2328" text-anchor="middle">南</text>
+<line x1="116" y1="130" x2="116" y2="340" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="130" y="210" font-size="18" fill="#1f2328">年平均気温</text>
+<text x="130" y="236" font-size="18" fill="#1f2328">は南ほど</text>
+<text x="130" y="262" font-size="18" fill="#1f2328">高い</text>
+<text x="38" y="408" font-size="15" fill="#1f2328">資料：全国の地点分布</text>
+</g>
+
+<!-- step2: scale of the question -->
+<g data-step="2">
+<rect x="280" y="52" width="496" height="70" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="296" y="80" font-size="18" fill="#1f2328">問い：最高気温の記録の上位地点はどこか</text>
+<text x="296" y="108" font-size="15" fill="#e0603a">→ 1日の極値・地点の話＝局地スケールの現象</text>
+</g>
+
+<!-- step3: zoom to local cross-section -->
+<g data-step="3">
+<line x1="96" y1="236" x2="280" y2="150" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="96" y1="236" x2="280" y2="330" stroke="#8a96a8" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="72" cy="236" r="10" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="280" y="150" width="496" height="180" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="296" y="174" font-size="15" fill="#2f6fd0">局地：地点の断面</text>
+<!-- sea -->
+<path d="M282,300 L350,300 L350,328 L282,328 Z" fill="#8fc1e3"/>
+<!-- land: plain, mountain, basin, mountain -->
+<path d="M350,300 L420,296 L470,230 L500,212 L530,240 L560,290 L640,294 L690,240 L730,206 L774,214 L774,328 L350,328 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.2"/>
+<text x="316" y="320" font-size="15" fill="#1f2328" text-anchor="middle">海</text>
+<text x="598" y="318" font-size="15" fill="#1f2328" text-anchor="middle">内陸の盆地</text>
+<!-- foehn wind -->
+<path d="M400,280 C440,250 470,214 504,200" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<path d="M512,204 C536,222 552,250 570,274" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="540" y="192" font-size="15" fill="#e0603a">山を越えた風が</text>
+<text x="540" y="212" font-size="15" fill="#e0603a">下りて高温に</text>
+<!-- sun / heat trapped -->
+<circle cx="618" cy="236" r="10" fill="#e0603a"/>
+<g stroke="#e0603a" stroke-width="2"><line x1="618" y1="250" x2="618" y2="258"/><line x1="632" y1="246" x2="638" y2="252"/><line x1="604" y1="246" x2="598" y2="252"/></g>
+<text x="680" y="196" font-size="15" fill="#1f2328">熱がこもる</text>
+<line x1="684" y1="202" x2="632" y2="232" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="360" y1="226" x2="360" y2="292" stroke="#1f2328" stroke-width="1.2"/>
+<text x="296" y="204" font-size="15" fill="#1f2328">沿岸：海の影響で</text>
+<text x="296" y="222" font-size="15" fill="#1f2328">上がりにくい</text>
+</g>
+
+<!-- step4: conclusion -->
+<g data-step="4">
+<rect x="280" y="346" width="240" height="74" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="296" y="374" font-size="18" font-weight="bold" fill="#2f6fd0">✕ 南の地点ほど上位</text>
+<text x="296" y="402" font-size="15" fill="#1f2328">広域の傾向を当てはめた</text>
+<rect x="536" y="346" width="240" height="74" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="2"/>
+<text x="552" y="374" font-size="18" font-weight="bold" fill="#e0603a">○ 内陸・山の風下</text>
+<text x="552" y="402" font-size="15" fill="#1f2328">地点の地形条件で判断</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

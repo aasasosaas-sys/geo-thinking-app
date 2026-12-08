@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">位置と自然条件から、ペルーの東西の景観を推論する</text>
+
+<!-- base cross-section -->
+<rect x="24" y="318" width="170" height="80" fill="#8fc1e3"/>
+<path d="M194,318 L270,300 C300,280 330,200 370,130 L400,112 L440,118 C470,160 510,250 560,300 L620,312 L776,318 L776,398 L194,398 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="40" y="422" font-size="18" font-weight="bold" fill="#1f2328">西</text>
+<text x="760" y="422" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="end">東</text>
+<text x="40" y="380" font-size="18" fill="#1f2328">太平洋</text>
+<text x="404" y="380" font-size="18" fill="#1f2328" text-anchor="middle">アンデス山脈</text>
+
+<!-- step1: position & conditions -->
+<g data-step="1">
+<circle cx="110" cy="340" r="10" fill="#fbfaf6" stroke="#2f6fd0" stroke-width="2.5"/><path d="M103,333 L117,347 M117,333 L103,347" stroke="#2f6fd0" stroke-width="2.5"/>
+<text x="130" y="346" font-size="15" fill="#2f6fd0" font-weight="bold">寒流（北へ）</text>
+<path d="M770,225 L670,225" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<text x="720" y="214" font-size="16" fill="#1f2328" text-anchor="middle">東からの風</text>
+<rect x="24" y="52" width="252" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="76" font-size="16" fill="#1f2328">南半球の低緯度（熱帯）</text>
+<text x="38" y="98" font-size="16" fill="#1f2328">西は海、東は大陸の内部</text>
+</g>
+
+<!-- step2: apply laws -->
+<g data-step="2">
+<path d="M60,300 L180,300" stroke="#2f6fd0" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="40" y="226" font-size="15" fill="#2f6fd0">海面で冷やされた空気は</text>
+<text x="40" y="246" font-size="15" fill="#2f6fd0">上昇しにくい</text>
+<line x1="90" y1="294" x2="90" y2="266" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/><text x="102" y="286" font-size="18" font-weight="bold" fill="#e0603a">×</text>
+<path d="M655,236 C610,238 575,230 550,210" fill="none" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ag)"/>
+<text x="625" y="186" font-size="15" fill="#1f2328">湿った風が斜面を上昇</text>
+<g fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"><ellipse cx="505" cy="135" rx="36" ry="17"/><ellipse cx="534" cy="124" rx="28" ry="15"/></g>
+<g stroke="#4f8fc9" stroke-width="2"><line x1="486" y1="158" x2="478" y2="186"/><line x1="504" y1="158" x2="496" y2="194"/><line x1="522" y1="156" x2="514" y2="200"/><line x1="540" y1="152" x2="532" y2="186"/></g>
+<text x="566" y="152" font-size="16" fill="#2f6fd0" font-weight="bold">雨</text>
+</g>
+
+<!-- step3: inferred phenomena -->
+<g data-step="3">
+<g fill="#e3d2a6" stroke="#b89a6a" stroke-width="1"><path d="M200,316 q12,-12 24,0 z"/><path d="M232,312 q12,-12 24,0 z"/></g>
+<rect x="176" y="236" width="128" height="30" rx="6" fill="#e0603a"/>
+<text x="240" y="257" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">海岸砂漠</text>
+<line x1="228" y1="266" x2="226" y2="302" stroke="#1f2328" stroke-width="1.2"/>
+<g fill="#86b46f"><circle cx="600" cy="296" r="9"/><circle cx="628" cy="300" r="10"/><circle cx="658" cy="302" r="9"/><circle cx="688" cy="304" r="10"/><circle cx="718" cy="305" r="9"/><circle cx="748" cy="306" r="10"/></g>
+<g stroke="#5f8a4c" stroke-width="2"><line x1="600" y1="305" x2="600" y2="312"/><line x1="628" y1="310" x2="628" y2="314"/><line x1="658" y1="311" x2="658" y2="316"/><line x1="688" y1="314" x2="688" y2="317"/><line x1="718" y1="314" x2="718" y2="318"/><line x1="748" y1="316" x2="748" y2="318"/></g>
+<rect x="600" y="244" width="140" height="30" rx="6" fill="#86b46f"/>
+<text x="670" y="265" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">熱帯雨林</text>
+<text x="296" y="176" font-size="16" fill="#1f2328" text-anchor="end">高いほど冷涼</text>
+<line x1="300" y1="171" x2="345" y2="171" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+
+<!-- step4: check & exception -->
+<g data-step="4">
+<rect x="300" y="52" width="300" height="48" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="314" y="72" font-size="15" fill="#1f2328">例外：エルニーニョの年は沖の水温が</text>
+<text x="314" y="92" font-size="15" fill="#1f2328">上がり、海岸部に大雨が降ることがある</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

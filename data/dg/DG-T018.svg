@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<pattern id="pf" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#c9d6e3"/><path d="M0,8 L8,0" stroke="#8a96a8" stroke-width="1.2"/></pattern>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">植生の写真から気候・土壌を推論する</text>
+
+<!-- photo frames (given material) -->
+<g>
+<rect x="40" y="52" width="220" height="100" rx="6" fill="#eaf3fa" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="290" y="52" width="220" height="100" rx="6" fill="#eaf3fa" stroke="#8a96a8" stroke-width="1.2"/>
+<rect x="540" y="52" width="220" height="100" rx="6" fill="#eaf3fa" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="52" y="76" font-size="18" font-weight="bold" fill="#1f2328">ア</text>
+<text x="302" y="76" font-size="18" font-weight="bold" fill="#1f2328">イ</text>
+<text x="552" y="76" font-size="18" font-weight="bold" fill="#1f2328">ウ</text>
+<!-- tundra -->
+<rect x="41" y="130" width="218" height="21" fill="#b8b49a"/>
+<g fill="#86b46f"><ellipse cx="80" cy="130" rx="14" ry="5"/><ellipse cx="122" cy="131" rx="10" ry="4"/><ellipse cx="160" cy="130" rx="16" ry="5"/><ellipse cx="206" cy="131" rx="12" ry="4"/><ellipse cx="236" cy="130" rx="9" ry="4"/></g>
+<!-- taiga -->
+<rect x="291" y="134" width="218" height="17" fill="#b89a6a"/>
+<g fill="#86b46f" stroke="#5d7f4a" stroke-width="1.5"><path d="M320,134 l12,-52 l12,52 z"/><path d="M350,134 l11,-46 l11,46 z"/><path d="M380,134 l13,-56 l13,56 z"/><path d="M414,134 l11,-48 l11,48 z"/><path d="M444,134 l12,-52 l12,52 z"/><path d="M474,134 l11,-44 l11,44 z"/></g>
+<!-- steppe -->
+<rect x="541" y="134" width="218" height="17" fill="#b89a6a"/>
+<g stroke="#86b46f" stroke-width="2" fill="none">
+<path d="M556,134 l-4,-12 M556,134 l0,-15 M556,134 l4,-12"/><path d="M572,134 l-4,-12 M572,134 l0,-15 M572,134 l4,-12"/><path d="M588,134 l-4,-12 M588,134 l0,-15 M588,134 l4,-12"/><path d="M604,134 l-4,-12 M604,134 l0,-15 M604,134 l4,-12"/><path d="M620,134 l-4,-12 M620,134 l0,-15 M620,134 l4,-12"/><path d="M636,134 l-4,-12 M636,134 l0,-15 M636,134 l4,-12"/><path d="M652,134 l-4,-12 M652,134 l0,-15 M652,134 l4,-12"/><path d="M668,134 l-4,-12 M668,134 l0,-15 M668,134 l4,-12"/><path d="M684,134 l-4,-12 M684,134 l0,-15 M684,134 l4,-12"/><path d="M700,134 l-4,-12 M700,134 l0,-15 M700,134 l4,-12"/><path d="M716,134 l-4,-12 M716,134 l0,-15 M716,134 l4,-12"/><path d="M732,134 l-4,-12 M732,134 l0,-15 M732,134 l4,-12"/><path d="M748,134 l-4,-12 M748,134 l0,-15 M748,134 l4,-12"/>
+</g>
+</g>
+
+<!-- step1: identify vegetation -->
+<g data-step="1">
+<text x="150" y="176" font-size="15" fill="#1f2328" text-anchor="middle">樹木なし・コケや低い草</text>
+<text x="400" y="176" font-size="15" fill="#1f2328" text-anchor="middle">針葉樹がそろって並ぶ</text>
+<text x="650" y="176" font-size="15" fill="#1f2328" text-anchor="middle">樹木なし・背の低い草原</text>
+<text x="150" y="202" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ツンドラ</text>
+<text x="400" y="202" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">タイガ</text>
+<text x="650" y="202" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ステップ</text>
+</g>
+
+<!-- step2: climate + soil -->
+<g data-step="2">
+<g stroke="#8a96a8" stroke-width="2.5"><line x1="150" y1="210" x2="150" y2="226" marker-end="url(#ag)"/><line x1="400" y1="210" x2="400" y2="226" marker-end="url(#ag)"/><line x1="650" y1="210" x2="650" y2="226" marker-end="url(#ag)"/></g>
+<text x="150" y="248" font-size="18" fill="#2f6fd0" text-anchor="middle">寒冷・夏が短い</text>
+<text x="400" y="248" font-size="18" fill="#2f6fd0" text-anchor="middle">冷涼・冬は厳寒</text>
+<text x="650" y="248" font-size="18" fill="#e0603a" text-anchor="middle">半乾燥</text>
+<!-- tundra soil -->
+<rect x="60" y="260" width="50" height="10" fill="#5b4a36"/>
+<rect x="60" y="270" width="50" height="34" fill="#9aa3a6"/>
+<rect x="60" y="304" width="50" height="30" fill="url(#pf)"/>
+<rect x="60" y="260" width="50" height="74" fill="none" stroke="#8a96a8"/>
+<text x="120" y="282" font-size="15" fill="#1f2328">湿った層</text>
+<text x="120" y="324" font-size="15" fill="#1f2328">永久凍土</text>
+<!-- podzol -->
+<rect x="310" y="260" width="50" height="8" fill="#5b4a36"/>
+<rect x="310" y="268" width="50" height="24" fill="#e4e2da"/>
+<rect x="310" y="292" width="50" height="42" fill="#b07a45"/>
+<rect x="310" y="260" width="50" height="74" fill="none" stroke="#8a96a8"/>
+<text x="370" y="286" font-size="15" fill="#1f2328">灰白色の層</text>
+<text x="370" y="306" font-size="15" fill="#1f2328">（養分が流出）</text>
+<!-- chestnut -->
+<rect x="560" y="260" width="50" height="36" fill="#7a5232"/>
+<rect x="560" y="296" width="50" height="38" fill="#c9ad86"/>
+<rect x="560" y="260" width="50" height="74" fill="none" stroke="#8a96a8"/>
+<text x="620" y="282" font-size="15" fill="#1f2328">腐植をやや含む</text>
+<text x="620" y="302" font-size="15" fill="#1f2328">栗色の層</text>
+<text x="85" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ツンドラ土</text>
+<text x="335" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">ポドゾル</text>
+<text x="585" y="356" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">栗色土</text>
+</g>
+
+<!-- step3: check order along transect -->
+<g data-step="3">
+<line x1="60" y1="388" x2="740" y2="388" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="40" y="394" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">北</text>
+<text x="762" y="394" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">南</text>
+<text x="400" y="416" font-size="15" fill="#1f2328" text-anchor="middle">地図の線分に沿って：南へ行くほど暖かく、内陸では乾燥が強まる → 並びが合うか検算</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

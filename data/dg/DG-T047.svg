@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<path id="au" d="M4,53 L13,46 L26,43 L40,33 L46,29 L53,22 L62,18 L70,22 L75,13 L79,10 L86,7 L92,9 L101,9 L103,13 L99,22 L106,26 L117,33 L123,29 L125,13 L130,4 L134,15 L142,22 L145,37 L158,48 L167,59 L176,68 L179,81 L174,97 L167,106 L163,121 L150,125 L139,124 L123,123 L117,117 L110,112 L109,101 L101,110 L99,108 L92,100 L79,95 L66,97 L48,103 L31,106 L20,110 L9,106 L11,97 L9,84 L4,70 L2,62 Z M139,135 L155,136 L154,145 L147,148 L142,142 Z"/>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">指示文から「判断の軸」を決めて資料を読む</text>
+
+<!-- step1: conditions in the question text -->
+<g data-step="1">
+<rect x="24" y="52" width="300" height="196" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="40" y="80" font-size="18" font-weight="bold" fill="#1f2328">設問文の条件</text>
+<text x="40" y="114" font-size="18" fill="#1f2328">・2枚の地図は1月か7月</text>
+<text x="40" y="148" font-size="18" fill="#1f2328">・オーストラリア＝南半球</text>
+<text x="40" y="182" font-size="18" fill="#1f2328">・「熱帯収束帯の季節による</text>
+<text x="58" y="208" font-size="18" fill="#1f2328">移動が読み取れる」</text>
+<line x1="58" y1="190" x2="292" y2="190" stroke="#e0603a" stroke-width="2.5"/>
+<line x1="58" y1="216" x2="220" y2="216" stroke="#e0603a" stroke-width="2.5"/>
+<text x="40" y="236" font-size="15" fill="#e0603a">↑ 出題者が示した読み方</text>
+</g>
+
+<!-- step2: axis of judgment -->
+<g data-step="2">
+<line x1="174" y1="250" x2="174" y2="278" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<rect x="24" y="282" width="300" height="136" rx="8" fill="#fff4ee" stroke="#e0603a" stroke-width="2.5"/>
+<text x="40" y="310" font-size="18" font-weight="bold" fill="#e0603a">判断の軸</text>
+<text x="40" y="342" font-size="18" fill="#1f2328">熱帯収束帯は夏の半球側へ</text>
+<text x="40" y="374" font-size="18" fill="#1f2328">→ 北部の雨季・乾季は</text>
+<text x="58" y="402" font-size="18" fill="#1f2328">1月と7月のどちらか</text>
+</g>
+
+<!-- step3: two months -->
+<g data-step="3">
+<text x="440" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">1月（南半球の夏）</text>
+<text x="660" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">7月（南半球の冬）</text>
+<rect x="342" y="80" width="200" height="176" rx="6" fill="#8fc1e3" opacity="0.35"/>
+<rect x="562" y="80" width="200" height="176" rx="6" fill="#8fc1e3" opacity="0.35"/>
+<use href="#au" transform="translate(352,104)" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<use href="#au" transform="translate(572,104)" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1"/>
+<!-- ITCZ January: over northern Australia -->
+<rect x="346" y="104" width="192" height="26" rx="10" fill="#2f6fd0" opacity="0.35"/>
+<text x="440" y="280" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">北部は雨季</text>
+<!-- ITCZ July: moved north, out of the map -->
+<rect x="566" y="83" width="192" height="20" rx="8" fill="#2f6fd0" opacity="0.35"/>
+<line x1="740" y1="130" x2="740" y2="106" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="660" y="280" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">北部は乾季</text>
+<text x="650" y="99" font-size="15" fill="#1f2328" text-anchor="middle">熱帯収束帯は北へ</text>
+</g>
+
+<!-- step4: read the map along the axis -->
+<g data-step="4">
+<rect x="342" y="296" width="420" height="124" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<use href="#au" transform="translate(356,306) scale(0.72)" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.4"/>
+<g fill="#e0603a"><circle cx="390" cy="332" r="4"/><circle cx="404" cy="324" r="4"/><circle cx="418" cy="320" r="4"/><circle cx="434" cy="326" r="4"/><circle cx="412" cy="336" r="4"/><circle cx="446" cy="334" r="4"/><circle cx="398" cy="342" r="4"/></g>
+<text x="500" y="330" font-size="18" fill="#1f2328">火災が北部に集中</text>
+<line x1="500" y1="344" x2="540" y2="364" stroke="#e0603a" stroke-width="2" marker-end="url(#ao)"/>
+<text x="548" y="378" font-size="18" fill="#1f2328">北部の乾季</text>
+<text x="548" y="406" font-size="18" font-weight="bold" fill="#e0603a">＝ 7月の地図</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

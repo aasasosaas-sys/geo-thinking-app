@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">残った選択肢は「違う所」だけ資料で比べる</text>
+<text x="24" y="62" font-size="15" fill="#1f2328">問：沖積低地の凡例（●か▲）と、空欄S（液状化か土砂崩れ）の組合せは？</text>
+<g font-size="15" fill="#8a96a8" text-anchor="middle"><text x="110" y="102">沖積低地</text><text x="220" y="102">S</text></g>
+<rect x="24" y="112" width="276" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="46" y="148" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">①</text><text x="110" y="149" font-size="22" fill="#e0603a" text-anchor="middle">●</text><text x="220" y="148" font-size="20" fill="#1f2328" text-anchor="middle">液状化</text><rect x="24" y="178" width="276" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="46" y="214" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">②</text><text x="110" y="215" font-size="22" fill="#e0603a" text-anchor="middle">●</text><text x="220" y="214" font-size="20" fill="#1f2328" text-anchor="middle">土砂崩れ</text><rect x="24" y="244" width="276" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="46" y="280" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">③</text><text x="110" y="281" font-size="22" fill="#2f6fd0" text-anchor="middle">▲</text><text x="220" y="280" font-size="20" fill="#1f2328" text-anchor="middle">液状化</text><rect x="24" y="310" width="276" height="56" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/><text x="46" y="346" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">④</text><text x="110" y="347" font-size="22" fill="#2f6fd0" text-anchor="middle">▲</text><text x="220" y="346" font-size="20" fill="#1f2328" text-anchor="middle">土砂崩れ</text>
+
+<!-- graph -->
+<rect x="340" y="84" width="436" height="300" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="390" y1="344" x2="760" y2="344" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="390" y1="344" x2="390" y2="100" stroke="#1f2328" stroke-width="1.5" marker-end="url(#ak)"/>
+<text x="760" y="370" font-size="15" fill="#1f2328" text-anchor="end">震央からの距離 →</text>
+<text x="400" y="114" font-size="15" fill="#1f2328">住家倒壊率（対数）</text>
+<text x="352" y="370" font-size="15" fill="#8a96a8">近</text>
+<circle cx="409" cy="158" r="6" fill="#e0603a"/><path d="M416,235 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="453" cy="173" r="6" fill="#e0603a"/><path d="M454,245 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="482" cy="183" r="6" fill="#e0603a"/><path d="M499,250 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="528" cy="197" r="6" fill="#e0603a"/><path d="M547,271 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="574" cy="216" r="6" fill="#e0603a"/><path d="M579,270 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="606" cy="226" r="6" fill="#e0603a"/><path d="M612,290 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="644" cy="229" r="6" fill="#e0603a"/><path d="M653,308 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="691" cy="238" r="6" fill="#e0603a"/><path d="M707,310 l7,12 h-14 z" fill="#2f6fd0"/><circle cx="734" cy="265" r="6" fill="#e0603a"/><path d="M746,326 l7,12 h-14 z" fill="#2f6fd0"/>
+<g font-size="15" fill="#1f2328"><circle cx="606" cy="106" r="6" fill="#e0603a"/><path d="M622,99 l7,12 h-14 z" fill="#2f6fd0"/><text x="636" y="111">＝台地か沖積低地</text></g>
+
+<g data-step="1">
+<rect x="68" y="106" width="84" height="264" rx="6" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="164" y="106" width="114" height="264" rx="6" fill="none" stroke="#1f2328" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="24" y="400" font-size="18" fill="#1f2328">違いは「凡例」と「語句」の2か所</text>
+</g>
+<g data-step="2">
+<rect x="24" y="178" width="276" height="56" rx="8" fill="#fbfaf6" opacity="0.6"/><line x1="34" y1="206.0" x2="290" y2="206.0" stroke="#e0603a" stroke-width="2.5"/><rect x="24" y="310" width="276" height="56" rx="8" fill="#fbfaf6" opacity="0.6"/><line x1="34" y1="338.0" x2="290" y2="338.0" stroke="#e0603a" stroke-width="2.5"/>
+<rect x="20" y="384" width="306" height="56" fill="#fbfaf6"/>
+<text x="24" y="404" font-size="15" fill="#1f2328">文：マンホールの浮き上がり</text>
+<text x="24" y="428" font-size="18" font-weight="bold" fill="#e0603a">→ 液状化。②④を消す</text>
+</g>
+<g data-step="3">
+<line x1="560" y1="150" x2="560" y2="340" stroke="#8a96a8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="560" y="142" font-size="15" fill="#1f2328" text-anchor="middle">同じ距離で上下を比べる</text>
+<text x="420" y="318" font-size="15" fill="#2f6fd0">▲は低め</text>
+<text x="700" y="198" font-size="15" fill="#e0603a">●は高め</text>
+<rect x="24" y="244" width="276" height="56" rx="8" fill="#fbfaf6" opacity="0.6"/><line x1="34" y1="272.0" x2="290" y2="272.0" stroke="#e0603a" stroke-width="2.5"/>
+</g>
+<g data-step="4">
+<rect x="22" y="110" width="280" height="60" rx="9" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<rect x="340" y="392" width="436" height="40" rx="8" fill="#fde9e1"/>
+<text x="352" y="418" font-size="15" fill="#1f2328">確認：揺れやすく液状化しやすい低地 ＝ ●・液状化</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

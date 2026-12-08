@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<g id="h"><path d="M-9,0 v-10 l9,-8 l9,8 v10 z"/></g>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">被害 ＝ 自然の誘因 × 社会の素因</text>
+
+<!-- base: floodplain cross-section -->
+<path d="M24,300 L170,300 C190,300 200,272 220,270 L244,272 L256,318 L324,318 L336,272 L360,270 C380,272 390,300 410,300 L470,300 C490,300 492,222 510,220 L560,220 L560,380 L24,380 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<path d="M258,306 L322,306 L324,318 L256,318 Z" fill="#4f8fc9"/>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="95" y="404">後背湿地</text><text x="230" y="404">自然堤防</text><text x="290" y="404">河川</text><text x="350" y="404">自然堤防</text><text x="440" y="404">後背湿地</text><text x="525" y="404">台地</text>
+</g>
+<line x1="24" y1="386" x2="560" y2="386" stroke="#8a96a8" stroke-width="1"/>
+
+<!-- step1: natural trigger -->
+<g data-step="1">
+<path d="M200,86 a22,22 0 0 1 40,-14 a26,26 0 0 1 48,4 a20,20 0 0 1 22,30 h-108 a18,18 0 0 1 -2,-20 z" fill="#ffffff" stroke="#8a96a8" stroke-width="2"/>
+<g stroke="#4f8fc9" stroke-width="2"><line x1="216" y1="116" x2="208" y2="136"/><line x1="240" y1="116" x2="232" y2="136"/><line x1="264" y1="116" x2="256" y2="136"/><line x1="288" y1="116" x2="280" y2="136"/></g>
+<text x="322" y="98" font-size="18" font-weight="bold" fill="#2f6fd0">大雨</text>
+<path d="M256,282 L324,282 L324,318 L256,318 Z" fill="#4f8fc9"/>
+<line x1="290" y1="250" x2="290" y2="278" stroke="#2f6fd0" stroke-width="2" marker-end="url(#ab)"/>
+<text x="300" y="250" font-size="15" fill="#2f6fd0">水位上昇</text>
+<rect x="584" y="56" width="192" height="64" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="596" y="80" font-size="15" font-weight="bold" fill="#2f6fd0">自然の誘因</text>
+<text x="596" y="106" font-size="18" fill="#1f2328">大雨・台風など</text>
+</g>
+
+<!-- step2: social conditions -->
+<g data-step="2">
+<text x="28" y="230" font-size="15" fill="#1f2328">新しい住宅地</text>
+<line x1="80" y1="236" x2="94" y2="278" stroke="#1f2328" stroke-width="1.2"/>
+<text x="150" y="196" font-size="15" fill="#1f2328">古くからの集落</text>
+<line x1="200" y1="202" x2="216" y2="248" stroke="#1f2328" stroke-width="1.2"/>
+<text x="680" y="150" font-size="26" font-weight="bold" fill="#1f2328" text-anchor="middle">×</text>
+<rect x="584" y="164" width="192" height="64" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="596" y="188" font-size="15" font-weight="bold" fill="#e0603a">社会の素因</text>
+<text x="596" y="214" font-size="18" fill="#1f2328">どこに人が住むか</text>
+</g>
+
+<!-- step3: landform -> hazard type -->
+<g data-step="3">
+<path d="M24,284 L176,284 C178,290 172,298 170,300 L24,300 Z" fill="#8fc1e3" opacity="0.85"/>
+<path d="M404,284 L482,284 C480,292 474,300 470,300 L410,300 C406,298 404,292 404,284 Z" fill="#8fc1e3" opacity="0.85"/>
+<path d="M252,268 C210,240 160,250 140,278" fill="none" stroke="#2f6fd0" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="40" y="344" font-size="18" font-weight="bold" fill="#2f6fd0">浸水しやすい</text>
+<text x="196" y="344" font-size="15" fill="#1f2328">やや高く</text>
+<text x="196" y="364" font-size="15" fill="#1f2328">浸水しにくい</text>
+<text x="490" y="200" font-size="15" fill="#1f2328">浸水しにくい</text>
+</g>
+
+<g data-step="2">
+<g fill="#8a96a8"><use href="#h" x="218" y="270"/><use href="#h" x="350" y="270"/></g>
+<g fill="#e0603a"><use href="#h" x="70" y="300"/><use href="#h" x="96" y="300"/><use href="#h" x="122" y="300"/><use href="#h" x="432" y="300"/></g>
+</g>
+
+<!-- step4: response -->
+<g data-step="4">
+<path d="M440,276 C470,250 490,226 520,212" fill="none" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+<text x="490" y="168" font-size="15" font-weight="bold" fill="#e0603a">避難先</text>
+<rect x="584" y="250" width="192" height="168" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="596" y="276" font-size="15" font-weight="bold" fill="#1f2328">対応を判断</text>
+<g font-size="18" fill="#1f2328"><text x="596" y="308">ハザードマップ</text><text x="596" y="332">で土地を確認</text><text x="596" y="366">高い所・上階へ</text><text x="596" y="400">低地の開発を控える</text></g>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">分布の理由を背景から説明する</text>
+
+<!-- data panel (base) -->
+<rect x="24" y="52" width="270" height="200" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="38" y="78" font-size="15" fill="#1f2328">資料：地域別の豚の飼育頭数</text>
+<g font-size="18" fill="#1f2328">
+<text x="38" y="112">東アジア</text>
+<text x="38" y="162">ヨーロッパ</text>
+<text x="38" y="212">西アジア・</text><text x="38" y="234">北アフリカ</text>
+</g>
+<rect x="150" y="96" width="130" height="22" fill="#b89a6a"/>
+<rect x="150" y="146" width="90" height="22" fill="#b89a6a"/>
+<rect x="150" y="206" width="3" height="22" fill="#b89a6a"/>
+
+<!-- step1: verbalize the pattern -->
+<g data-step="1">
+<rect x="144" y="196" width="142" height="42" rx="6" fill="none" stroke="#e0603a" stroke-width="2.5"/>
+<text x="162" y="222" font-size="15" font-weight="bold" fill="#e0603a">ほとんどいない</text>
+</g>
+
+<!-- step2: list candidate factors -->
+<g data-step="2">
+<text x="330" y="78" font-size="18" font-weight="bold" fill="#1f2328">考えられる要因</text>
+<rect x="330" y="92" width="230" height="64" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/>
+<text x="344" y="118" font-size="18" font-weight="bold" fill="#1f2328">宗教</text>
+<text x="344" y="144" font-size="15" fill="#1f2328">イスラームは豚肉を禁じる</text>
+<rect x="330" y="172" width="230" height="64" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/>
+<text x="344" y="198" font-size="18" font-weight="bold" fill="#1f2328">自然環境</text>
+<text x="344" y="224" font-size="15" fill="#1f2328">乾燥し、羊・ヤギの遊牧が多い</text>
+<rect x="330" y="252" width="230" height="64" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.4"/>
+<text x="344" y="278" font-size="18" font-weight="bold" fill="#1f2328">需要・経済</text>
+<text x="344" y="304" font-size="15" fill="#1f2328">豚肉を買う人が少ない</text>
+</g>
+
+<!-- step3: check causal direction -->
+<g data-step="3">
+<rect x="612" y="172" width="164" height="64" rx="8" fill="#f6dccf" stroke="#e0603a" stroke-width="2"/>
+<text x="694" y="200" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">豚の飼育が</text>
+<text x="694" y="224" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">少ない</text>
+<path d="M562,124 C590,124 596,160 570,262" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<path d="M562,284 C600,284 620,260 652,240" fill="none" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="562" y1="204" x2="608" y2="204" stroke="#8a96a8" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ag)"/>
+<text x="612" y="132" font-size="15" fill="#e0603a">宗教 → 需要 → 飼育</text>
+<text x="612" y="154" font-size="15" fill="#8a96a8">自然環境は補う要因</text>
+</g>
+
+<!-- step4: exceptions -->
+<g data-step="4">
+<rect x="24" y="336" width="752" height="84" rx="8" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="38" y="364" font-size="18" font-weight="bold" fill="#2f6fd0">例外で確かめる</text>
+<text x="38" y="392" font-size="15" fill="#1f2328">インドネシアはイスラームの信者が多いが、ヒンドゥー教徒の多いバリ島では豚を飼う。</text>
+<text x="38" y="412" font-size="15" fill="#1f2328">→ 国単位ではなく、宗教の分布の単位で見る。</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

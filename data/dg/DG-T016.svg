@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">乾燥地の自然から産業・生活を推論する</text>
+
+<!-- step1: natural environment -->
+<g data-step="1">
+<rect x="24" y="56" width="236" height="290" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="142" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">①自然環境を整理</text>
+<line x1="50" y1="110" x2="50" y2="250" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="50" y1="250" x2="236" y2="250" stroke="#8a96a8" stroke-width="1.2"/>
+<g fill="#4f8fc9">
+<rect x="56" y="242" width="10" height="8"/><rect x="71" y="243" width="10" height="7"/><rect x="86" y="244" width="10" height="6"/><rect x="101" y="246" width="10" height="4"/><rect x="116" y="248" width="10" height="2"/><rect x="131" y="249" width="10" height="1"/><rect x="146" y="249" width="10" height="1"/><rect x="161" y="249" width="10" height="1"/><rect x="176" y="248" width="10" height="2"/><rect x="191" y="246" width="10" height="4"/><rect x="206" y="244" width="10" height="6"/><rect x="221" y="243" width="10" height="7"/>
+</g>
+<path d="M61,176 C90,168 110,140 140,122 C160,114 175,118 196,134 C212,148 220,162 226,170" fill="none" stroke="#e0603a" stroke-width="3"/>
+<text x="142" y="110" font-size="15" fill="#e0603a" text-anchor="middle">夏はとても暑い</text>
+<line x1="140" y1="244" x2="130" y2="222" stroke="#1f2328" stroke-width="1"/>
+<text x="64" y="216" font-size="15" fill="#2f6fd0">降水はごくわずか</text>
+<text x="36" y="280" font-size="18" fill="#1f2328">乾燥・日較差大</text>
+<text x="36" y="306" font-size="18" fill="#1f2328">水はオアシス・</text>
+<text x="36" y="330" font-size="18" fill="#1f2328">地下水に限られる</text>
+</g>
+
+<!-- step2: possible industries -->
+<g data-step="2">
+<line x1="262" y1="200" x2="294" y2="200" stroke="#8a96a8" stroke-width="3" marker-end="url(#ag)"/>
+<rect x="298" y="56" width="236" height="290" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="416" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">②成立しうるもの</text>
+<!-- palm -->
+<path d="M330,150 Q332,128 330,112" fill="none" stroke="#8b7048" stroke-width="3"/>
+<g fill="none" stroke="#86b46f" stroke-width="3"><path d="M330,112 Q318,104 310,112"/><path d="M330,112 Q342,104 350,112"/><path d="M330,112 Q322,96 314,100"/><path d="M330,112 Q338,96 346,100"/></g>
+<text x="362" y="122" font-size="18" fill="#1f2328">オアシス農業</text>
+<text x="362" y="142" font-size="15" fill="#1f2328">ナツメヤシ・小麦など</text>
+<!-- goat -->
+<ellipse cx="328" cy="202" rx="15" ry="8" fill="#b89a6a"/>
+<path d="M340,198 L346,186 L354,190 L350,198 Z" fill="#b89a6a"/>
+<path d="M347,187 Q344,178 338,178" fill="none" stroke="#8b7048" stroke-width="2"/>
+<path d="M352,195 L352,201" stroke="#8b7048" stroke-width="2"/>
+<g stroke="#8b7048" stroke-width="2.5"><line x1="318" y1="208" x2="316" y2="220"/><line x1="324" y1="209" x2="324" y2="220"/><line x1="334" y1="209" x2="334" y2="220"/><line x1="340" y1="208" x2="342" y2="220"/></g>
+<path d="M313,199 L308,193" stroke="#8b7048" stroke-width="2"/>
+<text x="362" y="200" font-size="18" fill="#1f2328">遊牧</text>
+<text x="362" y="220" font-size="15" fill="#1f2328">羊・ヤギ・ラクダ</text>
+<!-- house -->
+<rect x="314" y="262" width="34" height="24" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<rect x="326" y="269" width="7" height="6" fill="#1f2328"/>
+<text x="362" y="276" font-size="18" fill="#1f2328">土の家</text>
+<text x="362" y="296" font-size="15" fill="#1f2328">日干しレンガ・小窓</text>
+<text x="416" y="334" font-size="15" fill="#8a96a8" text-anchor="middle">自然は「できる範囲」を決める</text>
+</g>
+
+<!-- step3: social conditions -->
+<g data-step="3">
+<rect x="298" y="364" width="236" height="60" rx="10" fill="#fdeee8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="416" y="390" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">③社会条件</text>
+<text x="416" y="413" font-size="15" fill="#1f2328" text-anchor="middle">市場・需要・技術・政策</text>
+<text x="36" y="386" font-size="15" fill="#1f2328">灌漑・輸送で広がり</text>
+<text x="36" y="408" font-size="15" fill="#1f2328">需要で作物が変わる</text>
+<line x1="416" y1="364" x2="416" y2="350" stroke="#e0603a" stroke-width="2.5" marker-end="url(#ao)"/>
+</g>
+
+<!-- step4: check statements -->
+<g data-step="4">
+<rect x="560" y="56" width="224" height="368" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="672" y="84" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">④資料の文と照合</text>
+<rect x="574" y="100" width="196" height="132" rx="8" fill="#eef5ea" stroke="#86b46f" stroke-width="1.5"/>
+<text x="586" y="128" font-size="18" fill="#1f2328">オアシスで</text>
+<text x="586" y="152" font-size="18" fill="#1f2328">ナツメヤシ栽培</text>
+<circle cx="744" cy="128" r="16" fill="none" stroke="#2f6fd0" stroke-width="3"/>
+<text x="586" y="186" font-size="15" fill="#1f2328">②の推論と合う</text>
+<text x="586" y="208" font-size="15" fill="#1f2328">→自然条件で説明できる</text>
+<rect x="574" y="246" width="196" height="164" rx="8" fill="#fdeee8" stroke="#e0603a" stroke-width="1.5"/>
+<text x="586" y="274" font-size="18" fill="#1f2328">地下水をくみ上げ</text>
+<text x="586" y="298" font-size="18" fill="#1f2328">大規模に小麦栽培</text>
+<text x="744" y="284" font-size="30" font-weight="bold" fill="#e0603a" text-anchor="middle">?</text>
+<text x="586" y="330" font-size="15" fill="#1f2328">自然だけでは説明不可</text>
+<text x="586" y="352" font-size="15" fill="#1f2328">→技術・政策の知識で</text>
+<text x="586" y="374" font-size="15" fill="#1f2328">確かめる（③の部分）</text>
+<line x1="536" y1="394" x2="570" y2="370" stroke="#e0603a" stroke-width="1.5" stroke-dasharray="4 3"/>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

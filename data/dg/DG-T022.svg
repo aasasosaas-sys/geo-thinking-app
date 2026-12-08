@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+</defs>
+<text x="24" y="34" font-size="22" font-weight="bold" fill="#1f2328">割合が高い ≠ 人数が多い</text>
+
+<!-- base: 100% stacked bars -->
+<text x="40" y="72" font-size="18" font-weight="bold" fill="#1f2328">就業者の産業別割合</text>
+<line x1="70" y1="120" x2="70" y2="320" stroke="#1f2328" stroke-width="1.2"/>
+<text x="64" y="126" font-size="15" fill="#1f2328" text-anchor="end">100%</text>
+<text x="64" y="324" font-size="15" fill="#1f2328" text-anchor="end">0%</text>
+<rect x="100" y="120" width="60" height="80" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="100" y="200" width="60" height="120" fill="#86b46f" stroke="#5f8a4c"/>
+<rect x="210" y="120" width="60" height="155" fill="#d8c7a3" stroke="#b89a6a"/>
+<rect x="210" y="275" width="60" height="45" fill="#86b46f" stroke="#5f8a4c"/>
+<text x="130" y="346" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">P国</text>
+<text x="240" y="346" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Q国</text>
+<rect x="60" y="370" width="16" height="16" fill="#86b46f"/><text x="82" y="384" font-size="15" fill="#1f2328">第1次産業</text>
+<rect x="180" y="370" width="16" height="16" fill="#d8c7a3"/><text x="202" y="384" font-size="15" fill="#1f2328">その他</text>
+
+<!-- step1: it is a share; the claim -->
+<g data-step="1">
+<rect x="330" y="50" width="446" height="44" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="346" y="79" font-size="18" fill="#1f2328">主張：P国の方が第1次産業で働く人が多い？</text>
+<path d="M92,112 h76" stroke="#e0603a" stroke-width="2"/>
+<path d="M202,112 h76" stroke="#e0603a" stroke-width="2"/>
+<text x="290" y="128" font-size="15" font-weight="bold" fill="#e0603a">高さはどちらも100%</text>
+<text x="290" y="148" font-size="15" fill="#e0603a">＝ 割合の資料</text>
+</g>
+
+<!-- step2: denominators -->
+<g data-step="2">
+<rect x="350" y="230" width="90" height="90" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<rect x="500" y="140" width="180" height="180" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="395" y="210" font-size="15" fill="#1f2328" text-anchor="middle">就業者全体</text>
+<text x="395" y="190" font-size="15" font-weight="bold" fill="#2f6fd0" text-anchor="middle">少ない</text>
+<text x="590" y="130" font-size="15" fill="#1f2328" text-anchor="middle">就業者全体　<tspan font-weight="bold" fill="#2f6fd0">多い</tspan></text>
+<text x="395" y="346" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">P国</text>
+<text x="590" y="346" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">Q国</text>
+<text x="700" y="236" font-size="15" fill="#2f6fd0">面積＝</text>
+<text x="700" y="256" font-size="15" fill="#2f6fd0">分母</text>
+</g>
+
+<!-- step3: convert to absolute numbers -->
+<g data-step="3">
+<rect x="350" y="266" width="90" height="54" fill="#86b46f" stroke="#5f8a4c"/>
+<rect x="500" y="275" width="180" height="45" fill="#86b46f" stroke="#5f8a4c"/>
+<text x="470" y="374" font-size="18" fill="#1f2328">緑の<tspan font-weight="bold">面積</tspan>が実際の人数</text>
+<line x1="454" y1="368" x2="420" y2="314" stroke="#1f2328" stroke-width="1.2"/>
+<line x1="640" y1="356" x2="620" y2="312" stroke="#1f2328" stroke-width="1.2"/>
+</g>
+
+<!-- step4: interpret -->
+<g data-step="4">
+<text x="752" y="80" font-size="24" font-weight="bold" fill="#e0603a">×</text>
+<rect x="330" y="388" width="420" height="40" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="540" y="415" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">割合は P国＞Q国　人数は P国＜Q国</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

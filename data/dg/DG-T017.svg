@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d6878"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">同じ緯度でも西岸と東岸で気候が違うわけ</text>
+<!-- base map -->
+<rect x="24" y="52" width="540" height="372" rx="8" fill="#8fc1e3"/>
+<path d="M128,60 C170,54 260,58 330,62 C400,58 450,70 470,96 C486,130 470,170 478,210 C486,250 470,300 458,340 C440,380 400,410 340,416 L190,416 C160,400 150,370 140,330 C128,290 146,250 132,210 C120,170 138,130 122,96 C118,80 120,66 128,60 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+<text x="300" y="400" font-size="15" fill="#1f2328" text-anchor="middle">大陸（北半球）</text>
+<text x="44" y="408" font-size="15" fill="#1f2328">海</text>
+<text x="532" y="408" font-size="15" fill="#1f2328">海</text>
+
+<!-- step1: latitude -->
+<g data-step="1">
+<line x1="24" y1="236" x2="564" y2="236" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="8 5"/>
+<g fill="#1f2328"><circle cx="150" cy="236" r="7"/><circle cx="300" cy="236" r="7"/><circle cx="452" cy="236" r="7"/></g>
+<text x="150" y="266" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">西岸</text>
+<text x="300" y="266" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">内陸</text>
+<text x="452" y="266" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">東岸</text>
+<text x="300" y="226" font-size="15" fill="#1f2328" text-anchor="middle">同じ緯度（中緯度）</text>
+</g>
+
+<!-- step2: currents and westerlies -->
+<g data-step="2">
+<path d="M66,330 C66,280 72,220 84,160 C92,120 104,90 116,70" fill="none" stroke="#e0603a" stroke-width="5" marker-end="url(#ao)"/>
+<text x="34" y="360" font-size="18" font-weight="bold" fill="#e0603a">暖流</text>
+<path d="M540,70 C536,130 530,170 524,210" fill="none" stroke="#2f6fd0" stroke-width="5" marker-end="url(#ab)"/>
+<text x="508" y="196" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="end">寒流</text>
+<g stroke="#5d6878" stroke-width="3" fill="none">
+<path d="M40,190 Q90,180 140,192" marker-end="url(#ag)"/>
+<path d="M60,140 Q110,130 160,142" marker-end="url(#ag)"/>
+</g>
+<text x="170" y="150" font-size="18" fill="#1f2328">偏西風</text>
+<text x="170" y="174" font-size="15" fill="#1f2328">海の空気を運ぶ</text>
+</g>
+
+<!-- step3: continentality and monsoon -->
+<g data-step="3">
+<path d="M300,120 C340,140 380,170 430,214" fill="none" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#ab)"/>
+<text x="345" y="100" font-size="15" fill="#2f6fd0">冬の季節風</text>
+<text x="345" y="120" font-size="15" fill="#2f6fd0">（内陸の寒気）</text>
+<text x="150" y="292" font-size="15" fill="#1f2328" text-anchor="middle">海の影響大</text>
+<text x="300" y="292" font-size="15" fill="#1f2328" text-anchor="middle">海から遠い</text>
+<text x="444" y="292" font-size="15" fill="#1f2328" text-anchor="middle">風は陸から</text>
+</g>
+
+<!-- step4: conclusion curves -->
+<g data-step="4">
+<rect x="580" y="52" width="204" height="372" rx="10" fill="#ffffff" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="682" y="80" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">気温の年変化</text>
+<line x1="604" y1="100" x2="604" y2="290" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="604" y1="290" x2="768" y2="290" stroke="#8a96a8" stroke-width="1.2"/>
+<text x="598" y="112" font-size="15" fill="#8a96a8" text-anchor="end">高</text>
+<text x="598" y="288" font-size="15" fill="#8a96a8" text-anchor="end">低</text>
+<text x="612" y="310" font-size="15" fill="#8a96a8">冬</text>
+<text x="676" y="310" font-size="15" fill="#8a96a8">夏</text>
+<text x="744" y="310" font-size="15" fill="#8a96a8">冬</text>
+<path d="M610,196 C640,190 660,160 686,158 C712,158 736,186 762,194" fill="none" stroke="#e0603a" stroke-width="3.5"/>
+<path d="M610,270 C640,262 660,142 686,138 C712,138 736,250 762,266" fill="none" stroke="#2f6fd0" stroke-width="3.5"/>
+<text x="664" y="190" font-size="15" fill="#e0603a">西岸</text>
+<text x="712" y="160" font-size="15" fill="#2f6fd0">東岸</text>
+<text x="594" y="340" font-size="15" fill="#1f2328">西岸：冬も温暖で</text>
+<text x="594" y="360" font-size="15" fill="#1f2328">　　　年較差が小さい</text>
+<text x="594" y="386" font-size="15" fill="#1f2328">東岸・内陸：冬が寒く</text>
+<text x="594" y="406" font-size="15" fill="#1f2328">　　　年較差が大きい</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>
