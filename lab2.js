@@ -140,7 +140,7 @@ lab = function (key) {
   if (!L) {
     $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.practice}">${ic('lab')}<h1>導出ラボ</h1></div>
       <p class="sub">覚えるのではなく、仕組みから「導き出す」練習。模式図で1段ずつ考えてから、クイズで確かめます。</p>
-      <div class="hubgrid">${LAB_LIST.map(x => `<div class="htile" style="--sc:${SECTION_COLOR.practice}" onclick="go('lab/${x.key}')"><div class="ht-b"><div class="ht-ic">${ic(x.ic)}</div><div class="ht-t">${esc(x.t)}</div><div class="ht-s">${esc(x.q)}</div></div></div>`).join('')}</div>`;
+      <div class="hubgrid">${LAB_LIST.map(x => `<div class="htile${dnCls('lab', x.key)}" style="--sc:${SECTION_COLOR.practice}" onclick="go('lab/${x.key}')">${dnBadge('lab', x.key)}<div class="ht-b"><div class="ht-ic">${ic(x.ic)}</div><div class="ht-t">${esc(x.t)}</div><div class="ht-s">${esc(x.q)}</div></div></div>`).join('')}</div>`;
     return;
   }
   const dgs = ((D.labs || {})[key] || []).map(id => (D.diagrams || []).find(d => d.id === id)).filter(Boolean);
@@ -164,6 +164,7 @@ lab = function (key) {
       return `<div class="lq">${esc(qq)}</div><div class="lopts">${opts.map((o, i) => `<button class="lopt ${s.pick == null ? '' : i === a ? 'ok' : i === s.pick ? 'ng' : 'dim'}" onclick="event.stopPropagation();labPick(${i})" ${s.pick != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
         ${s.pick != null ? `<div class="lres ${s.pick === a ? 'ok-t' : 'ng-t'}">${s.pick === a ? '正解！' : '不正解'}　導き方：</div><div class="sl-flow">${why.map((w, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(w)}</div>`).join('')}</div>` : '<div class="sl-hint">仕組みから導いて選ぼう</div>'}`;
     }
+    setDone('lab', key);
     const kn = [...new Set(dgs.flatMap(d => d.kn || []))].slice(0, 10);
     const i = LAB_LIST.indexOf(L), nx = LAB_LIST[(i + 1) % LAB_LIST.length];
     return `<div class="lscore">${score} / ${QZ.length} 問正解</div>

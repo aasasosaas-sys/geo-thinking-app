@@ -49,6 +49,7 @@ function tpSlides(id) {
         ${r >= 4 ? `<div class="row" style="margin-top:10px"><button class="btn ghost" onclick="event.stopPropagation();go('drill/${q.id}')">この問題を解いてみる</button></div>` : ''}`;
     }
     if (s.kind === 'fails') return `<div class="sl-flow">${s.items.slice(0, r).map(([c, t]) => `<div class="sl-box ${c}">${emph(t, id)}</div>`).join('')}${r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
+    setDone('tp', id);
     const kns = (D.knByTp[id] || []).map(k => D.kn[k]).filter(Boolean).sort((a, b) => b.freq - a.freq).slice(0, 10);
     const nd = (D.drillByTp[id] || new Set()).size, i = D.patterns.indexOf(p), nx = D.patterns[(i + 1) % D.patterns.length];
     return `<div class="sl-box result"><b>${esc(p.name)}</b><div>${emph(p.principle || p.def_ || '', id)}</div></div>

@@ -184,7 +184,7 @@ function vis(id) {
   if (!L) {
     const gs = [...new Set(LS.map(x => x.g))];
     $v.innerHTML = `<h1>図解で考える</h1><p class="sub">実際の世界地図と統計表に、矢印や色を1つずつ足しながら「どう考えるか」をたどります。${LS.length}本。</p>
-      ${gs.map(g => `<h2>${esc(g)}</h2><div class="grid big">${LS.filter(x => x.g === g).map(x => `<div class="card click tile" onclick="go('vis/${x.id}')"><div class="tt">${esc(x.title)}</div><div class="sub">${esc(x.q)}</div></div>`).join('')}</div>`).join('')}`;
+      ${gs.map(g => `<h2>${esc(g)}</h2><div class="grid big">${LS.filter(x => x.g === g).map(x => `<div class="card click tile${dnCls('vis', x.id)}" onclick="go('vis/${x.id}')">${dnBadge('vis', x.id)}<div class="tt">${esc(x.title)}</div><div class="sub">${esc(x.q)}</div></div>`).join('')}</div>`).join('')}`;
     return;
   }
   const SC = vScenes(L); let p = -1;
@@ -195,7 +195,7 @@ function vis(id) {
   const draw = () => {
     document.getElementById('vdots').innerHTML = [-1, ...SC.keys()].map(i => `<i class="${i === p ? 'on' : i < p ? 'done' : ''}"></i>`).join('');
     if (p < 0) { body.innerHTML = `<div class="sl-q">${emph(L.q, L.id)}</div><div class="sl-hint">予想してからタップ → 地図と表で順に考えます</div>`; return }
-    if (p >= SC.length) { body.innerHTML = vEndHTML(L); return }
+    if (p >= SC.length) { setDone('vis', L.id); body.innerHTML = vEndHTML(L); return }
     body.innerHTML = vSceneHTML(SC[p], p, SC.length, SC); vRender(body, SC[p]);
   };
   window.vNext = () => { if (p < SC.length) { p++; draw() } };

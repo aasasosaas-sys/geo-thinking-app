@@ -24,7 +24,7 @@ function diag(id) {
   if (!L) {
     const gs = [...new Set(LS.map(x => x.g))];
     $v.innerHTML = `<h1>図で考える</h1><p class="sub">地形のでき方・気候のしくみ・立地や都市のモデルを、模式図に1つずつ描き足しながら考えます。${LS.length}枚。</p>
-      ${gs.map(g => `<h2>${esc(g)}</h2><div class="grid big">${LS.filter(x => x.g === g).map(x => `<div class="card click tile" onclick="go('diag/${x.id}')"><div class="tt">${esc(x.title)}</div><div class="sub">${esc(x.q || '')}</div></div>`).join('')}</div>`).join('')}`;
+      ${gs.map(g => `<h2>${esc(g)}</h2><div class="grid big">${LS.filter(x => x.g === g).map(x => `<div class="card click tile${dnCls('diag', x.id)}" onclick="go('diag/${x.id}')">${dnBadge('diag', x.id)}<div class="tt">${esc(x.title)}</div><div class="sub">${esc(x.q || '')}</div></div>`).join('')}</div>`).join('')}`;
     return;
   }
   let p = -1; const n = L.steps.length; dgSvg(L.id);
@@ -36,6 +36,7 @@ function diag(id) {
     document.getElementById('ddots').innerHTML = [-1, ...Array(n + 1).keys()].map(i => `<i class="${i === p ? 'on' : i < p ? 'done' : ''}"></i>`).join('');
     if (p < 0) { body.innerHTML = `<div class="sl-q">${emph(L.q || L.title, L.id)}</div><div class="sl-hint">頭の中で図を思い浮かべてからタップ</div>`; return }
     if (p >= n) {
+      setDone('diag', L.id);
       const i = LS.indexOf(L), nx = LS[(i + 1) % LS.length];
       body.innerHTML = `<h3>まとめ</h3><div class="sl-box result">${emph(L.sum || '', L.id)}</div><h3>関係する知識カード</h3><div>${(L.kn || []).map(chipKN).join('')}</div>
         <div class="row" style="margin-top:14px"><button class="btn" onclick="event.stopPropagation();go('diag/${nx.id}')">次の図</button><button class="btn ghost" onclick="event.stopPropagation();go('diag')">一覧</button></div>`; return

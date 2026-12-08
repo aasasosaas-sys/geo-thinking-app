@@ -11,7 +11,7 @@ function guide(name) {
     $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.maps}">${ic('stat')}<h1>品目ガイド</h1></div>
       <p class="sub">過去問に何問出たかから重要度を出し、どの国のどの地域を見ればよいか・引っかからないための注意をまとめました。</p>
       <div class="segtabs">${[['all', 'すべて'], ['A', '重要度A'], ...GCAT.map(c => [c, c])].map(([k, t]) => `<button class="${f === k ? 'on' : ''}" onclick="guide.f='${k}';guide()">${t}</button>`).join('')}</div>
-      <div class="glist">${list.map(x => `<div class="gtile" style="--gc:${GCOL[x.cat] || '#888'}" onclick="go('guide/${encodeURIComponent(x.item)}')">
+      <div class="glist">${list.map(x => `<div class="gtile${dnCls('guide', x.item)}" style="--gc:${GCOL[x.cat] || '#888'}" onclick="go('guide/${encodeURIComponent(x.item)}')">${dnBadge('guide', x.item)}
         <div class="gt-h"><span class="gimp imp-${x.imp}">${x.imp}</span><span class="gt-t">${esc(x.item)}</span><span class="gt-n">過去問 ${x.n}問</span></div>
         <div class="gt-c">${(x.countries || []).slice(0, 4).map(c => esc(c.c)).join('・')}</div>
         <div class="gt-cat">${esc(x.cat || '')}</div></div>`).join('')}</div>`;
@@ -29,7 +29,8 @@ function guide(name) {
       ${c.point ? `<div class="gc-p">${emph(c.point, '')}</div>` : ''}</div>`).join('')}</div>
     ${(it.traps || []).length ? `<h2>引っかからないために</h2><div class="gtraps">${it.traps.map(t => `<div class="gtrap"><div class="gt-x">✕ ${esc(t.trap)}</div><div class="gt-o">○ ${emph(t.fix, '')}</div></div>`).join('')}</div>` : ''}
     ${(it.qs || []).length ? `<h2>この品目が出た過去問</h2><div>${it.qs.slice(0, 20).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}
-    ${(it.kn || []).length ? `<h2>関係する知識カード</h2><div>${it.kn.map(chipKN).join('')}</div>` : ''}`;
+    ${(it.kn || []).length ? `<h2>関係する知識カード</h2><div>${it.kn.map(chipKN).join('')}</div>` : ''}
+    <div class="dnend" id="gdone">${guideDoneBtn(it.item)}</div>`;
   if (hasMap) {
     const draw = d => {
       const hl = (it.countries || []).filter(c => c.m49).map(c => +c.m49);
@@ -56,3 +57,6 @@ function guide(name) {
   };
   window.removeEventListener('hashchange', _r); window.addEventListener('hashchange', route);
 })();
+
+// 最後まで見たら花丸。押して外すこともできる
+function guideDoneBtn(name) { return isDone('guide', name) ? `<div class="hmbig">${HANAMARU}<div><b>やった！</b><div class="sub">一覧に花丸がつきます</div></div><button class="btn ghost" onclick="setDone('guide','${esc(name)}',false);document.getElementById('gdone').innerHTML=guideDoneBtn('${esc(name)}')">花丸を外す</button></div>` : `<button class="btn big" onclick="setDone('guide','${esc(name)}');document.getElementById('gdone').innerHTML=guideDoneBtn('${esc(name)}')">${HANAMARU}やった！（花丸をつける）</button>` }

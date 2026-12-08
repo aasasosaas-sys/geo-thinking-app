@@ -101,7 +101,8 @@ function cards() {
       (!q || (k.name + k.summary + (k.regions || []).join()).includes(q)))
       .sort((a, b) => (a.pri || 'C').localeCompare(b.pri || 'C') || b.freq - a.freq);
     document.getElementById('cnt').textContent = `${items.length}件（重要度・出題数順）`;
-    document.getElementById('list').innerHTML = items.slice(0, 120).map(k => `<div class="card click withthumb" onclick="go('card/${k.id}')">${thumbHTML(k.id)}<div>
+    const L0 = document.getElementById('list'); L0.dataset.dfall = items.length; L0.dataset.dfdone = items.filter(k => isDone('card', k.id)).length; window.dfHook = render;
+    document.getElementById('list').innerHTML = items.filter(k => { const f = store.get('df', 'all'); return f === 'all' || (f === 'done') === isDone('card', k.id) }).slice(0, 120).map(k => `<div class="card click withthumb${dnCls('card', k.id)}" onclick="go('card/${k.id}')">${dnBadge('card', k.id)}${thumbHTML(k.id)}<div>
       <div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">${k.pri || ''}</span><span class="tag">${esc(k.g)}</span><span class="sub">出題 ${k.freq}問</span></div>
       <div style="font-weight:600;margin-top:4px">${esc(k.name)}</div><div class="sub">${esc(k.summary)}</div></div></div>`).join('') + (items.length > 120 ? `<p class="sub">ほか${items.length - 120}件（絞り込んでください）</p>` : '');
   };
@@ -137,7 +138,7 @@ function types() {
   const ups = [...new Set(D.patterns.map(p => p.up))];
   const miss = store.get('tpMiss', {});
   $v.innerHTML = `<h1>思考の型</h1><p class="sub">842問の解き方から抽出した、分野をこえて使える考え方。タップするとスライドで解説します。</p>` + ups.map(u => `<h2>${esc(u)}</h2><div class="grid">${D.patterns.filter(p => p.up === u).sort((a, b) => b.freq - a.freq).map(p => `
-    <div class="card click" onclick="go('tps/${p.id}')"><div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">${p.pri}</span><span class="sub">${esc(p.low || '')}</span><span class="sub">・${p.freq}問</span>${miss[p.id] ? `<span class="sub" style="color:var(--ng)">ミス${miss[p.id]}</span>` : ''}</div>
+    <div class="card click${dnCls('tp', p.id)}" onclick="go('tps/${p.id}')">${dnBadge('tp', p.id)}<div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">${p.pri}</span><span class="sub">${esc(p.low || '')}</span><span class="sub">・${p.freq}問</span>${miss[p.id] ? `<span class="sub" style="color:var(--ng)">ミス${miss[p.id]}</span>` : ''}</div>
     <div style="font-weight:600;margin-top:4px">${esc(p.name)}</div><div class="sub">${esc(p.principle || p.def_ || '')}</div></div>`).join('')}</div>`).join('');
 }
 function type(id) {
