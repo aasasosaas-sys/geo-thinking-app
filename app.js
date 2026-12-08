@@ -24,7 +24,7 @@ function emph(t, id) {
 // 読み込みは2段階: ホームに必要な軽いデータだけ先に読んで表示し、重いデータ（過去問・地図・統計など）は裏で読む。
 // 重いデータが要る画面は、読み終わるまで「読み込み中」を出して待つ（ui.js の route）。
 const CORE = ['knowledge', 'patterns', 'misconceptions', 'images', 'emph', 'iso', 'diagrams'];
-const REST = ['drills', 'ox', 'oxseg', 'visual', 'crops', 'world', 'flows', 'plates', 'labs', 'tpex'];
+const REST = ['drills', 'ox', 'oxseg', 'visual', 'crops', 'world', 'flows', 'plates', 'labs', 'tpex', 'guide'];
 const fetchSet = ns => Promise.all(ns.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null))).then(r => ns.forEach((n, i) => D[n] = r[i]));
 async function load() {
   await fetchSet(CORE);
