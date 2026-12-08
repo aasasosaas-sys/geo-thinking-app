@@ -16,7 +16,7 @@ function cardSlides(k) {
   if (cond.length || exc.length) S.push({ kind: 'limits', title: 'いつ成り立つ？ 例外は？', items: [...cond.map(c => '条件: ' + c), ...exc.map(e => '例外: ' + e)] });
   S.push({ kind: 'links', title: 'つながり', items: [] });
   const st = { i: 0, r: 0 };
-  const total = s => s.kind === 'links' ? 0 : s.kind === 'causes' && !k.cmp ? s.items.length + 1 : s.items.length;
+  const total = s => s.kind === 'links' ? 0 : s.kind === 'causes' && !(k.cmp && cmpUseful(s, k)) ? s.items.length + 1 : s.items.length;
   const html = () => {
     const s = S[st.i];
     const shown = s.items.slice(0, st.r);
@@ -24,7 +24,8 @@ function cardSlides(k) {
     if (s.kind === 'diag') body = dgHTML(s.L, st.r - 1);
     else if (s.kind === 'vis') body = vSceneHTML(s.items[st.r - 1], st.r - 1, s.items.length, s.items);
     else if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${emph(s.items[0], k.id).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
-    else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
+    // 比較表示は A側・B側 の両方に項目があるときだけ（全部「共通」なら普通の表示にする）
+    else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp && cmpUseful(s, k)) body = cmpBody(s, st.r, k);
     // 要因を全部出してから、次のタップで「組み合わさって→結果」を出す。結果の場所は最初から確保して、要因の位置が動かないようにする
     else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
       <div class="sl-mergewrap ${st.r > s.items.length ? 'show' : ''}"><div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div></div>${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
@@ -54,6 +55,10 @@ function cardSlides(k) {
   draw();
 }
 // 比較カード: 「A側」「B側」「共通」に分けて表示（違う系統の要因を混ぜない）
+function cmpUseful(s, k) {
+  const tag = s.kind === 'causes' ? k.cmp.causes : k.cmp.results;
+  return !!tag && k.cmp.sides.every(sd => s.items.some((_, i) => tag[i] === sd));
+}
 function cmpBody(s, r, k) {
   const tag = s.kind === 'causes' ? k.cmp.causes : k.cmp.results;
   const cls = s.kind === 'causes' ? 'cause' : 'result';

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">山を越える風：風上は雨、風下は高温・乾燥</text>
+<!-- sea + mountain -->
+<rect x="24" y="380" width="150" height="16" fill="#8fc1e3"/>
+<path d="M174,380 L210,380 L400,170 L590,380 L776,380 L776,396 L174,396 Z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="2" stroke-linejoin="round"/>
+<text x="400" y="372" font-size="18" fill="#1f2328" text-anchor="middle">山地</text>
+<!-- step1: moist wind -->
+<g data-step="1">
+<path d="M40,352 L160,352" stroke="#2f6fd0" stroke-width="5" fill="none" marker-end="url(#ab)"/>
+<text x="40" y="336" font-size="18" font-weight="bold" fill="#2f6fd0">湿った風</text>
+<text x="99" y="424" font-size="15" fill="#4f8fc9" text-anchor="middle">海</text>
+</g>
+<!-- step2: windward ascent, cloud, rain -->
+<g data-step="2">
+<path d="M168,352 L205,352 L372,166" stroke="#2f6fd0" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ab)"/>
+<path d="M296,236 a14,14 0 0 1 10,-22 a20,20 0 0 1 36,-4 a14,14 0 0 1 12,26 z" fill="#ffffff" stroke="#4f8fc9" stroke-width="2"/>
+<g stroke="#4f8fc9" stroke-width="2.5"><path d="M312,242 l-4,10"/><path d="M326,242 l-4,10"/><path d="M340,242 l-4,10"/></g>
+<text x="232" y="190" font-size="18" fill="#1f2328" text-anchor="end">上昇して冷える</text>
+<text x="232" y="214" font-size="18" fill="#1f2328" text-anchor="end">→ 雲ができ雨</text>
+<text x="190" y="424" font-size="18" font-weight="bold" fill="#2f6fd0" text-anchor="middle">風上側：雨が多い</text>
+</g>
+<!-- step3: lee descent -->
+<g data-step="3">
+<path d="M428,166 L600,356" stroke="#e0603a" stroke-width="4" fill="none" marker-end="url(#ao)"/>
+<text x="540" y="230" font-size="18" fill="#1f2328">水分を落とした空気が</text>
+<text x="540" y="254" font-size="18" fill="#1f2328">吹き下りて暖まる</text>
+<text x="640" y="424" font-size="18" font-weight="bold" fill="#e0603a" text-anchor="middle">風下側：高温・乾燥</text>
+</g>
+<!-- step4: why hotter -->
+<g data-step="4">
+<rect x="446" y="52" width="334" height="118" rx="8" fill="#8a96a8" fill-opacity="0.10"/>
+<text x="460" y="78" font-size="18" font-weight="bold" fill="#1f2328">なぜ風下のほうが高温か</text>
+<text x="460" y="105" font-size="18" fill="#2f6fd0">上り：雲の中は冷え方がゆるい</text>
+<text x="460" y="131" font-size="18" fill="#e0603a">下り：雲がなく速く暖まる</text>
+<text x="460" y="157" font-size="15" fill="#8a96a8">目安：100mで 雲の中 約0.5℃、雲なし 約1℃</text>
+</g>
+<text x="790" y="444" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -321,38 +321,39 @@ function deriveClimate(lat, x) {
 }
 function labClimate() {
   const el = document.getElementById('labv'); let season = 7;
+  const legend = `<div class="klegend">${Object.entries(KCOL).map(([k, c]) => `<span><i style="background:${c}"></i><b>${k}</b> ${KNAME[k].replace('気候', '')}</span>`).join('')}</div>`;
+  const intro = `<h3>理想大陸（模式図）</h3><p>大陸のどこかをタップすると、その地点の気候を「緯度 → 夏と冬にかかる気圧帯 → 降水の季節 → 気候区」の順に導きます。</p><p class="sub">上のボタンで7月と1月を切りかえると、気圧帯が夏の半球側へ動くのがわかります。</p>`;
   el.innerHTML = `<div class="row"><button class="btn" id="s7">7月（北半球の夏）</button><button class="btn ghost" id="s1">1月（北半球の冬）</button><button class="btn" id="kq">気候区クイズ</button></div>
-  <div class="two" style="margin-top:10px"><div class="mapwrap"><svg class="map" id="ksvg" viewBox="0 0 620 560"></svg></div><div class="card" id="kinfo"><h3>理想大陸（模式図）</h3><p>大陸のどこかをタップすると、その地点の気候を「緯度 → 夏と冬にかかる気圧帯 → 降水の季節パターン → 気候区」の順に導きます。</p><p class="sub">実際の大陸は形・山脈・海流で変わる。北半球は大陸が広く内陸の乾燥・寒冷が強い。</p></div></div>
-  <div class="legend" style="margin-top:8px">${Object.entries(KCOL).map(([k, c]) => `<span><i style="background:${c};height:12px;width:14px"></i>${k}</span>`).join('')}</div>`;
-  const W = 620, H = 560, y = lat => H / 2 - lat * (H / 2 - 20) / 90, cx = W / 2 + 40, wscale = 360;
+  <div class="two" style="margin-top:10px"><div class="mapwrap"><svg class="map" id="ksvg" viewBox="0 0 720 600"></svg></div><div class="card"><div id="kinfo">${intro}</div>${legend}</div></div>`;
+  // 左の余白に緯度と気圧帯の名前、右に大きく大陸を描く
+  const W = 720, H = 600, LM = 190, top = 84, bot = -60, y = lat => 18 + (top - lat) * (H - 36) / (top - bot), cx = LM + (W - LM) / 2, wscale = (W - LM - 16);
   const svg = d3.select('#ksvg');
   svg.append('rect').attr('width', W).attr('height', H).attr('class', 'sphere');
-  [-60, -30, 0, 30, 60].forEach(l => { svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', y(l)).attr('y2', y(l)).attr('stroke', '#999').attr('stroke-dasharray', '2 4'); svg.append('text').attr('x', 4).attr('y', y(l) - 3).attr('font-size', 11).attr('fill', 'currentColor').text(l === 0 ? '赤道' : `${Math.abs(l)}°${l > 0 ? 'N' : 'S'}`) });
   const cells = svg.append('g');
-  for (let lat = 84; lat >= -60; lat -= 2) {
+  for (let lat = top; lat >= bot; lat -= 2) {
     const hw = halfWidth(lat); if (hw <= 0) continue;
-    const x0 = cx - hw * wscale, x1 = cx + hw * wscale, n = 24;
+    const x0 = cx - hw * wscale, x1 = cx + hw * wscale, n = 30;
     for (let i = 0; i < n; i++) {
       const x = (i + 0.5) / n; const r = deriveClimate(lat, x);
-      cells.append('rect').attr('x', x0 + (x1 - x0) * i / n).attr('y', y(lat + 1)).attr('width', (x1 - x0) / n + 0.5).attr('height', y(lat - 1) - y(lat + 1) + 0.5).attr('fill', KCOL[r.k])
+      cells.append('rect').attr('x', x0 + (x1 - x0) * i / n).attr('y', y(lat + 1)).attr('width', (x1 - x0) / n + 0.6).attr('height', y(lat - 1) - y(lat + 1) + 0.6).attr('fill', KCOL[r.k])
         .style('cursor', 'pointer').on('click', () => showK(lat, x, r)).on('mousemove', e => showTip(e, `${r.k} ${KNAME[r.k]}`)).on('mouseleave', hideTip);
     }
   }
-  svg.append('text').attr('x', cx - 0.5 * wscale).attr('y', y(50)).attr('font-size', 12).attr('fill', '#fff').text('西岸');
-  svg.append('text').attr('x', cx + 0.42 * wscale).attr('y', y(50)).attr('font-size', 12).attr('fill', '#fff').text('東岸');
+  [-60, -30, 0, 30, 60].forEach(l => { svg.append('line').attr('x1', LM - 46).attr('x2', W).attr('y1', y(l)).attr('y2', y(l)).attr('stroke', '#888').attr('stroke-dasharray', '3 5');
+    svg.append('text').attr('x', LM - 50).attr('y', y(l) + 6).attr('text-anchor', 'end').attr('font-size', 17).attr('font-weight', 700).attr('fill', 'currentColor').text(l === 0 ? '赤道' : `${Math.abs(l)}°${l > 0 ? 'N' : 'S'}`) });
+  [['西岸', cx - 0.5 * wscale + 8], ['内陸', cx - 18], ['東岸', cx + 0.5 * wscale - 44]].forEach(([t, x]) => svg.append('text').attr('x', x).attr('y', y(55)).attr('font-size', 18).attr('font-weight', 800).attr('fill', '#fff').attr('stroke', '#0009').attr('stroke-width', 4).attr('paint-order', 'stroke').text(t));
   const belts = svg.append('g');
   const drawBelts = () => {
     belts.selectAll('*').remove(); const sh = season === 7 ? 1 : -1;
-    [[10 * sh, '熱帯収束帯（赤道低圧帯）', '#d1495b'], [30 + 5 * sh, '亜熱帯高圧帯', '#e09f3e'], [-30 + 5 * sh, '亜熱帯高圧帯', '#e09f3e'], [60 + 5 * sh, '寒帯前線（亜寒帯低圧帯）', '#2f5fa7'], [-60 + 5 * sh, '寒帯前線', '#2f5fa7']].forEach(([l, t, c]) => {
-      belts.append('line').attr('x1', 30).attr('x2', W - 10).attr('y1', y(l)).attr('y2', y(l)).attr('stroke', c).attr('stroke-width', 3).attr('opacity', .85);
-      belts.append('text').attr('x', 34).attr('y', y(l) + 14).attr('font-size', 11).attr('fill', c).attr('font-weight', 700).text(t);
+    [[8 * sh, '熱帯収束帯', '#e0603a'], [30 + 5 * sh, '亜熱帯高圧帯', '#d99a1e'], [-30 + 5 * sh, '亜熱帯高圧帯', '#d99a1e'], [60 + 5 * sh, '寒帯前線', '#3b82d6'], [-60 + 5 * sh, '寒帯前線', '#3b82d6']].forEach(([l, t, c]) => {
+      belts.append('line').attr('x1', 8).attr('x2', W).attr('y1', y(l)).attr('y2', y(l)).attr('stroke', c).attr('stroke-width', 4).attr('opacity', .9);
+      belts.append('text').attr('x', 8).attr('y', y(l) - 7).attr('font-size', 15).attr('fill', c).attr('font-weight', 800).text(t);
     });
     document.getElementById('s7').classList.toggle('ghost', season !== 7); document.getElementById('s1').classList.toggle('ghost', season !== 1);
   };
   const showK = (lat, x, r) => {
     document.getElementById('kinfo').innerHTML = `<h3 style="color:${KCOL[r.k]}">${r.k} ${KNAME[r.k]}</h3><p class="sub">緯度 ${Math.abs(lat)}°${lat >= 0 ? 'N' : 'S'}・${x < 0.25 ? '西岸' : x > 0.75 ? '東岸' : '内陸'}</p>
-      <div class="chain">${r.steps.map((s, i) => `${i ? '<div class="arrow">↓</div>' : ''}<div class="node">${esc(s)}</div>`).join('')}</div>
-      <h3>関係する知識カード</h3>${D.knowledge.filter(k => (k.name + k.summary).includes(KNAME[r.k].replace('気候', ''))).slice(0, 6).map(k => chipKN(k.id)).join('') || '<span class="sub">—</span>'}`;
+      <div class="chain">${r.steps.map((s, i) => `${i ? '<div class="arrow">↓</div>' : ''}<div class="node">${esc(s)}</div>`).join('')}</div>`;
   };
   document.getElementById('s7').onclick = () => { season = 7; drawBelts() };
   document.getElementById('s1').onclick = () => { season = 1; drawBelts() };
@@ -362,7 +363,7 @@ function labClimate() {
     const others = shuffle(Object.keys(KCOL).filter(k => k !== r.k)).slice(0, 3); const opts = shuffle([r.k, ...others]);
     const pos = x < 0.25 ? '大陸の西岸' : x > 0.75 ? '大陸の東岸' : '大陸の内陸';
     document.getElementById('kinfo').innerHTML = `<h3>この地点の気候区は？</h3><p><b>緯度 ${Math.abs(lat)}°${lat >= 0 ? 'N（北半球）' : 'S（南半球）'}・${pos}</b></p>
-      <p class="sub">ヒント: 夏と冬それぞれ、どの気圧帯がかかるかを考えよう（上の季節ボタンで気圧帯の移動を確認できる）。</p>
+      <p class="sub">ヒント: 夏と冬それぞれ、どの気圧帯がかかるかを考えよう。</p>
       <div class="row">${opts.map(k => `<button class="btn ghost" onclick="kAns('${k}')">${k} ${KNAME[k]}</button>`).join('')}</div><div id="kqr"></div>`;
     window.kAns = k => { if (window.markDone) markDone('lab'); document.getElementById('kqr').innerHTML = `<p class="${k === r.k ? 'ok-t' : 'ng-t'}">${k === r.k ? '正解' : '不正解'}：${r.k}（${KNAME[r.k]}）</p><div class="chain">${r.steps.map((s, i) => `${i ? '<div class="arrow">↓</div>' : ''}<div class="node">${esc(s)}</div>`).join('')}</div><button class="btn" style="margin-top:8px" onclick="document.getElementById('kq').click()">次の地点</button>` };
   };

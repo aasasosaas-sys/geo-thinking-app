@@ -11,6 +11,7 @@ const ICON = {
   practice: '<path d="m4 20 1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="m14.5 6.5 3 3"/>',
   maps: '<path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
   stats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
   flame: '<path d="M12 22c4 0 7-2.7 7-7 0-4.5-3.5-6.5-4.5-10-1.8 2-2.2 3.6-2.2 5.2C10.8 8.6 9.6 7.6 9.5 5 6.6 7.4 5 10.6 5 14.5 5 18.9 8 22 12 22z"/>',
   play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
   card: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 10h10M7 14h6"/>',
@@ -74,7 +75,7 @@ home = function () {
   const dstr = new Date().toLocaleDateString('ja-JP', { month: 'long', day: 'numeric', weekday: 'short' });
   $v.innerHTML = `
   <div class="hello"><div><div class="hi-date">${dstr}</div><div class="hi-t">今日も1枚から</div></div>
-    <div class="hello-r"><div class="pill streakp">${ic('flame')}<b>${streak()}</b><span>日連続</span></div>
+    <div class="hello-r"><div class="pill acctp" onclick="go('account')">${ic('user')}<span>${typeof auth !== 'undefined' && auth.s ? esc(auth.s.id) : 'ログイン'}</span></div><div class="pill streakp">${ic('flame')}<b>${streak()}</b><span>日連続</span></div>
     <div class="goal">${ring(doneN / tasks.length)}<div class="goal-n"><b>${doneN}</b>/${tasks.length}</div></div></div></div>
   <div class="hero" onclick="go('card/${next.id}')">
     <div class="hero-img">${nextImg}</div>

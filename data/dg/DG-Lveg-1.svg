@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" font-weight="bold" fill="#1f2328">気温と降水量の2つの軸で植生帯を導く</text>
+
+<!-- axes -->
+<line x1="40" y1="380" x2="40" y2="78" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="30" y="72" font-size="15" fill="#e0603a" text-anchor="start">高温</text>
+<text x="30" y="398" font-size="15" fill="#2f6fd0">低温</text>
+<line x1="100" y1="392" x2="500" y2="392" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="100" y="418" font-size="18" fill="#1f2328">降水量　少ない</text>
+<text x="500" y="418" font-size="18" fill="#1f2328" text-anchor="end">多い</text>
+<!-- row labels -->
+<text x="92" y="121" font-size="18" fill="#1f2328" text-anchor="end">熱帯</text>
+<text x="92" y="203" font-size="18" fill="#1f2328" text-anchor="end">温帯</text>
+<text x="92" y="281" font-size="18" fill="#1f2328" text-anchor="end">冷帯</text>
+<text x="92" y="351" font-size="18" fill="#1f2328" text-anchor="end">寒帯</text>
+<rect x="100" y="80" width="400" height="300" fill="none" stroke="#8a96a8" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+<!-- step1: cold limit -> tundra -->
+<g data-step="1">
+<rect x="100" y="315" width="400" height="65" fill="#2f6fd0" fill-opacity="0.18"/>
+<text x="300" y="343" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ツンドラ</text>
+<text x="300" y="366" font-size="15" fill="#1f2328" text-anchor="middle">シベリア北部・カナダ北部</text>
+<line x1="100" y1="315" x2="500" y2="315" stroke="#2f6fd0" stroke-width="3"/>
+</g>
+
+<!-- step2: water limit -> desert / steppe -->
+<g data-step="2">
+<polygon points="100,80 205,80 165,315 100,315" fill="#d8c7a3"/>
+<polygon points="205,80 300,80 245,315 165,315" fill="#86b46f" fill-opacity="0.3"/>
+<text x="140" y="190" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">砂漠</text>
+<text x="140" y="213" font-size="15" fill="#1f2328" text-anchor="middle">サハラ</text>
+<text x="236" y="150" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">ステップ</text>
+<text x="234" y="173" font-size="15" fill="#1f2328" text-anchor="middle">モンゴル</text>
+<line x1="300" y1="80" x2="245" y2="315" stroke="#e0603a" stroke-width="3"/>
+</g>
+
+<!-- step3: hot and wet -> savanna / rainforest -->
+<g data-step="3">
+<polygon points="300,80 385,80 385,162 281,162" fill="#86b46f" fill-opacity="0.5"/>
+<rect x="385" y="80" width="115" height="82" fill="#86b46f" fill-opacity="0.95"/>
+<line x1="385" y1="80" x2="385" y2="162" stroke="#fbfaf6" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="338" y="116" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">サバナ</text>
+<text x="336" y="140" font-size="15" fill="#1f2328" text-anchor="middle">ブラジル高原</text>
+<text x="442" y="116" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">熱帯雨林</text>
+<text x="442" y="140" font-size="15" fill="#1f2328" text-anchor="middle">アマゾン盆地</text>
+</g>
+
+<!-- step4: cold winter, warm summer -> taiga ; temperate forest -->
+<g data-step="4">
+<polygon points="281,162 500,162 500,238 263,238" fill="#8a96a8" fill-opacity="0.15"/>
+<text x="387" y="206" font-size="18" fill="#8a96a8" text-anchor="middle">温帯の森林</text>
+<polygon points="263,238 500,238 500,315 245,315" fill="#86b46f" fill-opacity="0.7"/>
+<text x="387" y="273" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">タイガ（針葉樹林）</text>
+<text x="387" y="297" font-size="15" fill="#1f2328" text-anchor="middle">シベリア・カナダ</text>
+</g>
+
+<!-- right panel: derivation chain -->
+<text x="525" y="72" font-size="18" font-weight="bold" fill="#1f2328">導く順番</text>
+<g data-step="1">
+<text x="525" y="104" font-size="18" fill="#2f6fd0">① 最暖月でも10℃未満</text>
+<text x="545" y="127" font-size="18" fill="#1f2328">→ 樹木なし：ツンドラ</text>
+</g>
+<g data-step="2">
+<text x="525" y="162" font-size="18" fill="#e0603a">② 降水＜蒸発（水不足）</text>
+<text x="545" y="185" font-size="18" fill="#1f2328">→ ステップ・砂漠</text>
+</g>
+<g data-step="3">
+<text x="525" y="220" font-size="18" fill="#1f2328">③ 年中高温：乾季は？</text>
+<text x="545" y="243" font-size="18" fill="#1f2328">なし→熱帯雨林</text>
+<text x="545" y="266" font-size="18" fill="#1f2328">あり→サバナ</text>
+</g>
+<g data-step="4">
+<text x="525" y="301" font-size="18" fill="#1f2328">④ 冬は厳寒・夏は暖か</text>
+<text x="545" y="324" font-size="18" fill="#1f2328">→ 針葉樹のタイガ</text>
+</g>
+<g data-step="5">
+<rect x="518" y="340" width="268" height="80" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="530" y="363" font-size="16" font-weight="bold" fill="#e0603a">共テ：雨温図などで読む値</text>
+<text x="530" y="386" font-size="15" fill="#1f2328">最暖月の気温→①　年降水量→②</text>
+<text x="530" y="408" font-size="15" fill="#1f2328">乾季の有無→③　最寒月の気温→④</text>
+</g>
+<text x="785" y="440" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

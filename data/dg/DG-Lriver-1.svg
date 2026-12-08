@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a96a8"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="24" y="32" font-size="22" font-weight="bold" fill="#1f2328">傾斜から河川地形を導く（上流→河口）</text>
+
+<!-- base: longitudinal profile -->
+<path d="M120,52 C150,80 210,112 290,124 L620,140 L660,143 L660,150 L120,150 Z" fill="#d8c7a3"/>
+<rect x="660" y="143" width="125" height="7" fill="#8fc1e3"/>
+<path d="M120,52 C150,80 210,112 290,124 L620,140 L660,143" fill="none" stroke="#8b7048" stroke-width="3"/>
+<text x="780" y="136" font-size="15" fill="#4f8fc9" text-anchor="end">海</text>
+<text x="20" y="80" font-size="15" fill="#8a96a8">河川の</text>
+<text x="20" y="98" font-size="15" fill="#8a96a8">縦断面</text>
+<g stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 4">
+<line x1="290" y1="56" x2="290" y2="410"/><line x1="455" y1="56" x2="455" y2="410"/><line x1="620" y1="56" x2="620" y2="410"/>
+</g>
+<g font-size="15" fill="#1f2328" text-anchor="middle">
+<text x="205" y="170">上流（山地）</text><text x="372" y="170">谷口（山地の出口）</text><text x="537" y="170">中・下流（平野）</text><text x="702" y="170">河口</text>
+</g>
+
+<!-- step1: gradient -->
+<g data-step="1">
+<path d="M120,52 C150,80 210,112 290,124" fill="none" stroke="#e0603a" stroke-width="5"/>
+<text x="20" y="206" font-size="18" font-weight="bold" fill="#1f2328">傾斜</text>
+<g font-size="18" text-anchor="middle" fill="#1f2328">
+<text x="205" y="206" fill="#e0603a" font-weight="bold">急</text><text x="372" y="206">急に緩む</text><text x="537" y="206">緩い</text><text x="702" y="206" fill="#2f6fd0">ほぼ平ら</text>
+</g>
+</g>
+
+<!-- step2: velocity -->
+<g data-step="2">
+<line x1="40" y1="214" x2="40" y2="230" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="20" y="250" font-size="18" font-weight="bold" fill="#1f2328">流速</text>
+<g stroke="#4f8fc9" stroke-width="5" marker-end="url(#ab)">
+<line x1="150" y1="244" x2="262" y2="244"/><line x1="335" y1="244" x2="405" y2="244"/><line x1="515" y1="244" x2="555" y2="244"/>
+</g>
+<text x="205" y="236" font-size="15" fill="#4f8fc9" text-anchor="middle">速い</text>
+<text x="702" y="250" font-size="18" fill="#2f6fd0" text-anchor="middle">ほぼ止まる</text>
+</g>
+
+<!-- step3: what it can carry -->
+<g data-step="3">
+<line x1="40" y1="258" x2="40" y2="274" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="20" y="294" font-size="18" font-weight="bold" fill="#1f2328">運べる粒</text>
+<g fill="#8b7048">
+<circle cx="150" cy="288" r="8"/><circle cx="168" cy="290" r="3"/><circle cx="178" cy="291" r="1.5"/>
+<circle cx="334" cy="290" r="3"/><circle cx="344" cy="291" r="1.5"/>
+<circle cx="487" cy="290" r="2.5"/><circle cx="496" cy="291" r="1.5"/>
+<circle cx="663" cy="291" r="1.5"/>
+</g>
+<g font-size="18" fill="#1f2328">
+<text x="188" y="294">礫まで</text><text x="354" y="294">砂まで</text><text x="504" y="294">細かい砂・泥</text><text x="672" y="294">泥だけ</text>
+</g>
+</g>
+
+<!-- step4: erode or deposit -->
+<g data-step="4">
+<line x1="40" y1="302" x2="40" y2="318" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="20" y="338" font-size="18" font-weight="bold" fill="#1f2328">働き</text>
+<line x1="138" y1="322" x2="138" y2="342" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="150" y="338" font-size="18" fill="#e0603a">下へ削る</text>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="372" y="338">礫を積む</text><text x="537" y="338">砂・泥を積む</text><text x="702" y="338">泥を積む</text>
+</g>
+</g>
+
+<!-- step5: landform -->
+<g data-step="5">
+<line x1="40" y1="346" x2="40" y2="362" stroke="#8a96a8" stroke-width="2" marker-end="url(#ag)"/>
+<text x="20" y="384" font-size="18" font-weight="bold" fill="#1f2328">地形</text>
+<g font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">
+<text x="205" y="384">V字谷</text><text x="372" y="384">扇状地</text><text x="537" y="384">氾濫原</text><text x="702" y="384">三角州</text>
+</g>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

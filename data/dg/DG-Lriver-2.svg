@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f8fc9"/></marker>
+<pattern id="g" width="12" height="10" patternUnits="userSpaceOnUse"><rect width="12" height="10" fill="#e3d2a6"/><circle cx="3" cy="3" r="1.8" fill="#b89a6a"/><circle cx="9" cy="7" r="1.5" fill="#b89a6a"/></pattern>
+<pattern id="s" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e3d2a6"/><circle cx="2" cy="2" r="0.9" fill="#8b7048"/><circle cx="5" cy="5" r="0.9" fill="#8b7048"/></pattern>
+</defs>
+<text x="24" y="32" font-size="22" font-weight="bold" fill="#1f2328">流れが弱まる場所で、地形の形と土地利用が決まる</text>
+<g fill="none" stroke="#8a96a8" stroke-width="1">
+<rect x="16" y="46" width="248" height="340" rx="8"/><rect x="276" y="46" width="248" height="340" rx="8"/><rect x="536" y="46" width="248" height="340" rx="8"/>
+</g>
+
+<!-- step1: valley mouth -> fan (plan view) -->
+<g data-step="1">
+<text x="140" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">谷口（上から見る）</text>
+<rect x="26" y="80" width="228" height="48" fill="#b89a6a"/>
+<path d="M130,80 L130,128 L150,128 L150,80 Z" fill="#d8c7a3"/>
+<text x="64" y="110" font-size="15" fill="#fbfaf6" text-anchor="middle">山地</text>
+<text x="216" y="110" font-size="15" fill="#fbfaf6" text-anchor="middle">山地</text>
+<path d="M140,128 L56,199 A110,110 0 0 0 224,199 Z" fill="url(#g)" stroke="#b89a6a" stroke-width="1.5"/>
+<line x1="140" y1="82" x2="140" y2="130" stroke="#4f8fc9" stroke-width="4"/>
+<g stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)">
+<line x1="140" y1="132" x2="96" y2="188"/><line x1="140" y1="132" x2="140" y2="206"/><line x1="140" y1="132" x2="184" y2="188"/>
+</g>
+<text x="140" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">扇状地（礫）</text>
+<text x="140" y="290" font-size="15" fill="#1f2328" text-anchor="middle">谷の壁がなくなり、流れが</text>
+<text x="140" y="310" font-size="15" fill="#1f2328" text-anchor="middle">広がって遅くなる→礫が扇形に</text>
+</g>
+
+<!-- step2: flood overflow (cross-section) -->
+<g data-step="2">
+<text x="400" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">洪水の平野（横断面）</text>
+<rect x="286" y="122" width="228" height="58" fill="#8fc1e3" opacity="0.45"/>
+<line x1="286" y1="122" x2="514" y2="122" stroke="#4f8fc9" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M286,190 L336,190 C356,190 366,156 380,152 L384,152 L388,196 L412,196 L416,152 L420,152 C434,156 444,190 464,190 L514,190 L514,236 L286,236 Z" fill="#d8c7a3"/>
+<path d="M346,180 C360,166 368,154 380,152 L384,152 L386,180 Z M454,180 C440,166 432,154 420,152 L416,152 L414,180 Z" fill="url(#s)"/>
+<path d="M388,196 L412,196 L416,152 L384,152 Z" fill="#4f8fc9"/>
+<g stroke="#4f8fc9" stroke-width="3" marker-end="url(#ab)">
+<line x1="384" y1="136" x2="344" y2="136"/><line x1="416" y1="136" x2="456" y2="136"/>
+<line x1="330" y1="136" x2="300" y2="136" stroke-width="1.5"/><line x1="470" y1="136" x2="500" y2="136" stroke-width="1.5"/>
+</g>
+<line x1="440" y1="170" x2="440" y2="244" stroke="#1f2328" stroke-width="1"/>
+<text x="450" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">自然堤防</text>
+<line x1="318" y1="194" x2="318" y2="244" stroke="#1f2328" stroke-width="1"/>
+<text x="318" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">後背湿地</text>
+<text x="400" y="290" font-size="15" fill="#1f2328" text-anchor="middle">あふれた水は岸ですぐ遅くなる</text>
+<text x="400" y="310" font-size="15" fill="#1f2328" text-anchor="middle">砂は岸の近く、泥は遠くに積もる</text>
+</g>
+
+<!-- step3: river mouth -> delta (plan view) -->
+<g data-step="3">
+<text x="660" y="70" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">河口（上から見る）</text>
+<rect x="546" y="80" width="228" height="160" fill="#8fc1e3"/>
+<rect x="546" y="80" width="80" height="160" fill="#d8c7a3"/>
+<path d="M626,100 C690,104 740,130 744,160 C740,190 690,216 626,220 Z" fill="#e3d2a6" stroke="#b89a6a" stroke-width="1.5"/>
+<g fill="none" stroke="#4f8fc9" stroke-width="3">
+<path d="M546,160 L742,160"/><path d="M664,160 Q694,140 720,130"/><path d="M664,160 Q694,180 720,190"/>
+</g>
+<text x="760" y="112" font-size="15" fill="#2f6fd0" text-anchor="end">海</text>
+<text x="660" y="262" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">三角州（泥）</text>
+<text x="660" y="290" font-size="15" fill="#1f2328" text-anchor="middle">海に出て流れがほぼ止まり</text>
+<text x="660" y="310" font-size="15" fill="#1f2328" text-anchor="middle">細かい泥が広がって積もる</text>
+</g>
+
+<!-- step4: grain -> land use -->
+<g data-step="4">
+<g stroke="#86b46f" stroke-width="2"><line x1="28" y1="326" x2="252" y2="326"/><line x1="288" y1="326" x2="512" y2="326"/><line x1="548" y1="326" x2="772" y2="326"/></g>
+<g font-size="18" fill="#1f2328" text-anchor="middle">
+<text x="140" y="352">水はけがよい</text><text x="140" y="376" font-weight="bold" fill="#3f7a2c">→果樹園・畑</text>
+<text x="400" y="352">堤防＝集落・畑</text><text x="400" y="376">湿地＝<tspan font-weight="bold" fill="#3f7a2c">水田</tspan></text>
+<text x="660" y="352">低く平ら→水田</text><text x="660" y="376">洪水・高潮に注意</text>
+</g>
+</g>
+
+<!-- step5: how exams use it -->
+<g data-step="5">
+<rect x="16" y="392" width="704" height="50" rx="6" fill="#fdf0e9" stroke="#e0603a" stroke-width="1.5"/>
+<text x="28" y="412" font-size="15" fill="#1f2328"><tspan font-weight="bold">2020年センター本試</tspan>：御勅使川扇状地の地形図 → 地点ごとの土地利用を選ぶ</text>
+<text x="28" y="433" font-size="15" fill="#1f2328"><tspan font-weight="bold">2018年試行調査</tspan>：上流〜下流の模式図 → 地点に地形と土地利用の文を対応</text>
+</g>
+<text x="785" y="442" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

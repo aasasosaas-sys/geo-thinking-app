@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+</defs>
+<text x="400" y="30" font-size="20" font-weight="bold" fill="#1f2328" text-anchor="middle">プレートの動き → 地形 → 地震・火山</text>
+
+<!-- step1: 4 kinds of motion -->
+<g data-step="1">
+  <rect x="10" y="44" width="185" height="270" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+  <rect x="205" y="44" width="185" height="270" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+  <rect x="400" y="44" width="185" height="270" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+  <rect x="595" y="44" width="185" height="270" rx="8" fill="none" stroke="#8a96a8" stroke-width="1.5"/>
+  <text x="102" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">広がる境界</text>
+  <text x="297" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">せばまる①沈み込み</text>
+  <text x="492" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">せばまる②衝突</text>
+  <text x="687" y="68" font-size="18" font-weight="bold" fill="#1f2328" text-anchor="middle">すれ違う境界</text>
+  <!-- motion arrows -->
+  <line x1="92" y1="96" x2="40" y2="96" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="112" y1="96" x2="164" y2="96" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="102" y1="84" x2="102" y2="108" stroke="#8a96a8" stroke-width="2" stroke-dasharray="3 3"/>
+  <path d="M232,92 L282,92 Q296,92 304,106" fill="none" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="365" y1="92" x2="320" y2="92" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="430" y1="96" x2="482" y2="96" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="555" y1="96" x2="503" y2="96" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="630" y1="88" x2="700" y2="88" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="745" y1="106" x2="675" y2="106" stroke="#1f2328" stroke-width="3" marker-end="url(#ak)"/>
+  <line x1="620" y1="97" x2="755" y2="97" stroke="#8a96a8" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="102" y="126" font-size="15" fill="#1f2328" text-anchor="middle">離れる</text>
+  <text x="297" y="126" font-size="15" fill="#1f2328" text-anchor="middle">海洋プレートが下へ</text>
+  <text x="492" y="126" font-size="15" fill="#1f2328" text-anchor="middle">大陸どうしがぶつかる</text>
+  <text x="687" y="126" font-size="15" fill="#1f2328" text-anchor="middle">横にずれる</text>
+</g>
+
+<!-- step2: divergent -->
+<g data-step="2">
+  <path d="M18,145 L187,145 L187,196 L135,182 L110,160 L102,167 L94,160 L69,182 L18,196 z" fill="#8fc1e3"/>
+  <path d="M18,196 L69,182 L94,160 L102,167 L110,160 L135,182 L187,196 L187,214 L18,214 z" fill="#b89a6a"/>
+  <line x1="102" y1="212" x2="102" y2="172" stroke="#e0603a" stroke-width="4" marker-end="url(#ar)"/>
+  <text x="140" y="162" font-size="15" fill="#1f2328" text-anchor="middle">中央海嶺</text>
+  <text x="58" y="208" font-size="15" fill="#fbfaf6" text-anchor="middle">マグマ↑</text>
+  <circle cx="26" cy="240" r="5" fill="#e0603a"/><text x="38" y="246" font-size="18" fill="#1f2328">地震 浅い</text>
+  <path d="M20,270 L26,259 L32,270 z" fill="#e0603a"/><text x="38" y="271" font-size="18" fill="#1f2328">火山 あり</text>
+  <text x="20" y="292" font-size="15" fill="#1f2328">例：大西洋中央海嶺</text>
+  <text x="20" y="309" font-size="15" fill="#1f2328">　　アイスランド</text>
+</g>
+
+<!-- step3: subduction -->
+<g data-step="3">
+  <path d="M213,150 L320,150 L290,186 L213,182 z" fill="#8fc1e3"/>
+  <path d="M213,182 L290,186 L348,214 L324,214 L282,200 L213,197 z" fill="#b89a6a"/>
+  <path d="M290,186 L320,150 L383,148 L383,214 L348,214 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+  <path d="M344,149 L354,132 L364,149 z" fill="#e0603a"/>
+  <circle cx="300" cy="193" r="3.5" fill="#e0603a"/><circle cx="316" cy="201" r="3.5" fill="#e0603a"/><circle cx="333" cy="209" r="3.5" fill="#e0603a"/>
+  <text x="240" y="172" font-size="15" fill="#1f2328" text-anchor="middle">海溝</text>
+  <line x1="257" y1="170" x2="287" y2="183" stroke="#1f2328" stroke-width="1"/>
+  <circle cx="221" cy="240" r="5" fill="#e0603a"/><text x="233" y="246" font-size="18" fill="#1f2328">地震 浅い〜深い</text>
+  <path d="M215,270 L221,259 L227,270 z" fill="#e0603a"/><text x="233" y="271" font-size="18" fill="#1f2328">火山 列をつくる</text>
+  <text x="215" y="292" font-size="15" fill="#1f2328">例：日本海溝と日本列島</text>
+  <text x="215" y="309" font-size="15" fill="#1f2328">　　アンデス山脈</text>
+</g>
+
+<!-- step4: collision -->
+<g data-step="4">
+  <path d="M408,198 L455,192 L474,166 L492,146 L508,164 L528,192 L577,198 L577,214 L408,214 z" fill="#d8c7a3" stroke="#b89a6a" stroke-width="1.5"/>
+  <path d="M440,204 Q470,190 492,200 Q514,190 545,204" fill="none" stroke="#b89a6a" stroke-width="2"/>
+  <circle cx="478" cy="184" r="3.5" fill="#e0603a"/><circle cx="506" cy="194" r="3.5" fill="#e0603a"/><circle cx="492" cy="172" r="3.5" fill="#e0603a"/>
+  <text x="440" y="160" font-size="15" fill="#1f2328" text-anchor="middle">褶曲山脈</text>
+  <circle cx="416" cy="240" r="5" fill="#e0603a"/><text x="428" y="246" font-size="18" fill="#1f2328">地震 多い</text>
+  <path d="M410,270 L416,259 L422,270 z" fill="#e0603a"/><text x="428" y="271" font-size="18" fill="#1f2328">火山 少ない</text>
+  <text x="410" y="292" font-size="15" fill="#1f2328">例：ヒマラヤ山脈</text>
+  <text x="410" y="309" font-size="15" fill="#1f2328">　　アルプス山脈</text>
+</g>
+
+<!-- step5: transform -->
+<g data-step="5">
+  <rect x="605" y="150" width="165" height="28" fill="#d8c7a3" stroke="#b89a6a"/>
+  <rect x="605" y="182" width="165" height="28" fill="#d8c7a3" stroke="#b89a6a"/>
+  <line x1="605" y1="180" x2="770" y2="180" stroke="#1f2328" stroke-width="2" stroke-dasharray="6 3"/>
+  <circle cx="640" cy="180" r="4" fill="#e0603a"/><circle cx="688" cy="180" r="4" fill="#e0603a"/><circle cx="736" cy="180" r="4" fill="#e0603a"/>
+  <text x="687" y="145" font-size="15" fill="#8a96a8" text-anchor="middle">上から見た図</text>
+  <circle cx="611" cy="240" r="5" fill="#e0603a"/><text x="623" y="246" font-size="18" fill="#1f2328">地震 浅い</text>
+  <path d="M605,270 L611,259 L617,270 z" fill="#e0603a"/><text x="623" y="271" font-size="18" fill="#1f2328">火山 ほぼなし</text>
+  <text x="605" y="292" font-size="15" fill="#1f2328">例：サンアンドレアス</text>
+  <text x="605" y="309" font-size="15" fill="#1f2328">　　断層（アメリカ）</text>
+</g>
+
+<!-- step6: past exams -->
+<g data-step="6">
+  <rect x="10" y="322" width="770" height="108" rx="8" fill="#fff4ef" stroke="#e0603a" stroke-width="1.5"/>
+  <text x="24" y="345" font-size="18" font-weight="bold" fill="#e0603a">過去問で使われた資料 → 見る所</text>
+  <text x="24" y="371" font-size="15" font-weight="bold" fill="#1f2328">2016地理B本試 第1問問1</text>
+  <text x="250" y="371" font-size="18" fill="#1f2328">震源の深さ別分布図 → 深い地震まで密＝沈み込み</text>
+  <text x="24" y="396" font-size="15" font-weight="bold" fill="#1f2328">2020地理B本試 第1問問3</text>
+  <text x="250" y="396" font-size="18" fill="#1f2328">地震と火山が両方ある地域 → 衝突帯は火山が少ない</text>
+  <text x="24" y="421" font-size="15" font-weight="bold" fill="#1f2328">2026地理探究本試 第3問問1</text>
+  <text x="250" y="421" font-size="18" fill="#1f2328">海底地形の陰影図 → 海溝・海嶺・島列で海域を判定</text>
+</g>
+<text x="788" y="443" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker></defs>
+<line x1="80" y1="370" x2="545" y2="370" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="80" y1="370" x2="80" y2="30" stroke="#1f2328" stroke-width="2" marker-end="url(#ak)"/>
+<text x="90" y="38" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">収益（農地の面積当たり）</text>
+<text x="553" y="375" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">距離</text>
+<text x="40" y="393" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#1f2328" font-weight="bold">市場</text>
+<circle cx="80" cy="370" r="7" fill="#1f2328"/>
+<g data-step="1">
+<rect x="566" y="34" width="222" height="112" rx="8" fill="#ffffff" stroke="#8a96a8" stroke-width="1.5"/>
+<text x="580" y="64" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">収益 ＝ 販売価格</text>
+<text x="580" y="92" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">　－ 生産費 － 輸送費</text>
+<text x="580" y="126" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#e0603a" font-weight="bold">輸送費は距離に比例</text>
+</g>
+<g data-step="2">
+<line x1="80" y1="90" x2="300" y2="370" stroke="#e0603a" stroke-width="3.5"/>
+<text x="92" y="76" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">切片＝販売価格－生産費</text>
+<line x1="570" y1="178" x2="596" y2="178" stroke="#e0603a" stroke-width="5"/>
+<text x="604" y="184" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">野菜（葉物など）</text>
+<text x="604" y="206" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">傷みやすく重い</text>
+<text x="604" y="226" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">→ 傾きが急</text>
+</g>
+<g data-step="3">
+<line x1="80" y1="250" x2="500" y2="370" stroke="#d4a52c" stroke-width="3.5"/>
+<line x1="570" y1="262" x2="596" y2="262" stroke="#d4a52c" stroke-width="5"/>
+<text x="604" y="268" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="start" fill="#1f2328" font-weight="bold">小麦</text>
+<text x="604" y="290" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">日もちし運びやすい</text>
+<text x="604" y="310" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">→ 傾きがゆるい</text>
+</g>
+<g data-step="4">
+<path d="M80,90 L242.1,296.3 L500,370" fill="none" stroke="#1f2328" stroke-width="8" stroke-opacity="0.22" stroke-linejoin="round"/>
+<line x1="242.1" y1="296.3" x2="242.1" y2="384" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="242.1" cy="296.3" r="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="258" y="274" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold">交点＝作物の切り替わり</text>
+<text x="330" y="140" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold">各地点で収益の高い方を作る</text>
+</g>
+<g data-step="5">
+<rect x="80" y="380" width="162.1" height="26" fill="#e0603a" fill-opacity="0.8"/>
+<rect x="242.1" y="380" width="257.9" height="26" fill="#d4a52c" fill-opacity="0.8"/>
+<text x="161" y="399" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="bold">野菜</text>
+<text x="371" y="399" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="16" text-anchor="middle" fill="#1f2328" font-weight="bold">小麦</text>
+<line x1="500" y1="370" x2="500" y2="406" stroke="#1f2328" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="500" y="428" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#1f2328">耕作限界（収益0）</text>
+<text x="530" y="399" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#8a96a8">作らない</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

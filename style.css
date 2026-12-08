@@ -316,3 +316,43 @@ button.btn.big .ico{width:18px;height:18px}
 
 .dym{margin:18px 0;font-size:16px;color:var(--sub)}
 .chip.dym-c{font-size:16px;padding:5px 14px;border-color:#0ea5a4;color:var(--ink)}
+
+/* アカウント */
+#acct{display:none}
+@media (min-width:1000px){ body.bottomnav nav #acct{display:flex;margin-top:auto} body.bottomnav nav{height:100%} .pill.acctp{display:none} }
+#acct .dot{width:8px;height:8px;border-radius:50%;background:var(--line);margin-left:auto;flex:none}#acct .dot.ok{background:#2fa37d}#acct .dot.sync{background:#e8a33b}#acct .dot.err{background:#d9534f}
+.pill.acctp{cursor:pointer}.pill.acctp .ico{width:18px;height:18px;color:#8b5cf6}
+.acard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:520px}
+.aid{font-size:26px;font-weight:800;margin-bottom:8px}
+.fl{display:block;margin:12px 0;font-size:14px;color:var(--sub);font-weight:600}
+.fl input{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.fl input:focus{outline:none;border-color:#8b5cf6}
+
+/* 導出ラボ（スライド） */
+.lq{font-size:21px;font-weight:700;line-height:1.6;margin-bottom:14px}
+.lopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.lopt{font:inherit;font-size:17px;text-align:left;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lopt:hover:not(:disabled){border-color:var(--acc2)}
+.lopt.ok{border-color:#2fa37d;background:color-mix(in srgb,#2fa37d 16%,var(--card));font-weight:700}
+.lopt.ng{border-color:#d9534f;background:color-mix(in srgb,#d9534f 14%,var(--card))}
+.lopt.dim{opacity:.55}
+.lres{margin:14px 0 6px;font-weight:800;font-size:18px}
+.lscore{font-size:30px;font-weight:800;color:var(--acc2);text-align:center;margin-bottom:12px}
+.labmap{width:100%}
+.labmap .two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px}
+@media (orientation:portrait),(max-width:760px){.labmap .two{grid-template-columns:1fr}}
+
+/* 思考の型: 過去問での使い方 */
+.tx{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.tx-row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;align-items:start;border-radius:12px;padding:10px 14px;background:var(--card);border:1px solid var(--line);animation:pop .25s}
+.tx-row.ghost{opacity:.45;border-style:dashed;animation:none}
+.tx-lab{font-size:13px;font-weight:800;padding-top:3px}
+.tx-c{font-size:17px;line-height:1.65}.tx-c ol{margin:0;padding-left:1.3em}
+.tx-row.sc .tx-lab{color:var(--sub)}
+.tx-row.lk{border-color:#3b82d6}.tx-row.lk .tx-lab{color:#3b82d6}
+.tx-row.dd{border-color:var(--acc)}.tx-row.dd .tx-lab{color:var(--acc)}
+.tx-row.fd{border-color:var(--acc2);background:color-mix(in srgb,var(--acc2) 10%,var(--card))}.tx-row.fd .tx-lab{color:var(--acc2)}
+@media (max-width:600px){.tx-row{grid-template-columns:1fr;gap:2px}.tx-c{font-size:15.5px}}
+
+.klegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:14px}
+.klegend span{display:flex;align-items:center;gap:5px}.klegend i{width:16px;height:16px;border-radius:4px;display:inline-block}

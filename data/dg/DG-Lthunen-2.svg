@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<g data-step="1">
+<text x="130" y="60" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="bold">どの方向も条件が同じ</text>
+<circle cx="130" cy="200" r="95" fill="#86b46f" fill-opacity="0.8" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="130" cy="200" r="60" fill="#d4a52c" fill-opacity="0.8" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="130" cy="200" r="30" fill="#e0603a" fill-opacity="0.8" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="130" cy="200" r="7" fill="#1f2328"/>
+<text x="130" y="328" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="bold">→ 同心円</text>
+</g>
+<g data-step="1">
+<rect x="24" y="398" width="18" height="18" fill="#e0603a" fill-opacity="0.8"/>
+<text x="48" y="413" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">園芸・酪農</text>
+<rect x="141" y="398" width="18" height="18" fill="#d4a52c" fill-opacity="0.8"/>
+<text x="165" y="413" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">穀物</text>
+<rect x="213" y="398" width="18" height="18" fill="#86b46f" fill-opacity="0.8"/>
+<text x="237" y="413" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">牧畜</text>
+</g>
+<g data-step="2">
+<text x="480" y="60" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="bold">舟運できる川が通る</text>
+<circle cx="480" cy="210" r="95" fill="#86b46f" fill-opacity="0.35" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="480" cy="210" r="60" fill="#d4a52c" fill-opacity="0.35" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="480" cy="210" r="30" fill="#e0603a" fill-opacity="0.35" stroke="#8a96a8" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="270" y1="210" x2="790" y2="210" stroke="#4f8fc9" stroke-width="7" stroke-linecap="round"/>
+<circle cx="480" cy="210" r="7" fill="#1f2328"/>
+<text x="738" y="196" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="18" text-anchor="middle" fill="#4f8fc9" font-weight="bold">川</text>
+<text x="738" y="238" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="middle" fill="#4f8fc9">輸送費が安い</text>
+</g>
+<g data-step="3">
+<path d="M290.0,210 L432.5,127.7 A95,95 0 0 1 527.5,127.7 L670.0,210 L527.5,292.3 A95,95 0 0 1 432.5,292.3 Z" fill="#86b46f" fill-opacity="1" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M360.0,210 L450.0,158.0 A60,60 0 0 1 510.0,158.0 L600.0,210 L510.0,262.0 A60,60 0 0 1 450.0,262.0 Z" fill="#d4a52c" fill-opacity="1" stroke="#fbfaf6" stroke-width="2"/>
+<path d="M420.0,210 L465.0,184.0 A30,30 0 0 1 495.0,184.0 L540.0,210 L495.0,236.0 A30,30 0 0 1 465.0,236.0 Z" fill="#e0603a" fill-opacity="1" stroke="#fbfaf6" stroke-width="2"/>
+<line x1="290" y1="210" x2="670" y2="210" stroke="#4f8fc9" stroke-width="5" stroke-linecap="round" stroke-opacity="0.9"/>
+<circle cx="480" cy="210" r="7" fill="#1f2328"/>
+<text x="480" y="106" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="middle" fill="#1f2328" font-weight="bold">川沿いに帯がのびる</text>
+</g>
+<g data-step="4">
+<circle cx="390" cy="368" r="36" fill="#d4a52c" fill-opacity="0.85" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="390" cy="368" r="18" fill="#e0603a" fill-opacity="0.85" stroke="#fbfaf6" stroke-width="2"/>
+<circle cx="390" cy="368" r="5" fill="#1f2328"/>
+<text x="438" y="364" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="start" fill="#1f2328" font-weight="bold">小さな都市</text>
+<text x="438" y="386" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">→ 小さな同心円</text>
+</g>
+<g data-step="5">
+<rect x="596" y="282" width="192" height="138" rx="8" fill="#eef3fb" stroke="#2f6fd0" stroke-width="1.5"/>
+<text x="608" y="306" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="17" text-anchor="start" fill="#2f6fd0" font-weight="bold">今の日本では</text>
+<text x="608" y="330" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">高速道路・保冷車</text>
+<text x="608" y="350" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">＝川と同じ働き</text>
+<text x="608" y="376" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">長野の高原野菜</text>
+<text x="608" y="398" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">高知・宮崎の促成栽培</text>
+</g>
+<g data-step="6">
+<rect x="612" y="24" width="176" height="146" rx="8" fill="#ffffff" stroke="#e0603a" stroke-width="1.5"/>
+<text x="624" y="48" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="16" text-anchor="start" fill="#e0603a" font-weight="bold">共テ2021第2日程</text>
+<text x="624" y="70" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">東日本14都県の散布図</text>
+<text x="624" y="92" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328">距離×面積当たり収益</text>
+<text x="624" y="116" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">野菜：遠いほど低い</text>
+<text x="624" y="138" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">米：低く横ばい</text>
+<text x="624" y="160" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="start" fill="#1f2328" font-weight="bold">果樹：ばらつく</text>
+</g>
+<text x="788" y="442" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="15" text-anchor="end" fill="#8a96a8">模式図</text>
+</svg>

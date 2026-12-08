@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<rect width="800" height="450" rx="12" fill="#fbfaf6"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0603a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<text x="24" y="36" font-size="22" fill="#1f2328" text-anchor="start" font-weight="bold">日付変更線をまたぐ計算例</text>
+<text x="776" y="36" font-size="15" fill="#8a96a8" text-anchor="end">1区画＝15°＝1時間</text>
+<g data-step="1">
+<rect x="120" y="140" width="120" height="60" fill="#e9eef5"/>
+<rect x="240" y="140" width="120" height="60" fill="#f6f3ea"/>
+<rect x="360" y="140" width="120" height="60" fill="#e9eef5"/>
+<rect x="480" y="140" width="120" height="60" fill="#f6f3ea"/>
+<rect x="600" y="140" width="120" height="60" fill="#e9eef5"/>
+<rect x="120" y="140" width="600" height="60" fill="none" stroke="#8a96a8" stroke-width="1.2"/>
+<line x1="120" y1="200" x2="120" y2="207" stroke="#8a96a8"/>
+<text x="120" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">東経135°</text>
+<line x1="240" y1="200" x2="240" y2="207" stroke="#8a96a8"/>
+<text x="240" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">東経150°</text>
+<line x1="360" y1="200" x2="360" y2="207" stroke="#8a96a8"/>
+<text x="360" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">東経165°</text>
+<line x1="480" y1="200" x2="480" y2="207" stroke="#8a96a8"/>
+<text x="480" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">180°</text>
+<line x1="600" y1="200" x2="600" y2="207" stroke="#8a96a8"/>
+<text x="600" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">西経165°</text>
+<line x1="720" y1="200" x2="720" y2="207" stroke="#8a96a8"/>
+<text x="720" y="224" font-size="15" fill="#8a96a8" text-anchor="middle">西経150°</text>
+<line x1="120" y1="130" x2="120" y2="200" stroke="#e0603a" stroke-width="3"/>
+<text x="120" y="100" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">東京</text>
+<text x="120" y="122" font-size="15" fill="#e0603a" text-anchor="middle" font-weight="bold">東経135°</text>
+<line x1="720" y1="130" x2="720" y2="200" stroke="#2f6fd0" stroke-width="3"/>
+<text x="720" y="100" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">ホノルル</text>
+<text x="720" y="122" font-size="15" fill="#2f6fd0" text-anchor="middle" font-weight="bold">西経150°</text>
+<line x1="480" y1="128" x2="480" y2="146" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="480" y1="174" x2="480" y2="210" stroke="#1f2328" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="480" y="100" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">日付変更線</text>
+<text x="480" y="122" font-size="15" fill="#1f2328" text-anchor="middle">経度180°</text>
+</g>
+<g data-step="2">
+<line x1="126" y1="182" x2="714" y2="182" stroke="#e0603a" stroke-width="3" marker-end="url(#ao)"/>
+<text x="420" y="166" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">東回りに45°＋30°＝75° → 75÷15＝5時間 進む</text>
+</g>
+<g data-step="3">
+<line x1="480" y1="210" x2="480" y2="240" stroke="#2f6fd0" stroke-width="1.5"/>
+<rect x="350" y="240" width="260" height="34" rx="6" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="480" y="263" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">西→東にこえる：1日戻す</text>
+<text x="400" y="302" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">5時間進む ＋ 1日（24時間）戻す ＝ 19時間遅れ</text>
+</g>
+<g data-step="4">
+<text x="400" y="330" font-size="18" fill="#1f2328" text-anchor="middle">検算：経度0°側で 135°＋150°＝285°、285÷15＝19時間遅れ</text>
+</g>
+<g data-step="5">
+<rect x="40" y="346" width="220" height="62" rx="6" fill="#ffffff" stroke="#e0603a" stroke-width="2"/>
+<text x="150" y="370" font-size="15" fill="#1f2328" text-anchor="middle">東京を出発</text>
+<text x="150" y="396" font-size="18" fill="#e0603a" text-anchor="middle" font-weight="bold">1月1日 18時</text>
+<rect x="290" y="346" width="220" height="62" rx="6" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<text x="400" y="370" font-size="15" fill="#1f2328" text-anchor="middle">7時間後（東京時刻）</text>
+<text x="400" y="396" font-size="18" fill="#1f2328" text-anchor="middle" font-weight="bold">1月2日 1時</text>
+<rect x="540" y="346" width="220" height="62" rx="6" fill="#ffffff" stroke="#2f6fd0" stroke-width="2"/>
+<text x="650" y="370" font-size="15" fill="#1f2328" text-anchor="middle">ホノルル到着</text>
+<text x="650" y="396" font-size="18" fill="#2f6fd0" text-anchor="middle" font-weight="bold">1月1日 6時</text>
+<line x1="262" y1="377" x2="286" y2="377" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="512" y1="377" x2="536" y2="377" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="720" y="432" font-size="15" fill="#2f6fd0" text-anchor="end" font-weight="bold">−19時間：出発した日の朝に着く</text>
+</g>
+<text x="785" y="446" font-size="15" fill="#8a96a8" text-anchor="end">模式図</text>
+</svg>
