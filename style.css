@@ -186,3 +186,90 @@ mark.em{background:linear-gradient(transparent 55%,#ffd34d 55%);color:inherit;fo
 .dgnew{animation:dgin .55s ease both}
 @keyframes dgin{from{opacity:0}to{opacity:1}}
 @media (orientation:portrait),(max-width:760px){.dg svg{max-height:52dvh}}
+/* ===== UI刷新 2026-12-08 ===== */
+:root{--r:18px}
+@media (prefers-color-scheme:dark){:root{--bg:#111317;--card:#1b1e24;--line:#2b2f37;--chip:#232a2a;--sub:#9aa1ab}}
+.ico{width:22px;height:22px;flex:none}
+/* ナビ: 下タブ */
+body.bottomnav header{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+body.bottomnav nav button{gap:3px;font-size:11.5px;font-weight:600;border-top:0;padding:9px 4px 8px;color:var(--sub);transition:color .15s}
+body.bottomnav nav button .ico{width:24px;height:24px}
+body.bottomnav nav button.on{color:var(--sc,var(--acc))}
+body.bottomnav nav button.on .ico{transform:translateY(-1px)}
+.side-brand{display:none}
+/* ナビ: 横長の画面は左サイドバー */
+@media (min-width:1000px){
+ body.bottomnav header{top:0;bottom:0;right:auto;width:220px;border-top:0;border-right:1px solid var(--line);padding:18px 12px}
+ body.bottomnav nav{flex-direction:column;justify-content:flex-start;gap:4px}
+ body.bottomnav nav button{flex:none;flex-direction:row;gap:12px;font-size:16px;padding:11px 14px;border-radius:12px;text-align:left}
+ body.bottomnav nav button.on{background:color-mix(in srgb,var(--sc) 16%,transparent)}
+ body.bottomnav nav button:hover{background:color-mix(in srgb,var(--sc) 9%,transparent)}
+ .side-brand{display:flex;align-items:center;gap:10px;padding:4px 14px 18px;font-size:16px;color:var(--sub)}
+ .side-brand b{color:var(--ink)}.side-brand .ico{color:var(--acc)}
+ body.bottomnav main{margin-left:220px;padding:26px 32px 40px;max-width:1180px}
+ body.bottomnav .slide{height:calc(100dvh - 52px)}
+}
+/* 学習中（スライド）は画面いっぱい */
+body.focus header{display:none}
+body.focus main,body.bottomnav.focus main{margin-left:auto;padding:12px 14px;max-width:1280px}
+body.focus .slide,body.bottomnav.focus .slide{height:calc(100dvh - 24px - env(safe-area-inset-bottom))}
+/* ホーム */
+.hello{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:4px 0 16px}
+.hi-date{color:var(--sub);font-size:14px;font-weight:600}.hi-t{font-size:26px;font-weight:800;letter-spacing:.01em}
+.hello-r{display:flex;align-items:center;gap:12px}
+.pill{display:flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;color:var(--sub)}
+.streakp .ico{color:#ff7a1a;width:20px;height:20px}.streakp b{font-size:18px;color:var(--ink)}
+.goal{position:relative;width:54px;height:54px}.goal-n{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--sub)}.goal-n b{font-size:17px;color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;min-height:240px;transition:transform .15s}
+.hero:active{transform:scale(.99)}
+.hero-img{background:color-mix(in srgb,var(--acc) 12%,var(--card));display:flex}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.hero-img .dthumb{object-fit:contain;background:#fbfaf6}
+.hero-b{padding:22px 24px;display:flex;flex-direction:column;gap:8px;justify-content:center}
+.eyebrow{font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.04em}
+.hero-t{font-size:24px;font-weight:800;line-height:1.35}
+.hero-s{color:var(--sub);font-size:15px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+button.btn.big{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:18px;font-weight:700;padding:14px 26px;border-radius:14px;align-self:flex-start;margin-top:6px;box-shadow:0 4px 0 color-mix(in srgb,var(--acc) 55%,#000)}
+button.btn.big:active{transform:translateY(2px);box-shadow:0 2px 0 color-mix(in srgb,var(--acc) 55%,#000)}
+button.btn.big .ico{width:18px;height:18px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:26px 0 10px}.sec-h h2{margin:0;font-size:19px}
+.more{display:flex;align-items:center;gap:2px;color:var(--acc);font-size:14px;font-weight:600;cursor:pointer}.more .ico{width:16px;height:16px}
+.tiles4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mtile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;position:relative;transition:transform .12s,border-color .12s}
+.mtile:hover{border-color:var(--sc)}.mtile:active{transform:scale(.97)}
+.mt-ic{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--sc) 16%,transparent);color:var(--sc);margin-bottom:10px}
+.mt-t{font-weight:800;font-size:17px}.mt-s{color:var(--sub);font-size:13px}
+.mtile.done{background:color-mix(in srgb,var(--sc) 9%,var(--card))}.mtile.done .mt-ic{background:var(--sc);color:#fff}
+.carousel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -4px;padding-left:4px;scrollbar-width:thin}
+.dcard{flex:0 0 260px;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer}
+.dcard .dthumb{width:100%;aspect-ratio:16/9;display:block;background:#fbfaf6}
+.dc-t{padding:8px 12px 10px;font-size:14px;font-weight:600;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.field{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px;cursor:pointer}
+.field:hover{border-color:var(--acc)}
+.f-img{width:64px;height:64px;border-radius:12px;overflow:hidden;flex:none;background:var(--chip)}.f-img img{width:100%;height:100%;object-fit:cover}
+.f-b{flex:1;min-width:0}.f-t{font-weight:700;font-size:15px}.f-n{font-size:12px;color:var(--sub)}
+.f-bar{height:6px;background:var(--line);border-radius:3px;margin:6px 0 3px;overflow:hidden}.f-bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.foot{color:var(--sub);font-size:12.5px;margin-top:26px}
+/* タブの入口 */
+.hub-h{display:flex;align-items:center;gap:12px;margin:4px 0 16px;color:var(--sc)}.hub-h h1{margin:0;color:var(--ink);font-size:26px}.hub-h .ico{width:30px;height:30px}
+.hubgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.htile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:transform .12s,border-color .12s}
+.htile:hover{border-color:var(--sc)}.htile:active{transform:scale(.98)}
+.htile.wide{grid-column:1/-1;flex-direction:row}
+.ht-prev{flex:1.2;min-width:0;background:#fbfaf6}.ht-prev .dthumb{width:100%;height:100%;object-fit:contain;display:block;max-height:280px}
+.ht-b{padding:18px;flex:1;display:flex;flex-direction:column;gap:4px}
+.ht-ic{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--sc) 16%,transparent);color:var(--sc);margin-bottom:6px}
+.ht-ic .ico{width:26px;height:26px}
+.ht-t{font-size:19px;font-weight:800}.ht-s{color:var(--sub);font-size:14px}.ht-n{margin-top:auto;padding-top:8px;font-size:13px;font-weight:700;color:var(--sc)}
+@media (max-width:760px){
+ .hero{grid-template-columns:1fr}.hero-img img{min-height:0;max-height:200px}.hero-t{font-size:20px}
+ .tiles4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hi-t{font-size:21px}.htile.wide{flex-direction:column}
+ .dcard{flex-basis:220px}
+}
+.hero-img{position:relative}
+.hero-cr{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);font-size:11px;line-height:1.4;color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:8px}
+.hero-cr a{color:#fff}
+.carousel::-webkit-scrollbar{height:6px}.carousel::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}.carousel::-webkit-scrollbar-track{background:transparent}
+.carousel{scrollbar-color:var(--line) transparent}

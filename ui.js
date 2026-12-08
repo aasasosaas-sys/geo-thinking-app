@@ -1,0 +1,109 @@
+// UI刷新（2026-12-08）：学習・ゲーム・定番アプリ30サイトの分析をもとに作り直した。
+// - 主役のボタンは1つ（Wordle・Seterra・Duolingo）：ホームの最上段に「次の1枚」を画像つきで置く
+// - 進み具合を常に見せる（Seterra の 0/46・Studyplus のグラフ）：今日の達成リング・連続日数・分野ごとの既読バー
+// - 画像で選ばせる（NYT Games・Kahoot・PhET）：タイルに写真・模式図のサムネイル
+// - 学習中は画面いっぱい（Windy・monkeytype・Seterra）：スライド表示中はナビを隠す
+// - iPad 横向き・PC は左サイドバー（Apple HIG・Linear・Notion）、縦向き・スマホは下タブ。絵文字ではなく線のアイコン
+// today.js の後に読む。
+const ICON = {
+  home: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/>',
+  learn: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/>',
+  practice: '<path d="m4 20 1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="m14.5 6.5 3 3"/>',
+  maps: '<path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
+  stats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  flame: '<path d="M12 22c4 0 7-2.7 7-7 0-4.5-3.5-6.5-4.5-10-1.8 2-2.2 3.6-2.2 5.2C10.8 8.6 9.6 7.6 9.5 5 6.6 7.4 5 10.6 5 14.5 5 18.9 8 22 12 22z"/>',
+  play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/>',
+  card: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 10h10M7 14h6"/>',
+  ox: '<circle cx="8" cy="12" r="4.2"/><path d="m14 8 7 8M21 8l-7 8"/>',
+  order: '<path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01" stroke-width="3"/>',
+  lab: '<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/>',
+  diag: '<path d="M3 18c3-6 5-9 9-9s6 3 9 9"/><path d="M3 21h18"/><path d="M12 9V4m0 0-2 2m2-2 2 2"/>',
+  vis: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+  stat: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 16v-4M12 16V8M17 16v-6"/>',
+  flow: '<path d="M4 17c4-8 12-8 16 0"/><path d="m17 13 3 4-4.5 1"/>',
+  plate: '<path d="M2 14c3-1 5 1 8-1s5-4 12-2"/><path d="M2 19c4 0 6-3 10-3s6 2 10 1"/><path d="M8 4l2 5M15 3l-1 6"/>',
+  type: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  chev: '<path d="m9 5 7 7-7 7"/>',
+};
+const ic = (k, cls = '') => `<svg class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICON[k] || ''}</svg>`;
+const SECTION_COLOR = { learn: '#2fa37d', practice: '#e8743b', maps: '#3b82d6', stats: '#8b5cf6', home: '#2fa37d' };
+// 模式図をサムネイルにする（img のデータURIにすると SVG 内の id がぶつからない）
+const dgThumb = L => `<img class="dthumb" alt="" loading="lazy" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(L.svg)}">`;
+const ring = (p, size = 54, col = 'var(--acc)') => { const r = size / 2 - 5, c = 2 * Math.PI * r; return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - Math.min(1, p))}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg>` };
+
+// ---- ナビ（下タブ / サイドバー）----
+(function setupNav2() {
+  const nav = document.getElementById('tabs');
+  nav.innerHTML = `<div class="side-brand">${ic('vis')}<span>地理 <b>思考の型</b></span></div>` +
+    Object.entries(HUBS).map(([k, h]) => `<button data-v="${k}" style="--sc:${SECTION_COLOR[k]}">${ic(k)}<span>${h.name}</span></button>`).join('');
+  // スライド（学習中）は画面いっぱい：ナビを隠す
+  const mo = new MutationObserver(() => document.body.classList.toggle('focus', !!$v.querySelector('.slide')));
+  mo.observe($v, { childList: true, subtree: false });
+})();
+
+// ---- ホーム ----
+home = function () {
+  const t = today(); const log = (store.get('daylog', {})[t]) || {};
+  const s = store.get('srs', {}); const due = Object.values(s).filter(c => c.due <= t).length;
+  const seen = store.get('seen', {});
+  const unreadA = D.knowledge.filter(k => k.pri === 'A' && !seen[k.id]).sort((a, b) => b.freq - a.freq);
+  const kd = knDue();
+  const next = kd.length ? D.kn[kd[0]] : (unreadA[0] || D.knowledge[0]);
+  const nextImg = IMG(next.id) ? `<img src="img/${next.id}.jpg" alt=""><span class="hero-cr">${credit(IMG(next.id))}</span>` : (dgFor(next.id)[0] ? dgThumb(dgFor(next.id)[0]) : '');
+  const tasks = [
+    ['card', 'card', kd.length ? 'カードの復習' : '知識カード', kd.length ? `復習 ${kd.length}枚` : `未読A ${unreadA.length}枚`, `go('card/${next.id}')`, 'learn'],
+    ['ox', 'ox', '○× 10問', due ? `復習 ${due}問` : '新しい問題', `go('ox');setTimeout(()=>oxStart('due'),50)`, 'practice'],
+    ['drill', 'order', '並べ替え', '思考の型を順に', `startDrill({mode:'new'})`, 'practice'],
+    ['lab', 'lab', '導出クイズ', '気候・海流・プレート', `go('lab/'+['climate','current','plate'][new Date().getDate()%3])`, 'practice'],
+  ];
+  const doneN = tasks.filter(x => log[x[0]]).length;
+  // 図で考える：日替わりで8枚
+  const DG = D.diagrams || []; const off = (new Date().getDate() * 37) % Math.max(1, DG.length);
+  const dgs = [...DG.slice(off), ...DG.slice(0, off)].slice(0, 10);
+  // 分野
+  const groups = [...new Set(D.knowledge.map(k => k.g))].map(g => {
+    const ks = D.knowledge.filter(k => k.g === g); const rd = ks.filter(k => seen[k.id]).length;
+    const pic = ks.filter(k => k.pri === 'A' && IMG(k.id) && IMG(k.id).kind === 'photo').sort((a, b) => b.freq - a.freq)[0];
+    return { g, n: ks.length, rd, pic };
+  });
+  const dstr = new Date().toLocaleDateString('ja-JP', { month: 'long', day: 'numeric', weekday: 'short' });
+  $v.innerHTML = `
+  <div class="hello"><div><div class="hi-date">${dstr}</div><div class="hi-t">今日も1枚から</div></div>
+    <div class="hello-r"><div class="pill streakp">${ic('flame')}<b>${streak()}</b><span>日連続</span></div>
+    <div class="goal">${ring(doneN / tasks.length)}<div class="goal-n"><b>${doneN}</b>/${tasks.length}</div></div></div></div>
+  <div class="hero" onclick="go('card/${next.id}')">
+    <div class="hero-img">${nextImg}</div>
+    <div class="hero-b"><div class="eyebrow">${kd.length ? '復習の時間です' : '次の1枚'}・${esc(next.g)}</div>
+      <div class="hero-t">${esc(next.name)}</div><div class="hero-s">${esc(next.summary || '')}</div>
+      <button class="btn big" onclick="event.stopPropagation();go('card/${next.id}')">${ic('play')}はじめる</button></div></div>
+  <div class="sec-h"><h2>今日のメニュー</h2><span class="sub">どれか1つで連続記録が続きます</span></div>
+  <div class="tiles4">${tasks.map(([k, icn, n, d, fn, sec]) => `<div class="mtile ${log[k] ? 'done' : ''}" style="--sc:${SECTION_COLOR[sec]}" onclick="${fn}">
+    <div class="mt-ic">${ic(log[k] ? 'check' : icn)}</div><div class="mt-t">${n}</div><div class="mt-s">${d}</div></div>`).join('')}</div>
+  ${dgs.length ? `<div class="sec-h"><h2>図で考える</h2><a class="more" onclick="go('diag')">すべて ${DG.length}枚 ${ic('chev')}</a></div>
+  <div class="carousel">${dgs.map(L => `<div class="dcard" onclick="go('diag/${L.id}')">${dgThumb(L)}<div class="dc-t">${esc(L.title)}</div></div>`).join('')}</div>` : ''}
+  <div class="sec-h"><h2>分野から選ぶ</h2></div>
+  <div class="fields">${groups.map(x => `<div class="field" onclick="cardFilter.g='${x.g}';cardFilter.q='';go('cards')">
+    <div class="f-img">${x.pic ? `<img src="img/t/${x.pic.id}.jpg" alt="" loading="lazy">` : ''}</div>
+    <div class="f-b"><div class="f-t">${esc(x.g)}</div><div class="f-bar"><i style="width:${Math.max(2, x.rd / x.n * 100)}%"></i></div><div class="f-n">${x.rd} / ${x.n} 枚</div></div></div>`).join('')}</div>
+  ${weakTypes().length ? `<div class="sec-h"><h2>苦手な思考の型</h2></div><div>${weakTypes().slice(0, 4).map(w => chipTP(w[0])).join('')}</div>` : ''}
+  <p class="foot">知識 ${D.knowledge.length}・思考の型 ${D.patterns.length}・○× ${oxItems().length}問・模式図 ${DG.length}・図解 ${(D.visual || []).length}（共通テスト・センター 842問の分析から作成）</p>
+  ${matchMedia('(display-mode: standalone)').matches ? '' : '<p class="foot">iPad/iPhone：Safariの共有ボタン →「ホーム画面に追加」でアプリとして使えます。</p>'}`;
+};
+
+// ---- 各タブの入口（学ぶ・練習・地図）----
+const HUB_META = {
+  cards: ['card', () => `${D.knowledge.length}枚`], types: ['type', () => `${D.patterns.length}個`],
+  ox: ['ox', () => `${oxItems().length}問`], drill: ['order', () => `${D.drills.length}問`], lab: ['lab', () => '3種類'],
+  diag: ['diag', () => `${(D.diagrams || []).length}枚`], vis: ['vis', () => `${(D.visual || []).length}本`], map: ['stat', () => `${D.crops ? D.crops.items.length : ''}品目`],
+  flows: ['flow', () => ''], plates: ['plate', () => ''],
+};
+hub = function (k) {
+  const h = HUBS[k], col = SECTION_COLOR[k];
+  const prev = v => v === 'diag' && (D.diagrams || []).length ? dgThumb(D.diagrams[(new Date().getDate() * 7) % D.diagrams.length]) : '';
+  $v.innerHTML = `<div class="hub-h" style="--sc:${col}">${ic(k)}<h1>${h.name}</h1></div>
+  <div class="hubgrid">${h.items.map(([v, n, d], i) => `<div class="htile ${i === 0 ? 'wide' : ''}" style="--sc:${col}" onclick="go('${v}')">
+    ${i === 0 && prev(v) ? `<div class="ht-prev">${prev(v)}</div>` : ''}
+    <div class="ht-b"><div class="ht-ic">${ic((HUB_META[v] || ['card'])[0])}</div><div class="ht-t">${n}</div><div class="ht-s">${d}</div>
+    <div class="ht-n">${(HUB_META[v] || [0, () => ''])[1]()}</div></div></div>`).join('')}</div>`;
+};
