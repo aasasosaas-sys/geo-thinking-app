@@ -145,6 +145,40 @@ new MutationObserver(() => $v.querySelectorAll('select:not([data-tabs])').forEac
 const J = x => Array.isArray(x) ? x.join(' ') : String(x || '');
 const normQ = t => String(t || '').toLowerCase().replace(/[\s　]+/g, '').normalize('NFKC');
 const hiQ = (t, ws) => { let h = esc(t); ws.forEach(w => { if (w) h = h.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => `<mark class="em">${m}</mark>`) }); return h };
+// ローマ字・カタカナ → ひらがな（検索用）
+const toHira = t => String(t || '').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+// 長音「ー」を直前の母音に置きかえる（エルニーニョ ↔ erunii）
+const VOW = {}; ['あかさたなはまやらわがざだばぱぁゃ', 'いきしちにひみりぎじぢびぴぃ', 'うくすつぬふむゆるぐずづぶぷぅゅゔ', 'えけせてねへめれげぜでべぺぇ', 'おこそとのほもよろをごぞどぼぽぉょ'].forEach((g, i) => [...g].forEach(c => VOW[c] = 'あいうえお'[i]));
+const longV = h => h.replace(/(.)ー/g, (m, c) => c + (VOW[c] || ''));
+const R2K = (() => {
+  const t = {}, v = ['a', 'i', 'u', 'e', 'o'];
+  const rows = { '': 'あいうえお', k: 'かきくけこ', s: 'さしすせそ', t: 'たちつてと', n: 'なにぬねの', h: 'はひふへほ', m: 'まみむめも', y: 'やいゆえよ', r: 'らりるれろ', w: 'わゐうゑを', g: 'がぎぐげご', z: 'ざじずぜぞ', d: 'だぢづでど', b: 'ばびぶべぼ', p: 'ぱぴぷぺぽ', f: 'ふぁふぃふふぇふぉ', l: 'ぁぃぅぇぉ', x: 'ぁぃぅぇぉ', j: 'じゃじじゅじぇじょ', v: 'ゔぁゔぃゔゔぇゔぉ' };
+  Object.entries(rows).forEach(([c, ks]) => { const a = [...ks]; if (a.length === 5) v.forEach((x, i) => t[c + x] = a[i]) });
+  // 2文字かなの行
+  [['f', ['ふぁ', 'ふぃ', 'ふ', 'ふぇ', 'ふぉ']], ['j', ['じゃ', 'じ', 'じゅ', 'じぇ', 'じょ']], ['v', ['ゔぁ', 'ゔぃ', 'ゔ', 'ゔぇ', 'ゔぉ']]].forEach(([c, a]) => v.forEach((x, i) => t[c + x] = a[i]));
+  Object.assign(t, { shi: 'し', chi: 'ち', tsu: 'つ', fu: 'ふ', ji: 'じ', si: 'し', ti: 'ち', tu: 'つ', hu: 'ふ', zi: 'じ', di: 'ぢ', du: 'づ', wo: 'を', nn: 'ん', "n'": 'ん', '-': 'ー', xtu: 'っ', ltu: 'っ', xya: 'ゃ', xyu: 'ゅ', xyo: 'ょ', lya: 'ゃ', lyu: 'ゅ', lyo: 'ょ' });
+  const yo = { k: 'き', s: 'し', t: 'ち', n: 'に', h: 'ひ', m: 'み', r: 'り', g: 'ぎ', z: 'じ', d: 'ぢ', b: 'び', p: 'ぴ', c: 'ち', j: 'じ' };
+  Object.entries(yo).forEach(([c, k]) => [['a', 'ゃ'], ['u', 'ゅ'], ['o', 'ょ'], ['e', 'ぇ']].forEach(([x, s]) => t[c + 'y' + x] = k + s));
+  [['sh', 'し'], ['ch', 'ち'], ['j', 'じ']].forEach(([c, k]) => [['a', 'ゃ'], ['u', 'ゅ'], ['o', 'ょ'], ['e', 'ぇ']].forEach(([x, s]) => t[c + x] = k + s));
+  t.ja = 'じゃ'; t.ju = 'じゅ'; t.jo = 'じょ'; t.je = 'じぇ'; t.ji = 'じ';
+  return t;
+})();
+function romaToHira(s) {
+  s = String(s || '').toLowerCase(); let o = '', i = 0;
+  while (i < s.length) {
+    const c = s[i];
+    if (/[a-z'\-]/.test(c)) {
+      if (c === s[i + 1] && /[bcdfghjklmpqrstvwxyz]/.test(c) && c !== 'n') { o += 'っ'; i++; continue }
+      if (c === 'n' && (i + 1 >= s.length || !/[aiueoy']/.test(s[i + 1])) && s[i + 1] !== 'n') { o += 'ん'; i++; continue }
+      let hit = false;
+      for (let L = 4; L >= 1; L--) { const k = s.substr(i, L); if (R2K[k]) { o += R2K[k]; i += L; hit = true; break } }
+      if (!hit) { o += c; i++ }
+    } else { o += c; i++ }
+  }
+  return o;
+}
+let _yomi = null;
+const loadYomi = () => _yomi || (_yomi = fetch('data/yomi.json').then(r => r.json()).catch(() => ({})));
 const SUGGEST = ['季節風', '扇状地', 'プレート', 'エルニーニョ', '酪農', '首位都市', '人口ピラミッド', 'フェーン', '等高線', 'ASEAN', '石油', 'ヒンドゥー教'];
 function search(q0) {
   const q = q0 || '';
@@ -152,17 +186,30 @@ function search(q0) {
     <div class="sbox">${ic('search')}<input type="search" id="sq" placeholder="知識・思考の型・図・過去問をまとめて検索（例: 季節風）" value="${esc(q)}" autocomplete="off"></div>
     <div id="sres"></div>`;
   const inp = document.getElementById('sq'), box = document.getElementById('sres');
+  let Y0 = null; loadYomi().then(y => { Y0 = y; if (document.contains(inp) && inp.value.trim()) run() });
   const run = () => {
     const raw = inp.value.trim(); history.replaceState(null, '', '#search/' + encodeURIComponent(raw));
     const ws = raw.split(/[\s　]+/).filter(Boolean), nws = ws.map(normQ);
+    const hws = ws.map(w => longV(toHira(romaToHira(normQ(w)))));  // ひらがな・ローマ字の入力をよみで照合
+    const Y = Y0 || {};
     if (!ws.length) {
       const hist = store.get('shist', []);
       box.innerHTML = `${hist.length ? `<h3>最近の検索</h3><div>${hist.map(h => `<span class="chip" onclick="sqSet('${esc(h)}')">${esc(h)}</span>`).join('')}</div>` : ''}
         <h3>たとえば</h3><div>${SUGGEST.map(h => `<span class="chip" onclick="sqSet('${h}')">${h}</span>`).join('')}</div>`; return;
     }
     // 全部の語を含むものだけ。タイトルに含まれるものを上に
-    const score = (title, body) => { const T = normQ(title), B = normQ(body); if (!nws.every(w => T.includes(w) || B.includes(w))) return 0; return nws.reduce((s, w) => s + (T.includes(w) ? 10 : 1), 0) };
-    const pick = (arr, f) => arr.map(x => [x, f(x)]).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
+    let curId = null;
+    const score = (title, body) => {
+      const T = normQ(title), B = normQ(body), yo = curId && Y[curId] ? longV(toHira(normQ(Y[curId]))) : '', TH = longV(toHira(T)), BH = longV(toHira(B));
+      let sc = 0;
+      for (let i = 0; i < nws.length; i++) {
+        const w = nws[i], h = hws[i];
+        if (T.includes(w)) sc += 10; else if (B.includes(w)) sc += 1;
+        else if (h && (TH.includes(h) || BH.includes(h) || yo.includes(h))) sc += 3; else return 0;
+      }
+      return sc;
+    };
+    const pick = (arr, f) => arr.map(x => { curId = x.id; const s = f(x); curId = null; return [x, s] }).filter(([, s]) => s > 0).sort((a, b) => b[1] - a[1]).map(([x]) => x);
     const G = [
       ['card', '知識カード', pick(D.knowledge, k => score(k.name, [k.summary, k.detail, J(k.regions), J(k.examples), J(k.causes)].join(' '))),
         k => `<div class="sr" onclick="go('card/${k.id}')">${thumbHTML(k.id)}<div><div class="sr-t">${hiQ(k.name, ws)}</div><div class="sr-s">${hiQ((k.summary || '').slice(0, 90), ws)}</div><div class="sr-m">${esc(k.g)}・重要度${k.pri}</div></div></div>`],
@@ -186,8 +233,12 @@ function search(q0) {
       }).join('') || '<p class="sub">見つかりませんでした。言葉を短くするか、別の言い方で試してください。</p>'}
       ${!D._ready ? '<p class="sub">○×・過去問はデータを読み込み中です。少し待つと出てきます。</p>' : ''}`;
   };
-  let tm = null;
-  inp.oninput = () => { search.f = 'all'; clearTimeout(tm); tm = setTimeout(run, 150) };
+  // 打ち終えて0.5秒たってから検索（1文字ごとには動かさない。日本語変換中も待つ）
+  let tm = null, composing = false;
+  const later = () => { clearTimeout(tm); tm = setTimeout(() => { if (!composing) run() }, 500) };
+  inp.addEventListener('compositionstart', () => { composing = true; clearTimeout(tm) });
+  inp.addEventListener('compositionend', () => { composing = false; later() });
+  inp.oninput = () => { search.f = 'all'; if (!composing) later() };
   inp.onkeydown = e => { if (e.key === 'Enter') { const v = inp.value.trim(); if (v) { const h = store.get('shist', []).filter(x => x !== v); h.unshift(v); store.set('shist', h.slice(0, 8)) } inp.blur() } };
   window.sqRun = run; window.sqSet = t => { inp.value = t; search.f = 'all'; run() };
   run(); if (!q) setTimeout(() => inp.focus(), 50);
