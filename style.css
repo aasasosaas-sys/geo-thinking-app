@@ -310,3 +310,9 @@ button.btn.big .ico{width:18px;height:18px}
 .sr-ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--chip);color:var(--acc);flex:none}
 .sr-dg{width:96px;aspect-ratio:16/9;border-radius:8px;background:#fbfaf6;flex:none;object-fit:contain}
 .sr-t{font-weight:700}.sr-s{color:var(--sub);font-size:14px;line-height:1.55}.sr-m{font-size:12px;color:var(--sub)}
+
+.sl-mergewrap{visibility:hidden;opacity:0;transition:opacity .3s}
+.sl-mergewrap.show{visibility:visible;opacity:1;animation:pop .3s}
+
+.dym{margin:18px 0;font-size:16px;color:var(--sub)}
+.chip.dym-c{font-size:16px;padding:5px 14px;border-color:#0ea5a4;color:var(--ink)}

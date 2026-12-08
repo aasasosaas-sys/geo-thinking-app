@@ -16,7 +16,7 @@ function cardSlides(k) {
   if (cond.length || exc.length) S.push({ kind: 'limits', title: 'いつ成り立つ？ 例外は？', items: [...cond.map(c => '条件: ' + c), ...exc.map(e => '例外: ' + e)] });
   S.push({ kind: 'links', title: 'つながり', items: [] });
   const st = { i: 0, r: 0 };
-  const total = s => s.kind === 'links' ? 0 : s.items.length;
+  const total = s => s.kind === 'links' ? 0 : s.kind === 'causes' && !k.cmp ? s.items.length + 1 : s.items.length;
   const html = () => {
     const s = S[st.i];
     const shown = s.items.slice(0, st.r);
@@ -25,8 +25,9 @@ function cardSlides(k) {
     else if (s.kind === 'vis') body = vSceneHTML(s.items[st.r - 1], st.r - 1, s.items.length, s.items);
     else if (s.kind === 'q') body = (st.r ? '' : figHTML(k.id)) + `<div class="sl-q">${esc(s.q)}</div>` + (st.r ? `<div class="sl-ans">${emph(s.items[0], k.id).replace(/\n/g, '<br>')}</div>` : `<div class="sl-hint">頭の中で説明してから、タップで答えを見る</div>`);
     else if ((s.kind === 'causes' || s.kind === 'results') && k.cmp) body = cmpBody(s, st.r, k);
+    // 要因を全部出してから、次のタップで「組み合わさって→結果」を出す。結果の場所は最初から確保して、要因の位置が動かないようにする
     else if (s.kind === 'causes') body = `<div class="sl-causes">${shown.map(c => `<div class="sl-box cause">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>
-      ${st.r === s.items.length ? `<div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div>` : ''}${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
+      <div class="sl-mergewrap ${st.r > s.items.length ? 'show' : ''}"><div class="sl-merge">↓ 組み合わさって</div><div class="sl-box result">${esc(k.name)}</div></div>${s.note ? `<div class="sl-hint">${esc(s.note)}</div>` : ''}`;
     else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
     else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
     else if (s.kind === 'list' || s.kind === 'limits') body = (s.kind === 'list' ? figHTML(k.id, 'side') : '') + `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;

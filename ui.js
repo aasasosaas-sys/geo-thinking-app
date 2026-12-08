@@ -179,6 +179,36 @@ function romaToHira(s) {
 }
 let _yomi = null;
 const loadYomi = () => _yomi || (_yomi = fetch('data/yomi.json').then(r => r.json()).catch(() => ({})));
+// 「もしかして」: 打ち間違いに近い語を探す（文字のずれ＝編集距離で比べる。漢字のままと、よみ・ローマ字の両方で）
+function editDist(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i]; let rowMin = i;
+    for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); rowMin = Math.min(rowMin, cur[j]) }
+    if (rowMin > max) return max + 1; prev = cur;
+  }
+  return prev[b.length];
+}
+// 長い語の一部に打ち間違えた場合も拾う（同じくらいの長さの部分と比べる）
+function partDist(q, t, max) {
+  if (t.length <= q.length + 1) return editDist(q, t, max);
+  let best = max + 1;
+  for (let L = Math.max(1, q.length - 1); L <= q.length + 1; L++) for (let i = 0; i + L <= t.length; i++) { const d = editDist(q, t.substr(i, L), max); if (d < best) { best = d; if (!d) return 0 } }
+  return best;
+}
+function didYouMean(raw, terms) {
+  if (!terms) return [];
+  const q = normQ(raw), qh = longV(toHira(romaToHira(q)));
+  if (q.length < 2) return [];
+  const max = Math.max(1, Math.ceil(Math.max(q.length, qh.length) / 3));
+  const out = [];
+  for (const [t, h] of Object.entries(terms)) {
+    const d = Math.min(partDist(q, normQ(t), max), partDist(qh, longV(toHira(h)), max));
+    if (d <= max) { const nt = normQ(t), share = [...new Set(q)].filter(c => nt.includes(c)).length / new Set(q).size; out.push([t, d + (t.length > q.length + 3 ? 0.5 : 0) - share * 1.2]) }
+  }
+  return out.sort((a, b) => a[1] - b[1] || a[0].length - b[0].length).slice(0, 6).map(x => x[0]);
+}
 const SUGGEST = ['季節風', '扇状地', 'プレート', 'エルニーニョ', '酪農', '首位都市', '人口ピラミッド', 'フェーン', '等高線', 'ASEAN', '石油', 'ヒンドゥー教'];
 function search(q0) {
   const q = q0 || '';
@@ -186,7 +216,7 @@ function search(q0) {
     <div class="sbox">${ic('search')}<input type="search" id="sq" placeholder="知識・思考の型・図・過去問をまとめて検索（例: 季節風）" value="${esc(q)}" autocomplete="off"></div>
     <div id="sres"></div>`;
   const inp = document.getElementById('sq'), box = document.getElementById('sres');
-  let Y0 = null; loadYomi().then(y => { Y0 = y; if (document.contains(inp) && inp.value.trim()) run() });
+  let Y0 = null, TERMS = null; loadYomi().then(y => { Y0 = y.items || y; TERMS = y.terms || {}; if (document.contains(inp) && inp.value.trim()) run() });
   const run = () => {
     const raw = inp.value.trim(); history.replaceState(null, '', '#search/' + encodeURIComponent(raw));
     const ws = raw.split(/[\s　]+/).filter(Boolean), nws = ws.map(normQ);
@@ -230,7 +260,7 @@ function search(q0) {
       ${G.filter(g => g[2].length && (!search.f || search.f === 'all' || search.f === g[0])).map(([k, name, items, row]) => {
         const lim = search.f === k ? 200 : 6;
         return `<div class="sgrp"><div class="sec-h"><h2>${name}</h2>${items.length > lim ? `<a class="more" onclick="search.f='${k}';sqRun()">すべて ${items.length}件 ${ic('chev')}</a>` : ''}</div>${items.slice(0, lim).map(row).join('')}</div>`;
-      }).join('') || '<p class="sub">見つかりませんでした。言葉を短くするか、別の言い方で試してください。</p>'}
+      }).join('') || (() => { const sg = didYouMean(raw, TERMS); return sg.length ? `<div class="dym">もしかして： ${sg.map(t => `<span class="chip dym-c" onclick="sqSet('${esc(t)}')">${esc(t)}</span>`).join('')}</div>` : '<p class="sub">見つかりませんでした。言葉を短くするか、別の言い方で試してください。</p>' })()}
       ${!D._ready ? '<p class="sub">○×・過去問はデータを読み込み中です。少し待つと出てきます。</p>' : ''}`;
   };
   // 打ち終えて0.5秒たってから検索（1文字ごとには動かさない。日本語変換中も待つ）
