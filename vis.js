@@ -66,7 +66,10 @@ function vScenes(L) {
 function vSceneHTML(sc, i, n, all) {
   const tb = sc.table && vItem(sc.table.item);
   const steps = (all || [sc]).slice(0, i + 1).map((s, j) => j === i || !all ? `<li class="on"><span class="vn">${i + 1}/${n}</span>${emph(s.say, s.lid)}</li>` : `<li class="past"><span class="vn">${j + 1}</span>${emph(s.say, s.lid)}</li>`);
-  return `<div class="vwrap"><div class="vfig ${sc.map && tb ? 'both' : ''}">
+  // 地図と表の両方があるとき: 左に地図を大きく、右に表と説明を縦に並べる（3列に詰め込まない）
+  if (sc.map && tb) return `<div class="vwrap both"><div class="vfig"><div class="vmap"><svg viewBox="0 0 960 500" class="map"></svg></div></div>
+    <div class="vside"><div class="vtab"></div><ol class="vsteps">${steps.join('')}</ol></div></div>`;
+  return `<div class="vwrap"><div class="vfig">
     ${sc.map ? `<div class="vmap"><svg viewBox="0 0 960 500" class="map"></svg></div>` : ''}
     ${tb ? `<div class="vtab"></div>` : ''}
   </div><ol class="vsteps">${steps.join('')}</ol></div>`;

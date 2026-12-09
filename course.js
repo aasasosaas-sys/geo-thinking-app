@@ -2,12 +2,21 @@
 // 地形完璧コースなどを、深さ（基礎・標準・完璧）と内容（カード・模式図・図解・導出ラボ・思考の型・品目ガイド）を選んで順番に進める。
 // 進み具合は「花丸」（done.js）と連動。コースをつないで自分だけのマイコースも作れる。
 const CT = { card: ['card', 'カード', 3], diag: ['diag', '模式図', 2], vis: ['vis', '図解', 3], lab: ['lab', '導出ラボ', 8], tp: ['type', '思考の型', 4], guide: ['stat', '品目ガイド', 4] };
-const LV = [['basic', '基礎', '最低限ここだけ（重要度Aの中心）'], ['std', '標準', '共通テストで安定して取れる'], ['adv', '完璧', '細かい事例・思考の型まで全部']];
-const LV_INC = { basic: ['basic'], std: ['basic', 'std'], adv: ['basic', 'std', 'adv'] };
+// 目標点ごとに、どの教材をやるかをあらかじめ決めておく
+//  教材の目標: 基礎(basic)=6割、標準(std)=7割、発展(adv)=8割、ただし重要度Cのカードは9割以上
+//  内容: 6割=カード・模式図・導出ラボ／7割=＋図解・品目ガイド／8割=＋思考の型／9割=全部
+const GOALS = [
+  [6, '6割', '頻出の仕組みと基本事項だけ。まず全体を1周', ['card', 'diag', 'lab']],
+  [7, '7割', '頻出事項＋統計・地図の読み取り', ['card', 'diag', 'lab', 'vis', 'guide']],
+  [8, '8割', '事例・例外まで。思考の型で初見問題に強く', ['card', 'diag', 'lab', 'vis', 'guide', 'tp']],
+  [9, '9割以上', '重要度Cの細かい知識まで全部', ['card', 'diag', 'lab', 'vis', 'guide', 'tp']],
+];
+const itGoal = it => it.lv === 'basic' ? 6 : it.lv === 'std' ? 7 : (it.t === 'card' && (D.kn[it.id] || {}).pri === 'C') ? 9 : 8;
+const goalTypes = g => Object.fromEntries(Object.keys(CT).map(t => [t, GOALS.find(x => x[0] === g)[3].includes(t)]));
 const myCourses = () => store.get('mycourses', []);
 const allCourses = () => [...(D.courses || []), ...myCourses()];
 const findCourse = key => allCourses().find(c => c.key === key);
-const ccfg = key => ({ lv: 'std', types: { card: true, diag: true, vis: true, lab: true, tp: true, guide: true }, ...(store.get('ccfg', {})[key] || {}) });
+const ccfg = key => { const c = store.get('ccfg', {})[key] || {}; const goal = c.goal || ({ basic: 6, std: 7, adv: 9 })[c.lv] || 7; return { goal, types: c.types || goalTypes(goal) } };
 const setCcfg = (key, v) => { const a = store.get('ccfg', {}); a[key] = { ...ccfg(key), ...v }; store.set('ccfg', a) };
 // マイコースは、つないだコースの単元を順に並べる（同じ教材は1回だけ）
 function courseUnits(c) {
@@ -18,8 +27,7 @@ function courseUnits(c) {
   return out;
 }
 function courseFlat(c, cf) {
-  const inc = LV_INC[cf.lv];
-  return courseUnits(c).map(u => ({ ...u, items: u.items.filter(it => inc.includes(it.lv) && cf.types[it.t] !== false) })).filter(u => u.items.length);
+  return courseUnits(c).map(u => ({ ...u, items: u.items.filter(it => itGoal(it) <= cf.goal && cf.types[it.t] !== false) })).filter(u => u.items.length);
 }
 const itDone = it => isDone(it.t === 'tp' ? 'tp' : it.t, it.id);
 const itHash = it => ({ card: 'card/', diag: 'diag/', vis: 'vis/', lab: 'lab/', tp: 'tps/', guide: 'guide/' })[it.t] + encodeURIComponent(it.id);
@@ -45,7 +53,7 @@ function course(arg, arg2) {
   if (c) return courseDetail(c);
   const card = c => { const st = courseStats(c, ccfg(c.key)); return `<div class="ctile${st.n && st.done === st.n ? ' dn-done' : ''}" onclick="go('course/${c.key}')">
     <div class="ct-ring">${ring(st.n ? st.done / st.n : 0, 58, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
-    <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-d">${esc(c.desc || '')}</div><div class="ct-m">${LV.find(l => l[0] === ccfg(c.key).lv)[1]}・${st.done}/${st.n}・残り${fmtMin(st.min)}</div></div>
+    <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-d">${esc(c.desc || '')}</div><div class="ct-m">目標${GOALS.find(g => g[0] === ccfg(c.key).goal)[1]}・${st.done}/${st.n}・残り${fmtMin(st.min)}</div></div>
     ${st.n && st.done === st.n ? `<span class="hm">${HANAMARU}</span>` : ''}</div>` };
   const my = myCourses();
   $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.learn}">${ic('learn')}<h1>コースで学ぶ</h1></div>
@@ -57,15 +65,16 @@ function course(arg, arg2) {
 // ---- コースの中身 ----
 function courseDetail(c) {
   const cf = ccfg(c.key), units = courseFlat(c, cf), st = courseStats(c, cf);
-  const cnt = lv => courseFlat(c, { ...cf, lv }).reduce((s, u) => s + u.items.length, 0);
-  const tCnt = t => courseUnits(c).flatMap(u => u.items).filter(it => LV_INC[cf.lv].includes(it.lv) && it.t === t).length;
+  const cnt = g => courseFlat(c, { goal: g, types: goalTypes(g) }).reduce((s, u) => s + u.items.length, 0);
+  const mins = g => courseFlat(c, { goal: g, types: goalTypes(g) }).flatMap(u => u.items).reduce((s, it) => s + CT[it.t][2], 0);
+  const tCnt = t => courseUnits(c).flatMap(u => u.items).filter(it => itGoal(it) <= cf.goal && it.t === t).length;
   $v.innerHTML = `<button class="back" onclick="go('course')">← コース一覧</button>
     <div class="chead"><div class="ct-ring big">${ring(st.n ? st.done / st.n : 0, 86, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
       <div><h1 style="margin:0">${esc(c.title)}</h1><div class="sub">${esc(c.desc || '')}</div><div class="ct-m">${st.done} / ${st.n} 完了・残り${fmtMin(st.min)}</div></div></div>
     <div class="csets">
-      <div class="sw-t">どこまでやる？（深さ）</div>
-      <div class="lvsel">${LV.map(([k, t, d]) => `<button class="lvb ${cf.lv === k ? 'on' : ''}" onclick="setCcfg('${c.key}',{lv:'${k}'});courseDetail(findCourse('${c.key}'))"><b>${t}</b><span>${d}</span><i>${cnt(k)}項目</i></button>`).join('')}</div>
-      <div class="sw-t">何をやる？（内容）</div>
+      <div class="sw-t">目標は何割？（選ぶと、やる教材が自動で決まります）</div>
+      <div class="lvsel g4">${GOALS.map(([g, t, d]) => `<button class="lvb ${cf.goal === g ? 'on' : ''}" onclick="setCcfg('${c.key}',{goal:${g},types:goalTypes(${g})});courseDetail(findCourse('${c.key}'))"><b>${t}</b><span>${d}</span><i>${cnt(g)}項目・${fmtMin(mins(g))}</i></button>`).join('')}</div>
+      <div class="sw-t">内容（目標に合わせて自動で選ばれています。変えることもできます）</div>
       <div class="segtabs tsel">${Object.entries(CT).map(([t, [icn, name]]) => `<button class="${cf.types[t] !== false ? 'on' : ''}" onclick="setCcfg('${c.key}',{types:{...ccfg('${c.key}').types,${t}:${cf.types[t] === false}}});courseDetail(findCourse('${c.key}'))">${ic(icn)}${name} ${tCnt(t)}</button>`).join('')}</div>
     </div>
     <div class="row" style="margin:16px 0">${st.next ? `<button class="btn big" onclick="courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})">${ic('play')}${st.done ? '続きから' : 'はじめる'}</button>` : `<div class="hmbig">${HANAMARU}<div><b>このコースは完了！</b><div class="sub">深さを上げると、さらに続けられます</div></div></div>`}
