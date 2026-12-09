@@ -444,3 +444,42 @@ html.noemph mark.em{background:none!important;font-weight:inherit}html.noemph .e
 .hmbig{display:flex;align-items:center;gap:14px;background:color-mix(in srgb,#e23b3b 7%,var(--card));border:1.5px solid #e23b3b55;border-radius:16px;padding:12px 16px}
 .hmbig>.hmsvg{width:64px;height:64px;flex:none;animation:pop .4s}
 .hmbig .btn{margin-left:auto}
+
+/* コース */
+.clist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.clist.small{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.ctile{position:relative;display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;cursor:pointer}
+.ctile:hover{border-color:var(--acc2)}.ctile.sm{padding:10px 14px}
+.ctile .btn{margin-left:auto;flex:none}
+.ct-ring{position:relative;flex:none;display:flex}.ct-ring span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
+.ct-ring.big span{font-size:19px}
+.ct-b{min-width:0;flex:1}.ct-t{font-weight:800;font-size:17px}.ct-d{font-size:13px;color:var(--sub);line-height:1.5}.ct-m{font-size:12.5px;color:var(--acc2);font-weight:700;margin-top:3px}
+.chead{display:flex;align-items:center;gap:16px;margin:8px 0 14px}
+.csets{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
+.csets .sw-t{font-weight:700;font-size:14px;margin:8px 0 6px;color:var(--sub)}
+.lvsel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lvb{font:inherit;text-align:left;display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.lvb b{font-size:17px}.lvb span{font-size:12px;color:var(--sub);line-height:1.4}.lvb i{font-style:normal;font-size:12px;font-weight:700;color:var(--acc2)}
+.lvb.on{border-color:var(--acc2);background:color-mix(in srgb,var(--acc2) 12%,var(--card))}
+.tsel button{display:inline-flex;align-items:center;gap:5px}.tsel .ico{width:16px;height:16px}
+.units{display:flex;flex-direction:column;gap:8px}
+.unit{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 14px}
+.unit summary{display:flex;align-items:center;gap:10px;padding:10px 0;cursor:pointer;list-style:none}.unit summary::-webkit-details-marker{display:none}
+.u-no{width:28px;height:28px;border-radius:50%;background:var(--chip);color:var(--acc);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;flex:none}
+.u-t{font-weight:700;flex:1}.u-p{font-size:13px;color:var(--sub)}.u-hm .hmsvg{width:30px;height:30px}
+.u-g{font-size:13.5px;color:var(--sub);margin:-4px 0 6px 38px}
+.uitem{display:flex;align-items:center;gap:8px;padding:8px 6px 8px 38px;border-top:1px dashed var(--line);cursor:pointer}
+.uitem:hover{background:var(--chip)}
+.ui-ic{color:var(--acc);display:flex}.ui-ic .ico{width:18px;height:18px}
+.ui-k{font-size:11.5px;font-weight:700;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:0 6px;flex:none}
+.ui-t{flex:1;font-size:15px}.uitem.is-done .ui-t{color:var(--sub)}
+.ui-hm .hmsvg{width:26px;height:26px}
+.mcsel{display:flex;flex-direction:column;gap:6px}.mcrow{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px}.mcrow span:nth-child(2){flex:1;font-weight:700}
+.btn.sm{padding:4px 10px;font-size:13px}
+#cbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 6px 6px 14px;box-shadow:0 4px 14px #0004;font-size:14px;font-weight:700;max-width:94vw}
+#cbar .cb-t{display:flex;align-items:center;gap:6px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#cbar .ico{width:16px;height:16px}
+#cbar button{font:inherit;border:0;border-radius:999px;padding:7px 14px;background:var(--acc2);color:#fff;cursor:pointer;white-space:nowrap}
+#cbar .cb-x{background:transparent;color:var(--bg);padding:7px 10px}
+body.focus #cbar{bottom:calc(76px + env(safe-area-inset-bottom))}
+@media (min-width:1000px){#cbar{bottom:20px;left:calc(50% + 110px)}body.focus #cbar{left:50%;bottom:84px}}
+@media (max-width:600px){.lvsel{grid-template-columns:1fr}.clist{grid-template-columns:1fr}}

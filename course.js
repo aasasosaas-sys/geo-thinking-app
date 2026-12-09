@@ -1,0 +1,152 @@
+// コース（#course, #course/<key>, #course/new, #course/edit/<key>）
+// 地形完璧コースなどを、深さ（基礎・標準・完璧）と内容（カード・模式図・図解・導出ラボ・思考の型・品目ガイド）を選んで順番に進める。
+// 進み具合は「花丸」（done.js）と連動。コースをつないで自分だけのマイコースも作れる。
+const CT = { card: ['card', 'カード', 3], diag: ['diag', '模式図', 2], vis: ['vis', '図解', 3], lab: ['lab', '導出ラボ', 8], tp: ['type', '思考の型', 4], guide: ['stat', '品目ガイド', 4] };
+const LV = [['basic', '基礎', '最低限ここだけ（重要度Aの中心）'], ['std', '標準', '共通テストで安定して取れる'], ['adv', '完璧', '細かい事例・思考の型まで全部']];
+const LV_INC = { basic: ['basic'], std: ['basic', 'std'], adv: ['basic', 'std', 'adv'] };
+const myCourses = () => store.get('mycourses', []);
+const allCourses = () => [...(D.courses || []), ...myCourses()];
+const findCourse = key => allCourses().find(c => c.key === key);
+const ccfg = key => ({ lv: 'std', types: { card: true, diag: true, vis: true, lab: true, tp: true, guide: true }, ...(store.get('ccfg', {})[key] || {}) });
+const setCcfg = (key, v) => { const a = store.get('ccfg', {}); a[key] = { ...ccfg(key), ...v }; store.set('ccfg', a) };
+// マイコースは、つないだコースの単元を順に並べる（同じ教材は1回だけ）
+function courseUnits(c) {
+  if (!c.parts) return c.units;
+  const seen = new Set(), out = [];
+  c.parts.forEach(k => { const p = (D.courses || []).find(x => x.key === k); if (!p) return;
+    p.units.forEach(u => { const items = u.items.filter(it => { const id = it.t + ':' + it.id; if (seen.has(id)) return false; seen.add(id); return true }); if (items.length) out.push({ ...u, title: `${p.title.replace(/コース$/, '')}｜${u.title}` }) }) });
+  return out;
+}
+function courseFlat(c, cf) {
+  const inc = LV_INC[cf.lv];
+  return courseUnits(c).map(u => ({ ...u, items: u.items.filter(it => inc.includes(it.lv) && cf.types[it.t] !== false) })).filter(u => u.items.length);
+}
+const itDone = it => isDone(it.t === 'tp' ? 'tp' : it.t, it.id);
+const itHash = it => ({ card: 'card/', diag: 'diag/', vis: 'vis/', lab: 'lab/', tp: 'tps/', guide: 'guide/' })[it.t] + encodeURIComponent(it.id);
+function itTitle(it) {
+  if (it.t === 'card') return (D.kn[it.id] || {}).name || it.id;
+  if (it.t === 'diag') return ((D.diagrams || []).find(x => x.id === it.id) || {}).title || it.id;
+  if (it.t === 'vis') return ((D.visual || []).find(x => x.id === it.id) || {}).title || '図解';
+  if (it.t === 'tp') return (D.tp[it.id] || {}).name || it.id;
+  if (it.t === 'lab') return ((typeof LAB_LIST !== 'undefined' && LAB_LIST.find(x => x.key === it.id)) || {}).t || it.id;
+  return it.id;
+}
+const fmtMin = m => m >= 60 ? `約${Math.floor(m / 60)}時間${m % 60 ? m % 60 + '分' : ''}` : `約${m}分`;
+function courseStats(c, cf) {
+  const its = courseFlat(c, cf).flatMap(u => u.items);
+  const left = its.filter(it => !itDone(it));
+  return { n: its.length, done: its.length - left.length, min: left.reduce((s, it) => s + CT[it.t][2], 0), next: left[0] };
+}
+// ---- 一覧 ----
+function course(arg, arg2) {
+  if (arg === 'new') return courseEdit(null);
+  if (arg === 'edit') return courseEdit(arg2);
+  const c = arg && findCourse(arg);
+  if (c) return courseDetail(c);
+  const card = c => { const st = courseStats(c, ccfg(c.key)); return `<div class="ctile${st.n && st.done === st.n ? ' dn-done' : ''}" onclick="go('course/${c.key}')">
+    <div class="ct-ring">${ring(st.n ? st.done / st.n : 0, 58, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
+    <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-d">${esc(c.desc || '')}</div><div class="ct-m">${LV.find(l => l[0] === ccfg(c.key).lv)[1]}・${st.done}/${st.n}・残り${fmtMin(st.min)}</div></div>
+    ${st.n && st.done === st.n ? `<span class="hm">${HANAMARU}</span>` : ''}</div>` };
+  const my = myCourses();
+  $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.learn}">${ic('learn')}<h1>コースで学ぶ</h1></div>
+    <p class="sub">何をやればいいか迷ったら、コースを選んで上から順に。深さ（基礎・標準・完璧）と内容はコースごとに選べます。</p>
+    <div class="sec-h"><h2>マイコース</h2><a class="more" onclick="go('course/new')">＋ 新しく作る</a></div>
+    ${my.length ? `<div class="clist">${my.map(card).join('')}</div>` : `<p class="sub">コースをいくつかつないで、自分だけのコースを作れます（例：地形完璧＋気候完璧＋災害）。</p>`}
+    <div class="sec-h"><h2>コース</h2></div><div class="clist">${(D.courses || []).map(card).join('')}</div>`;
+}
+// ---- コースの中身 ----
+function courseDetail(c) {
+  const cf = ccfg(c.key), units = courseFlat(c, cf), st = courseStats(c, cf);
+  const cnt = lv => courseFlat(c, { ...cf, lv }).reduce((s, u) => s + u.items.length, 0);
+  const tCnt = t => courseUnits(c).flatMap(u => u.items).filter(it => LV_INC[cf.lv].includes(it.lv) && it.t === t).length;
+  $v.innerHTML = `<button class="back" onclick="go('course')">← コース一覧</button>
+    <div class="chead"><div class="ct-ring big">${ring(st.n ? st.done / st.n : 0, 86, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
+      <div><h1 style="margin:0">${esc(c.title)}</h1><div class="sub">${esc(c.desc || '')}</div><div class="ct-m">${st.done} / ${st.n} 完了・残り${fmtMin(st.min)}</div></div></div>
+    <div class="csets">
+      <div class="sw-t">どこまでやる？（深さ）</div>
+      <div class="lvsel">${LV.map(([k, t, d]) => `<button class="lvb ${cf.lv === k ? 'on' : ''}" onclick="setCcfg('${c.key}',{lv:'${k}'});courseDetail(findCourse('${c.key}'))"><b>${t}</b><span>${d}</span><i>${cnt(k)}項目</i></button>`).join('')}</div>
+      <div class="sw-t">何をやる？（内容）</div>
+      <div class="segtabs tsel">${Object.entries(CT).map(([t, [icn, name]]) => `<button class="${cf.types[t] !== false ? 'on' : ''}" onclick="setCcfg('${c.key}',{types:{...ccfg('${c.key}').types,${t}:${cf.types[t] === false}}});courseDetail(findCourse('${c.key}'))">${ic(icn)}${name} ${tCnt(t)}</button>`).join('')}</div>
+    </div>
+    <div class="row" style="margin:16px 0">${st.next ? `<button class="btn big" onclick="courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})">${ic('play')}${st.done ? '続きから' : 'はじめる'}</button>` : `<div class="hmbig">${HANAMARU}<div><b>このコースは完了！</b><div class="sub">深さを上げると、さらに続けられます</div></div></div>`}
+      ${c.parts ? `<button class="btn ghost" onclick="go('course/edit/${c.key}')">マイコースを編集</button>` : ''}</div>
+    <div class="units">${units.map((u, ui) => { const d = u.items.filter(itDone).length; return `<details class="unit" ${d < u.items.length && ui === units.findIndex(x => x.items.some(it => !itDone(it))) ? 'open' : ''}>
+      <summary><span class="u-no">${ui + 1}</span><span class="u-t">${esc(u.title)}</span><span class="u-p">${d}/${u.items.length}</span>${d === u.items.length ? `<span class="u-hm">${HANAMARU}</span>` : ''}</summary>
+      ${u.goal ? `<div class="u-g">${esc(u.goal)}</div>` : ''}
+      ${u.items.map(it => `<div class="uitem ${itDone(it) ? 'is-done' : ''}" onclick="courseGo('${c.key}', ${JSON.stringify(it).replace(/"/g, '&quot;')})"><span class="ui-ic">${ic(CT[it.t][0])}</span><span class="ui-k">${CT[it.t][1]}</span><span class="ui-t">${esc(itTitle(it))}</span>${itDone(it) ? `<span class="ui-hm">${HANAMARU}</span>` : ''}</div>`).join('')}
+    </details>` }).join('')}</div>`;
+}
+// コースの教材を開く（コース中であることを覚えておき、画面上に「次へ」を出す）
+function courseGo(key, it) { sessionStorage.setItem('geo:course', key); go(itHash(it)) }
+function courseNextItem(key, curHash) {
+  const c = findCourse(key); if (!c) return null;
+  const its = courseFlat(c, ccfg(key)).flatMap(u => u.items); const i = its.findIndex(it => itHash(it) === curHash);
+  return its.slice(i + 1).find(it => !itDone(it)) || its.find(it => !itDone(it) && itHash(it) !== curHash) || null;
+}
+function courseBar() {
+  let bar = document.getElementById('cbar');
+  const key = sessionStorage.getItem('geo:course'), c = key && findCourse(key);
+  const h = location.hash.slice(1);
+  const first = h.split('/')[0];
+  if (!c || ['', 'course', 'home', 'search', 'learn', 'practice', 'maps', 'review', 'settings', 'stats', 'cards', 'types'].includes(first) || !h.includes('/')) { if (bar) bar.remove(); return }
+  const st = courseStats(c, ccfg(key));
+  if (!bar) { bar = document.createElement('div'); bar.id = 'cbar'; document.body.appendChild(bar) }
+  bar.innerHTML = `<span class="cb-t" onclick="go('course/${key}')">${ic('learn')}${esc(c.title.replace(/コース$/, ''))} ${st.done}/${st.n}</span><button onclick="cbNext()">次へ ▶</button><button class="cb-x" onclick="sessionStorage.removeItem('geo:course');courseBar()">×</button>`;
+}
+function cbNext() { const key = sessionStorage.getItem('geo:course'); const nx = courseNextItem(key, location.hash.slice(1)); if (nx) go(itHash(nx)); else go('course/' + key) }
+window.addEventListener('hashchange', () => setTimeout(courseBar, 50));
+// ---- マイコースを作る・編集する ----
+function courseEdit(key) {
+  const cur = key ? myCourses().find(c => c.key === key) : null;
+  const sel = cur ? [...cur.parts] : [];
+  const draw = () => {
+    $v.innerHTML = `<button class="back" onclick="go('course')">← コース一覧</button><h1>${cur ? 'マイコースを編集' : 'マイコースを作る'}</h1>
+      <label class="fl">コースの名前<input id="mcname" value="${esc(cur ? cur.title : '')}" placeholder="例：自然地理まとめコース"></label>
+      <div class="sw-t">つなげる順番</div>
+      <div class="mcsel">${sel.length ? sel.map((k, i) => `<div class="mcrow"><span class="u-no">${i + 1}</span><span>${esc((D.courses.find(c => c.key === k) || {}).title || k)}</span>
+        <button class="btn ghost sm" onclick="mcMove(${i},-1)" ${i ? '' : 'disabled'}>↑</button><button class="btn ghost sm" onclick="mcMove(${i},1)" ${i < sel.length - 1 ? '' : 'disabled'}>↓</button><button class="btn ghost sm" onclick="mcDel(${i})">外す</button></div>`).join('') : '<p class="sub">下からコースを選んでください</p>'}</div>
+      <div class="sw-t">コースを足す</div>
+      <div class="clist small">${D.courses.filter(c => !sel.includes(c.key)).map(c => `<div class="ctile sm" onclick="mcAdd('${c.key}')"><div class="ct-b"><div class="ct-t">＋ ${esc(c.title)}</div><div class="ct-d">${esc(c.desc)}</div></div></div>`).join('')}</div>
+      <div class="row" style="margin-top:16px"><button class="btn big" onclick="mcSave()" ${sel.length ? '' : 'disabled'}>保存する</button>${cur ? `<button class="btn ghost danger" onclick="mcRemove()">このマイコースを消す</button>` : ''}</div>`;
+  };
+  window.mcAdd = k => { sel.push(k); draw() }; window.mcDel = i => { sel.splice(i, 1); draw() };
+  window.mcMove = (i, d) => { const t = sel[i]; sel[i] = sel[i + d]; sel[i + d] = t; draw() };
+  window.mcSave = () => {
+    const name = document.getElementById('mcname').value.trim() || sel.map(k => D.courses.find(c => c.key === k).title.replace(/コース$/, '')).join('＋');
+    const list = myCourses(); const k = cur ? cur.key : 'my' + Date.now().toString(36);
+    const obj = { key: k, title: name, desc: sel.map(k => D.courses.find(c => c.key === k).title.replace(/コース$/, '')).join(' → '), parts: [...sel] };
+    const i = list.findIndex(c => c.key === k); if (i >= 0) list[i] = obj; else list.push(obj);
+    store.set('mycourses', list); go('course/' + k);
+  };
+  window.mcRemove = () => { const b = document.querySelector('.danger'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'もう一度押すと消します'; return } store.set('mycourses', myCourses().filter(c => c.key !== key)); go('course') };
+  draw();
+}
+// ---- 入口: 学ぶタブの先頭・ホーム・ルート ----
+(function () {
+  HUBS.learn.items.unshift(['course', 'コースで学ぶ', '地形完璧コースなど。深さを選んで上から順に']);
+  HUB_META.course = ['learn', () => `${(D.courses || []).length}コース`];
+  VIEW_HUB.course = 'learn';
+  const _r = route;
+  route = function () {
+    const p = location.hash.slice(1).split('/');
+    if (p[0] === 'course') { const run = () => withTab('learn', () => course(p[1] && decodeURIComponent(p[1]), p[2] && decodeURIComponent(p[2])));
+      if (D._ready) return run(); $v.innerHTML = '<div class="loading"><div class="spin"></div><div>読み込み中…</div></div>'; return D._rest.then(run) }
+    _r();
+  };
+  window.removeEventListener('hashchange', _r); window.addEventListener('hashchange', route);
+  // ホームに「続きのコース」を出す
+  const _home = home;
+  home = function () {
+    _home();
+    const key = store.get('lastcourse', null) || (myCourses()[0] || {}).key;
+    const c = key && findCourse(key);
+    const box = document.createElement('div');
+    if (c) { const st = courseStats(c, ccfg(c.key)); box.innerHTML = `<div class="sec-h"><h2>コース</h2><a class="more" onclick="go('course')">ほかのコース ${ic('chev')}</a></div>
+      <div class="ctile" onclick="${st.next ? `courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})` : `go('course/${c.key}')`}"><div class="ct-ring">${ring(st.n ? st.done / st.n : 0, 58, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
+      <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-m">${st.done}/${st.n}・次：${st.next ? esc(itTitle(st.next)) : '完了'}</div></div><button class="btn" onclick="event.stopPropagation();${st.next ? `courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})` : `go('course/${c.key}')`}">続きから</button></div>` }
+    else box.innerHTML = `<div class="sec-h"><h2>コース</h2></div><div class="ctile" onclick="go('course')"><div class="ct-b"><div class="ct-t">何をやればいいか迷ったら、コースを選ぼう</div><div class="ct-d">地形完璧・気候完璧・農業・工業・地誌など。深さも選べる</div></div><button class="btn">コースを選ぶ</button></div>`;
+    const menu = $v.querySelector('.tiles4'); if (menu) menu.parentNode.insertBefore(box, menu.previousElementSibling); else $v.appendChild(box);
+  };
+  // 開いたコースを「最後のコース」として覚える
+  const _cd = courseDetail; courseDetail = c => { store.set('lastcourse', c.key); _cd(c) };
+})();
