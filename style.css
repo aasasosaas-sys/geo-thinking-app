@@ -483,3 +483,11 @@ html.noemph mark.em{background:none!important;font-weight:inherit}html.noemph .e
 body.focus #cbar{bottom:calc(76px + env(safe-area-inset-bottom))}
 @media (min-width:1000px){#cbar{bottom:20px;left:calc(50% + 110px)}body.focus #cbar{left:50%;bottom:84px}}
 @media (max-width:600px){.lvsel{grid-template-columns:1fr}.clist{grid-template-columns:1fr}}
+
+/* コースのバー: 学習中（スライドの途中）は隠し、最後のスライドでだけ出す。小さめに */
+#cbar{font-size:13px;padding:4px 4px 4px 12px;gap:6px}
+#cbar .cb-n{max-width:28vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:bottom}
+#cbar button{padding:6px 12px}
+body.focus:not(.atend) #cbar{display:none}
+body.focus #cbar{bottom:auto;top:calc(10px + env(safe-area-inset-top))}
+@media (min-width:1000px){body.focus #cbar{left:50%;top:12px;bottom:auto}}

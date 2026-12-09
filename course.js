@@ -91,10 +91,15 @@ function courseBar() {
   if (!c || ['', 'course', 'home', 'search', 'learn', 'practice', 'maps', 'review', 'settings', 'stats', 'cards', 'types'].includes(first) || !h.includes('/')) { if (bar) bar.remove(); return }
   const st = courseStats(c, ccfg(key));
   if (!bar) { bar = document.createElement('div'); bar.id = 'cbar'; document.body.appendChild(bar) }
-  bar.innerHTML = `<span class="cb-t" onclick="go('course/${key}')">${ic('learn')}${esc(c.title.replace(/コース$/, ''))} ${st.done}/${st.n}</span><button onclick="cbNext()">次へ ▶</button><button class="cb-x" onclick="sessionStorage.removeItem('geo:course');courseBar()">×</button>`;
+  bar.innerHTML = `<span class="cb-t" onclick="go('course/${key}')">${ic('learn')}<span class="cb-n">${esc(c.title.replace(/コース$/, ''))}</span> ${st.done}/${st.n}</span><button onclick="cbNext()">コースの次へ ▶</button><button class="cb-x" onclick="sessionStorage.removeItem('geo:course');courseBar()">×</button>`;
 }
 function cbNext() { const key = sessionStorage.getItem('geo:course'); const nx = courseNextItem(key, location.hash.slice(1)); if (nx) go(itHash(nx)); else go('course/' + key) }
 window.addEventListener('hashchange', () => setTimeout(courseBar, 50));
+// スライドの途中ではバーを出さない（最後のスライドに来たら「次へ」を出す）
+new MutationObserver(() => {
+  const dots = $v.querySelector('.sl-dots'); const atEnd = !dots || !!dots.querySelector('i:last-child.on');
+  document.body.classList.toggle('atend', atEnd);
+}).observe($v, { childList: true, subtree: true });
 // ---- マイコースを作る・編集する ----
 function courseEdit(key) {
   const cur = key ? myCourses().find(c => c.key === key) : null;
