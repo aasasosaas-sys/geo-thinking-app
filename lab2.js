@@ -182,7 +182,7 @@ lab = function (key) {
   };
   const first = s => s.kind === 'diag' ? 1 : 0;
   window.labPick = i => { const s = S[st.i]; if (s.pick != null) return; s.pick = i; if (i === s.q[2]) score++; if (window.markDone) markDone('lab'); draw() };
-  window.labNext = () => { const s = S[st.i]; if (s.kind === 'quiz' && s.pick == null) return; if (s.kind !== 'quiz' && st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } draw() };
+  window.labNext = () => { const s = S[st.i]; if (s.kind === 'quiz' && s.pick == null) return; if (s.kind !== 'quiz' && st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
   window.labPrev = () => { if (st.r > first(S[st.i]) && S[st.i].kind === 'diag') st.r--; else if (st.i > 0) { st.i--; st.r = S[st.i].kind === 'diag' ? S[st.i].items.length : 0 } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a,.noadv')) return; (e.clientX < innerWidth * 0.25 ? labPrev : labNext)() };
   let sx = null; el.ontouchstart = e => { sx = e.target.closest('.noadv') ? null : e.touches[0].clientX };

@@ -201,7 +201,7 @@ function vis(id) {
     if (p >= SC.length) { setDone('vis', L.id); body.innerHTML = vEndHTML(L); return }
     body.innerHTML = vSceneHTML(SC[p], p, SC.length, SC); vRender(body, SC[p]);
   };
-  window.vNext = () => { if (p < SC.length) { p++; draw() } };
+  window.vNext = () => { if (p < SC.length) { p++; draw() } else if (window.courseAtEnd) courseAtEnd() };
   window.vPrev = () => { if (p > -1) { p--; draw() } };
   const el = document.getElementById('vslide');
   el.onclick = e => { if (e.target.closest('.chip,button,a,select')) return; (e.clientX < innerWidth * 0.2 ? vPrev : vNext)() };

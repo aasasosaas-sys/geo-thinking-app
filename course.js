@@ -102,6 +102,8 @@ function courseBar() {
   if (!bar) { bar = document.createElement('div'); bar.id = 'cbar'; document.body.appendChild(bar) }
   bar.innerHTML = `<span class="cb-t" onclick="go('course/${key}')">${ic('learn')}<span class="cb-n">${esc(c.title.replace(/コース$/, ''))}</span> ${st.done}/${st.n}</span><button onclick="cbNext()">コースの次へ ▶</button><button class="cb-x" onclick="sessionStorage.removeItem('geo:course');courseBar()">×</button>`;
 }
+// コース中に教材の最後でもう一度「次へ」したら、そのままコースの次の教材へ
+function courseAtEnd() { if (!sessionStorage.getItem('geo:course')) return false; cbNext(); return true }
 function cbNext() { const key = sessionStorage.getItem('geo:course'); const nx = courseNextItem(key, location.hash.slice(1)); if (nx) go(itHash(nx)); else go('course/' + key) }
 window.addEventListener('hashchange', () => setTimeout(courseBar, 50));
 // スライドの途中ではバーを出さない（最後のスライドに来たら「次へ」を出す）

@@ -43,7 +43,7 @@ function diag(id) {
     }
     body.innerHTML = dgHTML(L, p); dgRender(body, p);
   };
-  window.dNext = () => { if (p < n) { p++; draw() } };
+  window.dNext = () => { if (p < n) { p++; draw() } else if (window.courseAtEnd) courseAtEnd() };
   window.dPrev = () => { if (p > -1) { p--; draw() } };
   const el = document.getElementById('dslide');
   el.onclick = e => { if (e.target.closest('.chip,button,a,select')) return; (e.clientX < innerWidth * 0.2 ? dPrev : dNext)() };

@@ -69,7 +69,7 @@ function tpSlides(id) {
     if (s.kind === 'diag' && st.r) dgRender(el.querySelector('.sl-body'), st.r - 1);
   };
   const first = s => s.kind === 'q' ? 0 : s.kind === 'end' ? 0 : 1;
-  window.tpNext = () => { const s = S[st.i]; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } draw() };
+  window.tpNext = () => { const s = S[st.i]; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
   window.tpPrev = () => { if (st.r > first(S[st.i])) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a')) return; (e.clientX < innerWidth * 0.25 ? tpPrev : tpNext)() };
   let sx = null; el.ontouchstart = e => sx = e.touches[0].clientX;
