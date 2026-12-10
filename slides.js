@@ -7,8 +7,10 @@ function cardSlides(k) {
   const exc = [...nonEmpty(k.exceptions), ...nonEmpty(k.counter)], cond = nonEmpty(k.cond);
   const S = [], C = typeof cfg === 'function' ? cfg().slide : {}, on = k => C[k] !== false;
   S.push({ kind: 'q', title: '説明できる？', items: [k.summary + (k.detail && k.detail !== k.summary ? `\n\n${k.detail}` : '')], q: k.name });
-  (typeof dgFor === 'function' && on('diag') ? dgFor(k.id) : []).slice(0, 1).forEach(L => dgSvg(L.id) && S.push({ kind: 'diag', title: '図で考える：' + L.title, items: L.steps, L }));
-  (typeof visFor === 'function' && on('vis') ? visFor(k.id) : []).slice(0, 1).forEach(L => S.push({ kind: 'vis', title: '図解：' + L.title, items: vScenes(L) }));
+  // コース中は、前の教材ですでに見た図をもう一度出さない
+  const inCourse = !!sessionStorage.getItem('geo:course');
+  (typeof dgFor === 'function' && on('diag') ? dgFor(k.id).filter(L => !(inCourse && isDone('diag', L.id))) : []).slice(0, 1).forEach(L => dgSvg(L.id) && S.push({ kind: 'diag', title: '図で考える：' + L.title, items: L.steps, L }));
+  (typeof visFor === 'function' && on('vis') ? visFor(k.id).filter(L => !(inCourse && isDone('vis', L.id))) : []).slice(0, 1).forEach(L => S.push({ kind: 'vis', title: '図解：' + L.title, items: vScenes(L) }));
   if (causes.length && on('causes')) S.push({ kind: 'causes', title: 'なぜ？ ― 要因', note: causes.length > 1 ? '要因は並んで働く（1つだけで決まるわけではない）' : '', items: causes });
   if (steps.length && on('process')) S.push({ kind: 'process', title: 'どう進む？ ― 過程', items: steps });
   if (results.length && on('results')) S.push({ kind: 'results', title: 'その結果', items: results });
@@ -40,7 +42,8 @@ function cardSlides(k) {
     else if (s.kind === 'process') body = `<div class="sl-flow">${shown.map((c, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-arrow">↓</div><div class="sl-box ghostbox">？</div>' : ''}</div>`;
     else if (s.kind === 'results') body = `<div class="sl-from">${esc(k.name)} から…</div><div class="sl-causes">${shown.map(c => `<div class="sl-box result">${emph(c, k.id)}</div>`).join('')}${Array(s.items.length - shown.length).fill('<div class="sl-box ghostbox">？</div>').join('')}</div>`;
     else if (s.kind === 'list' || s.kind === 'limits') body = (s.kind === 'list' && on('photo') ? figHTML(k.id, 'side') : '') + `<div class="sl-flow">${shown.map(c => `<div class="sl-box ${s.kind === 'limits' && c.startsWith('例外') ? 'warn' : 'step'}">${emph(c, k.id)}</div>`).join('')}${st.r < s.items.length ? '<div class="sl-box ghostbox">タップで次</div>' : ''}</div>`;
-    else body = (setDone('card', k.id), '') + `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
+    // カードの中で見た模式図・図解も「やった」にする（コースで同じ図をもう一度出さない）
+    else body = (setDone('card', k.id), S.forEach(x => { if (x.kind === 'diag') setDone('diag', x.L.id); if (x.kind === 'vis' && x.items[0]) setDone('vis', x.items[0].lid) }), '') + `<h3>使う思考の型</h3><div>${(k.tp || []).map(chipTP).join('') || '<span class="sub">—</span>'}</div>
       <h3>関連する知識</h3><div>${[...(k.rel || []), ...(k.pre || [])].map(chipKN).join('') || '<span class="sub">—</span>'}</div>
       ${(k.qs || []).length ? `<h3>この知識を使う過去問</h3><div>${k.qs.filter(q => D.drills.some(d => d.id === q)).slice(0, 8).map(q => `<span class="chip" onclick="go('drill/${q}')">${esc(qLabel(q))}</span>`).join('')}</div>` : ''}
       <h3>説明できた？</h3><div class="row" id="rate"><button class="btn" onclick="event.stopPropagation();knRate('${k.id}',true)">◎ 説明できた</button><button class="btn ghost" onclick="event.stopPropagation();knRate('${k.id}',false)">△ あやふや（明日もう一度）</button></div>

@@ -26,8 +26,15 @@ function courseUnits(c) {
     p.units.forEach(u => { const items = u.items.filter(it => { const id = it.t + ':' + it.id; if (seen.has(id)) return false; seen.add(id); return true }); if (items.length) out.push({ ...u, title: `${p.title.replace(/コース$/, '')}｜${u.title}` }) }) });
   return out;
 }
+// カードのスライドに自動で入る図（そのカードの模式図1枚・図解1本）は、コースの項目としては出さない（同じ図が2回続かないように）
 function courseFlat(c, cf) {
-  return courseUnits(c).map(u => ({ ...u, items: u.items.filter(it => itGoal(it) <= cf.goal && cf.types[it.t] !== false) })).filter(u => u.items.length);
+  const C = typeof cfg === 'function' ? cfg().slide : {};
+  const units = courseUnits(c).map(u => ({ ...u, items: u.items.filter(it => itGoal(it) <= cf.goal && cf.types[it.t] !== false) }));
+  const dup = new Set();
+  units.forEach(u => u.items.forEach(it => { if (it.t !== 'card') return;
+    if (C.diag !== false) { const d = dgFor(it.id)[0]; if (d) dup.add('diag:' + d.id) }
+    if (C.vis !== false) { const v = visFor(it.id)[0]; if (v) dup.add('vis:' + v.id) } }));
+  return units.map(u => ({ ...u, items: u.items.filter(it => !dup.has(it.t + ':' + it.id)) })).filter(u => u.items.length);
 }
 const itDone = it => isDone(it.t === 'tp' ? 'tp' : it.t, it.id);
 const itHash = it => ({ card: 'card/', diag: 'diag/', vis: 'vis/', lab: 'lab/', tp: 'tps/', guide: 'guide/' })[it.t] + encodeURIComponent(it.id);
