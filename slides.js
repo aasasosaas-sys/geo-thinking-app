@@ -28,7 +28,8 @@ function cardSlides(k) {
     if (s.kind === 'diag') body = dgHTML(s.L, st.r - 1);
     else if (s.kind === 'ox') {
       const o = s.items[st.r - 1], a = s.ans[st.r - 1];
-      body = `<div class="sub" style="text-align:center">${st.r} / ${s.items.length}</div><div class="lq">${esc(o.statement)}</div>
+      const tA = `答えは${o.answer ? 'まる' : 'ばつ'}。${!o.answer && o.wrong_part ? '違うところは、' + o.wrong_part + '。' : ''}${o.correction || ''}`;
+      body = `<div class="sub" style="text-align:center">${st.r} / ${s.items.length}</div><div class="lq" ${a == null ? `data-tts-answer="${esc(tA)}"` : ''}>${esc(o.statement)}</div>
         <div class="row" style="justify-content:center;gap:16px"><button class="oxb ${a == null ? '' : o.answer ? 'ok' : a === true ? 'ng' : 'dim'}" onclick="event.stopPropagation();slOx(true)" ${a != null ? 'disabled' : ''}>○</button><button class="oxb ${a == null ? '' : !o.answer ? 'ok' : a === false ? 'ng' : 'dim'}" onclick="event.stopPropagation();slOx(false)" ${a != null ? 'disabled' : ''}>×</button></div>
         ${a != null ? `<div class="lres ${a === o.answer ? 'ok-t' : 'ng-t'}">${a === o.answer ? '正解' : '不正解'}（答え: ${o.answer ? '○' : '×'}）</div>${!o.answer && o.wrong_part ? `<div class="sl-box warn">違うところ: ${esc(o.wrong_part)}</div>` : ''}${o.correction ? `<div class="sl-box result">${esc(o.correction)}</div>` : ''}${o.why ? `<div class="sub">${esc(o.why)}</div>` : ''}` : '<div class="sl-hint">○か×を選ぶ</div>'}`;
     }
@@ -61,7 +62,7 @@ function cardSlides(k) {
     if (s.kind === 'diag' && st.r === s.items.length) setDone('diag', s.L.id);
     if (s.kind === 'vis' && st.r === s.items.length && s.items[0]) setDone('vis', s.items[0].lid) };
   window.slOx = v => { const s = S[st.i]; if (s.ans[st.r - 1] != null) return; s.ans[st.r - 1] = v; const o = s.items[st.r - 1]; const h = store.get('ox', {}); h[o.id] = { last: v === o.answer, n: ((h[o.id] || {}).n || 0) + 1 }; store.set('ox', h); if (typeof srsUpdate === 'function') srsUpdate(o.id, v === o.answer); draw() };
-  window.slNext = () => { const s = S[st.i]; if (s.kind === 'ox' && s.ans[st.r - 1] == null) return; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
+  window.slNext = () => { const s = S[st.i]; if (s.kind === 'ox' && s.ans[st.r - 1] == null && !window.TTS_AUTO) return; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
   window.slPrev = () => { if (st.r > (S[st.i].kind === 'q' ? 0 : 1)) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a')) return; (e.clientX < window.innerWidth * 0.25 ? slPrev : slNext)() };
   let sx = null; el.ontouchstart = e => sx = e.touches[0].clientX;

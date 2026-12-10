@@ -3,9 +3,10 @@
 const CFG_DEF = {
   theme: 'auto', fs: 'm', anim: true, emph: true,
   slide: { photo: true, diag: true, vis: true, causes: true, process: true, results: true, examples: true, limits: true, ox: true },
+  tts: { rate: 1.1, auto: true, think: 3500 },
   oxPerCard: 3, oxN: 10, oxScope: 'all', nextPri: 'A', reviewInt: 'std', searchWait: 500, zoomDiag: true, autoSync: true,
 };
-const cfg = () => { const c = store.get('cfg', {}); return { ...CFG_DEF, ...c, slide: { ...CFG_DEF.slide, ...(c.slide || {}) } } };
+const cfg = () => { const c = store.get('cfg', {}); return { ...CFG_DEF, ...c, slide: { ...CFG_DEF.slide, ...(c.slide || {}) }, tts: { ...CFG_DEF.tts, ...(c.tts || {}) } } };
 const setCfg = (path, v) => { const c = cfg(); const ks = path.split('.'); let o = c; ks.slice(0, -1).forEach(k => o = o[k]); o[ks[ks.length - 1]] = v; store.set('cfg', c); applyCfg() };
 // ---- 見た目に反映 ----
 function applyCfg() {
@@ -106,6 +107,12 @@ function settings() {
     <div class="sw-t">○×の分野</div>${seg('oxScope', c.oxScope, [['all', 'すべて'], ...groups.map(g => [g, g])])}
     <div class="sw-t">復習の間隔</div>${seg('reviewInt', c.reviewInt, [['std', '標準（1・3・7・14・30日）'], ['short', '短め（1・2・4・7・14日）']])}
     <p class="sub">復習の間隔は、次に開いたときから反映されます。</p>
+  </section>
+  <section><h2>読み上げ（スライドの右上のスピーカー）</h2>
+    <div class="sw-t">速さ</div>${seg('tts.rate', (c.tts || {}).rate || 1.1, [[0.8, 'ゆっくり'], [1.1, '標準'], [1.4, '速い'], [1.7, 'とても速い']])}
+    ${sw('tts.auto', (c.tts || {}).auto !== false, '読み終わったら自動で次へ', '食事中など、手を使わずに進める')}
+    <div class="sw-t">○×・クイズで考える時間</div>${seg('tts.think', (c.tts || {}).think || 3500, [[2000, '2秒'], [3500, '3.5秒'], [6000, '6秒'], [10000, '10秒']])}
+    <div class="row"><button class="btn ghost" onclick="ttsSpeak('これは読み上げのテストです。地理の思考の型。')">声を試す</button></div>
   </section>
   <section><h2>検索</h2>
     <div class="sw-t">入力してから検索するまでの時間</div>${seg('searchWait', c.searchWait, [[300, '0.3秒'], [500, '0.5秒'], [1000, '1秒']])}

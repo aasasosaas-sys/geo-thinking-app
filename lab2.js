@@ -161,7 +161,7 @@ lab = function (key) {
     if (s.kind === 'map') return `<div class="noadv labmap" id="labv"></div><div class="sl-hint">地図は操作できます。→ ボタンで次へ</div>`;
     if (s.kind === 'quiz') {
       const [qq, opts, a, why] = s.q;
-      return `<div class="lq">${esc(qq)}</div><div class="lopts">${opts.map((o, i) => `<button class="lopt ${s.pick == null ? '' : i === a ? 'ok' : i === s.pick ? 'ng' : 'dim'}" onclick="event.stopPropagation();labPick(${i})" ${s.pick != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+      return `<div class="lq" ${s.pick == null ? `data-tts-answer="${esc('答えは、' + opts[a] + '。' + why.join('。'))}"` : ''}>${esc(qq)}<span class="tts-only" style="display:none">選択肢：${opts.map(esc).join('、')}</span></div><div class="lopts">${opts.map((o, i) => `<button class="lopt ${s.pick == null ? '' : i === a ? 'ok' : i === s.pick ? 'ng' : 'dim'}" onclick="event.stopPropagation();labPick(${i})" ${s.pick != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
         ${s.pick != null ? `<div class="lres ${s.pick === a ? 'ok-t' : 'ng-t'}">${s.pick === a ? '正解！' : '不正解'}　導き方：</div><div class="sl-flow">${why.map((w, i) => `${i ? '<div class="sl-arrow">↓</div>' : ''}<div class="sl-box step">${esc(w)}</div>`).join('')}</div>` : '<div class="sl-hint">仕組みから導いて選ぼう</div>'}`;
     }
     setDone('lab', key);
@@ -182,7 +182,7 @@ lab = function (key) {
   };
   const first = s => s.kind === 'diag' ? 1 : 0;
   window.labPick = i => { const s = S[st.i]; if (s.pick != null) return; s.pick = i; if (i === s.q[2]) score++; if (window.markDone) markDone('lab'); draw() };
-  window.labNext = () => { const s = S[st.i]; if (s.kind === 'quiz' && s.pick == null) return; if (s.kind !== 'quiz' && st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
+  window.labNext = () => { const s = S[st.i]; if (s.kind === 'quiz' && s.pick == null && !window.TTS_AUTO) return; if (s.kind !== 'quiz' && st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = first(S[st.i]) } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
   window.labPrev = () => { if (st.r > first(S[st.i]) && S[st.i].kind === 'diag') st.r--; else if (st.i > 0) { st.i--; st.r = S[st.i].kind === 'diag' ? S[st.i].items.length : 0 } draw() };
   el.onclick = e => { if (e.target.closest('.chip,button,a,.noadv')) return; (e.clientX < innerWidth * 0.25 ? labPrev : labNext)() };
   let sx = null; el.ontouchstart = e => { sx = e.target.closest('.noadv') ? null : e.touches[0].clientX };
