@@ -50,8 +50,33 @@ const fmtMin = m => m >= 60 ? `約${Math.floor(m / 60)}時間${m % 60 ? m % 60 +
 function courseStats(c, cf) {
   const its = courseFlat(c, cf).flatMap(u => u.items);
   const left = its.filter(it => !itDone(it));
-  return { n: its.length, done: its.length - left.length, min: left.reduce((s, it) => s + CT[it.t][2], 0), next: left[0] };
+  return { n: its.length, done: its.length - left.length, min: Math.round(left.reduce((s, it) => s + itemMin(it.t), 0)), next: left[0], note: paceNote(left) };
 }
+
+// ---- 学習ペースの記録（残り時間を自分の速さから計算する）----
+// 教材を開いてから「やった」になるまでの時間を種類ごとに記録（画面を閉じていた時間は除く。10秒未満・40分超は外す）。
+// 平均は最近を重く見る（指数移動平均）。2回以上たまった種類は自分のペース、それ以外は目安の時間を使う。
+const KIND_OF = { card: 'card', diag: 'diag', vis: 'vis', lab: 'lab', tps: 'tp', guide: 'guide' };
+let _cur = null;
+function trackStart() {
+  const [v, id] = location.hash.slice(1).split('/'); const t = KIND_OF[v];
+  _cur = t && id ? { t, id: decodeURIComponent(id), at: Date.now(), paused: 0, hid: null } : null;
+}
+window.addEventListener('hashchange', trackStart); setTimeout(trackStart, 0);
+document.addEventListener('visibilitychange', () => { if (!_cur) return; if (document.hidden) _cur.hid = Date.now(); else if (_cur.hid) { _cur.paused += Date.now() - _cur.hid; _cur.hid = null } });
+const _setDone0 = setDone;
+setDone = function (k, id, v = true) {
+  const was = isDone(k, id); _setDone0(k, id, v);
+  if (v && !was && _cur && _cur.t === k && _cur.id === id) {
+    const ms = Date.now() - _cur.at - _cur.paused;
+    if (ms >= 10000 && ms <= 40 * 60000) { const pc = store.get('pace', {}); const o = pc[k] || { ema: ms, n: 0 }; o.ema = o.n ? o.ema * 0.7 + ms * 0.3 : ms; o.n++; pc[k] = o; store.set('pace', pc) }
+    _cur = null;
+  }
+};
+const paceOf = t => { const o = store.get('pace', {})[t]; return o && o.n >= 2 ? o.ema / 60000 : null };
+const itemMin = t => paceOf(t) ?? CT[t][2];
+const paceNote = its => its.some(it => paceOf(it.t) != null) ? 'あなたのペースで' : '目安';
+
 // ---- 一覧 ----
 function course(arg, arg2) {
   if (arg === 'new') return courseEdit(null);
@@ -60,7 +85,7 @@ function course(arg, arg2) {
   if (c) return courseDetail(c);
   const card = c => { const st = courseStats(c, ccfg(c.key)); return `<div class="ctile${st.n && st.done === st.n ? ' dn-done' : ''}" onclick="go('course/${c.key}')">
     <div class="ct-ring">${ring(st.n ? st.done / st.n : 0, 58, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
-    <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-d">${esc(c.desc || '')}</div><div class="ct-m">目標${GOALS.find(g => g[0] === ccfg(c.key).goal)[1]}・${st.done}/${st.n}・残り${fmtMin(st.min)}</div></div>
+    <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-d">${esc(c.desc || '')}</div><div class="ct-m">目標${GOALS.find(g => g[0] === ccfg(c.key).goal)[1]}・${st.done}/${st.n}・残り${fmtMin(st.min)}（${st.note}）</div></div>
     ${st.n && st.done === st.n ? `<span class="hm">${HANAMARU}</span>` : ''}</div>` };
   const my = myCourses();
   $v.innerHTML = `<div class="hub-h" style="--sc:${SECTION_COLOR.learn}">${ic('learn')}<h1>コースで学ぶ</h1></div>
@@ -73,11 +98,11 @@ function course(arg, arg2) {
 function courseDetail(c) {
   const cf = ccfg(c.key), units = courseFlat(c, cf), st = courseStats(c, cf);
   const cnt = g => courseFlat(c, { goal: g, types: goalTypes(g) }).reduce((s, u) => s + u.items.length, 0);
-  const mins = g => courseFlat(c, { goal: g, types: goalTypes(g) }).flatMap(u => u.items).reduce((s, it) => s + CT[it.t][2], 0);
+  const mins = g => Math.round(courseFlat(c, { goal: g, types: goalTypes(g) }).flatMap(u => u.items).reduce((s, it) => s + itemMin(it.t), 0));
   const tCnt = t => courseUnits(c).flatMap(u => u.items).filter(it => itGoal(it) <= cf.goal && it.t === t).length;
   $v.innerHTML = `<button class="back" onclick="go('course')">← コース一覧</button>
     <div class="chead"><div class="ct-ring big">${ring(st.n ? st.done / st.n : 0, 86, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
-      <div><h1 style="margin:0">${esc(c.title)}</h1><div class="sub">${esc(c.desc || '')}</div><div class="ct-m">${st.done} / ${st.n} 完了・残り${fmtMin(st.min)}</div></div></div>
+      <div><h1 style="margin:0">${esc(c.title)}</h1><div class="sub">${esc(c.desc || '')}</div><div class="ct-m">${st.done} / ${st.n} 完了・残り${fmtMin(st.min)}（${st.note}）</div>${paceLine()}</div></div>
     <div class="csets">
       <div class="sw-t">目標は何割？（選ぶと、やる教材が自動で決まります）</div>
       <div class="lvsel g4">${GOALS.map(([g, t, d]) => `<button class="lvb ${cf.goal === g ? 'on' : ''}" onclick="setCcfg('${c.key}',{goal:${g},types:goalTypes(${g})});courseDetail(findCourse('${c.key}'))"><b>${t}</b><span>${d}</span><i>${cnt(g)}項目・${fmtMin(mins(g))}</i></button>`).join('')}</div>
@@ -173,3 +198,10 @@ function courseEdit(key) {
   // 開いたコースを「最後のコース」として覚える
   const _cd = courseDetail; courseDetail = c => { store.set('lastcourse', c.key); _cd(c) };
 })();
+
+// 自分のペースの表示（種類ごとの平均時間）
+function paceLine() {
+  const pc = store.get('pace', {}); const ks = Object.keys(CT).filter(t => pc[t] && pc[t].n >= 2);
+  if (!ks.length) return '<div class="sub" style="font-size:12px">教材を進めると、あなたのペースから残り時間を計算します</div>';
+  return `<div class="sub" style="font-size:12px">あなたのペース：${ks.map(t => `${CT[t][1]} 約${Math.max(1, Math.round(pc[t].ema / 60000))}分`).join('・')}</div>`;
+}
