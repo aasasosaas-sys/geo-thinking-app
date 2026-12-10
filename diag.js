@@ -28,7 +28,7 @@ function diag(id) {
     return;
   }
   let p = -1; const n = L.steps.length; dgSvg(L.id);
-  $v.innerHTML = `<div class="slide" id="dslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button><div class="sl-dots" id="ddots"></div><span></span></div>
+  $v.innerHTML = `<div class="slide" id="dslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button><div class="sl-dots" id="ddots"></div><span></span></div>
     <div class="sl-title">${esc(L.title)}</div><div class="sl-body" id="dbody"></div>
     <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();dPrev()">←</button><span class="sub">タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();dNext()">→</button></div></div>`;
   const body = document.getElementById('dbody');

@@ -18,7 +18,7 @@ function guide(name) {
     return;
   }
   const hasMap = (it.data || []).length || (it.countries || []).some(c => c.m49);
-  $v.innerHTML = `<button class="back" onclick="history.back()">← 戻る</button>
+  $v.innerHTML = `<button class="back" onclick="go('home')">← ホーム</button>
     <div class="gh"><span class="gimp imp-${it.imp}">重要度 ${it.imp}</span><span class="tag">${esc(it.cat || '')}</span><span class="sub">過去問 ${it.n}問に登場</span></div>
     <h1 class="gtitle">${esc(it.item)}</h1>
     <div class="gask"><div class="gl">過去問での問われ方</div>${emph(it.asked || '', '')}</div>

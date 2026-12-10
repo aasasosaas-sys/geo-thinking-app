@@ -174,7 +174,7 @@ lab = function (key) {
   };
   const draw = () => {
     const s = S[st.i];
-    el.innerHTML = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button><div class="sl-dots">${S.map((_, i) => `<i class="${i === st.i ? 'on' : i < st.i ? 'done' : ''}"></i>`).join('')}</div><span></span></div>
+    el.innerHTML = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button><div class="sl-dots">${S.map((_, i) => `<i class="${i === st.i ? 'on' : i < st.i ? 'done' : ''}"></i>`).join('')}</div><span></span></div>
       <div class="sl-title">${esc(s.title)}</div><div class="sl-body">${body()}</div>
       <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();labPrev()">←</button><span class="sub">${st.i + 1} / ${S.length}・タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();labNext()">→</button></div>`;
     if (s.kind === 'diag' && st.r) dgRender(el.querySelector('.sl-body'), st.r - 1);

@@ -62,7 +62,7 @@ function tpSlides(id) {
   $v.innerHTML = ''; $v.appendChild(el);
   const draw = () => {
     const s = S[st.i];
-    el.innerHTML = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button>
+    el.innerHTML = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button>
       <div class="sl-dots">${S.map((_, i) => `<i class="${i === st.i ? 'on' : i < st.i ? 'done' : ''}"></i>`).join('')}</div><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">${p.pri}</span></div>
       <div class="sl-title">${esc(s.title)}</div><div class="sl-body">${body()}</div>
       <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();tpPrev()">←</button><span class="sub">${st.i + 1} / ${S.length}・タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();tpNext()">→</button></div>`;

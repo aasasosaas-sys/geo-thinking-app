@@ -114,7 +114,7 @@ function card(id) {
   const seen = store.get('seen', {}); seen[id] = (seen[id] || 0) + 1; store.set('seen', seen);
   if (!card.list) return cardSlides(k);
   const chain = [...(k.causes || []).map(c => ['原因', c]), ...(k.process ? [['過程', k.process]] : []), ...(k.results || []).map(r => ['結果', r])];
-  $v.innerHTML = `<button class="back" onclick="history.back()">← 戻る</button>
+  $v.innerHTML = `<button class="back" onclick="go('home')">← ホーム</button>
   <div class="row"><span class="tag ${k.pri === 'A' ? 'pri-A' : ''}">重要度 ${k.pri}</span><span class="tag">${esc(k.g)}</span><span class="sub">過去問 ${k.freq}問で使用</span>
   ${k.ts ? `<span class="tag">時期で変わる情報（基準: ${esc(k.base || '不明')}）</span>` : ''}${k.rely && k.rely !== '高' ? `<span class="tag">信頼度 ${esc(k.rely)}</span>` : ''}</div>
   <h1>${esc(k.name)}</h1><p>${esc(k.summary)}</p>${k.detail && k.detail !== k.summary ? `<p class="sub">${esc(k.detail)}</p>` : ''}
@@ -145,7 +145,7 @@ function type(id) {
   const p = D.tp[id]; if (!p) return types();
   const nd = (D.drillByTp[id] || new Set()).size;
   const kns = (D.knByTp[id] || []).map(k => D.kn[k]).sort((a, b) => b.freq - a.freq).slice(0, 12);
-  $v.innerHTML = `<button class="back" onclick="history.back()">← 戻る</button>
+  $v.innerHTML = `<button class="back" onclick="go('home')">← ホーム</button>
   <div class="row"><span class="tag ${p.pri === 'A' ? 'pri-A' : ''}">重要度 ${p.pri}</span><span class="tag">${esc(p.up)} / ${esc(p.low || '')}</span><span class="sub">過去問 ${p.freq}問で使用</span></div>
   <h1>${esc(p.name)}</h1><p>${esc(p.principle || p.def_)}</p>
   <div class="row"><button class="btn" onclick="go('tps/${id}')">スライドで学ぶ</button><button class="btn ghost" ${nd ? '' : 'disabled'} onclick="startDrill({tp:'${id}'})">この型を使う問題で練習（${nd}問）</button></div>

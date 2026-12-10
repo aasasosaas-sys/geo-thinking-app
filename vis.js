@@ -191,7 +191,7 @@ function vis(id) {
     return;
   }
   const SC = vScenes(L); let p = -1;
-  $v.innerHTML = `<div class="slide" id="vslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();history.back()">← 戻る</button><div class="sl-dots" id="vdots"></div><span></span></div>
+  $v.innerHTML = `<div class="slide" id="vslide"><div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button><div class="sl-dots" id="vdots"></div><span></span></div>
     <div class="sl-title">${esc(L.title)}</div><div class="sl-body" id="vbody"></div>
     <div class="sl-nav"><button class="btn ghost" onclick="event.stopPropagation();vPrev()">←</button><span class="sub">タップ / スワイプで進む</span><button class="btn" onclick="event.stopPropagation();vNext()">→</button></div></div>`;
   const body = document.getElementById('vbody');
