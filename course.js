@@ -199,7 +199,8 @@ function courseEdit(key) {
       const img = k && IMG(k.id) ? `<img src="img/${k.id}.jpg" alt=""><span class="hero-cr">${credit(IMG(k.id))}</span>`
         : (L || (k && dgFor(k.id)[0])) ? dgThumb(L || dgFor(k.id)[0]) : `<div class="hero-ic">${ic(CT[it.t][0])}</div>`;
       const sub = k ? (k.summary || '') : L ? (L.q || '') : it.t === 'tp' ? ((D.tp[it.id] || {}).def_ || '') : it.t === 'lab' ? (((typeof LAB_LIST !== 'undefined' && LAB_LIST.find(x => x.key === it.id)) || {}).q || '') : '';
-      hero.setAttribute('onclick', call);
+      // 枠のどこを押しても開く（属性ではなく関数で登録する。属性だと引用符のせいで動かなかった）
+      hero.removeAttribute('onclick'); hero.onclick = () => courseGo(c.key, it);
       hero.innerHTML = `<div class="hero-img">${img}</div><div class="hero-b">
         <div class="eyebrow">${esc(c.title)}・${CT[it.t][1]}</div>
         <div class="hero-t">${esc(itTitle(it))}</div><div class="hero-s">${esc(sub)}</div>

@@ -512,3 +512,6 @@ body.focus #cbar{bottom:auto;top:calc(10px + env(safe-area-inset-top))}
 .hero-ic{display:flex;align-items:center;justify-content:center;width:100%;color:var(--acc)}.hero-ic .ico{width:90px;height:90px}
 
 .hero-time{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;font-size:15px;font-weight:700}.hero-time .ico{width:18px;height:18px;color:var(--acc2)}.hero-time .sub{font-weight:500;font-size:13px}
+
+/* iPad: ダブルタップで拡大されてタップが効かないのを防ぐ */
+html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulation}
