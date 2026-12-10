@@ -56,7 +56,10 @@ function cardSlides(k) {
   };
   const el = document.createElement('div'); el.className = 'slide';
   $v.innerHTML = ''; $v.appendChild(el);
-  const draw = () => { el.innerHTML = html(); const s = S[st.i]; if (s.kind === 'vis' && st.r) vRender(el.querySelector('.sl-body'), s.items[st.r - 1]); if (s.kind === 'diag' && st.r) dgRender(el.querySelector('.sl-body'), st.r - 1) };
+  const draw = () => { el.innerHTML = html(); const s = S[st.i]; if (s.kind === 'vis' && st.r) vRender(el.querySelector('.sl-body'), s.items[st.r - 1]); if (s.kind === 'diag' && st.r) dgRender(el.querySelector('.sl-body'), st.r - 1);
+    // 図を最後のステップまで見たら「見た」にする（カードを途中でやめても、コースで同じ図をもう一度出さない）
+    if (s.kind === 'diag' && st.r === s.items.length) setDone('diag', s.L.id);
+    if (s.kind === 'vis' && st.r === s.items.length && s.items[0]) setDone('vis', s.items[0].lid) };
   window.slOx = v => { const s = S[st.i]; if (s.ans[st.r - 1] != null) return; s.ans[st.r - 1] = v; const o = s.items[st.r - 1]; const h = store.get('ox', {}); h[o.id] = { last: v === o.answer, n: ((h[o.id] || {}).n || 0) + 1 }; store.set('ox', h); if (typeof srsUpdate === 'function') srsUpdate(o.id, v === o.answer); draw() };
   window.slNext = () => { const s = S[st.i]; if (s.kind === 'ox' && s.ans[st.r - 1] == null) return; if (st.r < total(s)) st.r++; else if (st.i < S.length - 1) { st.i++; st.r = S[st.i].kind === 'q' ? 0 : 1 } else if (window.courseAtEnd && courseAtEnd()) return; draw() };
   window.slPrev = () => { if (st.r > (S[st.i].kind === 'q' ? 0 : 1)) st.r--; else if (st.i > 0) { st.i--; st.r = total(S[st.i]) } draw() };
