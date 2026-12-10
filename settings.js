@@ -3,7 +3,7 @@
 const CFG_DEF = {
   theme: 'auto', fs: 'm', anim: true, emph: true,
   slide: { photo: true, diag: true, vis: true, causes: true, process: true, results: true, examples: true, limits: true, ox: true },
-  tts: { rate: 1.1, auto: true, think: 3500 },
+  tts: { rate: 1.1, auto: 'course', think: 3500, stopQ: true, btn: true },
   oxPerCard: 3, oxN: 10, oxScope: 'all', nextPri: 'A', reviewInt: 'std', searchWait: 500, zoomDiag: true, autoSync: true,
 };
 const cfg = () => { const c = store.get('cfg', {}); return { ...CFG_DEF, ...c, slide: { ...CFG_DEF.slide, ...(c.slide || {}) }, tts: { ...CFG_DEF.tts, ...(c.tts || {}) } } };
@@ -110,8 +110,10 @@ function settings() {
   </section>
   <section><h2>読み上げ（スライドの右上のスピーカー）</h2>
     <div class="sw-t">速さ</div>${seg('tts.rate', (c.tts || {}).rate || 1.1, [[0.8, 'ゆっくり'], [1.1, '標準'], [1.4, '速い'], [1.7, 'とても速い']])}
-    ${sw('tts.auto', (c.tts || {}).auto !== false, '読み終わったら自動で次へ', '食事中など、手を使わずに進める')}
-    <div class="sw-t">○×・クイズで考える時間</div>${seg('tts.think', (c.tts || {}).think || 3500, [[2000, '2秒'], [3500, '3.5秒'], [6000, '6秒'], [10000, '10秒']])}
+    ${sw('tts.btn', (c.tts || {}).btn !== false, 'スピーカーボタンを表示する', 'スライドの右上に「読み上げ」ボタンを出す')}
+    <div class="sw-t">読み終わったら自動で次へ</div>${seg('tts.auto', ({ true: 'always', false: 'never' })[(c.tts || {}).auto] || (c.tts || {}).auto || 'course', [['course', 'コースのときだけ'], ['always', 'いつも'], ['never', 'しない']])}
+    ${sw('tts.stopQ', (c.tts || {}).stopQ !== false, '○×・クイズでは止まって答えを待つ', 'オフにすると、考える時間のあと答えを読み上げて進む')}
+    <div class="sw-t">○×・クイズで考える時間（止まらない設定のとき）</div>${seg('tts.think', (c.tts || {}).think || 3500, [[2000, '2秒'], [3500, '3.5秒'], [6000, '6秒'], [10000, '10秒']])}
     <div class="row"><button class="btn ghost" onclick="ttsSpeak('これは読み上げのテストです。地理の思考の型。')">声を試す</button></div>
   </section>
   <section><h2>検索</h2>

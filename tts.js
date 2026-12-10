@@ -3,7 +3,9 @@
 // ○×・クイズは、問題を読む → 考える時間 → 答えと解説を読む（自動モードのときは選ばなくても進める）。
 // 画面が暗くならないよう Wake Lock を使う（対応ブラウザのみ）。
 const TTS = { on: false, utter: null, timer: null, lastKey: '', lock: null };
-const ttsCfg = () => ({ rate: 1.1, auto: true, gap: 1200, think: 3500, ...(store.get('cfg', {}).tts || {}) });
+const ttsCfg = () => ({ rate: 1.1, auto: 'course', gap: 1200, think: 3500, stopQ: true, btn: true, ...(store.get('cfg', {}).tts || {}) });
+// 自動で次へ: 'always' いつも / 'course' コースのときだけ / 'never' しない（古い設定の true/false も読める）
+const ttsAuto = () => { const a = ttsCfg().auto; return a === true || a === 'always' || ((a === 'course' || a === undefined) && !!sessionStorage.getItem('geo:course')) };
 function ttsVoice() {
   const vs = speechSynthesis.getVoices().filter(v => /^ja/i.test(v.lang));
   return vs.find(v => /Kyoko|Otoya|O-ren|Google|Nanami|Haruka/i.test(v.name)) || vs[0] || null;
@@ -46,16 +48,18 @@ function ttsRead() {
   const sl = $v.querySelector('.slide'); if (!sl) return;
   // ○×・クイズ: 答える前なら「問題 → 考える時間 → 答え」
   const q = sl.querySelector('[data-tts-answer]');
-  const cf = ttsCfg();
+  const cf = ttsCfg(), auto = ttsAuto();
   if (q) {
-    ttsSpeak(ttsText(), () => { TTS.timer = setTimeout(() => ttsSpeak(q.dataset.ttsAnswer, () => { if (cf.auto) TTS.timer = setTimeout(ttsNext, cf.gap) }), cf.think) });
+    // ○×・クイズ: 問題を読んだら止まって答えを待つ（答えると画面が変わり、結果を読んで続きへ）
+    if (cf.stopQ) { TTS.prev = ''; ttsSpeak(ttsText() + '。答えを選んでください'); return }
+    ttsSpeak(ttsText(), () => { TTS.timer = setTimeout(() => ttsSpeak(q.dataset.ttsAnswer, () => { if (auto) TTS.timer = setTimeout(ttsNext, cf.gap) }), cf.think) });
     return;
   }
   // 同じスライドで項目が1つ増えただけなら、増えた部分だけ読む
   const full = ttsText(); let say = full;
   if (TTS.prev && full.startsWith(TTS.prev) && full.length > TTS.prev.length) say = full.slice(TTS.prev.length).replace(/^[、。]+/, '');
   TTS.prev = full;
-  ttsSpeak(say, () => { if (cf.auto) TTS.timer = setTimeout(ttsNext, cf.gap) });
+  ttsSpeak(say, () => { if (auto) TTS.timer = setTimeout(ttsNext, cf.gap) });
 }
 async function ttsStart() {
   if (!('speechSynthesis' in window)) { ttsToast('この端末は読み上げに対応していません'); return }
@@ -73,12 +77,14 @@ const ttsIcon = () => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="
 // スライドが出たらボタンを付け、内容が変わったら読む
 new MutationObserver(() => {
   const top = $v.querySelector('.slide .sl-top');
-  if (top && !top.querySelector('.ttsb')) {
+  if (top && !top.querySelector('.ttsb') && ttsCfg().btn !== false) {
     const b = document.createElement('button'); b.className = 'ttsb'; b.type = 'button';
     b.onclick = e => { e.stopPropagation(); TTS.on ? ttsStop() : ttsStart() };
     const right = top.lastElementChild; top.insertBefore(b, right); ttsBtns();
   }
-  if (!$v.querySelector('.slide') && TTS.on) { ttsStop(); return }
+  // 教材が変わる間の「読み込み中」では止めない。スライドのない画面が3秒続いたら止める
+  if (!$v.querySelector('.slide') && TTS.on) { clearTimeout(TTS._off); TTS._off = setTimeout(() => { if (!$v.querySelector('.slide')) ttsStop() }, 3000); return }
+  clearTimeout(TTS._off);
   if (TTS.on) { clearTimeout(TTS._deb); TTS._deb = setTimeout(ttsRead, 250) }
 }).observe($v, { childList: true, subtree: true });
 document.addEventListener('visibilitychange', async () => { if (!document.hidden && TTS.on && 'wakeLock' in navigator) { try { TTS.lock = await navigator.wakeLock.request('screen') } catch {} } });
