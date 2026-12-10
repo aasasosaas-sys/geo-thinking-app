@@ -507,3 +507,8 @@ body.focus #cbar{bottom:auto;top:calc(10px + env(safe-area-inset-top))}
 
 .lvsel.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:900px){.lvsel.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.hero-prog{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--acc2)}.hero-prog .f-bar{flex:1;margin:0}.hero-prog .f-bar i{background:var(--acc2)}
+.hero-ic{display:flex;align-items:center;justify-content:center;width:100%;color:var(--acc)}.hero-ic .ico{width:90px;height:90px}
+
+.hero-time{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;font-size:15px;font-weight:700}.hero-time .ico{width:18px;height:18px;color:var(--acc2)}.hero-time .sub{font-weight:500;font-size:13px}

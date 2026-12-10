@@ -189,10 +189,28 @@ function courseEdit(key) {
     const key = store.get('lastcourse', null) || (myCourses()[0] || {}).key;
     const c = key && findCourse(key);
     const box = document.createElement('div');
-    if (c) { const st = courseStats(c, ccfg(c.key)); box.innerHTML = `<div class="sec-h"><h2>コース</h2><a class="more" onclick="go('course')">ほかのコース ${ic('chev')}</a></div>
-      <div class="ctile" onclick="${st.next ? `courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})` : `go('course/${c.key}')`}"><div class="ct-ring">${ring(st.n ? st.done / st.n : 0, 58, 'var(--acc2)')}<span>${st.n ? Math.round(st.done / st.n * 100) : 0}%</span></div>
-      <div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-m">${st.done}/${st.n}・次：${st.next ? esc(itTitle(st.next)) : '完了'}</div></div><button class="btn" onclick="event.stopPropagation();${st.next ? `courseGo('${c.key}', ${JSON.stringify(st.next).replace(/"/g, '&quot;')})` : `go('course/${c.key}')`}">続きから</button></div>` }
-    else box.innerHTML = `<div class="sec-h"><h2>コース</h2></div><div class="ctile" onclick="go('course')"><div class="ct-b"><div class="ct-t">何をやればいいか迷ったら、コースを選ぼう</div><div class="ct-d">地形完璧・気候完璧・農業・工業・地誌など。深さも選べる</div></div><button class="btn">コースを選ぶ</button></div>`;
+    const st = c ? courseStats(c, ccfg(c.key)) : null;
+    const hero = $v.querySelector('.hero');
+    if (c && st.next && hero) {
+      // コース中は、ホーム上部の大きな枠に「コースで次にやる教材」を出す
+      const it = st.next, call = `courseGo('${c.key}', ${JSON.stringify(it).replace(/"/g, '&quot;')})`;
+      const L = it.t === 'diag' ? (D.diagrams || []).find(x => x.id === it.id) : null;
+      const k = it.t === 'card' ? D.kn[it.id] : null;
+      const img = k && IMG(k.id) ? `<img src="img/${k.id}.jpg" alt=""><span class="hero-cr">${credit(IMG(k.id))}</span>`
+        : (L || (k && dgFor(k.id)[0])) ? dgThumb(L || dgFor(k.id)[0]) : `<div class="hero-ic">${ic(CT[it.t][0])}</div>`;
+      const sub = k ? (k.summary || '') : L ? (L.q || '') : it.t === 'tp' ? ((D.tp[it.id] || {}).def_ || '') : it.t === 'lab' ? (((typeof LAB_LIST !== 'undefined' && LAB_LIST.find(x => x.key === it.id)) || {}).q || '') : '';
+      hero.setAttribute('onclick', call);
+      hero.innerHTML = `<div class="hero-img">${img}</div><div class="hero-b">
+        <div class="eyebrow">${esc(c.title)}・${CT[it.t][1]}</div>
+        <div class="hero-t">${esc(itTitle(it))}</div><div class="hero-s">${esc(sub)}</div>
+        <div class="hero-prog"><div class="f-bar"><i style="width:${Math.max(2, st.done / st.n * 100)}%"></i></div><span>${st.done}/${st.n}</span></div>
+        <div class="hero-time">${ic('review')}<span>この教材 約${Math.max(1, Math.round(itemMin(it.t)))}分</span><span>コース残り ${fmtMin(st.min)}</span><span class="sub">（${st.note}）</span></div>
+        <div class="row" style="gap:10px"><button class="btn big" onclick="event.stopPropagation();${call}">${ic('play')}続きから</button><a class="more" onclick="event.stopPropagation();go('course')">ほかのコース ${ic('chev')}</a></div></div>`;
+      return;
+    }
+    if (c) box.innerHTML = `<div class="sec-h"><h2>コース</h2><a class="more" onclick="go('course')">ほかのコース ${ic('chev')}</a></div>
+      <div class="ctile" onclick="go('course/${c.key}')"><div class="ct-ring">${ring(1, 58, 'var(--acc2)')}<span>100%</span></div><div class="ct-b"><div class="ct-t">${esc(c.title)}</div><div class="ct-m">完了！ 目標を上げるか、ほかのコースへ</div></div><button class="btn">コースを見る</button></div>`;
+    else box.innerHTML = `<div class="sec-h"><h2>コース</h2></div><div class="ctile" onclick="go('course')"><div class="ct-b"><div class="ct-t">何をやればいいか迷ったら、コースを選ぼう</div><div class="ct-d">地形完璧・気候完璧・農業・工業・地誌など。目標点も選べる</div></div><button class="btn">コースを選ぶ</button></div>`;
     const menu = $v.querySelector('.tiles4'); if (menu) menu.parentNode.insertBefore(box, menu.previousElementSibling); else $v.appendChild(box);
   };
   // 開いたコースを「最後のコース」として覚える
