@@ -264,7 +264,11 @@ function buildFlow(sel, addPre) {
     }
   }
   items.forEach(it => Object.assign(it, { _r: itemRank(it) }));
-  items.sort((a, b) => a._r.r - b._r.r);
+  // いちばん多くの教材が入っているコース（＝キーワードの中心の分野）を先に。コースの中は単元の順
+  const ci = it => Math.floor(it._r.r / 1e6), cnt = {};
+  items.forEach(it => { if (it._r.r < 9e12) cnt[ci(it)] = (cnt[ci(it)] || 0) + 1 });
+  const corder = Object.keys(cnt).map(Number).sort((a, b) => cnt[b] - cnt[a] || a - b), pos = Object.fromEntries(corder.map((c, i) => [c, i]));
+  items.sort((a, b) => ((pos[ci(a)] ?? 99) - (pos[ci(b)] ?? 99)) || (a._r.r - b._r.r));
   // 前提は必ず先に（順番が逆になっていたら前へ動かす）
   for (let i = 0; i < items.length; i++) { const it = items[i]; if (it.t !== 'card') continue;
     ((D.kn[it.id] || {}).pre || []).forEach(p => { const j = items.findIndex(x => x.t === 'card' && x.id === p); if (j > i) { const [m] = items.splice(j, 1); items.splice(i, 0, m); i++ } }); }
@@ -287,7 +291,7 @@ function courseSearch(q0) {
       ${results.length ? `<div class="cs-wrap"><div class="cs-list">
         <div class="row" style="margin:8px 0"><span class="sub">${results.length}件・選択 ${sel.length}</span><button class="btn ghost sm" onclick="csAll(1)">タイトルに含むものを選ぶ</button><button class="btn ghost sm" onclick="csAll(2)">全部選ぶ</button><button class="btn ghost sm" onclick="csAll(0)">全部外す</button></div>
         ${groups.map(([t, rs]) => `<div class="cs-g"><div class="cs-gh">${ic(CT[t][0])}${CT[t][1]} <span class="sub">${rs.length}</span></div>
-          ${rs.map(r => `<label class="cs-it ${picked.has(r.t + ':' + r.id) ? 'on' : ''}"><input type="checkbox" ${picked.has(r.t + ':' + r.id) ? 'checked' : ''} onchange="csPick('${r.t}','${esc(r.id)}',this.checked)"><span class="cs-t">${hiQ(itTitle(r), [q])}</span>${isDone(r.t, r.id) ? `<span class="ui-hm">${HANAMARU}</span>` : ''}</label>`).join('')}</div>`).join('')}
+          ${rs.map(r => `<label class="cs-it ${picked.has(r.t + ':' + r.id) ? 'on' : ''}"><input type="checkbox" ${picked.has(r.t + ':' + r.id) ? 'checked' : ''} onchange="csPick('${r.t}','${esc(r.id)}',this.checked)"><span class="cs-t">${hiQ(itTitle(r), q.split(/[\s　]+/).filter(Boolean))}</span>${isDone(r.t, r.id) ? `<span class="ui-hm">${HANAMARU}</span>` : ''}</label>`).join('')}</div>`).join('')}
       </div>
       <div class="cs-flow"><div class="cs-gh">コースの流れ（自動で並べ替え）<span class="sub">${nAll}項目・${fmtMin(Math.round(units.flatMap(u => u.items).reduce((s, it) => s + itemMin(it.t), 0)))}</span></div>
         <label class="swrow"><div><div class="sw-t">前提になるカードも入れる</div><div class="sub">流れが飛ばないよう、先に知っておくべきカードを前に足す</div></div><input type="checkbox" class="sw" ${addPre ? 'checked' : ''} onchange="csPre(this.checked)"></label>
@@ -300,13 +304,16 @@ function courseSearch(q0) {
   };
   const run = () => {
     if (!q) { results = []; draw(); return }
-    const nq = normQ(q), hq = longV(toHira(romaToHira(nq)));
+    // スペースで区切った言葉は、全部を含むものだけ（例：「ヨーロッパ 人」）。題名にすべて含めば2、本文まで含めて全部あれば1
+    const words = q.split(/[\s　]+/).filter(Boolean).map(w => { const nq = normQ(w); return { nq, hq: longV(toHira(romaToHira(nq))), kata: /^[ァ-ヶー]+$/.test(nq) } });
     // カタカナの言葉は、前後がカタカナで続く場合（ナンバープレートなど別の単語の一部）は数えない
-    const kata = /^[ァ-ヶー]+$/.test(nq);
-    const has = s => { if (!kata) return s.includes(nq); let i = s.indexOf(nq); while (i >= 0) { const a = s[i - 1] || '', b = s[i + nq.length] || ''; if (!/[ァ-ヶー]/.test(a) && !/[ァ-ヶ]/.test(b)) return true; i = s.indexOf(nq, i + 1) } return false };
-    const match = (id, title, body) => { const T = normQ(title), B = normQ(body), y = Y && Y[id] ? longV(toHira(normQ(Y[id]))) : '';
-      if (kata) return has(T) ? 2 : has(B) ? 1 : 0;
-      return T.includes(nq) || (hq && longV(toHira(T)).includes(hq)) ? 2 : (B.includes(nq) || (hq && (longV(toHira(B)).includes(hq) || y.includes(hq)))) ? 1 : 0 };
+    const has = (s, w) => { if (!w.kata) return s.includes(w.nq); let i = s.indexOf(w.nq); while (i >= 0) { const a = s[i - 1] || '', b = s[i + w.nq.length] || ''; if (!/[ァ-ヶー]/.test(a) && !/[ァ-ヶ]/.test(b)) return true; i = s.indexOf(w.nq, i + 1) } return false };
+    const one = (w, T, B, TH, BH, y) => w.kata ? (has(T, w) ? 2 : has(B, w) ? 1 : 0)
+      : (T.includes(w.nq) || (w.hq && TH.includes(w.hq))) ? 2 : (B.includes(w.nq) || (w.hq && (BH.includes(w.hq) || y.includes(w.hq)))) ? 1 : 0;
+    const match = (id, title, body) => {
+      const T = normQ(title), B = normQ(body), TH = longV(toHira(T)), BH = longV(toHira(B)), y = Y && Y[id] ? longV(toHira(normQ(Y[id]))) : '';
+      const sc = words.map(w => one(w, T, B, TH, BH, y)); return sc.some(x => !x) ? 0 : Math.min(...sc);
+    };
     const J = x => Array.isArray(x) ? x.join(' ') : String(x || '');
     const cand = [
       ...D.knowledge.map(k => ({ t: 'card', id: k.id, s: match(k.id, k.name, J(k.summary) + J(k.regions)) })),
