@@ -59,7 +59,7 @@ function aqQ() {
   const head = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();atquiz()">← 設定へ</button><div class="aq-prog">${AQ.i + 1} / ${AQ.list.length}・正解 ${AQ.score}</div><span></span></div>`;
   if (!feat) {
     $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q"><b>${esc(it.name)}</b> はどこ？ 地図をタップ</div>
-      <div class="aq-map"><svg id="aqsvg"></svg></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div>`;
+      <div class="aq-map"><svg id="aqsvg"></svg>${aqZoomBtns()}</div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div>`;
     aqMap(it, isCity); return;
   }
   // 特徴から当てる: ヒントを読んで、地図でその国・都市をタップする（選択肢は出さない）
@@ -67,7 +67,7 @@ function aqQ() {
   const hints = shuffle(raw.map(h => aqMask(h, aqNamesFor(it, isCity))).filter(h => h.replace(/〇〇/g, '').length > 6)).slice(0, 4);
   AQ.cur = { it, hints, shown: Math.min(2, hints.length) };
   $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q">この特徴をもつ<b>${isCity ? '都市' : '国'}</b>はどこ？ 地図をタップ</div>
-    <div class="aq-feat"><div class="aq-map"><svg id="aqsvg"></svg></div><div class="aq-side"><div class="aq-hints" id="aqh"></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div></div></div>`;
+    <div class="aq-feat"><div class="aq-map"><svg id="aqsvg"></svg>${aqZoomBtns()}</div><div class="aq-side"><div class="aq-hints" id="aqh"></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div></div></div>`;
   aqHints(); aqMap(it, isCity);
 }
 function aqHints() {
@@ -91,13 +91,31 @@ function aqMap(it, isCity) {
   else { proj = d3.geoMercator().fitExtent([[60, 60], [W - 60, H - 60]], { type: 'MultiPoint', coordinates: pts }); if (pts.length < 3) proj.scale(proj.scale() * 0.5) }
   const path = d3.geoPath(proj);
   svg.append('rect').attr('width', W).attr('height', H).attr('class', 'sphere');
-  svg.append('g').selectAll('path').data(_vfeat).join('path').attr('class', 'land').attr('d', path).attr('opacity', f => scopeM49.has(+f.id) ? 1 : 0.45);
-  const over = svg.append('g');
-  const [x0, y0] = proj.invert([0, H / 2]) || [0, 0], [x1] = proj.invert([W, H / 2]) || [0, 0];
-  const spanKm = Math.min(20000, Math.abs(d3.geoDistance([x0, y0], [x1, y0])) * 6371 || 20000);
-  const thr = Math.max(40, spanKm * 0.045);
+  // ズーム（iPadは2本指で広げる、PCはホイール、ボタンでも）。地図の中身は zg に入れて動かす
+  const zg = svg.append('g');
+  zg.append('g').selectAll('path').data(_vfeat).join('path').attr('class', 'land').attr('d', path).attr('vector-effect', 'non-scaling-stroke').attr('opacity', f => scopeM49.has(+f.id) ? 1 : 0.45);
+  const over = zg.append('g');
+  let zt = d3.zoomIdentity;
+  const zoom = d3.zoom().scaleExtent([1, 40]).translateExtent([[-W * 0.2, -H * 0.2], [W * 1.2, H * 1.2]]).clickDistance(8)
+    .on('zoom', e => { zt = e.transform; zg.attr('transform', zt); zg.selectAll('circle').attr('r', function () { return (+this.dataset.r || 6) / zt.k }).attr('stroke-width', 2 / zt.k); over.selectAll('line').attr('stroke-width', 2.5 / zt.k); over.selectAll('text').attr('font-size', 19 / zt.k).attr('stroke-width', 4 / zt.k) });
+  svg.call(zoom).on('dblclick.zoom', null);
+  AQ.zoomBy = f => svg.transition().duration(300).call(zoom.scaleBy, f);
+  AQ.zoomReset = () => svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity);
+  // 正解とみなす距離: 最初の地図で約28px（画面上の見た目の近さ）。最低25km
+  const tgt = it.ll, tp = proj(tgt), bw = svgEl.getBoundingClientRect().width || W, px = 28 * W / bw;
+  const tq = proj.invert([tp[0] + px, tp[1]]);
+  const thr = Math.max(25, tq ? d3.geoDistance(tgt, tq) * 6371 : 300);
+  // タップで印を置く（何度でも置き直せる）→「ここで決定」で答える
+  const pend = zg.append('g');
   svgEl.onclick = e => {
-    if (AQ.tapped) return; const pt = d3.pointer(e, svgEl), ll = proj.invert(pt); if (!ll) return; AQ.tapped = true;
+    if (AQ.tapped) return; const pt = zt.invert(d3.pointer(e, svgEl)), ll = proj.invert(pt); if (!ll) return;
+    AQ.pending = { pt, ll }; pend.selectAll('*').remove();
+    pend.append('circle').attr('data-r', 9).attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 9 / zt.k).attr('fill', '#3b82d6').attr('stroke', '#fff').attr('stroke-width', 2.5 / zt.k);
+    const b = document.getElementById('aqok'); if (b) b.disabled = false;
+  };
+  AQ.confirm = () => { if (!AQ.pending || AQ.tapped) return; pend.selectAll('*').remove(); answer(AQ.pending.pt, AQ.pending.ll); const b = document.getElementById('aqok'); if (b) b.remove() };
+  const answer = (pt, ll) => {
+    AQ.tapped = true;
     let ok, msg;
     const target = isCity ? it.ll : it.ll;
     const dist = Math.round(d3.geoDistance(ll, target) * 6371);
@@ -105,16 +123,16 @@ function aqMap(it, isCity) {
     else { const f = _vfeat.find(f => +f.id === +it.m49); ok = f && d3.geoContains(f, ll); msg = `${ok ? '正解！' : '不正解'}　${esc(it.name)}${ok ? '' : `（タップした所から約${dist.toLocaleString()}km）`}` }
     if (ok) AQ.score++; AQ.log.push({ name: it.name, ok });
     // 答えを表示: 国は塗る、都市は点。タップした所から線
-    if (!isCity) svg.selectAll('path.land').filter(f => +f.id === +it.m49).attr('style', 'fill:#e0603a');
+    if (!isCity) zg.selectAll('path.land').filter(f => +f.id === +it.m49).attr('style', 'fill:#e0603a');
     const P1 = proj(pt && ll), P2 = proj(target);
-    over.append('line').attr('x1', pt[0]).attr('y1', pt[1]).attr('x2', P2[0]).attr('y2', P2[1]).attr('stroke', '#ffd34d').attr('stroke-width', 2.5).attr('stroke-dasharray', '6 5');
-    over.append('circle').attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 6).attr('fill', ok ? '#2fa37d' : '#d9534f').attr('stroke', '#fff').attr('stroke-width', 2);
-    if (isCity) over.append('circle').attr('cx', P2[0]).attr('cy', P2[1]).attr('r', 8).attr('fill', '#ffd34d').attr('stroke', '#222').attr('stroke-width', 2);
-    over.append('text').attr('x', P2[0] + 10).attr('y', P2[1] - 10).attr('class', 'vlbl').attr('fill', '#ffd34d').attr('stroke', '#111').attr('stroke-width', 4).attr('paint-order', 'stroke').text(it.name);
+    over.append('line').attr('x1', pt[0]).attr('y1', pt[1]).attr('x2', P2[0]).attr('y2', P2[1]).attr('stroke', '#ffd34d').attr('stroke-width', 2.5 / zt.k).attr('stroke-dasharray', '6 5');
+    over.append('circle').attr('data-r', 6).attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 6 / zt.k).attr('fill', ok ? '#2fa37d' : '#d9534f').attr('stroke', '#fff').attr('stroke-width', 2);
+    if (isCity) over.append('circle').attr('data-r', 8).attr('cx', P2[0]).attr('cy', P2[1]).attr('r', 8 / zt.k).attr('fill', '#ffd34d').attr('stroke', '#222').attr('stroke-width', 2);
+    over.append('text').attr('x', P2[0] + 10 / zt.k).attr('y', P2[1] - 10 / zt.k).attr('font-size', 19 / zt.k).attr('class', 'vlbl').attr('fill', '#ffd34d').attr('stroke', '#111').attr('stroke-width', 4).attr('paint-order', 'stroke').text(it.name);
     if (AQ.cur && /^feat/.test(AQ.mode)) { AQ.cur.shown = AQ.cur.hints.length; aqHints() }
     document.getElementById('aqres').innerHTML = `<div class="lres ${ok ? 'ok-t' : 'ng-t'}">${msg}</div>${(it.asked || []).length ? `<div class="aq-full">${it.asked.slice(0, 3).map(a => `<div>・${esc(a)}</div>`).join('')}</div>` : ''}${aqNextBtn()}`;
   };
-  AQ.tapped = false;
+  AQ.tapped = false; AQ.pending = null;
 }
 function aqEnd() {
   const miss = AQ.log.filter(x => !x.ok);
@@ -135,3 +153,5 @@ function aqEnd() {
   };
   window.removeEventListener('hashchange', _r); window.addEventListener('hashchange', route);
 })();
+
+const aqZoomBtns = () => `<button class="btn big aq-ok" id="aqok" disabled onclick="AQ.confirm()">ここで決定</button><div class="aq-zb"><button onclick="AQ.zoomBy(2)">＋</button><button onclick="AQ.zoomBy(0.5)">－</button><button onclick="AQ.zoomReset()">⟲</button></div>`;

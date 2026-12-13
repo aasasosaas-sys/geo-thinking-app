@@ -577,3 +577,9 @@ html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulati
 @media (orientation:portrait),(max-width:760px){.aq-feat{grid-template-columns:1fr;grid-template-rows:minmax(0,1.3fr) auto}}
 
 .aq-map svg{overflow:hidden}
+
+.aq-map{position:relative}.aq-map svg{touch-action:none}
+.aq-zb{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.aq-zb button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px #0003}
+
+.aq-ok{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);box-shadow:0 4px 14px #0006;z-index:2}.aq-ok:disabled{opacity:.5}
