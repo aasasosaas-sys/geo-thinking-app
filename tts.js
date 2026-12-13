@@ -76,7 +76,7 @@ function ttsBtns() { document.querySelectorAll('.ttsb').forEach(b => { b.classLi
 const ttsIcon = () => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/>${TTS.on ? '<path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/>' : '<path d="M17 9l4 6M21 9l-4 6"/>'}</svg>`;
 // スライドが出たらボタンを付け、内容が変わったら読む
 new MutationObserver(() => {
-  const top = $v.querySelector('.slide .sl-top');
+  const top = $v.querySelector('.slide:not(.atlas) .sl-top');
   if (top && !top.querySelector('.ttsb') && ttsCfg().btn !== false) {
     const b = document.createElement('button'); b.className = 'ttsb'; b.type = 'button';
     b.onclick = e => { e.stopPropagation(); TTS.on ? ttsStop() : ttsStart() };
