@@ -55,49 +55,40 @@ function aqView() {
     <div class="row" style="margin-top:16px"><button class="btn big" onclick="aqStart()">${ic('play')}はじめる</button><button class="btn ghost" onclick="go('atlas')">頻出都市地図で見る</button></div>`;
 }
 function aqQ() {
-  const it = AQ.list[AQ.i], isCity = /City/.test(AQ.mode), tap = /^tap/.test(AQ.mode);
+  const it = AQ.list[AQ.i], isCity = /City/.test(AQ.mode), feat = /^feat/.test(AQ.mode);
   const head = `<div class="sl-top"><button class="back" onclick="event.stopPropagation();atquiz()">← 設定へ</button><div class="aq-prog">${AQ.i + 1} / ${AQ.list.length}・正解 ${AQ.score}</div><span></span></div>`;
-  if (tap) {
+  if (!feat) {
     $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q"><b>${esc(it.name)}</b> はどこ？ 地図をタップ</div>
       <div class="aq-map"><svg id="aqsvg"></svg></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div>`;
-    aqMap(it, isCity);
-  } else {
-    // 特徴: 都市はその都市の「聞かれること」、国は国と都市の「聞かれること」を混ぜる
-    const raw = isCity ? (it.asked || []) : [...(it.asked || []), ...(it.cities || []).flatMap(t => t.asked || [])];
-    const hints = shuffle(raw.map(h => aqMask(h, aqNamesFor(it, isCity))).filter(h => h.replace(/〇〇/g, '').length > 6)).slice(0, 4);
-    // 選択肢: 同じ地域から（日本の都市なら日本の都市から）
-    const P = aqItems(); const same = (isCity ? P.cities : P.countries).filter(x => x.name !== it.name);
-    const near = same.filter(x => x.region.key === it.region.key);
-    const opts = shuffle([it, ...shuffle(near.length >= 3 ? near : same).slice(0, 3)]);
-    AQ.cur = { it, opts, hints, shown: Math.min(2, hints.length), done: false };
-    $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q">この特徴をもつ<b>${isCity ? '都市' : '国'}</b>は？</div>
-      <div class="aq-hints" id="aqh"></div><div class="lopts" id="aqo"></div><div class="aq-res" id="aqres"></div></div>`;
-    aqFeatDraw();
+    aqMap(it, isCity); return;
   }
+  // 特徴から当てる: ヒントを読んで、地図でその国・都市をタップする（選択肢は出さない）
+  const raw = isCity ? (it.asked || []) : [...(it.asked || []), ...(it.cities || []).flatMap(t => t.asked || [])];
+  const hints = shuffle(raw.map(h => aqMask(h, aqNamesFor(it, isCity))).filter(h => h.replace(/〇〇/g, '').length > 6)).slice(0, 4);
+  AQ.cur = { it, hints, shown: Math.min(2, hints.length) };
+  $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q">この特徴をもつ<b>${isCity ? '都市' : '国'}</b>はどこ？ 地図をタップ</div>
+    <div class="aq-feat"><div class="aq-map"><svg id="aqsvg"></svg></div><div class="aq-side"><div class="aq-hints" id="aqh"></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div></div></div>`;
+  aqHints(); aqMap(it, isCity);
 }
-function aqFeatDraw() {
-  const C = AQ.cur, isCity = /City/.test(AQ.mode);
-  document.getElementById('aqh').innerHTML = C.hints.slice(0, C.shown).map((h, i) => `<div class="aq-h"><span>ヒント${i + 1}</span>${esc(h)}</div>`).join('') +
-    (!C.done && C.shown < C.hints.length ? `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqFeatDraw()">ヒントを増やす（残り${C.hints.length - C.shown}）</button>` : '');
-  document.getElementById('aqo').innerHTML = C.opts.map((o, i) => `<button class="lopt ${C.done ? (o === C.it ? 'ok' : o === C.pick ? 'ng' : 'dim') : ''}" ${C.done ? 'disabled' : ''} onclick="aqPick(${i})">${esc(o.name)}${isCity && C.done ? `<span class="sub">（${esc(o.country.name)}）</span>` : ''}</button>`).join('');
-}
-function aqPick(i) {
-  const C = AQ.cur; if (C.done) return; C.done = true; C.pick = C.opts[i]; const ok = C.pick === C.it; if (ok) AQ.score++;
-  C.shown = C.hints.length; aqFeatDraw(); AQ.log.push({ name: C.it.name, ok });
-  const isCity = /City/.test(AQ.mode);
-  document.getElementById('aqres').innerHTML = `<div class="lres ${ok ? 'ok-t' : 'ng-t'}">${ok ? '正解！' : '不正解'}　答え：${esc(C.it.name)}${isCity ? `（${esc(C.it.country.name)}）` : ''}</div>
-    <div class="aq-full">${(C.it.asked || []).map(a => `<div>・${esc(a)}</div>`).join('')}</div>${aqNextBtn()}`;
+function aqHints() {
+  const C = AQ.cur, el = document.getElementById('aqh'); if (!el) return;
+  el.innerHTML = C.hints.slice(0, C.shown).map((h, i) => `<div class="aq-h"><span>ヒント${i + 1}</span>${esc(h)}</div>`).join('') +
+    (!AQ.tapped && C.shown < C.hints.length ? `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">ヒントを増やす（残り${C.hints.length - C.shown}）</button>` : '');
 }
 const aqNextBtn = () => `<div class="row" style="margin-top:10px">${AQ.i < AQ.list.length - 1 ? `<button class="btn" onclick="AQ.i++;aqQ()">次の問題 ▶</button>` : `<button class="btn" onclick="aqEnd()">結果を見る</button>`}</div>`;
 // 地図でタップ: 範囲に合わせた平面地図。国は国の中、都市は近ければ正解（距離の基準は地図の広さに比例）
 function aqMap(it, isCity) {
   vGeo();
-  const svgEl = document.getElementById('aqsvg'), box = svgEl.parentElement.getBoundingClientRect(), W = 960, H = Math.round(960 * Math.max(0.5, Math.min(0.75, box.height / box.width)));
+  const svgEl = document.getElementById('aqsvg'), box = svgEl.parentElement.getBoundingClientRect(), W = 960, H = Math.round(960 * Math.max(0.45, Math.min(1.4, (box.height || 540) / (box.width || 960))));
   svgEl.setAttribute('viewBox', `0 0 ${W} ${H}`);
   const svg = d3.select(svgEl); svg.selectAll('*').remove();
   const P = aqItems(); const scopeM49 = new Set([...P.countries.map(c => +c.m49), ...P.cities.map(t => +t.country.m49)]);
   const feats = _vfeat.filter(f => scopeM49.has(+f.id));
-  const proj = AQ.scope === 'all' || AQ.scope === 'nojp' ? d3.geoNaturalEarth1().rotate([-150, 0]).fitSize([W, H], { type: 'Sphere' }) : d3.geoMercator().fitExtent([[20, 20], [W - 20, H - 20]], { type: 'FeatureCollection', features: feats.length ? feats : _vfeat });
+  // 範囲の国・都市の位置に合わせて地図を決める（フランス領ギアナのような遠い海外領土で広がりすぎないよう、国の形ではなく位置で合わせる）
+  const pts = [...P.countries.map(c => c.ll), ...P.cities.map(t => t.ll)];
+  let proj;
+  if (AQ.scope === 'all' || AQ.scope === 'nojp') proj = d3.geoNaturalEarth1().rotate([-150, 0]).fitSize([W, H], { type: 'Sphere' });
+  else { proj = d3.geoMercator().fitExtent([[60, 60], [W - 60, H - 60]], { type: 'MultiPoint', coordinates: pts }); if (pts.length < 3) proj.scale(proj.scale() * 0.5) }
   const path = d3.geoPath(proj);
   svg.append('rect').attr('width', W).attr('height', H).attr('class', 'sphere');
   svg.append('g').selectAll('path').data(_vfeat).join('path').attr('class', 'land').attr('d', path).attr('opacity', f => scopeM49.has(+f.id) ? 1 : 0.45);
@@ -120,6 +111,7 @@ function aqMap(it, isCity) {
     over.append('circle').attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 6).attr('fill', ok ? '#2fa37d' : '#d9534f').attr('stroke', '#fff').attr('stroke-width', 2);
     if (isCity) over.append('circle').attr('cx', P2[0]).attr('cy', P2[1]).attr('r', 8).attr('fill', '#ffd34d').attr('stroke', '#222').attr('stroke-width', 2);
     over.append('text').attr('x', P2[0] + 10).attr('y', P2[1] - 10).attr('class', 'vlbl').attr('fill', '#ffd34d').attr('stroke', '#111').attr('stroke-width', 4).attr('paint-order', 'stroke').text(it.name);
+    if (AQ.cur && /^feat/.test(AQ.mode)) { AQ.cur.shown = AQ.cur.hints.length; aqHints() }
     document.getElementById('aqres').innerHTML = `<div class="lres ${ok ? 'ok-t' : 'ng-t'}">${msg}</div>${(it.asked || []).length ? `<div class="aq-full">${it.asked.slice(0, 3).map(a => `<div>・${esc(a)}</div>`).join('')}</div>` : ''}${aqNextBtn()}`;
   };
   AQ.tapped = false;
