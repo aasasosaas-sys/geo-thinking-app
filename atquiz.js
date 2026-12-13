@@ -29,11 +29,26 @@ function aqNamesFor(it, isCity) {
   if (isCity) ns.push(it.name, it.name + '市'); else (c.cities || []).forEach(t => ns.push(t.name));  // 国を当てるときは、その国の都市名も隠す
   return ns;
 }
+// 地域が均等に出るように選ぶ: 地域 → 国 の順に1問ずつ順番に取り出す（日本の都市が多くても偏らない）
+function aqBalanced(pool, n) {
+  const byReg = {};
+  pool.forEach(x => { const rk = x.region.key, ck = (x.country || x).name; ((byReg[rk] = byReg[rk] || {})[ck] = byReg[rk][ck] || []).push(x) });
+  const regs = shuffle(Object.keys(byReg)).map(rk => { const cs = shuffle(Object.keys(byReg[rk])).map(ck => shuffle(byReg[rk][ck])); return { cs, i: 0 } });
+  const out = [];
+  while (out.length < n && regs.some(r => r.cs.some(c => c.length))) {
+    for (const r of regs) {
+      if (out.length >= n) break;
+      // その地域の国を順番に回して1問
+      for (let k = 0; k < r.cs.length; k++) { const c = r.cs[(r.i + k) % r.cs.length]; if (c.length) { out.push(c.pop()); r.i = (r.i + k + 1) % r.cs.length; break } }
+    }
+  }
+  return shuffle(out);
+}
 function aqStart() {
   const P = aqItems(), isCity = /City/.test(AQ.mode);
   let pool = isCity ? P.cities : P.countries;
   if (/^feat/.test(AQ.mode)) pool = pool.filter(x => (x.asked || []).length || (!isCity && (x.cities || []).some(t => (t.asked || []).length)));
-  AQ.list = shuffle(pool.slice()).slice(0, AQ.n); AQ.i = 0; AQ.score = 0; AQ.log = [];
+  AQ.list = aqBalanced(pool, AQ.n); AQ.i = 0; AQ.score = 0; AQ.log = [];
   if (!AQ.list.length) { aqView(); return }
   aqQ();
 }

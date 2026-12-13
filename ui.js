@@ -180,7 +180,7 @@ function romaToHira(s) {
   return o;
 }
 let _yomi = null;
-const loadYomi = () => _yomi || (_yomi = fetch('data/yomi.json').then(r => r.json()).catch(() => ({})));
+const loadYomi = () => _yomi || (_yomi = fetch('data/yomi.json?v=' + DATA_V).then(r => r.json()).catch(() => ({})));
 // 「もしかして」: 打ち間違いに近い語を探す（文字のずれ＝編集距離で比べる。漢字のままと、よみ・ローマ字の両方で）
 function editDist(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;

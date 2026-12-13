@@ -22,7 +22,9 @@ function bPickQuestions(scope, mode, n) {
     if (isCity) (c.cities || []).forEach((t, ti) => { if (!/^feat/.test(mode) || (t.asked || []).length) refs.push({ ri, ci, ti }) });
     else if (!jp) refs.push({ ri, ci });
   }));
-  return shuffle(refs).slice(0, n);
+  // 地域が均等になるように（クイズと同じ選び方）
+  const pool = refs.map(q => ({ ...bItem(q), _q: q }));
+  return aqBalanced(pool, n).map(x => x._q);
 }
 function battle() {
   clearInterval(BT.timer); AQ.battle = null;

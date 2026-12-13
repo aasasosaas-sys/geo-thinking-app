@@ -25,7 +25,9 @@ function emph(t, id) {
 // 重いデータが要る画面は、読み終わるまで「読み込み中」を出して待つ（ui.js の route）。
 const CORE = ['knowledge', 'patterns', 'misconceptions', 'images', 'emph', 'iso', 'diagrams', 'courses'];
 const REST = ['drills', 'ox', 'oxseg', 'visual', 'crops', 'world', 'flows', 'plates', 'labs', 'tpex', 'guide', 'atlas', 'world110'];
-const fetchSet = ns => Promise.all(ns.map(n => fetch(`data/${n}.json`).then(x => x.ok ? x.json() : null).catch(() => null))).then(r => ns.forEach((n, i) => D[n] = r[i]));
+// 更新のたびに新しいデータを読む（アプリの版番号をつけて、古いデータが残らないように）
+const DATA_V = ((document.querySelector('script[src*="app.js"]') || {}).src || '').split('v=')[1] || '';
+const fetchSet = ns => Promise.all(ns.map(n => fetch(`data/${n}.json?v=${DATA_V}`).then(x => x.ok ? x.json() : null).catch(() => null))).then(r => ns.forEach((n, i) => D[n] = r[i]));
 async function load() {
   await fetchSet(CORE);
   D.kn = Object.fromEntries(D.knowledge.map(k => [k.id, k]));

@@ -8,7 +8,7 @@ function dgHTML(L, j) {
 }
 // SVG本体は data/dg/<id>.svg を必要なときだけ読む（1回読んだら覚えておく）
 const _dgSvg = {};
-const dgSvg = id => _dgSvg[id] || (_dgSvg[id] = fetch(`data/dg/${id}.svg`).then(r => r.text()));
+const dgSvg = id => _dgSvg[id] || (_dgSvg[id] = fetch(`data/dg/${id}.svg?v=${DATA_V}`).then(r => r.text()));
 // 次に開きそうな図を先に読んでおく
 const dgPrefetch = ids => ids.forEach(id => setTimeout(() => dgSvg(id), 300));
 async function dgRender(root, j) {
