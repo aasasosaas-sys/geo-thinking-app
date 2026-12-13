@@ -583,3 +583,12 @@ html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulati
 .aq-zb button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px #0003}
 
 .aq-ok{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);box-shadow:0 4px 14px #0006;z-index:2}.aq-ok:disabled{opacity:.5}
+
+/* 地図で勝負 */
+.bt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}.bt-grid .acard{max-width:none}
+.bcode{font-size:64px;font-weight:900;letter-spacing:.15em;color:var(--acc2);line-height:1.2;margin:6px 0}
+.bt-time{font-size:15px;font-weight:700;color:var(--sub)}.bt-time b{font-size:24px;color:var(--acc2)}
+.bt-board{margin-top:8px}
+.bt-p{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;font-size:14px}.bt-p.me{background:color-mix(in srgb,var(--acc2) 12%,var(--card))}
+.bt-p.big{font-size:18px;padding:10px 12px}.bt-r{width:28px;font-weight:800;color:var(--sub)}.bt-n{flex:1;font-weight:700}.bt-a{color:var(--sub);font-size:12.5px}
+.slide.aq .bt-board{max-height:40vh;overflow-y:auto}
