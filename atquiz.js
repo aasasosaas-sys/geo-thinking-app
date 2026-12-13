@@ -125,7 +125,7 @@ function aqMap(it, isCity) {
     // 国の問題は、国の中心ではなく国境までの最短距離（国境のすぐ外なら「惜しい」）
     if (!isCity) { const f0 = _vfeat.find(f => +f.id === +it.m49); if (f0) { let m = Infinity; const walk = c => { if (typeof c[0] === 'number') { const d = d3.geoDistance(ll, c); if (d < m) m = d } else c.forEach(walk) }; walk(f0.geometry.coordinates); if (m < Infinity) dist = Math.round(m * 6371) } }
     if (isCity) { ok = dist <= thr; msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}（${esc(it.country.name)}）まで約${dist.toLocaleString()}km` }
-    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = f && d3.geoContains(f, ll); msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}${ok ? '' : `（国境まで約${dist.toLocaleString()}km）`}` }
+    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = (f && d3.geoContains(f, ll)) || dist <= thr; /* 小さな国は国境のすぐ近くでも正解 */ msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}${ok ? '' : `（国境まで約${dist.toLocaleString()}km）`}` }
     if (ok) AQ.score++; AQ.log.push({ name: it.name, ok });
     if (AQ.battle) AQ.battle.onAnswer({ ok, dist: ok ? 0 : dist, thr, ll });
     // 答えを表示: 国は塗る、都市は点。タップした所から線

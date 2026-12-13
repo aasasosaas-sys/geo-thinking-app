@@ -8,7 +8,9 @@ function atlasSteps() {
   A.regions.forEach((r, ri) => {
     S.push({ k: 'region', ri, c: r.ll, s: r.zoom || 2.2, title: r.name, sub: r.countries.map(c => c.name).join('・') });
     r.countries.forEach((c, ci) => {
-      S.push({ k: 'country', ri, ci, c: c.ll, s: c.zoom || 4, title: c.name, n: c.n, asked: c.asked || [], kn: c.kn || [], qs: c.qs || [], m49: c.m49 });
+      // 小さな国（島国・都市国家）は寄りすぎると周りが見えないので、近くの国が入るくらいにとどめる
+      const f = atFeatHi().find(f => +f.id === +c.m49), tiny = !f || d3.geoArea(f) < 0.0004;
+      S.push({ k: 'country', ri, ci, c: c.ll, s: tiny ? Math.min(c.zoom || 4, 4.5) : (c.zoom || 4), title: c.name, n: c.n, asked: c.asked || [], kn: c.kn || [], qs: c.qs || [], m49: c.m49 });
       (c.cities || []).forEach((t, ti) => S.push({ k: 'city', ri, ci, ti, c: t.ll, s: Math.min(Math.max((c.zoom || 4) * 1.4, 5), 14), title: t.name, country: c.name, n: t.n, asked: t.asked || [], kn: t.kn || [], qs: t.qs || [], m49: c.m49, pt: t.ll }));
     });
   });
@@ -35,8 +37,10 @@ function atResize() {
   const cv = document.getElementById('atc'); if (!cv) return; const r = cv.parentElement.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
   cv.width = r.width * dpr; cv.height = r.height * dpr; cv.style.width = r.width + 'px'; cv.style.height = r.height + 'px'; AT.dpr = dpr; atRender();
 }
-let _atFeat = null;
-const atFeat = () => _atFeat || (_atFeat = topojson.feature(D.world, D.world.objects.countries).features);
+// 止まっているときは詳しい地図（1:50m）、動いている間は軽い地図（1:110m）で描いてなめらかに
+let _atFeat = null, _atFeatLo = null;
+const atFeatHi = () => _atFeat || (_atFeat = topojson.feature(D.world, D.world.objects.countries).features);
+const atFeat = () => { if (AT.moving && D.world110) return _atFeatLo || (_atFeatLo = topojson.feature(D.world110, D.world110.objects.countries).features); return _atFeat || (_atFeat = topojson.feature(D.world, D.world.objects.countries).features) };
 function atProj(view, w, h) {
   const base = Math.min(w, h) * 0.46;
   return d3.geoOrthographic().rotate([-view.c[0], -view.c[1]]).scale(base * view.s).translate([w / 2, h / 2]).clipAngle(90).precision(0.5);
@@ -49,6 +53,9 @@ function atRender() {
   ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = dark ? '#16283a' : '#cfe3f3'; ctx.fill();
   ctx.beginPath(); path(d3.geoGraticule10()); ctx.strokeStyle = dark ? '#ffffff14' : '#0000000f'; ctx.lineWidth = dpr; ctx.stroke();
   atFeat().forEach(f => { ctx.beginPath(); path(f); ctx.fillStyle = st.m49 && +f.id === +st.m49 ? '#e0603a' : (dark ? '#3a424d' : '#d9d3c4'); ctx.fill(); ctx.strokeStyle = dark ? '#202630' : '#ffffff'; ctx.lineWidth = 0.7 * dpr; ctx.stroke() });
+  // 今の国が小さすぎて見えないとき（モルディブ・シンガポールなど）は、位置に輪を描く
+  if (st.m49 && st.k === 'country') { const f = atFeat().find(f => +f.id === +st.m49); const a = f ? path.area(f) : 0; const p = proj(st.c);
+    if (p && a < (40 * dpr) ** 2) { ctx.beginPath(); ctx.arc(p[0], p[1], 22 * dpr, 0, 7); ctx.strokeStyle = '#e0603a'; ctx.lineWidth = 4 * dpr; ctx.stroke(); ctx.beginPath(); ctx.arc(p[0], p[1], 5 * dpr, 0, 7); ctx.fillStyle = '#e0603a'; ctx.fill() } }
   // 都市の点（出題数で大きさ）。今の都市は大きく
   const fs = 13 * dpr;
   D.atlas.regions.forEach((r, ri) => r.countries.forEach((c, ci) => (c.cities || []).forEach((t, ti) => {
@@ -82,7 +89,7 @@ function atFly(to, ms, done) {
   const tick = now => {
     const t = Math.min(1, (now - t0) / ms), e = ease(t);
     AT.view = { c: ip(e), s: Math.max(1, Math.exp(lo + (l1 - lo) * e - dip * Math.sin(Math.PI * e))) };
-    atRender(); if (t < 1) AT.raf = requestAnimationFrame(tick); else done && done();
+    AT.moving = t < 1; atRender(); if (t < 1) AT.raf = requestAnimationFrame(tick); else done && done();
   };
   AT.raf = requestAnimationFrame(tick);
 }
