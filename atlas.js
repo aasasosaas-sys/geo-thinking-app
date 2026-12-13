@@ -18,7 +18,7 @@ function atlas() {
   if (!D.atlas) { $v.innerHTML = '<p class="sub">データを準備中です。</p>'; return }
   AT.steps = atlasSteps(); AT.i = Math.min(AT.i, AT.steps.length - 1);
   $v.innerHTML = `<div class="slide atlas" id="atl">
-    <div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button><div class="at-title">頻出都市地図</div><span></span></div>
+    <div class="sl-top"><button class="back" onclick="event.stopPropagation();go('home')">← ホーム</button><div class="at-title">頻出都市地図</div><button class="btn ghost sm" onclick="event.stopPropagation();go('atq')">クイズで確かめる</button></div>
     <div class="at-body"><div class="at-map"><canvas id="atc"></canvas><canvas id="atmini" width="220" height="220"></canvas><div class="at-pin" id="atpin"></div></div>
       <div class="at-side"><div class="at-cap" id="atcap"></div><div class="at-ch" id="atch"></div></div></div>
     <div class="at-ctl"><button class="btn ghost" onclick="atGo(AT.i-1)">⏮</button><button class="btn" id="atpp" onclick="atPlay(!AT.playing)"></button><button class="btn ghost" onclick="atGo(AT.i+1)">⏭</button>
