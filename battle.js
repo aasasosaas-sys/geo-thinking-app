@@ -1,5 +1,5 @@
 // 地図で勝負（#battle）: 部屋を立てて、同じ問題を地図で答え合う。Supabase の geo_battle_rooms / geo_battle_players を1秒ごとに読む（ログインが必要）。
-// 得点: 正解 1000点 − 答えるまでの秒数×20（最大500点まで減る）。都市で惜しい（判定距離の3倍以内）は近さに応じて最大300点。
+// 得点: 正解 1000点 − 答えるまでの秒数×20（最大500点まで減る）。惜しい（判定距離の8倍以内）は近さに応じて最大400点（国も都市も）。ヒントは1対戦で3回まで。
 const BT = { code: null, room: null, players: [], timer: 0, me: null, qShown: -1, qSeenAt: 0, answered: {}, cd: 0 };
 const B_LIMIT = { tapCity: 25, tapCountry: 25, featCity: 45, featCountry: 45 };
 async function sbT(table, method, query = '', body, prefer) {
@@ -40,7 +40,7 @@ function battle() {
         <div class="sw-t">問題数</div><div class="segtabs">${[5, 10, 15].map(n => `<button class="${S.n === n ? 'on' : ''}" onclick="BT.set.n=${n};battle()">${n}問</button>`).join('')}</div>
         <div id="bcmsg" class="sub" style="min-height:1.4em"></div><button class="btn big" onclick="bCreate()">部屋を立てる</button></div>
     </div>
-    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。正解は1000点（答えが遅いほど減る、最大−500点）、都市で惜しいときは近さに応じて最大300点。</p>`;
+    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。正解は1000点（答えが遅いほど減る、最大−500点）、惜しいときは近さに応じて最大400点。ヒントは1対戦で3回まで増やせます。</p>`;
 }
 const myName = () => (auth.s && auth.s.id) || 'わたし';
 async function bCreate() {
@@ -69,7 +69,7 @@ async function bJoin() {
   } catch (e) { m.textContent = '入れませんでした: ' + e.message }
 }
 function bEnter(code) {
-  BT.code = code; BT.qShown = -1; BT.answered = {}; BT.lastState = null;
+  BT.code = code; BT.qShown = -1; BT.answered = {}; BT.hints = 3; BT.lastState = null;
   history.replaceState(null, '', '#battle/' + code);
   clearInterval(BT.timer); BT.timer = setInterval(bPoll, 1000); bPoll();
 }
@@ -125,7 +125,7 @@ async function bSubmit(a) {
   const secs = (Date.now() - BT.qSeenAt) / 1000, isCity = /City/.test(R.settings.mode);
   let pts = 0;
   if (a && a.ok) pts = Math.round(1000 - Math.min(500, secs * 20));
-  else if (a && isCity && a.dist <= a.thr * 3) pts = Math.round(300 * (1 - (a.dist - a.thr) / (a.thr * 2)));
+  else if (a && a.dist <= a.thr * AQ_NEAR) pts = Math.max(20, Math.round(400 * (1 - a.dist / (a.thr * AQ_NEAR))));
   const me = BT.players.find(p => p.user_id === auth.s.uid) || { score: 0, answers: {} };
   const answers = { ...(me.answers || {}), [qi]: { pts, dist: a ? a.dist : null, ok: !!(a && a.ok), t: Math.round(secs) } };
   try { await sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { answers, score: (me.score || 0) + pts }, 'return=minimal') } catch {}
@@ -162,14 +162,14 @@ function bDone() {
 async function bAgain() {
   const S = BT.room.settings, qs = bPickQuestions(S.scope, S.mode, S.n);
   await sbT('geo_battle_rooms', 'PATCH', `?code=eq.${BT.code}`, { state: 'lobby', q_index: -1, questions: qs }, 'return=minimal');
-  BT.answered = {}; BT.qShown = -1;
+  BT.answered = {}; BT.qShown = -1; BT.hints = 3;
   // 自分の点数をリセット（ほかの人は部屋に戻ったときにリセット）
   await sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal');
   bPoll();
 }
 // ロビーに戻ったら、自分の前の点数を消す
 const _bLobby = bLobby;
-bLobby = function () { const me = BT.players.find(p => p.user_id === (auth.s || {}).uid); if (me && me.score && BT.lastState !== 'lobby') { BT.answered = {}; BT.qShown = -1; sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal').catch(() => {}) } _bLobby() };
+bLobby = function () { const me = BT.players.find(p => p.user_id === (auth.s || {}).uid); if (me && me.score && BT.lastState !== 'lobby') { BT.answered = {}; BT.qShown = -1; BT.hints = 3; sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal').catch(() => {}) } _bLobby() };
 (function () {
   HUBS.maps.items.splice(2, 0, ['battle', '地図で勝負', '部屋を立てて、友だちと地図で対戦']);
   HUB_META.battle = ['vis', () => 'ログインが必要'];
