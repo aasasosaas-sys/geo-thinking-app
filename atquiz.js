@@ -70,10 +70,11 @@ function aqQ() {
     <div class="aq-feat"><div class="aq-map"><svg id="aqsvg"></svg>${aqZoomBtns()}</div><div class="aq-side"><div class="aq-hints" id="aqh"></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div></div></div>`;
   aqHints(); aqMap(it, isCity);
 }
+const AQ_NEAR = 8; // 「惜しい」とみなす距離（判定距離の何倍まで）
 function aqHints() {
   const C = AQ.cur, el = document.getElementById('aqh'); if (!el) return;
   el.innerHTML = C.hints.slice(0, C.shown).map((h, i) => `<div class="aq-h"><span>ヒント${i + 1}</span>${esc(h)}</div>`).join('') +
-    (!AQ.tapped && C.shown < C.hints.length ? `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">ヒントを増やす（残り${C.hints.length - C.shown}）</button>` : '');
+    (!AQ.tapped && C.shown < C.hints.length ? (AQ.battle ? (BT.hints > 0 ? `<button class="btn ghost sm" onclick="BT.hints--;AQ.cur.shown++;aqHints()">ヒントを増やす（この対戦であと${BT.hints}回）</button>` : '<span class="sub">ヒントはこの対戦ではもう使えません</span>') : `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">ヒントを増やす（残り${C.hints.length - C.shown}）</button>`) : '');
 }
 const aqNextBtn = () => AQ.battle ? `<div class="sub" id="bwait">ほかの人の答えを待っています…</div>` : `<div class="row" style="margin-top:10px">${AQ.i < AQ.list.length - 1 ? `<button class="btn" onclick="AQ.i++;aqQ()">次の問題 ▶</button>` : `<button class="btn" onclick="aqEnd()">結果を見る</button>`}</div>`;
 // 地図でタップ: 範囲に合わせた平面地図。国は国の中、都市は近ければ正解（距離の基準は地図の広さに比例）
@@ -118,9 +119,10 @@ function aqMap(it, isCity) {
     AQ.tapped = true;
     let ok, msg;
     const target = isCity ? it.ll : it.ll;
-    const dist = Math.round(d3.geoDistance(ll, target) * 6371);
-    if (isCity) { ok = dist <= thr; msg = `${ok ? '正解！' : dist <= thr * 3 ? '惜しい' : '不正解'}　${esc(it.name)}（${esc(it.country.name)}）まで約${dist.toLocaleString()}km` }
-    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = f && d3.geoContains(f, ll); msg = `${ok ? '正解！' : '不正解'}　${esc(it.name)}${ok ? '' : `（タップした所から約${dist.toLocaleString()}km）`}` }
+    let dist = Math.round(d3.geoDistance(ll, target) * 6371);
+    if (!isCity) { const f0 = _vfeat.find(f => +f.id === +it.m49); if (f0) { let m = Infinity; const walk = c => { if (typeof c[0] === 'number') { const d = d3.geoDistance(ll, c); if (d < m) m = d } else c.forEach(walk) }; walk(f0.geometry.coordinates); if (m < Infinity) dist = Math.round(m * 6371) } }
+    if (isCity) { ok = dist <= thr; msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}（${esc(it.country.name)}）まで約${dist.toLocaleString()}km` }
+    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = f && d3.geoContains(f, ll); msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}${ok ? '' : `（タップした所から約${dist.toLocaleString()}km）`}` }
     if (ok) AQ.score++; AQ.log.push({ name: it.name, ok });
     if (AQ.battle) AQ.battle.onAnswer({ ok, dist, thr, ll });
     // 答えを表示: 国は塗る、都市は点。タップした所から線
