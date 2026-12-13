@@ -71,15 +71,25 @@ async function bJoin() {
 function bEnter(code) {
   BT.code = code; BT.qShown = -1; BT.answered = {}; BT.hints = 3; BT.lastState = null;
   history.replaceState(null, '', '#battle/' + code);
-  clearInterval(BT.timer); BT.timer = setInterval(bPoll, 1000); bPoll();
+  clearInterval(BT.timer); BT.room = null; BT.tn = 0; BT.timer = setInterval(bTick, 1000); bPoll();
 }
 const isHost = () => BT.room && auth.s && BT.room.host === auth.s.uid;
+// 軽量化: 通信は2秒おき（画面が隠れていれば5秒おき）、毎秒は通信なしで残り時間だけ更新
+function bTick() {
+  BT.tn = (BT.tn || 0) + 1;
+  if (!BT.room || BT.tn % (document.hidden ? 5 : 2) === 0) return bPoll();
+  const R = BT.room; if (R.state === 'playing' || R.state === 'reveal') { if (BT.qShown === R.q_index) bUpdate(); if (isHost()) bHostTick() }
+}
 async function bPoll() {
+  if (BT.busy) return; BT.busy = true; try { await bPoll1() } finally { BT.busy = false }
+}
+async function bPoll1() {
   if (!BT.code || !/^#battle/.test(location.hash)) { clearInterval(BT.timer); AQ.battle = null; return }
   try {
-    const [rs, ps] = await Promise.all([sbT('geo_battle_rooms', 'GET', `?code=eq.${BT.code}`), sbT('geo_battle_players', 'GET', `?room=eq.${BT.code}&order=joined_at`)]);
+    const slim = BT.room && BT.room.questions && BT.room.state !== 'lobby' && BT.room.state !== 'done'; // 問題の一覧は最初の1回だけ読む
+    const [rs, ps] = await Promise.all([sbT('geo_battle_rooms', 'GET', `?code=eq.${BT.code}${slim ? '&select=code,host,settings,state,q_index,q_started_at' : ''}`), sbT('geo_battle_players', 'GET', `?room=eq.${BT.code}&select=user_id,name,score,answers&order=joined_at`)]);
     if (!rs.length) { clearInterval(BT.timer); $v.innerHTML = '<p>部屋がなくなりました。</p><button class="btn" onclick="battle()">戻る</button>'; return }
-    BT.room = rs[0]; BT.players = ps || [];
+    BT.room = slim ? { ...BT.room, ...rs[0] } : rs[0]; BT.players = ps || [];
   } catch (e) { return }
   const R = BT.room;
   if (R.state === 'lobby') return bLobby();
@@ -140,7 +150,8 @@ function bUpdate() {
   if (left === 0 && !BT.answered[qi] && R.state === 'playing') { if (AQ.pending) AQ.confirm(); else { AQ.tapped = true; bSubmit(null); const res = document.getElementById('aqres'); if (res) res.innerHTML = `<div class="lres ng-t">時間切れ　答え：${esc(AQ.list[0].name)}</div><div class="sub" id="bwait">ほかの人の答えを待っています…</div>` } }
   const b = document.getElementById('bboard'); if (!b) return;
   const rank = BT.players.slice().sort((x, y) => y.score - x.score);
-  b.innerHTML = `<div class="at-ah">順位</div>${rank.map((p, i) => { const a = (p.answers || {})[qi]; return `<div class="bt-p ${p.user_id === auth.s.uid ? 'me' : ''}"><span class="bt-r">${i + 1}</span><span class="bt-n">${esc(p.name)}</span><span class="bt-a">${a ? (R.state === 'reveal' || BT.answered[qi] ? `${a.ok ? '○' : '×'} +${a.pts}${a.dist != null ? `（${a.dist.toLocaleString()}km）` : ''}` : '答えた') : '考え中…'}</span><b>${p.score}</b></div>` }).join('')}`;
+  const html = `<div class="at-ah">順位</div>${rank.map((p, i) => { const a = (p.answers || {})[qi]; return `<div class="bt-p ${p.user_id === auth.s.uid ? 'me' : ''}"><span class="bt-r">${i + 1}</span><span class="bt-n">${esc(p.name)}</span><span class="bt-a">${a ? (R.state === 'reveal' || BT.answered[qi] ? `${a.ok ? '○' : '×'} +${a.pts}${a.dist != null ? `（${a.dist.toLocaleString()}km）` : ''}` : '答えた') : '考え中…'}</span><b>${p.score}</b></div>` }).join('')}`;
+  if (b._h !== html) { b._h = html; b.innerHTML = html }
 }
 // 部屋主: 全員が答えたか時間切れ → 答え合わせ（4秒）→ 次の問題／終了
 async function bHostTick() {
