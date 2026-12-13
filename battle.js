@@ -26,40 +26,69 @@ function bPickQuestions(scope, mode, n) {
   const pool = refs.map(q => ({ ...bItem(q), _q: q }));
   return aqBalanced(pool, n).map(x => x._q);
 }
-function battle() {
-  clearInterval(BT.timer); AQ.battle = null;
-  if (!auth.s) { $v.innerHTML = `<div class="hub-h" style="--sc:#e8743b">${ic('vis')}<h1>地図で勝負</h1></div><div class="acard"><b>対戦にはログインが必要です</b><p class="sub">IDとパスワードだけで登録できます。</p><button class="btn" onclick="go('settings')">ログインする</button></div>`; return }
+// 設定の選択肢（部屋を立てたあと、待合室で部屋主が変える）
+function bSettingsHTML(S, editable) {
   const regs = D.atlas.regions;
-  BT.set = BT.set || { scope: 'all', mode: 'tapCity', n: 10 };
-  const S = BT.set;
+  const btn = (k, v, t, dis) => `<button class="${S[k] === v ? 'on' : ''}" ${!editable || dis ? 'disabled' : ''} onclick="bSet({${k}:${typeof v === 'string' ? `'${v}'` : v}})">${t}</button>`;
+  return `<div class="sw-t">範囲</div><div class="segtabs wrap">${[['all', 'すべて'], ['jp', '日本だけ'], ['nojp', '日本以外'], ...regs.filter(r => r.key !== 'jp').map(r => [r.key, r.name])].map(([k, t]) => btn('scope', k, t)).join('')}</div>
+    <div class="sw-t">問題</div><div class="segtabs wrap">${AQ_MODES.map(([k, t]) => btn('mode', k, t, S.scope === 'jp' && /Country/.test(k))).join('')}</div>
+    <div class="sw-t">問題数</div><div class="segtabs wrap">${[5, 10, 15, 20].map(n => btn('n', n, n + '問')).join('')}</div>
+    <div class="sw-t">部屋の種類</div><div class="segtabs wrap">${btn('pub', true, '公開（だれでも一覧から入れる）')}${btn('pub', false, '番号を知っている人だけ')}</div>`;
+}
+function battle() {
+  clearInterval(BT.timer); clearInterval(BT.listTimer); AQ.battle = null;
+  if (!auth.s) { $v.innerHTML = `<div class="hub-h" style="--sc:#e8743b">${ic('vis')}<h1>地図で勝負</h1></div><div class="acard"><b>対戦にはログインが必要です</b><p class="sub">IDとパスワードだけで登録できます。</p><button class="btn" onclick="go('settings')">ログインする</button></div>`; return }
+  BT.newPub = BT.newPub ?? true;
   $v.innerHTML = `<div class="hub-h" style="--sc:#e8743b">${ic('vis')}<h1>地図で勝負</h1></div>
     <div class="bt-grid">
-      <div class="acard"><h2 style="margin-top:0">部屋に入る</h2><p class="sub">友だちから聞いた4桁の部屋番号を入れてください。</p>
-        <label class="fl">部屋番号<input id="bcode" inputmode="numeric" maxlength="4" placeholder="例: 4821"></label>
-        <div id="bjmsg" class="sub" style="min-height:1.4em"></div><button class="btn big" onclick="bJoin()">入る</button></div>
-      <div class="acard"><h2 style="margin-top:0">部屋を立てる</h2>
-        <div class="sw-t">範囲</div><div class="segtabs">${[['all', 'すべて'], ['jp', '日本だけ'], ['nojp', '日本以外'], ...regs.filter(r => r.key !== 'jp').map(r => [r.key, r.name])].map(([k, t]) => `<button class="${S.scope === k ? 'on' : ''}" onclick="BT.set.scope='${k}';if('${k}'==='jp'&&/Country/.test(BT.set.mode))BT.set.mode='tapCity';battle()">${t}</button>`).join('')}</div>
-        <div class="sw-t">問題</div><div class="segtabs">${AQ_MODES.map(([k, t]) => `<button class="${S.mode === k ? 'on' : ''}" ${S.scope === 'jp' && /Country/.test(k) ? 'disabled' : ''} onclick="BT.set.mode='${k}';battle()">${t}</button>`).join('')}</div>
-        <div class="sw-t">問題数</div><div class="segtabs">${[5, 10, 15].map(n => `<button class="${S.n === n ? 'on' : ''}" onclick="BT.set.n=${n};battle()">${n}問</button>`).join('')}</div>
-        <div id="bcmsg" class="sub" style="min-height:1.4em"></div><button class="btn big" onclick="bCreate()">部屋を立てる</button></div>
+      <div class="acard"><h2 style="margin-top:0">公開中の部屋</h2><p class="sub">タップすると入れます（自動で更新）。</p><div id="bpub" class="bt-pubs"><span class="sub">読み込み中…</span></div></div>
+      <div class="acard"><h2 style="margin-top:0">部屋を立てる</h2><p class="sub">何をするか（範囲・問題・問題数）は、部屋に入ってから決められます。</p>
+        <div class="segtabs wrap"><button class="${BT.newPub ? 'on' : ''}" onclick="BT.newPub=true;battle()">公開の部屋</button><button class="${!BT.newPub ? 'on' : ''}" onclick="BT.newPub=false;battle()">番号を知っている人だけ</button></div>
+        <div id="bcmsg" class="sub" style="min-height:1.4em"></div><button class="btn big" onclick="bCreate()">部屋を立てる</button>
+        <h3>番号で入る</h3><div class="row"><input id="bcode" inputmode="numeric" maxlength="4" placeholder="4桁の番号" class="bt-codein"><button class="btn" onclick="bJoin()">入る</button></div><div id="bjmsg" class="sub" style="min-height:1.4em"></div></div>
     </div>
-    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。ぴったりなら1000点、離れるほどなめらかに減ります（近ければ0点にはなりません）。答えが遅いと最大3割減点。特徴から当てる問題のヒントは、1回の対戦で3回まで増やせます。</p>`;
+    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。ぴったりなら1000点、離れるほどなめらかに減ります（近ければ0点にはなりません）。答えが遅いと最大3割減点。特徴から当てる問題のヒントは最初1つで、8秒ごとに1つずつ増えます（待たずに見られるのは1回の対戦で3回まで）。</p>`;
+  bPubList(); BT.listTimer = setInterval(() => { if (!/^#battle$/.test(location.hash) && location.hash !== '#battle/') { clearInterval(BT.listTimer); return } bPubList() }, 3000);
+}
+// 公開中の部屋（待合中・30分以内に作られたもの）
+async function bPubList() {
+  const el = document.getElementById('bpub'); if (!el) return;
+  try {
+    const since = new Date(Date.now() - 30 * 60000).toISOString();
+    const rs = await sbT('geo_battle_rooms', 'GET', `?state=eq.lobby&settings->>pub=eq.true&created_at=gte.${since}&order=created_at.desc&limit=20&select=code,settings,created_at`);
+    if (!rs.length) { el.innerHTML = '<span class="sub">いま公開中の部屋はありません。部屋を立ててみよう</span>'; return }
+    const ps = await sbT('geo_battle_players', 'GET', `?room=in.(${rs.map(r => r.code).join(',')})&select=room`);
+    const cnt = {}; (ps || []).forEach(p => cnt[p.room] = (cnt[p.room] || 0) + 1);
+    const regs = Object.fromEntries(D.atlas.regions.map(r => [r.key, r.name]));
+    el.innerHTML = rs.map(r => { const S = r.settings || {}; return `<button class="bt-pub" onclick="bJoinCode('${r.code}')"><b>${esc(S.hostName || '部屋')}の部屋</b><span>${esc({ all: 'すべて', jp: '日本だけ', nojp: '日本以外' }[S.scope] || regs[S.scope] || '')}・${esc((AQ_MODES.find(m => m[0] === S.mode) || [])[1] || '')}・${S.n}問</span><i>${cnt[r.code] || 0}人</i></button>` }).join('');
+  } catch (e) { el.innerHTML = '<span class="sub">読み込めませんでした</span>' }
 }
 const myName = () => (auth.s && auth.s.id) || 'わたし';
 async function bCreate() {
   const m = document.getElementById('bcmsg'); m.textContent = '部屋を作っています…';
-  const S = BT.set, qs = bPickQuestions(S.scope, S.mode, S.n);
-  if (!qs.length) { m.textContent = 'この範囲では問題が作れません'; return }
+  const S = { scope: 'all', mode: 'tapCity', n: 10, ...(BT.set || {}), pub: !!BT.newPub, hostName: myName() };
+  const qs = bPickQuestions(S.scope, S.mode, S.n);
   for (let k = 0; k < 6; k++) {
     const code = String(1000 + Math.floor(Math.random() * 9000));
     try {
       await sbT('geo_battle_rooms', 'POST', '', { code, host: auth.s.uid, settings: S, questions: qs, state: 'lobby', q_index: -1 });
       await sbT('geo_battle_players', 'POST', '', { room: code, user_id: auth.s.uid, name: myName() }, 'resolution=merge-duplicates,return=minimal');
-      bEnter(code); return;
+      clearInterval(BT.listTimer); bEnter(code); return;
     } catch (e) { if (e.status !== 409) { m.textContent = '作れませんでした: ' + e.message; return } }
   }
   m.textContent = '部屋番号がいっぱいです。もう一度押してください';
 }
+// 待合室で部屋主が設定を変える（問題も作り直す）
+async function bSet(patch) {
+  if (!isHost()) return;
+  const S = { ...BT.room.settings, ...patch };
+  if (S.scope === 'jp' && /Country/.test(S.mode)) S.mode = S.mode.replace('Country', 'City');
+  BT.set = { scope: S.scope, mode: S.mode, n: S.n };
+  const qs = bPickQuestions(S.scope, S.mode, S.n);
+  BT.room.settings = S; BT.lastSettings = null; bLobby();
+  try { await sbT('geo_battle_rooms', 'PATCH', `?code=eq.${BT.code}`, { settings: S, questions: qs }, 'return=minimal') } catch (e) { alertBox('変更できませんでした') }
+}
+function bJoinCode(code) { const i = document.getElementById('bcode'); if (i) i.value = code; bJoin() }
 async function bJoin() {
   const code = document.getElementById('bcode').value.trim(), m = document.getElementById('bjmsg');
   if (!/^\d{4}$/.test(code)) { m.textContent = '4桁の数字を入れてください'; return }
@@ -94,14 +123,16 @@ async function bPoll() {
 }
 function bLobby() {
   AQ.battle = null;
-  if (BT.lastState === 'lobby' && document.getElementById('blist')) { document.getElementById('blist').innerHTML = bPlayerList(); return }
-  BT.lastState = 'lobby';
-  const S = BT.room.settings || {};
-  $v.innerHTML = `<div class="hub-h" style="--sc:#e8743b">${ic('vis')}<h1>部屋 ${esc(BT.code)}</h1></div>
-    <div class="acard"><div class="sub">友だちにこの番号を伝えてください</div><div class="bcode">${esc(BT.code)}</div>
-      <div class="sub">${esc((AQ_MODES.find(m => m[0] === S.mode) || [])[1] || '')}・${S.n}問</div>
-      <h3>参加している人</h3><div id="blist">${bPlayerList()}</div>
-      <div class="row" style="margin-top:14px">${isHost() ? `<button class="btn big" onclick="bStart()">${ic('play')}スタート</button>` : '<span class="sub">部屋を立てた人がスタートするのを待っています…</span>'}<button class="btn ghost" onclick="bLeave()">部屋を出る</button></div></div>`;
+  const S = BT.room.settings || {}, key = JSON.stringify(S);
+  if (BT.lastState === 'lobby' && BT.lastSettings === key && document.getElementById('blist')) { document.getElementById('blist').innerHTML = bPlayerList(); return }
+  BT.lastState = 'lobby'; BT.lastSettings = key;
+  $v.innerHTML = `<div class="hub-h" style="--sc:#e8743b">${ic('vis')}<h1>${S.pub ? '公開の部屋' : '部屋'} ${esc(BT.code)}</h1></div>
+    <div class="bt-grid">
+      <div class="acard"><div class="sub">${S.pub ? '「公開中の部屋」の一覧に出ています。番号でも入れます' : 'この番号を知っている人だけが入れます'}</div><div class="bcode">${esc(BT.code)}</div>
+        <h3>参加している人</h3><div id="blist">${bPlayerList()}</div>
+        <div class="row" style="margin-top:14px">${isHost() ? `<button class="btn big" onclick="bStart()">${ic('play')}スタート</button>` : '<span class="sub">部屋主がスタートするのを待っています…</span>'}<button class="btn ghost" onclick="bLeave()">部屋を出る</button></div></div>
+      <div class="acard"><h2 style="margin-top:0">何をする？</h2>${isHost() ? '<p class="sub">部屋主が決められます。変えるとすぐ全員に反映されます。</p>' : '<p class="sub">部屋主が決めます。</p>'}${bSettingsHTML(S, isHost())}</div>
+    </div>`;
 }
 const bPlayerList = () => BT.players.map(p => `<span class="chip" style="cursor:default">${esc(p.name)}${BT.room && p.user_id === BT.room.host ? '（部屋主）' : ''}</span>`).join('') || '<span class="sub">まだいません</span>';
 async function bStart() { await sbT('geo_battle_rooms', 'PATCH', `?code=eq.${BT.code}`, { state: 'playing', q_index: 0, q_started_at: new Date().toISOString() }, 'return=minimal'); bPoll() }
@@ -185,7 +216,7 @@ bLobby = function () { const me = BT.players.find(p => p.user_id === (auth.s || 
   route = function () {
     const p = (location.hash.slice(1) || '').split('/');
     if (p[0] === 'battle') { const run = () => withTab('maps', () => { if (p[1] && auth.s) bEnter(p[1]); else battle() }); if (D._ready) return run(); $v.innerHTML = '<div class="loading"><div class="spin"></div><div>読み込み中…</div></div>'; return D._rest.then(run) }
-    clearInterval(BT.timer); AQ.battle = null; _r();
+    clearInterval(BT.timer); clearInterval(BT.listTimer); AQ.battle = null; _r();
   };
   window.removeEventListener('hashchange', _r); window.addEventListener('hashchange', route);
 })();

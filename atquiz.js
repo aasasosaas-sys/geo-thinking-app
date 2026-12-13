@@ -73,6 +73,7 @@ function aqQ() {
   const it = AQ.list[AQ.i], isCity = /City/.test(AQ.mode), feat = /^feat/.test(AQ.mode);
   const head = AQ.battle ? AQ.battle.head() : `<div class="sl-top"><button class="back" onclick="event.stopPropagation();atquiz()">← 設定へ</button><div class="aq-prog">${AQ.i + 1} / ${AQ.list.length}・正解 ${AQ.score}</div><span></span></div>`;
   if (!feat) {
+    clearInterval(AQ.hintTimer);
     $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q"><b>${esc(it.name)}</b> はどこ？ 地図をタップ</div>
       <div class="aq-map"><svg id="aqsvg"></svg>${aqZoomBtns()}</div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div>`;
     aqMap(it, isCity); return;
@@ -80,18 +81,26 @@ function aqQ() {
   // 特徴から当てる: ヒントを読んで、地図でその国・都市をタップする（選択肢は出さない）
   const raw = isCity ? (it.asked || []) : [...(it.asked || []), ...(it.cities || []).flatMap(t => t.asked || [])];
   const hints = shuffle(raw.map(h => aqMask(h, aqNamesFor(it, isCity))).filter(h => h.replace(/〇〇/g, '').length > 6)).slice(0, 4);
-  AQ.cur = { it, hints, shown: Math.min(AQ.battle ? 1 : 2, hints.length) };
+  AQ.cur = { it, hints, shown: Math.min(1, hints.length) };
   $v.innerHTML = `<div class="slide aq">${head}<div class="aq-q">この特徴をもつ<b>${isCity ? '都市' : '国'}</b>はどこ？ 地図をタップ</div>
     <div class="aq-feat"><div class="aq-map"><svg id="aqsvg"></svg>${aqZoomBtns()}</div><div class="aq-side"><div class="aq-hints" id="aqh"></div><div class="aq-res" id="aqres"><span class="sub">${isCity ? '近い場所をタップすれば正解' : '国の中をタップ'}</span></div></div></div></div>`;
   aqHints(); aqMap(it, isCity);
+  // ヒントは最初1つ、あとは8秒ごとに自動で1つずつ増える（答えたら止まる）
+  clearInterval(AQ.hintTimer);
+  AQ.hintTimer = setInterval(() => {
+    const C = AQ.cur; if (!C || AQ.tapped || !document.getElementById('aqh') || C.shown >= C.hints.length) { clearInterval(AQ.hintTimer); return }
+    C.shown++; aqHints();
+    const el = document.querySelector('#aqh .aq-h:last-of-type'); if (el) el.classList.add('new');
+  }, 8000);
 }
 const AQ_NEAR = 8; // 「惜しい」と表示する距離（判定距離の何倍まで）
 function aqHints() {
   const C = AQ.cur, el = document.getElementById('aqh'); if (!el) return;
   el.innerHTML = C.hints.slice(0, C.shown).map((h, i) => `<div class="aq-h"><span>ヒント${i + 1}</span>${esc(h)}</div>`).join('') +
     (!AQ.tapped && C.shown < C.hints.length ? (AQ.battle
-      ? `<button class="btn ghost sm" ${AQ.battle.hintsLeft() > 0 ? '' : 'disabled'} onclick="if(AQ.battle.useHint()){AQ.cur.shown++;aqHints()}">ヒントを増やす（この対戦であと${AQ.battle.hintsLeft()}回）</button>`
-      : `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">ヒントを増やす（残り${C.hints.length - C.shown}）</button>`) : '');
+      ? `<button class="btn ghost sm" ${AQ.battle.hintsLeft() > 0 ? '' : 'disabled'} onclick="if(AQ.battle.useHint()){AQ.cur.shown++;aqHints()}">すぐ次のヒントを見る（この対戦であと${AQ.battle.hintsLeft()}回）</button>`
+      : `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">すぐ次のヒントを見る（残り${C.hints.length - C.shown}）</button>`) : '') +
+    (!AQ.tapped && C.shown < C.hints.length ? '<div class="sub aq-next">8秒ごとに次のヒントが出ます</div>' : '');
 }
 const aqNextBtn = () => AQ.battle ? `<div class="sub" id="bwait">ほかの人の答えを待っています…</div>` : `<div class="row" style="margin-top:10px">${AQ.i < AQ.list.length - 1 ? `<button class="btn" onclick="AQ.i++;aqQ()">次の問題 ▶</button>` : `<button class="btn" onclick="aqEnd()">結果を見る</button>`}</div>`;
 // 地図でタップ: 範囲に合わせた平面地図。国は国の中、都市は近ければ正解（距離の基準は地図の広さに比例）
