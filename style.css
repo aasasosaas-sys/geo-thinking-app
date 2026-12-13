@@ -593,7 +593,7 @@ html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulati
 .bt-p.big{font-size:18px;padding:10px 12px}.bt-r{width:28px;font-weight:800;color:var(--sub)}.bt-n{flex:1;font-weight:700}.bt-a{color:var(--sub);font-size:12.5px}
 .slide.aq .bt-board{max-height:40vh;overflow-y:auto}
 
-/* 地図で勝負: スマホ向け */
+/* 地図で勝負: スマホ向け（GitHub側の調整を取り込み） */
 @media (max-width:600px),(orientation:portrait) and (max-width:900px){
   .bt-grid{grid-template-columns:1fr}
   .bcode{font-size:48px}

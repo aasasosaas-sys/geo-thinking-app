@@ -1,7 +1,8 @@
 // 地図で勝負（#battle）: 部屋を立てて、同じ問題を地図で答え合う。Supabase の geo_battle_rooms / geo_battle_players を1秒ごとに読む（ログインが必要）。
-// 得点: 正解 1000点 − 答えるまでの秒数×20（最大500点まで減る）。惜しい（判定距離の8倍以内）は近さに応じて最大400点（国も都市も）。ヒントは1対戦で3回まで。
+// 得点: 正解 1000点 − 答えるまでの秒数×20（最大500点まで減る）。都市で惜しい（判定距離の3倍以内）は近さに応じて最大300点。
 const BT = { code: null, room: null, players: [], timer: 0, me: null, qShown: -1, qSeenAt: 0, answered: {}, cd: 0 };
 const B_LIMIT = { tapCity: 25, tapCountry: 25, featCity: 45, featCountry: 45 };
+const B_HINTS = 3;  // 1回の対戦でヒントを増やせる回数
 async function sbT(table, method, query = '', body, prefer) {
   const t = await token(); if (!t) throw new Error('ログインが必要です');
   const r = await fetch(`${SB_URL}/rest/v1/${table}${query}`, { method, headers: { apikey: SB_KEY, Authorization: `Bearer ${t}`, 'Content-Type': 'application/json', Prefer: prefer || 'return=representation' }, body: body && JSON.stringify(body) });
@@ -40,7 +41,7 @@ function battle() {
         <div class="sw-t">問題数</div><div class="segtabs">${[5, 10, 15].map(n => `<button class="${S.n === n ? 'on' : ''}" onclick="BT.set.n=${n};battle()">${n}問</button>`).join('')}</div>
         <div id="bcmsg" class="sub" style="min-height:1.4em"></div><button class="btn big" onclick="bCreate()">部屋を立てる</button></div>
     </div>
-    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。正解は1000点（答えが遅いほど減る、最大−500点）、惜しいときは近さに応じて最大400点。ヒントは1対戦で3回まで増やせます。</p>`;
+    <p class="sub" style="margin-top:14px">ルール：全員に同じ問題が出ます。地図に印を置いて「ここで決定」。ぴったりなら1000点、離れるほどなめらかに減ります（近ければ0点にはなりません）。答えが遅いと最大3割減点。特徴から当てる問題のヒントは、1回の対戦で3回まで増やせます。</p>`;
 }
 const myName = () => (auth.s && auth.s.id) || 'わたし';
 async function bCreate() {
@@ -69,7 +70,7 @@ async function bJoin() {
   } catch (e) { m.textContent = '入れませんでした: ' + e.message }
 }
 function bEnter(code) {
-  BT.code = code; BT.qShown = -1; BT.answered = {}; BT.hints = 3; BT.lastState = null;
+  BT.code = code; BT.qShown = -1; BT.answered = {}; BT.lastState = null; BT.hintsLeft = B_HINTS;
   history.replaceState(null, '', '#battle/' + code);
   clearInterval(BT.timer); BT.timer = setInterval(bPoll, 1000); bPoll();
 }
@@ -115,6 +116,8 @@ function bShowQ() {
   AQ.battle = {
     head: () => `<div class="sl-top"><button class="back" onclick="event.stopPropagation();bLeave()">← 出る</button><div class="aq-prog">部屋 ${esc(BT.code)}・${R.q_index + 1} / ${R.questions.length}</div><div class="bt-time" id="btime"></div></div>`,
     onAnswer: a => bSubmit(a),
+    hintsLeft: () => BT.hintsLeft,
+    useHint: () => { if (BT.hintsLeft <= 0) return false; BT.hintsLeft--; return true },
   };
   aqQ();
   const side = document.querySelector('.aq-side') || document.querySelector('.slide.aq');
@@ -123,9 +126,11 @@ function bShowQ() {
 async function bSubmit(a) {
   const R = BT.room, qi = R.q_index; if (BT.answered[qi]) return; BT.answered[qi] = true;
   const secs = (Date.now() - BT.qSeenAt) / 1000, isCity = /City/.test(R.settings.mode);
+  // 距離でなめらかに点数を決める: 判定の範囲内なら満点1000、外は離れるほど減る（判定距離の約3倍で約370点、6倍で約140点）
+  // 答えるまでの時間は最大3割まで減点
+  const lim = B_LIMIT[R.settings.mode] || 25;
   let pts = 0;
-  if (a && a.ok) pts = Math.round(1000 - Math.min(500, secs * 20));
-  else if (a && a.dist <= a.thr * AQ_NEAR) pts = Math.max(20, Math.round(400 * (1 - a.dist / (a.thr * AQ_NEAR))));
+  if (a) { const over = Math.max(0, a.dist - a.thr); const base = over === 0 ? 1000 : 1000 * Math.exp(-over / (a.thr * 3)); pts = Math.round(base * (1 - 0.3 * Math.min(1, secs / lim))) }
   const me = BT.players.find(p => p.user_id === auth.s.uid) || { score: 0, answers: {} };
   const answers = { ...(me.answers || {}), [qi]: { pts, dist: a ? a.dist : null, ok: !!(a && a.ok), t: Math.round(secs) } };
   try { await sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { answers, score: (me.score || 0) + pts }, 'return=minimal') } catch {}
@@ -140,7 +145,7 @@ function bUpdate() {
   if (left === 0 && !BT.answered[qi] && R.state === 'playing') { if (AQ.pending) AQ.confirm(); else { AQ.tapped = true; bSubmit(null); const res = document.getElementById('aqres'); if (res) res.innerHTML = `<div class="lres ng-t">時間切れ　答え：${esc(AQ.list[0].name)}</div><div class="sub" id="bwait">ほかの人の答えを待っています…</div>` } }
   const b = document.getElementById('bboard'); if (!b) return;
   const rank = BT.players.slice().sort((x, y) => y.score - x.score);
-  b.innerHTML = `<div class="at-ah">順位</div>${rank.map((p, i) => { const a = (p.answers || {})[qi]; return `<div class="bt-p ${p.user_id === auth.s.uid ? 'me' : ''}"><span class="bt-r">${i + 1}</span><span class="bt-n">${esc(p.name)}</span><span class="bt-a">${a ? (R.state === 'reveal' || BT.answered[qi] ? `${a.ok ? '○' : '×'} +${a.pts}${a.dist != null ? `（${a.dist.toLocaleString()}km）` : ''}` : '答えた') : '考え中…'}</span><b>${p.score}</b></div>` }).join('')}`;
+  b.innerHTML = `<div class="at-ah">順位</div>${rank.map((p, i) => { const a = (p.answers || {})[qi]; return `<div class="bt-p ${p.user_id === auth.s.uid ? 'me' : ''}"><span class="bt-r">${i + 1}</span><span class="bt-n">${esc(p.name)}</span><span class="bt-a">${a ? (R.state === 'reveal' || BT.answered[qi] ? `+${a.pts}${a.dist != null && a.dist > 0 ? `（${a.dist.toLocaleString()}km）` : '（ぴったり）'}` : '答えた') : '考え中…'}</span><b>${p.score}</b></div>` }).join('')}`;
 }
 // 部屋主: 全員が答えたか時間切れ → 答え合わせ（4秒）→ 次の問題／終了
 async function bHostTick() {
@@ -162,14 +167,14 @@ function bDone() {
 async function bAgain() {
   const S = BT.room.settings, qs = bPickQuestions(S.scope, S.mode, S.n);
   await sbT('geo_battle_rooms', 'PATCH', `?code=eq.${BT.code}`, { state: 'lobby', q_index: -1, questions: qs }, 'return=minimal');
-  BT.answered = {}; BT.qShown = -1; BT.hints = 3;
+  BT.answered = {}; BT.qShown = -1; BT.hintsLeft = B_HINTS;
   // 自分の点数をリセット（ほかの人は部屋に戻ったときにリセット）
   await sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal');
   bPoll();
 }
 // ロビーに戻ったら、自分の前の点数を消す
 const _bLobby = bLobby;
-bLobby = function () { const me = BT.players.find(p => p.user_id === (auth.s || {}).uid); if (me && me.score && BT.lastState !== 'lobby') { BT.answered = {}; BT.qShown = -1; BT.hints = 3; sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal').catch(() => {}) } _bLobby() };
+bLobby = function () { const me = BT.players.find(p => p.user_id === (auth.s || {}).uid); if (me && me.score && BT.lastState !== 'lobby') { BT.answered = {}; BT.qShown = -1; BT.hintsLeft = B_HINTS; sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { score: 0, answers: {} }, 'return=minimal').catch(() => {}) } _bLobby() };
 (function () {
   HUBS.maps.items.splice(2, 0, ['battle', '地図で勝負', '部屋を立てて、友だちと地図で対戦']);
   HUB_META.battle = ['vis', () => 'ログインが必要'];
