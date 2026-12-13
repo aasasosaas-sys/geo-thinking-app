@@ -592,3 +592,19 @@ html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulati
 .bt-p{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;font-size:14px}.bt-p.me{background:color-mix(in srgb,var(--acc2) 12%,var(--card))}
 .bt-p.big{font-size:18px;padding:10px 12px}.bt-r{width:28px;font-weight:800;color:var(--sub)}.bt-n{flex:1;font-weight:700}.bt-a{color:var(--sub);font-size:12.5px}
 .slide.aq .bt-board{max-height:40vh;overflow-y:auto}
+
+/* 地図で勝負: スマホ向け */
+@media (max-width:600px),(orientation:portrait) and (max-width:900px){
+  .bt-grid{grid-template-columns:1fr}
+  .bcode{font-size:48px}
+  .bt-time{font-size:14px}.bt-time b{font-size:26px}
+  .slide.aq .aq-q{font-size:17px;margin:2px 0 6px}.slide.aq .aq-q b{font-size:20px}
+  .slide.aq .bt-board{max-height:20vh;margin-top:4px}
+  .bt-p{padding:4px 6px;font-size:13px}.bt-p.big{font-size:16px;padding:8px 10px}
+  .bt-a{font-size:11.5px}
+  .aq-h{font-size:15px;padding:8px 11px}
+  .aq-side .btn,.aq-res .btn{min-height:44px}
+  .aq-ok{min-height:52px;padding:0 28px;font-size:18px;bottom:14px}
+  .aq-zb button{width:48px;height:48px}
+  .aq-side{max-height:34dvh}
+}
