@@ -617,3 +617,11 @@ html,body,button,.hero,.ctile,.mtile,.htile,.card,.slide{touch-action:manipulati
 .bt-codein{flex:1;font:inherit;font-size:20px;letter-spacing:.2em;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);max-width:180px}
 
 .aq-h.new{animation:pop .4s;border-left:4px solid var(--acc2)}.aq-next{font-size:12px;margin-top:2px}
+
+/* 押しやすく: クイズ・対戦のボタンを大きく */
+.aq-hb{min-height:48px;width:100%;font-size:15px}
+.aq-ok{min-height:56px;padding:0 36px;font-size:19px;border-radius:16px}
+.aq-zb button{width:52px;height:52px;font-size:26px}
+.aq-res .btn{min-height:50px;padding:0 26px;font-size:16px}
+.segtabs.wrap button{min-height:44px;padding:0 16px;font-size:15px}
+.bt-pub{padding:16px;min-height:64px}

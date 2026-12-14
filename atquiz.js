@@ -98,8 +98,8 @@ function aqHints() {
   const C = AQ.cur, el = document.getElementById('aqh'); if (!el) return;
   el.innerHTML = C.hints.slice(0, C.shown).map((h, i) => `<div class="aq-h"><span>ヒント${i + 1}</span>${esc(h)}</div>`).join('') +
     (!AQ.tapped && C.shown < C.hints.length ? (AQ.battle
-      ? `<button class="btn ghost sm" ${AQ.battle.hintsLeft() > 0 ? '' : 'disabled'} onclick="if(AQ.battle.useHint()){AQ.cur.shown++;aqHints()}">すぐ次のヒントを見る（この対戦であと${AQ.battle.hintsLeft()}回）</button>`
-      : `<button class="btn ghost sm" onclick="AQ.cur.shown++;aqHints()">すぐ次のヒントを見る（残り${C.hints.length - C.shown}）</button>`) : '') +
+      ? `<button class="btn ghost aq-hb" ${AQ.battle.hintsLeft() > 0 ? '' : 'disabled'} onclick="if(AQ.battle.useHint()){AQ.cur.shown++;aqHints()}">すぐ次のヒントを見る（この対戦であと${AQ.battle.hintsLeft()}回）</button>`
+      : `<button class="btn ghost aq-hb" onclick="AQ.cur.shown++;aqHints()">すぐ次のヒントを見る（残り${C.hints.length - C.shown}）</button>`) : '') +
     (!AQ.tapped && C.shown < C.hints.length ? '<div class="sub aq-next">8秒ごとに次のヒントが出ます</div>' : '');
 }
 const aqNextBtn = () => AQ.battle ? `<div class="sub" id="bwait">ほかの人の答えを待っています…</div>` : `<div class="row" style="margin-top:10px">${AQ.i < AQ.list.length - 1 ? `<button class="btn" onclick="AQ.i++;aqQ()">次の問題 ▶</button>` : `<button class="btn" onclick="aqEnd()">結果を見る</button>`}</div>`;
@@ -123,15 +123,19 @@ function aqMap(it, isCity) {
   zg.append('g').selectAll('path').data(_vfeat).join('path').attr('class', 'land').attr('d', path).attr('vector-effect', 'non-scaling-stroke').attr('opacity', f => scopeM49.has(+f.id) ? 1 : 0.45);
   const over = zg.append('g');
   let zt = d3.zoomIdentity;
-  const zoom = d3.zoom().scaleExtent([1, 40]).translateExtent([[-W * 0.2, -H * 0.2], [W * 1.2, H * 1.2]]).clickDistance(8)
+  const zoom = d3.zoom().scaleExtent([1, 40]).translateExtent([[-W * 0.2, -H * 0.2], [W * 1.2, H * 1.2]]).clickDistance(16).tapDistance(24)
     .on('zoom', e => { zt = e.transform; zg.attr('transform', zt); zg.selectAll('circle').attr('r', function () { return (+this.dataset.r || 6) / zt.k }).attr('stroke-width', 2 / zt.k); over.selectAll('line').attr('stroke-width', 2.5 / zt.k); over.selectAll('text').attr('font-size', 19 / zt.k).attr('stroke-width', 4 / zt.k) });
   svg.call(zoom).on('dblclick.zoom', null);
   AQ.zoomBy = f => svg.transition().duration(300).call(zoom.scaleBy, f);
   AQ.zoomReset = () => svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity);
-  // 正解とみなす距離: 最初の地図で約28px（画面上の見た目の近さ）。最低25km
-  const tgt = it.ll, tp = proj(tgt), bw = svgEl.getBoundingClientRect().width || W, px = 28 * W / bw;
-  const tq = proj.invert([tp[0] + px, tp[1]]);
-  const thr = Math.max(25, tq ? d3.geoDistance(tgt, tq) * 6371 : 300);
+  // 正解とみなす距離（km）: 近くにある別の出題都市との中間まで。日本は20〜50km、海外は50〜150km
+  //   画面の大きさやズームでは変わらない（スマホでも甘くならない）
+  const isJp = it.region && it.region.key === 'jp';
+  let near = Infinity; (AQ._allCities || (AQ._allCities = D.atlas.regions.flatMap(r => r.countries.flatMap(c => (c.cities || []).map(t => t.ll)))))
+    .forEach(l => { const d = d3.geoDistance(l, it.ll) * 6371; if (d > 1 && d < near) near = d });
+  const thr = isCity ? Math.round(Math.min(isJp ? 50 : 150, Math.max(isJp ? 20 : 50, near / 2))) : 0;
+  // 国: 国の中をタップしたら正解。小さな国（約1.6万km²未満）だけ、国境から40kmまでは正解
+  const fT = !isCity && _vfeat.find(f => +f.id === +it.m49), tinyC = fT && d3.geoArea(fT) < 0.0004;
   // タップで印を置く（何度でも置き直せる）→「ここで決定」で答える
   const pend = zg.append('g');
   svgEl.onclick = e => {
@@ -148,15 +152,16 @@ function aqMap(it, isCity) {
     let dist = Math.round(d3.geoDistance(ll, target) * 6371);
     // 国の問題は、国の中心ではなく国境までの最短距離（国境のすぐ外なら「惜しい」）
     if (!isCity) { const f0 = _vfeat.find(f => +f.id === +it.m49); if (f0) { let m = Infinity; const walk = c => { if (typeof c[0] === 'number') { const d = d3.geoDistance(ll, c); if (d < m) m = d } else c.forEach(walk) }; walk(f0.geometry.coordinates); if (m < Infinity) dist = Math.round(m * 6371) } }
-    if (isCity) { ok = dist <= thr; msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}（${esc(it.country.name)}）まで約${dist.toLocaleString()}km` }
-    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = (f && d3.geoContains(f, ll)) || dist <= thr; /* 小さな国は国境のすぐ近くでも正解 */ msg = `${ok ? '正解！' : dist <= thr * AQ_NEAR ? '惜しい' : '不正解'}　${esc(it.name)}${ok ? '' : `（国境まで約${dist.toLocaleString()}km）`}` }
+    if (isCity) { ok = dist <= thr; msg = `${ok ? '正解！' : dist <= thr * 4 ? '惜しい' : '不正解'}　${esc(it.name)}（${esc(it.country.name)}）まで約${dist.toLocaleString()}km（正解は${thr}km以内）` }
+    else { const f = _vfeat.find(f => +f.id === +it.m49); ok = (f && d3.geoContains(f, ll)) || (tinyC && dist <= 40); msg = `${ok ? '正解！' : dist <= 300 ? '惜しい' : '不正解'}　${esc(it.name)}${ok ? '' : `（国境まで約${dist.toLocaleString()}km）`}` }
     if (ok) AQ.score++; AQ.log.push({ name: it.name, ok });
-    if (AQ.battle) AQ.battle.onAnswer({ ok, dist: ok ? 0 : dist, thr, ll });
+    if (AQ.battle) AQ.battle.onAnswer({ ok, dist: ok ? 0 : dist, thr: thr || 100, ll });
     // 答えを表示: 国は塗る、都市は点。タップした所から線
     if (!isCity) zg.selectAll('path.land').filter(f => +f.id === +it.m49).attr('style', 'fill:#e0603a');
     const P1 = proj(pt && ll), P2 = proj(target);
     over.append('line').attr('x1', pt[0]).attr('y1', pt[1]).attr('x2', P2[0]).attr('y2', P2[1]).attr('stroke', '#ffd34d').attr('stroke-width', 2.5 / zt.k).attr('stroke-dasharray', '6 5');
     over.append('circle').attr('data-r', 6).attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 6 / zt.k).attr('fill', ok ? '#2fa37d' : '#d9534f').attr('stroke', '#fff').attr('stroke-width', 2);
+    if (isCity) { const e = proj(it.ll); const rr = Math.abs(proj([it.ll[0], it.ll[1] + thr / 111])[1] - e[1]); over.append('circle').attr('cx', e[0]).attr('cy', e[1]).attr('r', rr).attr('fill', '#ffd34d22').attr('stroke', '#ffd34d').attr('stroke-dasharray', '4 4').attr('vector-effect', 'non-scaling-stroke') }
     if (isCity) over.append('circle').attr('data-r', 8).attr('cx', P2[0]).attr('cy', P2[1]).attr('r', 8 / zt.k).attr('fill', '#ffd34d').attr('stroke', '#222').attr('stroke-width', 2);
     over.append('text').attr('x', P2[0] + 10 / zt.k).attr('y', P2[1] - 10 / zt.k).attr('font-size', 19 / zt.k).attr('class', 'vlbl').attr('fill', '#ffd34d').attr('stroke', '#111').attr('stroke-width', 4).attr('paint-order', 'stroke').text(it.name);
     if (AQ.cur && /^feat/.test(AQ.mode)) { AQ.cur.shown = AQ.cur.hints.length; aqHints() }

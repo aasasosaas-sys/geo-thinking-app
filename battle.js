@@ -159,11 +159,11 @@ function bShowQ() {
 async function bSubmit(a) {
   const R = BT.room, qi = R.q_index; if (BT.answered[qi]) return; BT.answered[qi] = true;
   const secs = (Date.now() - BT.qSeenAt) / 1000, isCity = /City/.test(R.settings.mode);
-  // 距離でなめらかに点数を決める: 判定の範囲内なら満点1000、外は離れるほど減る（判定距離の約3倍で約370点、6倍で約140点）
+  // 正解なら1000点。外れは近いほど高い（範囲のすぐ外で700点、離れるほどなめらかに減る）
   // 答えるまでの時間は最大3割まで減点
   const lim = B_LIMIT[R.settings.mode] || 25;
   let pts = 0;
-  if (a) { const over = Math.max(0, a.dist - a.thr); const base = over === 0 ? 1000 : 1000 * Math.exp(-over / (a.thr * 3)); pts = Math.round(base * (1 - 0.3 * Math.min(1, secs / lim))) }
+  if (a) { const base = a.ok ? 1000 : 700 * Math.exp(-Math.max(0, a.dist - a.thr) / (a.thr * 3)); /* 正解だけ満点。外れは近いほど高い（最大700） */ pts = Math.round(base * (1 - 0.3 * Math.min(1, secs / lim))) }
   const me = BT.players.find(p => p.user_id === auth.s.uid) || { score: 0, answers: {} };
   const answers = { ...(me.answers || {}), [qi]: { pts, dist: a ? a.dist : null, ok: !!(a && a.ok), t: Math.round(secs) } };
   try { await sbT('geo_battle_players', 'PATCH', `?room=eq.${BT.code}&user_id=eq.${auth.s.uid}`, { answers, score: (me.score || 0) + pts }, 'return=minimal') } catch {}
